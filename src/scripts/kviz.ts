@@ -56,7 +56,7 @@ function pokreni(koren: HTMLElement) {
         ? izborPesnik.selectedOptions[0]?.textContent ?? ''
         : 'сва питања';
   const izabrana = () =>
-    nacin() === 'epoha' ? sva.filter((q) => q.e === izborEpoha.value) : nacin() === 'pesnik' ? sva.filter((q) => q.p === izborPesnik.value) : sva;
+    nacin() === 'epoha' ? sva.filter((q) => q.e === izborEpoha.value) : nacin() === 'pesnik' ? sva.filter((q) => q.p === izborPesnik.value && q.tip !== 'autor') : sva; // „ko je napisao“ je trivijalno kad je pesnik već izabran
 
   // Izbor iz adrese: ?epoha=… ili ?pesnik=…
   const par = new URLSearchParams(location.search);
