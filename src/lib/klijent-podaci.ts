@@ -106,5 +106,5 @@ async function napravi(): Promise<KPodaci> {
 
 /** JSON bezbedan za umetanje u <script type="application/json">. */
 export function jsonZaSkriptu(v: unknown): string {
-  return JSON.stringify(v).replace(/</g, '\\u003c').replace(/ | /g, '');
+  return JSON.stringify(v).replace(/</g, '\\u003c');
 }
