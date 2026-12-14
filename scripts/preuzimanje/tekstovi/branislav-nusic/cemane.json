@@ -1,0 +1,22 @@
+{
+  "pesnik": "branislav-nusic",
+  "id": "cemane",
+  "sajt": "nusicfondacija.rs",
+  "naziv": "Фондација „Нушић“: Бранислав Ђ. Нушић, Песме (прир. Дејан Јаћимовић, 2025), стр. 98–100",
+  "stranica": "Ћемане (коначна верзија)",
+  "url": "https://nusicfondacija.rs/nusic-kao-pesnik/",
+  "trajna_veza": "https://nusicfondacija.rs/wp-content/uploads/2026/01/pesme.pdf#page=98",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "pdf",
+  "nacin": "Текстуални слој PDF-а (pdf.js у прегледачу, стране 98–100); строфе одређене по вертикалним размацима, сваки стих упоређен са редоследним изводом стране. SHA-256 текста у прегледачу и у овом фајлу: 50463756f6c2aa2f8040c0c0de87e75a2bfe4d767b101d389091bca91b592d1c. Уклоњени само бројеви страна.",
+  "stihova": 72,
+  "godine": [
+    1887
+  ],
+  "zaglavlje": {
+    "naslov": "Ћемане",
+    "podnaslov": "(коначна верзија)",
+    "objavljeno": "Стражилово, III/1887, бр. 22, 28. мај, стр. 337."
+  },
+  "upozorenja": []
+}

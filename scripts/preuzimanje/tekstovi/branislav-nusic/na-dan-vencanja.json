@@ -1,0 +1,22 @@
+{
+  "pesnik": "branislav-nusic",
+  "id": "na-dan-vencanja",
+  "sajt": "nusicfondacija.rs",
+  "naziv": "Фондација „Нушић“: Бранислав Ђ. Нушић, Песме (прир. Дејан Јаћимовић, 2025), стр. 94–95",
+  "stranica": "На дан венчања",
+  "url": "https://nusicfondacija.rs/nusic-kao-pesnik/",
+  "trajna_veza": "https://nusicfondacija.rs/wp-content/uploads/2026/01/pesme.pdf#page=94",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "pdf",
+  "nacin": "Текстуални слој PDF-а (pdf.js у прегледачу, стране 94–95); строфе одређене по вертикалним размацима, сваки стих упоређен са редоследним изводом стране. SHA-256 текста у прегледачу и у овом фајлу: d6962f0ae9f2d70af12e979e1bba33a6ebefec664aeb887c27fa49f66c48f0c0. Уклоњени само бројеви страна.",
+  "stihova": 40,
+  "godine": [
+    1887
+  ],
+  "zaglavlje": {
+    "naslov": "На дан венчања*",
+    "fusnota": "* Поводом венчања Милице Терзибашић, велике Нушићеве љубави.",
+    "objavljeno": "Стражилово, III/1887, бр. 7, 12. фебруар, стр. 102."
+  },
+  "upozorenja": []
+}
