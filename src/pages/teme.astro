@@ -1,0 +1,188 @@
+---
+/** Teme, raspoloženja i vrste: šta znače, po čemu se prepoznaju, koliko pesama ih ima i primeri. */
+import { getCollection } from 'astro:content';
+import Osnova from '../layouts/Osnova.astro';
+import { klijentPodaci } from '../lib/klijent-podaci';
+import { uParametre } from '../lib/filteri';
+import { u } from '../lib/url';
+
+const kp = await klijentPodaci();
+const [teme, raspolozenja, vrste] = await Promise.all([getCollection('teme'), getCollection('raspolozenja'), getCollection('vrste')]);
+const pesnikPo = new Map(kp.pesnici.map((p) => [p.id, p]));
+const redPesnika = new Map(kp.pesnici.map((p, i) => [p.id, i]));
+
+/** Do 3 primera iz različitih epoha (prvo provereno, pa po vremenu). */
+function primeri(uslov: (s: (typeof kp.pesme)[number]) => boolean) {
+  const sve = kp.pesme.filter(uslov).sort((a, b) => Number(b.ok) - Number(a.ok) || redPesnika.get(a.p)! - redPesnika.get(b.p)!);
+  const izlaz: typeof sve = [];
+  const epohe = new Set<string>();
+  for (const s of sve) if (!epohe.has(s.e) && izlaz.length < 3) (izlaz.push(s), epohe.add(s.e));
+  for (const s of sve) if (izlaz.length < 3 && !izlaz.includes(s)) izlaz.push(s);
+  return { broj: sve.length, primeri: izlaz };
+}
+
+const grupe = [
+  {
+    id: 'teme',
+    naslov: 'Теме',
+    uvod: 'Свака песма има од једне до три теме, и свака мора имати потврду у самом тексту песме.',
+    stavke: teme.map((t) => ({ ...t.data, id: t.id, ...primeri((s) => s.t.includes(t.id)), href: u('/pesme/') + uParametre({ tema: [t.id] }) })),
+  },
+  {
+    id: 'raspolozenja',
+    naslov: 'Расположења',
+    uvod: 'Свака песма има једно или два расположења. Прво је расположење краја песме, а друго се уписује само кад се тон током песме мења.',
+    stavke: raspolozenja.map((r) => ({ ...r.data, id: r.id, ...primeri((s) => s.ra.includes(r.id)), href: u('/pesme/') + uParametre({ rasp: [r.id] }) })),
+  },
+  {
+    id: 'vrste',
+    naslov: 'Врсте',
+    uvod: 'Главна врста је тема поенте, најчешће у последњој строфи. Песма може имати и до две споредне врсте.',
+    stavke: vrste
+      .filter((v) => kp.pesme.some((s) => s.v === v.id || s.sv.includes(v.id)))
+      .map((v) => ({ ...v.data, id: v.id, ...primeri((s) => s.v === v.id || s.sv.includes(v.id)), href: u('/pesme/') + uParametre({ vrsta: [v.id] }) })),
+  },
+];
+---
+
+<Osnova naslov="Теме, расположења и врсте" naslovStrane="Теме и расположења" opis="Теме, расположења и врсте српске поезије: шта значе, по чему се препознају и примери песама.">
+  <nav class="skok" aria-label="На овој страни">
+    {grupe.map((g) => <a href={`#${g.id}`}>{g.naslov}</a>)}
+  </nav>
+  {
+    grupe.map((g) => (
+      <section class="grupa" id={g.id} aria-labelledby={`${g.id}-naslov`}>
+        <h2 id={`${g.id}-naslov`}>{g.naslov}</h2>
+        <p class="uvod">{g.uvod}</p>
+        <ul class="mreza">
+          {g.stavke.map((x) => (
+            <li class="kartica stavka">
+              <h3>
+                <a href={x.href}>{x.naziv.charAt(0).toUpperCase() + x.naziv.slice(1)}</a>
+                <span class="broj">{x.broj} {x.broj % 10 === 1 && x.broj % 100 !== 11 ? 'песма' : [2, 3, 4].includes(x.broj % 10) && ![12, 13, 14].includes(x.broj % 100) ? 'песме' : 'песама'}</span>
+              </h3>
+              {x.opis && <p class="opis">{x.opis}</p>}
+              {x.pokazatelji.length > 0 && (
+                <p class="pokazatelji">
+                  <span class="nadnaslov">Препознаје се по</span> {x.pokazatelji.join(', ')}
+                </p>
+              )}
+              {x.primeri.length > 0 && (
+                <ul class="primeri">
+                  {x.primeri.map((s) => (
+                    <li>
+                      <a href={u(`/pesme/${s.k}/`)}>„{s.n}“</a> <span>— {pesnikPo.get(s.p)?.ime}</span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              <a class="sve" href={x.href}>
+                Све песме →
+              </a>
+            </li>
+          ))}
+        </ul>
+      </section>
+    ))
+  }
+  <p class="napomena">Класификацију већине песама је предложио Claude (вештачка интелигенција), а аутор пројекта је проверава; такве песме имају ознаку „непроверено“.</p>
+</Osnova>
+
+<style>
+  .skok {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+  .skok a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 0 0.9rem;
+    border: 1px solid var(--linija);
+    border-radius: 999px;
+    background: var(--kartica);
+    color: var(--mastilo);
+    text-decoration: none;
+  }
+  .grupa {
+    margin-bottom: 2.5rem;
+    scroll-margin-top: calc(var(--visina-zaglavlja) + 1rem);
+  }
+  .uvod {
+    color: var(--priguseno);
+    max-width: 44rem;
+  }
+  .mreza {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1rem;
+  }
+  .stavka {
+    display: flex;
+    flex-direction: column;
+    padding: 1.1rem 1.2rem;
+  }
+  .stavka h3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 0.75rem;
+    margin-bottom: 0.4rem;
+  }
+  .stavka h3 a {
+    color: var(--mastilo);
+    text-decoration: none;
+  }
+  .stavka h3 a:hover {
+    color: var(--bordo);
+  }
+  .broj {
+    font: 400 0.9rem var(--font-ui);
+    color: var(--priguseno);
+    white-space: nowrap;
+  }
+  .opis {
+    margin-bottom: 0.5rem;
+  }
+  .pokazatelji {
+    color: var(--priguseno);
+    font-size: 0.95rem;
+  }
+  .pokazatelji .nadnaslov {
+    display: block;
+    margin-bottom: 0.15rem;
+  }
+  .primeri {
+    list-style: none;
+    margin: 0 0 0.75rem;
+    padding: 0;
+  }
+  .primeri li {
+    padding: 0.15rem 0;
+  }
+  .primeri a {
+    font-family: var(--font-tekst);
+    font-size: 1.05rem;
+    color: var(--mastilo);
+  }
+  .primeri span {
+    color: var(--priguseno);
+    font-size: 0.9rem;
+  }
+  .sve {
+    margin-top: auto;
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--meta-dodir);
+    font-weight: 500;
+  }
+  .napomena {
+    color: var(--priguseno);
+    font-size: 0.9rem;
+  }
+</style>

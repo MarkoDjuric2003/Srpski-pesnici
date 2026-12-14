@@ -54,6 +54,10 @@ export interface KPesnik {
   ms: string | null;
   mrN: boolean;
   msN: boolean;
+  /** Pravac (npr. „парнасизам“), ako postoji. */
+  pr?: string;
+  /** Песникиња (za slaganje roda u rečenicama: „рођена“). */
+  z?: boolean;
 }
 
 export interface KPesma {

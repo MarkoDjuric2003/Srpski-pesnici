@@ -1,7 +1,12 @@
 ---
+import { getCollection } from 'astro:content';
 import Osnova from '../layouts/Osnova.astro';
 import Ikonica from '../components/Ikonica.astro';
 import { u } from '../lib/url';
+import { ucitajOsnovu } from '../lib/podaci';
+import { kljucPesme } from '../lib/klijent-podaci';
+import { danasISO, indeksDana } from '../lib/pesma-dana';
+import { jsonZaSkriptu } from '../lib/klijent-podaci';
 
 const epohe = [
   { boja: 'var(--epoha-barok)', x: 4, w: 30 },
@@ -12,26 +17,56 @@ const epohe = [
   { boja: 'var(--epoha-moderna)', x: 58, w: 36 },
   { boja: 'var(--epoha-avangarda)', x: 66, w: 28 },
 ];
+
+// Pesme za „песму дана“: samo one sa tekstom; redosled po ključu je stalan, da izbor zavisi samo od datuma.
+const [{ pesnici, epohe: epoheMapa }, svePesme, vrste, teme, raspolozenja] = await Promise.all([
+  ucitajOsnovu(),
+  getCollection('pesme'),
+  getCollection('vrste'),
+  getCollection('teme'),
+  getCollection('raspolozenja'),
+]);
+const kratko = (l: { id: string; data: { naziv: string; kratko?: string } }[]) => new Map(l.map((x) => [x.id, x.data.kratko ?? x.data.naziv]));
+const kV = kratko(vrste);
+const kT = kratko(teme);
+const kR = kratko(raspolozenja);
+const pesnikPo = new Map(pesnici.map((p) => [p.id, p]));
+const kandidati = svePesme
+  .filter((e) => !e.data.bez_teksta)
+  .map((e) => {
+    const p = pesnikPo.get(e.data.pesnik.id)!;
+    const ep = e.data.epoha_pesme ? epoheMapa.get(e.data.epoha_pesme.id)! : p.epohaPodaci;
+    const stihovi = (e.body ?? '').split('\n').map((x) => x.trim()).filter(Boolean);
+    return {
+      k: kljucPesme(e),
+      n: e.data.naslov,
+      p: p.ime,
+      g: `${p.rodjen.tekst ?? p.rodjen.godina}–${p.umro.tekst ?? p.umro.godina}`,
+      e: ep.naziv.toLowerCase(),
+      b: ep.boja,
+      s: stihovi.slice(0, 2),
+      o: [kV.get(e.data.glavna_vrsta.id)!, kT.get(e.data.teme[0].id)!, kR.get(e.data.raspolozenja[0].id)!],
+    };
+  })
+  .sort((a, b) => a.k.localeCompare(b.k));
+// Pri build-u: pesma za dan izgradnje (prikazuje se i bez JavaScript-a); pregledač je zameni današnjom.
+const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
 ---
 
-<Osnova naslov="Српска поезија" naslovStrane="Песма дана" nadnaslov=" ">
+<Osnova naslov="Српска поезија" naslovStrane="Песма дана" nadnaslov=" " opis="Српска поезија од барока до авангарде: песма дана, песници, песме, временска линија, мапа и квиз.">
   <div class="pocetna">
-    <section class="pesma-dana kartica" aria-labelledby="pd-naslov">
-      <p class="nadnaslov">Песма дана</p>
-      <h2 id="pd-naslov">Песма дана стиже у фази 5</h2>
-      <p class="pesma-dana__opis">
-        Када унесемо песме, овде ће сваког дана бити друга песма, иста за све читаоце тог дана, са
-        класификацијом и почетком текста.
-      </p>
-      <div class="pesma-dana__dugmad">
-        <button class="dugme dugme--glavno" type="button" disabled>Прочитај песму</button>
-      </div>
+    <section class="pesma-dana kartica" aria-labelledby="pd-naslov" id="pesma-dana" style={`--boja-epohe: ${pd.b}`}>
+      <h2 id="pd-naslov"><a href={u(`/pesme/${pd.k}/`)} data-pd="veza-naslov">{pd.n}</a></h2>
+      <p class="pesma-dana__pesnik" data-pd="opis">{pd.p} · {pd.g} · {pd.e}</p>
+      <p class="pesma-dana__stihovi" data-pd="stihovi">{pd.s.map((x, i) => <>{i > 0 && <br />}{x}</>)}</p>
+      <p class="pesma-dana__oznake" data-pd="oznake">{pd.o.map((x) => <span class="oznaka">{x}</span>)}</p>
+      <a class="dugme dugme--glavno" href={u(`/pesme/${pd.k}/`)} data-pd="veza">Прочитај песму</a>
     </section>
 
-    <button class="dugme nasumicna" type="button" disabled>
+    <a class="dugme nasumicna" href={u('/pesme/')} id="nasumicna">
       <Ikonica ime="kocka" velicina={22} />
       Насумична песма
-    </button>
+    </a>
 
     <section class="istrazi" aria-labelledby="istrazi-naslov">
       <h2 id="istrazi-naslov" class="nadnaslov">Истражи</h2>
@@ -58,7 +93,7 @@ const epohe = [
           </a>
         </li>
         <li>
-          <a class="istrazi__kartica kartica" href={u('/pesme/')}>
+          <a class="istrazi__kartica kartica" href={u('/teme/')}>
             <span class="istrazi__oznake" aria-hidden="true">
               <span class="oznaka">љубав</span>
               <span class="oznaka">сетно</span>
@@ -90,12 +125,59 @@ const epohe = [
   </div>
 </Osnova>
 
+<script type="application/json" id="pesme-dana" set:html={jsonZaSkriptu(kandidati)} />
+
 <script>
-  // Datum iznad naslova („14. ДЕЦЕМБАР“). Računa se u pregledaču jer je sajt statički.
+  import { danasISO, indeksDana } from '../lib/pesma-dana';
+  import { uKlijent } from '../scripts/podaci';
+
+  // Datum iznad naslova („14. децембар“) i današnja pesma (računa se u pregledaču jer je sajt statički).
   const meseci = ['јануар', 'фебруар', 'март', 'април', 'мај', 'јун', 'јул', 'август', 'септембар', 'октобар', 'новембар', 'децембар'];
-  const d = new Date();
+  const iso = danasISO();
+  const [, m, d] = iso.split('-').map(Number);
   const el = document.querySelector('.glava-strane .nadnaslov');
-  if (el) el.textContent = `${d.getDate()}. ${meseci[d.getMonth()]}`;
+  if (el) el.textContent = `${d}. ${meseci[m - 1]}`;
+
+  interface Kandidat {
+    k: string;
+    n: string;
+    p: string;
+    g: string;
+    e: string;
+    b: string;
+    s: string[];
+    o: string[];
+  }
+  const lista = JSON.parse(document.getElementById('pesme-dana')!.textContent!) as Kandidat[];
+  const pd = lista[indeksDana(iso, lista.length)];
+  const kartica = document.getElementById('pesma-dana');
+  if (pd && kartica) {
+    const href = uKlijent(`/pesme/${pd.k}/`);
+    kartica.style.setProperty('--boja-epohe', pd.b);
+    const naslov = kartica.querySelector<HTMLAnchorElement>('[data-pd="veza-naslov"]')!;
+    naslov.textContent = pd.n;
+    naslov.href = href;
+    kartica.querySelector<HTMLAnchorElement>('[data-pd="veza"]')!.href = href;
+    kartica.querySelector('[data-pd="opis"]')!.textContent = `${pd.p} · ${pd.g} · ${pd.e}`;
+    const st = kartica.querySelector('[data-pd="stihovi"]')!;
+    st.replaceChildren(...pd.s.flatMap((x, i) => (i ? [document.createElement('br'), document.createTextNode(x)] : [document.createTextNode(x)])));
+    const oz = kartica.querySelector('[data-pd="oznake"]')!;
+    oz.replaceChildren(
+      ...pd.o.map((x) => {
+        const s = document.createElement('span');
+        s.className = 'oznaka';
+        s.textContent = x;
+        return s;
+      }),
+    );
+  }
+
+  // Nasumična pesma
+  document.getElementById('nasumicna')?.addEventListener('click', (e) => {
+    e.preventDefault();
+    const x = lista[Math.floor(Math.random() * lista.length)];
+    location.href = uKlijent(`/pesme/${x.k}/`);
+  });
 </script>
 
 <style>
@@ -112,19 +194,38 @@ const epohe = [
   .pesma-dana {
     grid-area: dana;
     padding: 1.5rem 1.75rem;
-    border-left: 6px solid var(--epoha-moderna);
+    border-left: 6px solid var(--boja-epohe, var(--epoha-moderna));
   }
   .pesma-dana h2 {
-    font-size: clamp(1.6rem, 1.3rem + 1vw, 2rem);
+    font-size: clamp(1.7rem, 1.35rem + 1.2vw, 2.2rem);
+    margin-bottom: 0.3rem;
   }
-  .pesma-dana__opis {
+  .pesma-dana h2 a {
+    color: var(--mastilo);
+    text-decoration: none;
+  }
+  .pesma-dana h2 a:hover {
+    color: var(--bordo);
+  }
+  .pesma-dana__pesnik {
     color: var(--priguseno);
-    font-family: var(--font-tekst);
-    font-style: italic;
-    font-size: 1.1rem;
+    font-size: 1.05rem;
+    margin-bottom: 0.9rem;
   }
-  .pesma-dana__dugmad .dugme {
+  .pesma-dana__stihovi {
+    font: italic 400 var(--vel-pesma) / 1.6 var(--font-tekst);
+    margin-bottom: 1rem;
+  }
+  .pesma-dana__oznake {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-bottom: 1.1rem;
+  }
+  .pesma-dana .dugme {
     width: 100%;
+    min-height: 52px;
+    font-size: 1.05rem;
   }
   .nasumicna {
     grid-area: nasumicna;

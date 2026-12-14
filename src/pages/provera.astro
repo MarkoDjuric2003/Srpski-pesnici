@@ -1,12 +1,302 @@
 ---
-/** Strana za pregled predloga klasifikacije. Nije u meniju i ne pojavljuje se u pretraživačima. */
+/**
+ * Provera predloga: tabela svih pesama sa statusom, klasifikacijom, obrazloženjem i izvorom.
+ * Nije u meniju i ne pojavljuje se u pretraživačima. Označene pesme mogu da se kopiraju kao spisak
+ * (da autor javi koje su proverene).
+ */
+import { getCollection } from 'astro:content';
 import Osnova from '../layouts/Osnova.astro';
-import Uskoro from '../components/Uskoro.astro';
+import { ucitajOsnovu } from '../lib/podaci';
+import { kljucPesme } from '../lib/klijent-podaci';
+import { u } from '../lib/url';
+
+const [{ pesnici, epohe }, pesme, rodovi, vrste, teme, raspolozenja] = await Promise.all([
+  ucitajOsnovu(),
+  getCollection('pesme'),
+  getCollection('rodovi'),
+  getCollection('vrste'),
+  getCollection('teme'),
+  getCollection('raspolozenja'),
+]);
+const n = (l: { id: string; data: { naziv: string; kratko?: string } }[]) => new Map(l.map((x) => [x.id, x.data.kratko ?? x.data.naziv]));
+const nRod = n(rodovi);
+const nVrsta = n(vrste);
+const nTema = n(teme);
+const nRasp = n(raspolozenja);
+const red = new Map(pesnici.map((p, i) => [p.id, i]));
+const pesnikPo = new Map(pesnici.map((p) => [p.id, p]));
+const redovi = [...pesme].sort((a, b) => red.get(a.data.pesnik.id)! - red.get(b.data.pesnik.id)! || a.data.naslov.localeCompare(b.data.naslov, 'sr'));
+const predlog = pesme.filter((e) => e.data.status === 'predlog').length;
 ---
 
-<Osnova naslov="Провера" naslovStrane="Провера песама" noindex>
-  <Uskoro
-    faza={5}
-    opis="Табела свих песама са статусом (предлог или проверено), класификацијом и линком ка извору, за брз преглед предлога."
-  />
+<Osnova naslov="Провера" naslovStrane="Провера песама" noindex siroko>
+  <div class="provera">
+    <p class="uvod">
+      Свих {pesme.length} песама са класификацијом. <strong>{predlog}</strong> има статус „предлог“, а {pesme.length - predlog} „проверено“. Означите песме које сте
+      проверили и притисните „Копирај означене“, па ми пошаљите списак (или у фајлу песме промените <code>status</code> у <code>"provereno"</code>). Ознаке се чувају
+      само у овом прегледачу.
+    </p>
+
+    <div class="alati">
+      <label>Статус
+        <select id="f-status">
+          <option value="">сви</option>
+          <option value="predlog">предлог</option>
+          <option value="provereno">проверено</option>
+        </select>
+      </label>
+      <label>Епоха
+        <select id="f-epoha">
+          <option value="">све</option>
+          {[...epohe.entries()].map(([id, e]) => <option value={id}>{e.naziv}</option>)}
+        </select>
+      </label>
+      <label class="tekst">Тражи
+        <input id="f-tekst" type="search" placeholder="песник, песма, врста…" />
+      </label>
+      <span class="broj" id="broj" aria-live="polite">{pesme.length} песама</span>
+      <button type="button" class="dugme" id="kopiraj">Копирај означене (<span id="br-oznacenih">0</span>)</button>
+      <button type="button" class="dugme" id="ponisti">Поништи ознаке</button>
+    </div>
+
+    <div class="tabela-okvir">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col"><span class="sr-only">Означи</span>✓</th>
+            <th scope="col">Песник</th>
+            <th scope="col">Песма</th>
+            <th scope="col">Статус</th>
+            <th scope="col">Род · врста</th>
+            <th scope="col">Теме</th>
+            <th scope="col">Расположење</th>
+            <th scope="col">Год.</th>
+            <th scope="col">Образложење и напомена</th>
+            <th scope="col">Извор</th>
+          </tr>
+        </thead>
+        <tbody>
+          {
+            redovi.map((e) => {
+              const d = e.data;
+              const p = pesnikPo.get(d.pesnik.id)!;
+              const k = kljucPesme(e);
+              return (
+                <tr data-k={k} data-status={d.status} data-epoha={d.epoha_pesme?.id ?? p.epohaId} style={`--boja-epohe: ${p.epohaPodaci.boja}`}>
+                  <td>
+                    <input type="checkbox" aria-label={`Означи: ${d.naslov}`} />
+                  </td>
+                  <td class="pesnik">{p.ime}</td>
+                  <td>
+                    <a href={u(`/pesme/${k}/`)}>{d.naslov}</a>
+                    {d.bez_teksta && <span class="sitno"> (без текста)</span>}
+                  </td>
+                  <td>
+                    <span class:list={['status', d.status]}>{d.status === 'predlog' ? 'предлог' : 'проверено'}</span>
+                  </td>
+                  <td>
+                    {nRod.get(d.rod.id)} · <strong>{nVrsta.get(d.glavna_vrsta.id)}</strong>
+                    {d.sporedne_vrste.length > 0 && <span class="sitno"> (+ {d.sporedne_vrste.map((v) => nVrsta.get(v.id)).join(', ')})</span>}
+                    {d.epoha_pesme && <div class="sitno">епоха песме: {epohe.get(d.epoha_pesme.id)?.naziv.toLowerCase()}</div>}
+                  </td>
+                  <td>{d.teme.map((t) => nTema.get(t.id)).join(', ')}</td>
+                  <td>
+                    {nRasp.get(d.raspolozenja[0].id)}
+                    {d.raspolozenja[1] && <div class="sitno">почетак: {nRasp.get(d.raspolozenja[1].id)}</div>}
+                  </td>
+                  <td>{d.godina ?? '—'}</td>
+                  <td class="obrazlozenje">
+                    {d.obrazlozenje}
+                    {d.napomena && <div class="sitno napomena">{d.napomena}</div>}
+                  </td>
+                  <td>
+                    <a href={d.izvor.url} rel="noopener" target="_blank">{d.izvor.naziv}</a>
+                  </td>
+                </tr>
+              );
+            })
+          }
+        </tbody>
+      </table>
+    </div>
+    <p class="sitno">Расположење: прво је расположење краја песме; „почетак“ се уписује само кад се тон мења.</p>
+  </div>
 </Osnova>
+
+<script>
+  const KLJUC = 'provera-oznaceno';
+  const tabela = document.querySelector<HTMLTableSectionElement>('.provera tbody')!;
+  const redovi = [...tabela.querySelectorAll<HTMLTableRowElement>('tr[data-k]')];
+  const fStatus = document.getElementById('f-status') as HTMLSelectElement;
+  const fEpoha = document.getElementById('f-epoha') as HTMLSelectElement;
+  const fTekst = document.getElementById('f-tekst') as HTMLInputElement;
+  const broj = document.getElementById('broj')!;
+  const brOzn = document.getElementById('br-oznacenih')!;
+
+  let oznaceno = new Set<string>();
+  try {
+    oznaceno = new Set(JSON.parse(localStorage.getItem(KLJUC) ?? '[]'));
+  } catch {
+    /* prazno */
+  }
+  const sacuvaj = () => {
+    try {
+      localStorage.setItem(KLJUC, JSON.stringify([...oznaceno]));
+    } catch {
+      /* privatni režim */
+    }
+    brOzn.textContent = String(oznaceno.size);
+  };
+  for (const r of redovi) r.querySelector<HTMLInputElement>('input[type="checkbox"]')!.checked = oznaceno.has(r.dataset.k!);
+  sacuvaj();
+
+  const norm = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '');
+  function filtriraj() {
+    const t = norm(fTekst.value.trim());
+    let n = 0;
+    for (const r of redovi) {
+      const da =
+        (!fStatus.value || r.dataset.status === fStatus.value) &&
+        (!fEpoha.value || r.dataset.epoha === fEpoha.value) &&
+        (!t || norm(r.textContent ?? '').includes(t) || r.dataset.k!.includes(t));
+      r.hidden = !da;
+      if (da) n++;
+    }
+    broj.textContent = `${n} песама`;
+  }
+  fStatus.addEventListener('change', filtriraj);
+  fEpoha.addEventListener('change', filtriraj);
+  fTekst.addEventListener('input', filtriraj);
+
+  tabela.addEventListener('change', (e) => {
+    const cb = e.target as HTMLInputElement;
+    const k = cb.closest<HTMLTableRowElement>('tr')?.dataset.k;
+    if (!k) return;
+    if (cb.checked) oznaceno.add(k);
+    else oznaceno.delete(k);
+    sacuvaj();
+  });
+
+  document.getElementById('kopiraj')!.addEventListener('click', async (e) => {
+    const b = e.currentTarget as HTMLButtonElement;
+    const tekst = `Проверене песме (${oznaceno.size}):\n` + [...oznaceno].sort().join('\n');
+    try {
+      await navigator.clipboard.writeText(tekst);
+      b.firstChild!.textContent = 'Копирано! ';
+      setTimeout(() => (b.firstChild!.textContent = 'Копирај означене ('), 1500);
+    } catch {
+      prompt('Копирајте списак:', tekst.replace(/\n/g, ', '));
+    }
+  });
+  document.getElementById('ponisti')!.addEventListener('click', () => {
+    if (!confirm('Поништити све ознаке?')) return;
+    oznaceno.clear();
+    for (const r of redovi) r.querySelector<HTMLInputElement>('input[type="checkbox"]')!.checked = false;
+    sacuvaj();
+  });
+</script>
+
+<style>
+  .uvod {
+    max-width: 52rem;
+  }
+  code {
+    background: var(--povrsina-2);
+    padding: 0 0.3em;
+    border-radius: 4px;
+  }
+  .alati {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 0.75rem 1rem;
+    margin: 1rem 0;
+  }
+  .alati label {
+    display: grid;
+    gap: 0.2rem;
+    font-size: 0.85rem;
+    color: var(--priguseno);
+  }
+  .alati select,
+  .alati input {
+    min-height: 40px;
+    border: 1px solid var(--linija);
+    border-radius: var(--r-malo);
+    background: var(--kartica);
+    padding: 0 0.5rem;
+    color: var(--mastilo);
+    font-size: 0.95rem;
+  }
+  .alati .tekst input {
+    width: 16rem;
+  }
+  .broj {
+    color: var(--priguseno);
+    min-height: 40px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .tabela-okvir {
+    overflow-x: auto;
+    border: 1px solid var(--linija);
+    border-radius: var(--r-srednje);
+    background: var(--kartica);
+  }
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    min-width: 1100px;
+    font-size: 0.9rem;
+  }
+  th,
+  td {
+    padding: 0.5rem 0.6rem;
+    border-bottom: 1px solid var(--linija);
+    text-align: left;
+    vertical-align: top;
+  }
+  th {
+    position: sticky;
+    top: 0;
+    background: var(--povrsina-2);
+    font-weight: 600;
+    z-index: 1;
+  }
+  td.pesnik {
+    border-left: 4px solid var(--boja-epohe);
+    white-space: nowrap;
+  }
+  td input[type='checkbox'] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--bordo);
+  }
+  .obrazlozenje {
+    min-width: 22rem;
+    line-height: 1.45;
+  }
+  .napomena {
+    margin-top: 0.3rem;
+  }
+  .sitno {
+    color: var(--priguseno);
+    font-size: 0.85rem;
+  }
+  .status {
+    display: inline-block;
+    padding: 0.1rem 0.5rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+  }
+  .status.predlog {
+    border: 1px dashed var(--priguseno);
+    color: var(--priguseno);
+  }
+  .status.provereno {
+    background: #edf1e3;
+    color: #4b6a24;
+    border: 1px solid #c9d6ae;
+  }
+</style>

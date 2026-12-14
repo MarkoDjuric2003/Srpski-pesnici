@@ -4,6 +4,7 @@ import { ucitajOsnovu } from './podaci';
 import { godinaTekst, kratkaImena } from './pesnici';
 import { inicijali } from './pismo';
 import type { KPodaci, KPesma, KMesto } from './tipovi';
+import pol from '../data/pol.json';
 
 /** Ključ pesme „pesnik/pesma“ (isti kao putanja stranice /pesme/pesnik/pesma/). */
 export const kljucPesme = (e: { data: { id: string; pesnik: { id: string } } }) => `${e.data.pesnik.id}/${e.data.id}`;
@@ -99,6 +100,8 @@ async function napravi(): Promise<KPodaci> {
       ms: p.mestoSmrti?.id ?? null,
       mrN: !!p.mesto_rodjenja_nesigurno,
       msN: !!p.mesto_smrti_nesigurno,
+      ...(p.pravac ? { pr: p.pravac } : {}),
+      ...(pol.zene.includes(p.id) ? { z: true } : {}),
     })),
     pesme: kPesme,
   };

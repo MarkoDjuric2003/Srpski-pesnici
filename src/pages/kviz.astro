@@ -1,11 +1,291 @@
 ---
+/**
+ * Kviz: krug od 10 pitanja (sva, po epohi ili po pesniku). Pitanja su iz /podaci/kviz.json
+ * (napravljena iz podataka pri build-u); posle svakog odgovora ide objašnjenje.
+ * Poeni i najbolji rezultat čuvaju se u localStorage.
+ */
 import Osnova from '../layouts/Osnova.astro';
-import Uskoro from '../components/Uskoro.astro';
+import { klijentPodaci } from '../lib/klijent-podaci';
+import { u } from '../lib/url';
+
+const kp = await klijentPodaci();
+const saPesmama = new Set(kp.pesme.map((s) => s.p));
+const pesniciPoEpohi = kp.epohe
+  .map((e) => ({ e, pesnici: kp.pesnici.filter((p) => p.e === e.id && saPesmama.has(p.id)) }))
+  .filter((x) => x.pesnici.length);
 ---
 
-<Osnova naslov="Квиз">
-  <Uskoro
-    faza={5}
-    opis="Круг од 10 питања: све, по епохи или по песнику. Ко је написао песму, којој епохи припада, допуни стих, где је песник рођен, која тема или расположење. После сваког одговора објашњење из података; поени и најбољи резултат се памте на уређају."
-  />
+<Osnova naslov="Квиз" opis="Квиз о српској поезији: ко је написао песму, којој епохи припада песник, допуни стих, где је песник рођен, тема и расположење.">
+  <div class="kviz" data-pitanja={u('/podaci/kviz.json')} data-baza-veza={u('/')}>
+    <section class="kviz__pocetak kartica" id="pocetak" aria-labelledby="izbor-naslov">
+      <h2 id="izbor-naslov">Круг од 10 питања</h2>
+      <p class="uvod">
+        Ко је написао песму, којој епохи припада песник, како гласи стих који недостаје, где је песник рођен, која тема или које расположење. После сваког одговора следи
+        објашњење.
+      </p>
+      <fieldset class="izbor">
+        <legend class="nadnaslov">Питања</legend>
+        <label class="izbor__red">
+          <input type="radio" name="nacin" value="sve" checked />
+          <span>Сва питања</span>
+        </label>
+        <label class="izbor__red">
+          <input type="radio" name="nacin" value="epoha" />
+          <span>По епохи</span>
+          <select id="izbor-epoha" aria-label="Епоха">
+            {kp.epohe.map((e) => <option value={e.id}>{e.naziv}</option>)}
+          </select>
+        </label>
+        <label class="izbor__red">
+          <input type="radio" name="nacin" value="pesnik" />
+          <span>По песнику</span>
+          <select id="izbor-pesnik" aria-label="Песник">
+            {
+              pesniciPoEpohi.map(({ e, pesnici }) => (
+                <optgroup label={e.naziv}>
+                  {pesnici.map((p) => (
+                    <option value={p.id}>{p.ime}</option>
+                  ))}
+                </optgroup>
+              ))
+            }
+          </select>
+        </label>
+      </fieldset>
+      <button type="button" class="dugme dugme--glavno pocni" id="pocni" disabled>Почни круг</button>
+      <p class="najbolje" id="najbolje" aria-live="polite"></p>
+      <p class="greska" id="greska" hidden>Питања нису учитана. Проверите везу са интернетом и освежите страницу.</p>
+    </section>
+
+    <section class="kviz__pitanje" id="pitanje" hidden aria-labelledby="pitanje-tekst">
+      <div class="glava">
+        <p class="napredak-tekst" id="napredak-tekst"></p>
+        <p class="poeni">Поени: <strong id="poeni">0</strong></p>
+      </div>
+      <div class="napredak" aria-hidden="true"><span id="napredak-traka"></span></div>
+      <h2 id="pitanje-tekst" tabindex="-1"></h2>
+      <p class="navod" id="navod" hidden></p>
+      <div class="odgovori" id="odgovori" role="group" aria-labelledby="pitanje-tekst"></div>
+      <div class="povratna" id="povratna" hidden aria-live="polite">
+        <p class="povratna__naslov" id="povratna-naslov"></p>
+        <p class="povratna__tekst" id="povratna-tekst"></p>
+        <a class="povratna__veza" id="povratna-veza" hidden></a>
+      </div>
+      <button type="button" class="dugme dugme--glavno dalje" id="dalje" hidden>Следеће питање</button>
+    </section>
+
+    <section class="kviz__kraj kartica" id="kraj" hidden aria-labelledby="kraj-naslov">
+      <p class="nadnaslov">Крај круга</p>
+      <h2 id="kraj-naslov" tabindex="-1"></h2>
+      <p class="kraj__poeni" id="kraj-poeni"></p>
+      <p class="kraj__najbolje" id="kraj-najbolje"></p>
+      <div class="kraj__dugmad">
+        <button type="button" class="dugme dugme--glavno" id="ponovo">Нови круг</button>
+        <button type="button" class="dugme" id="promeni">Промени избор</button>
+      </div>
+    </section>
+  </div>
 </Osnova>
+
+<script>
+  import '../scripts/kviz.ts';
+</script>
+
+<style>
+  .kviz {
+    max-width: 44rem;
+  }
+  .kviz__pocetak,
+  .kviz__kraj {
+    padding: 1.5rem 1.6rem;
+  }
+  .uvod {
+    color: var(--priguseno);
+    font-size: 1.05rem;
+    line-height: 1.6;
+  }
+  .izbor {
+    border: 0;
+    padding: 0;
+    margin: 1.25rem 0;
+  }
+  .izbor legend {
+    padding: 0;
+    margin-bottom: 0.5rem;
+  }
+  .izbor__red {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+    min-height: var(--meta-dodir);
+    padding: 0.25rem 0;
+    cursor: pointer;
+    font-size: 1.05rem;
+  }
+  .izbor__red input[type='radio'] {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--bordo);
+  }
+  .izbor__red select {
+    min-height: 40px;
+    min-width: 12rem;
+    max-width: 100%;
+    border: 1px solid var(--linija);
+    border-radius: var(--r-malo);
+    background: var(--kartica);
+    padding: 0 0.5rem;
+  }
+  .pocni {
+    width: 100%;
+    min-height: 52px;
+    font-size: 1.1rem;
+  }
+  .najbolje {
+    margin: 0.85rem 0 0;
+    color: var(--priguseno);
+  }
+  .greska {
+    color: var(--bordo);
+  }
+  .glava {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+  }
+  .napredak-tekst {
+    margin: 0;
+    color: var(--priguseno);
+  }
+  .poeni {
+    margin: 0;
+    color: var(--priguseno);
+  }
+  .poeni strong {
+    color: var(--mastilo);
+    font-size: 1.1rem;
+  }
+  .napredak {
+    height: 8px;
+    margin: 0.6rem 0 1.25rem;
+    border-radius: 4px;
+    background: var(--povrsina-2);
+    overflow: hidden;
+  }
+  .napredak span {
+    display: block;
+    height: 100%;
+    width: 0;
+    background: var(--bordo);
+    border-radius: 4px;
+    transition: width 0.3s;
+  }
+  #pitanje-tekst {
+    font-size: clamp(1.5rem, 1.25rem + 1vw, 2rem);
+    outline: none;
+  }
+  .navod {
+    font: italic 400 var(--vel-pesma) / 1.55 var(--font-tekst);
+    padding: 0.75rem 1rem;
+    border-left: 4px solid var(--zlatna);
+    background: var(--kartica);
+    border-radius: 0 var(--r-malo) var(--r-malo) 0;
+  }
+  .odgovori {
+    display: grid;
+    gap: 0.65rem;
+    margin: 1.25rem 0;
+  }
+  .odgovori :global(button) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    width: 100%;
+    min-height: 56px;
+    padding: 0.6rem 1.1rem;
+    border: 1px solid var(--linija);
+    border-radius: var(--r-srednje);
+    background: var(--kartica);
+    font-size: 1.1rem;
+    text-align: left;
+    cursor: pointer;
+  }
+  .odgovori :global(button:hover:not([disabled])) {
+    border-color: var(--priguseno);
+  }
+  .odgovori :global(button[disabled]) {
+    cursor: default;
+    color: var(--mastilo);
+  }
+  .odgovori :global(button.tacno) {
+    border: 2px solid var(--epoha-moderna);
+    background: #edf1e3;
+    font-weight: 600;
+  }
+  .odgovori :global(button.pogresno) {
+    border: 2px solid var(--bordo);
+    background: var(--bordo-svetla);
+  }
+  .odgovori :global(.znak) {
+    font-size: 0.95rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+  .odgovori :global(.tacno .znak) {
+    color: #4b6a24;
+  }
+  .odgovori :global(.pogresno .znak) {
+    color: var(--bordo);
+  }
+  .povratna {
+    padding: 1rem 1.2rem;
+    border-radius: var(--r-srednje);
+    border: 1px solid #c9d6ae;
+    background: #f1f4ea;
+    margin-bottom: 1rem;
+  }
+  .povratna.netacno {
+    border-color: #e3c3bd;
+    background: #fbf0ed;
+  }
+  .povratna__naslov {
+    margin: 0 0 0.3rem;
+    font: 600 1.2rem var(--font-tekst);
+    color: #4b6a24;
+  }
+  .povratna.netacno .povratna__naslov {
+    color: var(--bordo);
+  }
+  .povratna__tekst {
+    margin: 0 0 0.4rem;
+    line-height: 1.6;
+  }
+  .povratna__veza {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+  }
+  .dalje {
+    width: 100%;
+    min-height: 52px;
+    font-size: 1.1rem;
+  }
+  #kraj-naslov {
+    font-size: clamp(1.8rem, 1.5rem + 1vw, 2.4rem);
+    outline: none;
+  }
+  .kraj__poeni {
+    font-size: 1.15rem;
+  }
+  .kraj__najbolje {
+    color: var(--priguseno);
+  }
+  .kraj__dugmad {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+  }
+</style>

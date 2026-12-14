@@ -125,6 +125,14 @@ const nazivIzvora = (url: string) =>
       }
     </section>
 
+    {
+      pesme.length > 0 && (
+        <p class="kviz-veza">
+          <a class="dugme" href={u('/kviz/') + `?pesnik=${p.id}`}>Квиз о песнику</a>
+        </p>
+      )
+    }
+
     <section aria-labelledby="mapa">
       <h2 id="mapa" class="nadnaslov">На мапи</h2>
       {

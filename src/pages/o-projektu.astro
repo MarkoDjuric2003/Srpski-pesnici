@@ -1,16 +1,236 @@
 ---
+/** О пројекту: циљ, избор песника и песама, класификација укратко, статус „предлог“, извори и лиценце, аутор. */
 import Osnova from '../layouts/Osnova.astro';
-import Uskoro from '../components/Uskoro.astro';
+import EpohaOznaka from '../components/EpohaOznaka.astro';
+import { klijentPodaci } from '../lib/klijent-podaci';
+import izbaceni from '../data/izbaceni.json';
+import { u } from '../lib/url';
+
+const kp = await klijentPodaci();
+const epohaPo = new Map(kp.epohe.map((e) => [e.id, e]));
+const poEpohi = kp.epohe.map((e) => ({ e, n: kp.pesnici.filter((p) => p.e === e.id).length }));
+const dveEpohe = kp.pesnici.filter((p) => p.e2).length;
+const brojPesama = kp.pesme.length;
+const bezTeksta = kp.pesme.filter((s) => s.bt).length;
+const proverenih = kp.pesme.filter((s) => s.ok).length;
+const saPesmama = new Set(kp.pesme.map((s) => s.p)).size;
+
+// Izostavljeni, grupisani po razlogu (autorsko pravo u jednu grupu).
+const razlog = (r: string) => (r.startsWith('под ауторским правом') ? 'под ауторским правом' : r);
+const grupeIzb = [...new Set(izbaceni.map((p) => razlog(p.razlog)))]
+  .map((r) => ({ r, pesnici: izbaceni.filter((p) => razlog(p.razlog) === r) }))
+  .sort((a, b) => b.pesnici.length - a.pesnici.length);
 ---
 
-<Osnova naslov="О пројекту">
-  <Uskoro
-    faza={5}
-    opis="Циљ пројекта, критеријуми избора (62 укључена и 52 изостављена песника и зашто), класификација укратко, извори и лиценце, аутор."
-  >
-    <p>
-      Пројекат из предмета Интердисциплинарна научна визуелизација, мастер студије, Факултет техничких
-      наука, Нови Сад. Аутор: Марко Ђурић.
-    </p>
-  </Uskoro>
+<Osnova naslov="О пројекту" opis="Циљ пројекта, избор песника и песама, класификација, извори и лиценце.">
+  <article class="o-projektu">
+    <section>
+      <h2>Циљ</h2>
+      <p>
+        Српска поезија од барока до авангарде у школи се најчешће упознаје песму по песму и епоху по епоху. Из таквог пута тешко се стиче шира слика: ко је од песника
+        живео у исто време, одакле су долазили и како су се теме мењале.
+      </p>
+      <p>
+        Овај сајт приказује исту поезију кроз време, простор и теме. <a href={u('/linija/')}>Временска линија</a> показује колико се епохе преклапају,
+        <a href={u('/mapa/')}>мапа</a> одакле су песници и која места помињу песме, а <a href={u('/pesme/')}>претрага</a> и <a href={u('/teme/')}>теме</a> воде до песама
+        сличног садржаја и расположења. Прикази су повезани: избор епохе или распона година на линији прелази на мапу и у претрагу. <a href={u('/kviz/')}>Квиз</a> после сваког
+        одговора објашњава зашто је тачан одговор тачан.
+      </p>
+      <p>
+        Сајт је настао као пројекат из предмета Интердисциплинарна научна визуелизација, на основу семинарског рада „Методе визуелизације у едукацији о књижевном наслеђу:
+        српска поезија од барока до авангарде“. Узори су научни системи као HisVA (повезана временска линија, мапа и филтери) и сајтови Wolne Lektury, Poets.org,
+        Representative Poetry Online и Places of Poetry.
+      </p>
+    </section>
+
+    <section>
+      <h2>Шта сајт садржи</h2>
+      <ul class="brojke">
+        <li><strong>{kp.pesnici.length}</strong> песника</li>
+        <li><strong>{brojPesama}</strong> песама</li>
+        <li><strong>{kp.epohe.length}</strong> епоха</li>
+        <li><strong>{kp.mesta.length}</strong> места на мапи</li>
+      </ul>
+      <p class="epohe">
+        {
+          poEpohi.map(({ e, n }) => (
+            <span>
+              <EpohaOznaka naziv={e.naziv} boja={e.boja} /> {n}
+            </span>
+          ))
+        }
+      </p>
+      <p>{dveEpohe} песника припадају двема епохама (на пример, Лаза Костић је почео у романтизму, а „Santa Maria della Salute“ је песма модерне).</p>
+    </section>
+
+    <section>
+      <h2>Избор песника</h2>
+      <p>
+        Списак песника је табела аутора пројекта (имена, године и места рођења и смрти, епоха, правац). Кад се Википодаци не слажу са табелом, важи табела, а разлика се
+        бележи у извештају. Укључено је {kp.pesnici.length} песника, а <strong>{izbaceni.length} је изостављено</strong>, са разлогом:
+      </p>
+      <div class="izostavljeni">
+        {
+          grupeIzb.map((g) => (
+            <details>
+              <summary>
+                {g.r.charAt(0).toUpperCase() + g.r.slice(1)} <span class="broj">({g.pesnici.length})</span>
+              </summary>
+              <ul>
+                {g.pesnici.map((p) => (
+                  <li>
+                    {p.ime} <span class="sitno">({p.rodjen}–{p.umro}{epohaPo.get(p.epoha) ? `, ${epohaPo.get(p.epoha)!.naziv.toLowerCase()}` : ''}{g.r !== p.razlog ? `; ${p.razlog.replace('под ауторским правом ', '')}` : ''})</span>
+                  </li>
+                ))}
+              </ul>
+            </details>
+          ))
+        }
+      </div>
+    </section>
+
+    <section>
+      <h2>Избор песама</h2>
+      <p>
+        За сваког песника изабране су три до пет краћих лирских или лирско-епских песама, прво оне из читанки и антологија. Текстови су дословно преузети са
+        <a href="https://sr.wikisource.org" rel="noopener">Викизворника</a> (машински, са трајном везом на верзију странице), без исправљања: грешке из извора су пренете и
+        наведене у напомени песме. Чува се само ћирилица; латиница се прави аутоматски, а песме дубровачких песника приказане су изворном латиницом.
+      </p>
+      <p>
+        Сајт за сада преноси само песме објављене до 1928. године. {bezTeksta > 0 && `${bezTeksta} песама објављених касније приказано је без текста, са везом ка извору. `}
+        За песнике за које на Викизворнику нема довољно песама дозвољене су и једна или две; {kp.pesnici.length - saPesmama} песника засад немају ниједну.
+      </p>
+    </section>
+
+    <section>
+      <h2>Класификација укратко</h2>
+      <p>Свака песма је описана по две осе:</p>
+      <ul>
+        <li><strong>род и врста</strong>: тачно један род (лирски или лирско-епски), једна главна врста и највише две споредне;</li>
+        <li><strong>теме и расположење</strong>: од једне до три теме са листе од 13 и једно или два расположења са листе од 9.</li>
+      </ul>
+      <p>Кад одлука није очигледна, правила се примењују редом:</p>
+      <ol>
+        <li>Род се одређује тестом препричавања: ако препричана песма задржи суштину, епска је; ако се изгуби осећање, лирско-епска.</li>
+        <li>Главна врста је тема поенте, најчешће у последњој строфи.</li>
+        <li>Пејзаж који је само оквир за осећање не одређује врсту; пејзажна се уписује као споредна.</li>
+        <li>Сатира има предност: песма која исмева је сатирична, а оно што исмева уписује се као тема.</li>
+        <li>Споредне врсте (највише две) уписују се само кад би без њих песма била погрешно приказана.</li>
+        <li>Свака тема мора имати потврду у самом тексту.</li>
+        <li>Прво расположење је расположење краја, а друго почетка, ако се тон мења.</li>
+        <li>Циклус се разврстава као целина док се појединачна песма не разврста посебно.</li>
+        <li>Епоха се преузима од песника; ако је песма настала у каснијој епохи, то се посебно бележи.</li>
+        <li>Кад правила не реше случај, важи оно што наводе уџбеници и антологије.</li>
+      </ol>
+      <p>Шта значи која тема, расположење и врста, са примерима: <a href={u('/teme/')}>Теме и расположења</a>.</p>
+    </section>
+
+    <section>
+      <h2>Ознака „непроверено“</h2>
+      <p>
+        Класификацију песама (род, врсту, теме, расположење и образложење) предложио је Claude, систем вештачке интелигенције компаније Anthropic, по правилима изнад и
+        на дванаест примера које је разврстао аутор. Сваки предлог проверава аутор пројекта; док то не уради, песма има ознаку „непроверено“. Тренутно је проверено
+        {' '}{proverenih} од {brojPesama} песама. Текстове песама вештачка интелигенција не пише и не мења: они се машински преузимају из извора.
+      </p>
+    </section>
+
+    <section>
+      <h2>Извори и лиценце</h2>
+      <ul class="izvori">
+        <li><strong>Текстови песама:</strong> <a href="https://sr.wikisource.org" rel="noopener">Викизворник</a>; песме објављене до 1928. и чији су аутори умрли пре више од 70 година у јавном су власништву.</li>
+        <li><strong>Подаци о песницима:</strong> табела аутора; <a href="https://www.wikidata.org" rel="noopener">Википодаци</a> (CC0) за координате и проверу датума и места; кратке биографије на основу <a href="https://sr.wikipedia.org" rel="noopener">српске Википедије</a> (CC BY-SA 4.0).</li>
+        <li><strong>Мапа:</strong> © <a href="https://www.openstreetmap.org/copyright" rel="noopener">сарадници OpenStreetMap-а</a> (ODbL), библиотека Leaflet (BSD-2).</li>
+        <li><strong>Фонтови:</strong> Lora и Fira Sans (SIL Open Font License).</li>
+        <li><strong>Програми:</strong> Astro (MIT), d3-scale, d3-zoom и d3-selection (ISC), Fuse.js (Apache 2.0).</li>
+      </ul>
+      <details>
+        <summary>Литература семинарског рада</summary>
+        <ul class="literatura">
+          <li>Bermúdez-Sabel, H. и др. (2021). Towards a common model for European poetry: Challenges and solutions. <em>Digital Scholarship in the Humanities</em>.</li>
+          <li>Chen, C., &amp; Jamiat, N. (2023). A quantitative study on the effects of an interactive multimodal application… <em>Frontiers in Psychology</em>, 14.</li>
+          <li>Han, D. и др. (2022). HisVA: A visual analytics system for studying history. <em>IEEE TVCG</em>, 28(12).</li>
+          <li>Jänicke, S. и др. (2017). Visual text analysis in digital humanities. <em>Computer Graphics Forum</em>, 36(6).</li>
+          <li>Kadić, V., Milanović, S., &amp; Batanović, V. (2024). Classification of lyric poetry written in Serbian. TELFOR 2024.</li>
+          <li>McCurdy, N. и др. (2016). Poemage: Visualizing the sonic topology of a poem. <em>IEEE TVCG</em>, 22(1).</li>
+          <li>Windhager, F. и др. (2019). Visualization of cultural heritage collection data. <em>IEEE TVCG</em>, 25(6).</li>
+          <li>Деретић, Ј. (1996). <em>Историја српске књижевности</em>. Требник.</li>
+          <li>Живковић, Д. (1969). <em>Теорија књижевности са теоријом писмености</em>. Научна књига; Свјетлост.</li>
+          <li>Лешић, З. (2010). <em>Теорија књижевности</em>. Службени гласник.</li>
+          <li>Павловић, М. (1964). <em>Антологија српског песништва (XIII–XX век)</em>. СКЗ.</li>
+          <li>Поповић, Б. (1911). <em>Антологија новије српске лирике</em>. Матица хрватска.</li>
+          <li>Скерлић, Ј. (1914). <em>Историја нове српске књижевности</em>.</li>
+        </ul>
+      </details>
+    </section>
+
+    <section>
+      <h2>Аутор</h2>
+      <p>
+        Марко Ђурић (F2 17/2026), мастер студије, Катедра за анимацију у инжењерству, Факултет техничких наука, Нови Сад. Предмет: Интердисциплинарна научна
+        визуелизација, 2026.
+      </p>
+      <p class="sitno">Изворни код и подаци: <a href="https://github.com/MarkoDjuric2003/Srpski-pesnici" rel="noopener">github.com/MarkoDjuric2003/Srpski-pesnici</a>.</p>
+    </section>
+  </article>
 </Osnova>
+
+<style>
+  .o-projektu {
+    max-width: 46rem;
+  }
+  section {
+    margin-bottom: 2.25rem;
+  }
+  p,
+  li {
+    line-height: 1.65;
+  }
+  .brojke {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0;
+    margin: 0 0 1rem;
+  }
+  .brojke li {
+    padding: 0.6rem 1rem;
+    border: 1px solid var(--linija);
+    border-radius: var(--r-srednje);
+    background: var(--kartica);
+  }
+  .brojke strong {
+    font: 600 1.5rem var(--font-tekst);
+    margin-right: 0.3rem;
+  }
+  .epohe {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1rem;
+  }
+  .izostavljeni details {
+    border-bottom: 1px solid var(--linija);
+  }
+  details summary {
+    min-height: var(--meta-dodir);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 500;
+  }
+  .broj,
+  .sitno {
+    color: var(--priguseno);
+    font-size: 0.92rem;
+  }
+  .broj {
+    margin-left: 0.3rem;
+  }
+  .izvori li,
+  .literatura li {
+    margin-bottom: 0.4rem;
+  }
+  .literatura {
+    font-size: 0.92rem;
+  }
+</style>
