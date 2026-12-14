@@ -1,0 +1,51 @@
+name: Lighthouse (телефон)
+
+# Мери брзину и приступачност објављеног сајта (као телефон).
+# Покреће се ручно (Actions → Run workflow) или изменом фајла scripts/lighthouse-zahtev.txt.
+# Резултат се уписује у izvestaji/lighthouse.md.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/lighthouse-zahtev.txt
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lighthouse
+  cancel-in-progress: true
+
+jobs:
+  lighthouse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Сачекај да објављивање заврши
+        run: sleep 150
+      - name: Lighthouse
+        run: |
+          mkdir -p /tmp/lh
+          ADRESA="https://markodjuric2003.github.io/Srpski-pesnici"
+          for s in "" "linija/" "mapa/" "pesme/" "pesme/milan-rakic/simonida/" "pesnici/milan-rakic/" "kviz/" "teme/"; do
+            ime=$(echo "${s:-pocetna}" | sed 's|/$||; s|/|-|g')
+            npx --yes lighthouse@12 "$ADRESA/$s?lh=$GITHUB_RUN_ID" --quiet \
+              --chrome-flags="--headless=new --no-sandbox" \
+              --only-categories=performance,accessibility,best-practices,seo \
+              --output=json --output-path="/tmp/lh/$ime.json" || echo "грешка: $s"
+          done
+      - name: Сажетак
+        run: node scripts/lighthouse-sazetak.mjs /tmp/lh izvestaji/lighthouse.md
+      - name: Упис резултата
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add izvestaji/lighthouse.md
+          git diff --cached --quiet && exit 0
+          git commit -m "Lighthouse: резултати [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

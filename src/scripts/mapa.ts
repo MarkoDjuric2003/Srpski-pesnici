@@ -110,7 +110,8 @@ function pokreni(koren: HTMLElement) {
     for (const x of [...mesta].reverse()) {
       const n = x.stavke.length;
       const r = Math.round(10 + 22 * Math.sqrt(n / max));
-      const jacina = Math.round(35 + 65 * Math.sqrt(n / max));
+      // Krug sa brojem je bar 70 % bordo, da beli broj ima kontrast bar 4,5:1.
+      const jacina = Math.max(Math.round(35 + 65 * Math.sqrt(n / max)), n > 1 ? 70 : 0);
       const ikona = L.divIcon({
         className: 'mesto-ikona',
         html: `<span class="krug${x.m.id === izabrano ? ' izabran' : ''}" style="--jacina:${jacina}%">${n > 1 ? n : ''}</span>`,

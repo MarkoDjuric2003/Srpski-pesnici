@@ -369,8 +369,9 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     cursor: pointer;
   }
   .epoha-cip[aria-pressed='true'] {
-    background: var(--boja-epohe);
-    border-color: var(--boja-epohe);
+    /* Tamnija nijansa boje epohe, da beli tekst ima kontrast bar 4,5:1 */
+    background: color-mix(in srgb, var(--boja-epohe) 70%, var(--mastilo));
+    border-color: color-mix(in srgb, var(--boja-epohe) 70%, var(--mastilo));
     color: #fff;
   }
   .raspon {

@@ -17,6 +17,7 @@ import DonjaTraka from '../components/DonjaTraka.astro';
 import PrekidacPisma from '../components/PrekidacPisma.astro';
 import Ikonica from '../components/Ikonica.astro';
 import { u } from '../lib/url';
+import { pwaInfo } from 'virtual:pwa-info';
 
 interface Props {
   /** Naslov u kartici pregledača (dodaje se „ · Српска поезија“). */
@@ -63,6 +64,8 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     <meta name="theme-color" content="#fbf7ee" />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
+    <link rel="apple-touch-icon" href={u('/apple-touch-icon.png')} />
+    {pwaInfo && <Fragment set:html={pwaInfo.webManifest.linkTag} />}
     <!-- Ako je izabrana latinica, sakrij stranicu dok se ne preslovi (najduže 1,5 s). -->
     <script is:inline>
       (function () {
@@ -129,6 +132,7 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
 
     <script>
       import '../scripts/pismo-klijent.ts';
+      import '../scripts/pwa.ts';
     </script>
   </body>
 </html>

@@ -138,7 +138,7 @@ const nazivIzvora = (url: string) =>
       {
         tacke.size > 0 ? (
           <>
-            <div class="mini-mapa" data-tacke={JSON.stringify([...tacke.values()])} aria-hidden="true" />
+            <div class="mini-mapa" data-tacke={JSON.stringify([...tacke.values()])} role="region" aria-label="Мала мапа места" />
             <p class="sr-only">Места: {[...tacke.values()].map((t) => `${t.naziv} (${t.vrste.join(', ')})`).join('; ')}.</p>
             <p class="mini-mapa__veza"><a href={u('/mapa/') + `?pesnik=${p.id}`}>Отвори на великој мапи</a></p>
           </>

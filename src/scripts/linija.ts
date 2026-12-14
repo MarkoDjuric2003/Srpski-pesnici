@@ -312,7 +312,7 @@ function pokreni(koren: HTMLElement) {
     izabran = id;
     const t = trakaZa(id)!;
     t.g.classList.add('izabrana');
-    t.pozadina.setAttribute('fill', d.epohaPo.get(p.e)!.boja);
+    t.pozadina.setAttribute('fill', tamno(d.epohaPo.get(p.e)!.boja, 0.3));
     const e = d.epohaPo.get(p.e)!;
     const mesto = (m: string | null, n: boolean) => (m ? d.mestoPo.get(m)!.naziv + (n ? ' (?)' : '') : 'место непознато');
     const pesme = d.pesme.filter((s) => s.p === id);
@@ -385,6 +385,14 @@ function el(ime: string, roditelj: Element, atributi: Record<string, string> = {
   for (const [k, v] of Object.entries(atributi)) if (v !== '') e.setAttribute(k, v);
   roditelj.appendChild(e);
   return e;
+}
+
+/** Tamnija nijansa boje epohe (mešanje sa mastilom #2A2420), za beli tekst sa kontrastom bar 4,5:1. */
+function tamno(hex: string, udeo: number): string {
+  const c = (i: number) => parseInt(hex.slice(i, i + 2), 16);
+  const mastilo = [0x2a, 0x24, 0x20];
+  const m = [c(1), c(3), c(5)].map((v, i) => Math.round(v + (mastilo[i] - v) * udeo));
+  return `rgb(${m.join(',')})`;
 }
 
 /** Svetlija nijansa boje epohe (mešanje sa papirom #FBF7EE). */

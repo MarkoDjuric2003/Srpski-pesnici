@@ -1,0 +1,20 @@
+---
+/** Strana koja se prikazuje kad tražena strana nije sačuvana na uređaju (najčešće: nema interneta). */
+import Osnova from '../layouts/Osnova.astro';
+import { u } from '../lib/url';
+---
+
+<Osnova naslov="Страница није доступна" noindex>
+  <div class="kartica poruka">
+    <p>Ова страница није сачувана на уређају, а веза са интернетом тренутно не ради (или страница не постоји).</p>
+    <p>Све песме, песници, временска линија, претрага и квиз раде и без интернета, ако је сајт бар једном отворен са интернетом. Мапа без интернета приказује само делове које сте већ видели.</p>
+    <p><a class="dugme dugme--glavno" href={u('/')}>Почетна</a></p>
+  </div>
+</Osnova>
+
+<style>
+  .poruka {
+    max-width: 40rem;
+    padding: 1.5rem;
+  }
+</style>

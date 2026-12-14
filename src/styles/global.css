@@ -182,6 +182,27 @@ select {
   }
 }
 
+/* Na ekranima na dodir sve mete su bar 44 px (preporuka za pristupačnost). */
+@media (pointer: coarse) {
+  .cip,
+  .oznaka:is(a),
+  a.oznaka,
+  .epoha-cip,
+  .prikaz__dugme,
+  .epoha-dugme,
+  .dugme,
+  select,
+  input[type='number'],
+  input[type='search'] {
+    min-height: var(--meta-dodir) !important;
+  }
+  .leaflet-touch .leaflet-bar a {
+    width: var(--meta-dodir) !important;
+    height: var(--meta-dodir) !important;
+    line-height: var(--meta-dodir) !important;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
