@@ -264,12 +264,10 @@ const temeUPesmama = kp.teme.filter((t) => kp.pesme.some((s) => s.t.includes(t.i
     min-width: 0;
   }
   .alati {
-    position: absolute;
-    right: 0;
-    top: 0;
-    z-index: 2;
     display: flex;
+    justify-content: flex-end;
     gap: 0.35rem;
+    margin-bottom: 0.25rem;
   }
   .alat {
     min-width: 40px;
@@ -289,7 +287,7 @@ const temeUPesmama = kp.teme.filter((t) => kp.pesme.some((s) => s.t.includes(t.i
   .svg-okvir :global(svg) {
     display: block;
     width: 100%;
-    overflow: visible;
+    overflow: hidden;
   }
   .svg-okvir :global(.traka) {
     cursor: pointer;

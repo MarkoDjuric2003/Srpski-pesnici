@@ -12,7 +12,7 @@ import type { KMesto } from '../lib/tipovi';
 type Prikaz = 'rodjenje' | 'smrt' | 'pesme';
 const PRIKAZI: Prikaz[] = ['rodjenje', 'smrt', 'pesme'];
 // Okvir „jezgra“ (Balkan i Panonija); ostala mesta se naznače strelicom na ivici.
-const JEZGRO = L.latLngBounds([40.3, 14.5], [47.3, 23.2]);
+const JEZGRO = L.latLngBounds([41.2, 16.2], [46.4, 22.6]);
 
 const koren = document.querySelector<HTMLElement>('.mapa-strana');
 if (koren) pokreni(koren);
@@ -55,6 +55,7 @@ function pokreni(koren: HTMLElement) {
     minZoom: 3,
     maxZoom: 12,
     worldCopyJump: true,
+    zoomSnap: 0.25,
     attributionControl: true,
   });
   mapa.attributionControl.setPrefix(false);
@@ -242,13 +243,18 @@ function pokreni(koren: HTMLElement) {
       const s = Math.min(sx, sy);
       const px = cx + dx * s;
       const py = cy + dy * s;
-      if (postavljeno.some((q) => Math.abs(q.x - px) < 110 && Math.abs(q.y - py) < 30)) continue;
-      postavljeno.push({ x: px, y: py });
+      // Ako se preklapa sa već postavljenom oznakom, pomeri je duž ivice.
+      let py2 = py;
+      for (let i = 0; i < 12 && postavljeno.some((q) => Math.abs(q.x - px) < 120 && Math.abs(q.y - py2) < 34); i++) {
+        py2 = py + (i % 2 === 0 ? 1 : -1) * 34 * Math.ceil((i + 1) / 2);
+      }
+      if (py2 < IVICA || py2 > vel.y - IVICA) continue;
+      postavljeno.push({ x: px, y: py2 });
       const ugao = Math.atan2(dy, dx);
       const strelice = ['→', '↘', '↓', '↙', '←', '↖', '↑', '↗'];
       const str = strelice[(Math.round(ugao / (Math.PI / 4)) + 8) % 8];
       delovi.push(
-        `<button type="button" data-mesto="${x.m.id}" style="left:${px.toFixed(0)}px;top:${py.toFixed(0)}px" aria-label="${esc(x.m.naziv)}, ван приказа">${str} ${esc(x.m.naziv)} (${x.stavke.length})</button>`,
+        `<button type="button" data-mesto="${x.m.id}" style="left:${px.toFixed(0)}px;top:${py2.toFixed(0)}px" aria-label="${esc(x.m.naziv)}, ван приказа">${str} ${esc(x.m.naziv)} (${x.stavke.length})</button>`,
       );
     }
     vanOkvira.innerHTML = delovi.join('');

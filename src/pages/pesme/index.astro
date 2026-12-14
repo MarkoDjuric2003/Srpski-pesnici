@@ -153,6 +153,7 @@ const pesniciPoEpohi = kp.epohe
   .pretraga {
     display: grid;
     grid-template-columns: 260px minmax(0, 1fr);
+    grid-template-rows: auto 1fr;
     grid-template-areas:
       'filteri polje'
       'filteri rezultati';
@@ -433,6 +434,7 @@ const pesniciPoEpohi = kp.epohe
   @media (max-width: 767px) {
     .pretraga {
       grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto;
       grid-template-areas: 'polje' 'filteri' 'rezultati';
       gap: 1rem;
     }

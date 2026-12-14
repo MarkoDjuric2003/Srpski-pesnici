@@ -76,6 +76,11 @@ select {
   border-radius: 4px;
 }
 
+/* Atribut hidden uvek sakriva, i kad klasa postavlja display (npr. .dugme). */
+[hidden] {
+  display: none !important;
+}
+
 /* Pomoćne klase */
 .sr-only {
   position: absolute !important;

@@ -112,14 +112,7 @@ const upit = (f: Parameters<typeof uParametre>[0]) => u('/pesme/') + uParametre(
               <a href={upit({ vrsta: [d.glavna_vrsta.id] })}><strong>{nVrsta.get(d.glavna_vrsta.id)?.naziv}</strong></a>
               {d.sporedne_vrste.length > 0 && (
                 <span class="sporedne">
-                  (+{' '}
-                  {d.sporedne_vrste.map((v, i) => (
-                    <>
-                      {i > 0 && ', '}
-                      <a href={upit({ vrsta: [v.id] })}>{nVrsta.get(v.id)?.naziv}</a>
-                    </>
-                  ))}
-                  )
+                  (+&nbsp;{d.sporedne_vrste.map((v, i) => (<>{i > 0 && ', '}<a href={upit({ vrsta: [v.id] })}>{nVrsta.get(v.id)?.naziv}</a></>))})
                 </span>
               )}
             </dd>
