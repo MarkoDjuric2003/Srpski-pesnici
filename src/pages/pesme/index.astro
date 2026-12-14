@@ -444,7 +444,37 @@ const pesniciPoEpohi = kp.epohe
       overflow: visible;
     }
     .grupa {
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.6rem;
+    }
+    .grupa legend {
+      margin-bottom: 0.3rem;
+    }
+    /* Na telefonu je svaka grupa jedan red koji se pomera vodoravno, da rezultati ostanu blizu. */
+    .grupa .cipovi {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      margin: 0 -1rem;
+      padding: 0 1rem 0.35rem;
+      scrollbar-width: none;
+    }
+    .grupa .cipovi::-webkit-scrollbar {
+      display: none;
+    }
+    .cip {
+      white-space: nowrap;
+      flex: none;
+    }
+    .cip--skriven {
+      display: inline-flex;
+    }
+    .cip--jos {
+      display: none;
+    }
+    .jos-filtera .cipovi {
+      flex-wrap: wrap;
+      overflow: visible;
+      margin: 0;
+      padding: 0;
     }
     .rezultat__naslov {
       font-size: 1.2rem;
