@@ -167,7 +167,9 @@ export function izdvojPesmu(wt, naslov = '') {
   // Naslov ponovljen u prvom redu
   const redovi = tekst.split('\n');
   const cist = (x) => x.toLowerCase().replace(/\s*\(.*\)\s*$/, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-  if (naslov && redovi.length > 1 && cist(redovi[0]) && cist(redovi[0]) === cist(naslov)) {
+  // Samo kad stranica nema <poem> ni šablon pesme: tada je prvi red obično naslov ispisan na stranici.
+  // (Kod pesama čiji je naslov prvi stih, npr. Bunić, prvi red je stih i ostaje.)
+  if (izvor === 'telo' && naslov && redovi.length > 1 && cist(redovi[0]) && cist(redovi[0]) === cist(naslov)) {
     tekst = redovi.slice(1).join('\n').replace(/^\n+/, '');
     upozorenja.add('уклоњен наслов из првог реда');
   }
