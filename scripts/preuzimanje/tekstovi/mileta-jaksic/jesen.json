@@ -1,0 +1,28 @@
+{
+  "pesnik": "mileta-jaksic",
+  "id": "jesen",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Јесен (Милета Јакшић)",
+  "revid": 123298,
+  "url": "https://sr.wikisource.org/wiki/%D0%88%D0%B5%D1%81%D0%B5%D0%BD_(%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B)",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D1%81%D0%B5%D0%BD_(%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B)&oldid=123298",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 16,
+  "godine": [
+    1894,
+    1935
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Јесен",
+    "одељак": "",
+    "аутор": "Милета Јакшић",
+    "година": "1894",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

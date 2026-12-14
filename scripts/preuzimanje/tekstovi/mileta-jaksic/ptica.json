@@ -1,0 +1,29 @@
+{
+  "pesnik": "mileta-jaksic",
+  "id": "ptica",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Птица",
+  "revid": 135516,
+  "url": "https://sr.wikisource.org/wiki/%D0%9F%D1%82%D0%B8%D1%86%D0%B0",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%82%D0%B8%D1%86%D0%B0&oldid=135516",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 24,
+  "godine": [
+    1896,
+    1935
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Зими",
+    "одељак": "",
+    "аутор": "Милета Јакшић",
+    "преводилац": "",
+    "година": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}
