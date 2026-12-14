@@ -10,7 +10,7 @@ rod: "lirska"
 glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","noc-san-i-secanje"]
-raspolozenja: ["nezno"]
+raspolozenja: ["nezno","vedro"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_XXXIII&oldid=39435","pristupljeno":"2026-12-14"}
 status: "predlog"

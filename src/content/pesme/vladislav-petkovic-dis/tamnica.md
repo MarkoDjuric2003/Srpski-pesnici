@@ -10,7 +10,7 @@ rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["smisao-zivota-i-sudbina","noc-san-i-secanje"]
-raspolozenja: ["misticno","pesimisticno"]
+raspolozenja: ["pesimisticno","misticno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D0%B0%D0%BC%D0%BD%D0%B8%D1%86%D0%B0&oldid=50084","pristupljeno":"2026-12-14"}
 status: "predlog"

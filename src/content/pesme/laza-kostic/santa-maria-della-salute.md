@@ -10,7 +10,7 @@ rod: "lirska"
 glavna_vrsta: "ljubavna"
 sporedne_vrste: ["religiozna","misaona"]
 teme: ["ljubav","bog-i-vera","smrt-i-prolaznost"]
-raspolozenja: ["svecano","setno"]
+raspolozenja: ["svecano","misticno"]
 epoha_pesme: "moderna"
 mesta_u_pesmi: ["santa-maria-della-salute"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Santa_Maria_della_Salute&oldid=146570","pristupljeno":"2026-12-14"}

@@ -10,7 +10,7 @@ rod: "lirsko-epska"
 glavna_vrsta: "romansa"
 sporedne_vrste: []
 teme: ["ljubav"]
-raspolozenja: ["vedro","nezno"]
+raspolozenja: ["nezno","setno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%95%D0%BC%D0%B8%D0%BD%D0%B0&oldid=144515","pristupljeno":"2026-12-14"}
 status: "predlog"
