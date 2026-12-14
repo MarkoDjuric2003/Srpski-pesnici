@@ -102,7 +102,7 @@ const putanja = bezOsnove(Astro.url.pathname);
     gap: 0.5rem;
     margin-left: auto;
     min-width: 0;
-    width: min(320px, 28vw);
+    width: clamp(240px, 27vw, 360px);
     min-height: var(--meta-dodir);
     padding: 0 0.9rem;
     border: 1px solid var(--linija);
