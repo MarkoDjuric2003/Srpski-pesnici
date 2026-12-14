@@ -79,8 +79,8 @@ export interface KPesma {
   bt: boolean;
   /** Mesta iz pesme. */
   m: string[];
-  /** Prvi stih (za karticu). */
-  s1: string;
+  /** Prvi stih (ne šalje se više na strane; ostavljeno radi testova). */
+  s1?: string;
 }
 
 export interface KPodaci {

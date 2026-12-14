@@ -48,7 +48,6 @@ async function napravi(): Promise<KPodaci> {
       ok: e.data.status === 'provereno',
       bt: e.data.bez_teksta,
       m: e.data.mesta_u_pesmi.map((x) => x.id),
-      s1: e.data.bez_teksta ? '' : prviStih(e.body),
     }))
     .sort((a, b) => a.k.localeCompare(b.k));
 

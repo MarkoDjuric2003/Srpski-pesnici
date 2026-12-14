@@ -16,7 +16,7 @@ const mestoPo = new Map(kp.mesta.map((m) => [m.id, m]));
 const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || mestoPo.get(a[0])!.naziv.localeCompare(mestoPo.get(b[0])!.naziv, 'sr'));
 ---
 
-<Osnova naslov="Мапа" bezZaglavljaStrane siroko opis="Места рођења и смрти српских песника и места која се помињу у песмама.">
+<Osnova naslov="Мапа" bezZaglavljaStrane siroko mapa opis="Места рођења и смрти српских песника и места која се помињу у песмама.">
   <PodaciZaKlijent />
   <div class="mapa-strana" data-linija={u('/linija/')}>
     <h1 class="mapa__naslov">Мапа</h1>
@@ -216,11 +216,13 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     background: none;
     border: 0;
   }
+  .mapa :global(.mesto-ikona) {
+    display: grid;
+    place-items: center;
+  }
   .mapa :global(.krug) {
     display: grid;
     place-items: center;
-    width: 100%;
-    height: 100%;
     border-radius: 50%;
     background: color-mix(in srgb, var(--bordo) var(--jacina, 55%), #e9c9bf);
     border: 2px solid #fffdf8;

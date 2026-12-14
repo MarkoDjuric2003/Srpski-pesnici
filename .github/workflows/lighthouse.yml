@@ -32,6 +32,8 @@ jobs:
         run: |
           mkdir -p /tmp/lh
           ADRESA="https://markodjuric2003.github.io/Srpski-pesnici"
+          # Zagrevanje (prvo pokretanje je sporije: preuzimanje alata, hladan keš)
+          npx --yes lighthouse@12 "$ADRESA/o-projektu/" --quiet --chrome-flags="--headless=new --no-sandbox" --output=json --output-path=/tmp/zagrevanje.json || true
           for s in "" "linija/" "mapa/" "pesme/" "pesme/milan-rakic/simonida/" "pesnici/milan-rakic/" "kviz/" "teme/"; do
             ime=$(echo "${s:-pocetna}" | sed 's|/$||; s|/|-|g')
             npx --yes lighthouse@12 "$ADRESA/$s?lh=$GITHUB_RUN_ID" --quiet \

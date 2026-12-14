@@ -53,7 +53,7 @@ const pesniciPoEpohi = kp.epohe
         </label>
       </fieldset>
       <button type="button" class="dugme dugme--glavno pocni" id="pocni" disabled>Почни круг</button>
-      <p class="najbolje" id="najbolje" aria-live="polite"></p>
+      <p class="najbolje" id="najbolje" aria-live="polite">Учитавање питања…</p>
       <p class="greska" id="greska" hidden>Питања нису учитана. Проверите везу са интернетом и освежите страницу.</p>
     </section>
 
@@ -144,6 +144,7 @@ const pesniciPoEpohi = kp.epohe
   }
   .najbolje {
     margin: 0.85rem 0 0;
+    min-height: 3.2em; /* tekst stiže posle učitavanja pitanja; prostor je unapred rezervisan */
     color: var(--priguseno);
   }
   .greska {

@@ -112,11 +112,13 @@ function pokreni(koren: HTMLElement) {
       const r = Math.round(10 + 22 * Math.sqrt(n / max));
       // Krug sa brojem je bar 70 % bordo, da beli broj ima kontrast bar 4,5:1.
       const jacina = Math.max(Math.round(35 + 65 * Math.sqrt(n / max)), n > 1 ? 70 : 0);
+      // Površina za klik je bar 28 px (pristupačnost), a vidljivi krug je prečnika r.
+      const v = Math.max(r, 28);
       const ikona = L.divIcon({
         className: 'mesto-ikona',
-        html: `<span class="krug${x.m.id === izabrano ? ' izabran' : ''}" style="--jacina:${jacina}%">${n > 1 ? n : ''}</span>`,
-        iconSize: [r, r],
-        iconAnchor: [r / 2, r / 2],
+        html: `<span class="krug${x.m.id === izabrano ? ' izabran' : ''}" style="--jacina:${jacina}%;width:${r}px;height:${r}px">${n > 1 ? n : ''}</span>`,
+        iconSize: [v, v],
+        iconAnchor: [v / 2, v / 2],
       });
       const mk = L.marker([x.m.lat, x.m.lon], {
         icon: ikona,
