@@ -10,7 +10,9 @@ const SABLONI_SA_TEKSTOM = new Set(
     .map((s) => s.toLowerCase()),
 );
 /** Šabloni koji se tiho uklanjaju (navigacija, kvalitet, zaglavlje…). */
-const SABLONI_BEZ_TEKSTA = /^(заглавље|zaglavlje|header|квалитет|kvalitet|навигација|navigacija|рв|rv|lizenz|licenca|лиценца|pd|јв|јавно власништво|ауторска права|razmak|размак|nop|clear|користи|отпремљено|aut)/i;
+const SABLONI_BEZ_TEKSTA = /^(заглавље|zaglavlje|header|квалитет|kvalitet|навигација|navigacija|рв|rv|lizenz|licenca|лиценца|pd|јв|jv|јавно власништво|ауторска права|razmak|размак|nop|clear|користи|отпремљено|aut|стих|stih|википедија|wikipedia|вики|wiki|commons|остава|сличице|ознака)/i;
+/** Šabloni u kojima je ceo tekst pesme (prvi pozicioni parametar). */
+const SABLONI_PESME = /поезија|poezija|стихови|stihovi|poem/;
 
 export function dekodirajEntitete(s) {
   const imena = { nbsp: ' ', amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", mdash: '—', ndash: '–', hellip: '…', laquo: '«', raquo: '»', bdquo: '„', ldquo: '“', rdquo: '”', lsquo: '‘', rsquo: '’', shy: '' };
@@ -111,7 +113,7 @@ function ocistiBlok(s, upozorenja) {
   // Kurziv i masna slova
   s = s.replace(/'''''|'''|''/g, '');
   // HTML: <br> → novi red, ostale oznake se uklanjaju (sadržaj ostaje)
-  s = s.replace(/<br\s*\/?>/gi, '\n');
+  s = s.replace(/<br\s*\/?>[ \t]*\n/gi, '\n').replace(/<br\s*\/?>/gi, '\n');
   s = s.replace(/<\/?(?:span|div|center|small|big|font|i|b|u|s|sup|sub|p|em|strong|poem|section|blockquote|tt|abbr)\b[^>]*>/gi, '');
   if (/<[a-z/][^>]*>/i.test(s)) upozorenja.add('остала HTML ознака у тексту');
   s = dekodirajEntitete(s);
@@ -120,6 +122,14 @@ function ocistiBlok(s, upozorenja) {
     .split('\n')
     .map((r) => r.replace(/^[:\s ]+/, '').replace(/[ \t ]+$/, ''))
     .join('\n');
+  s = s.trim();
+  // Stihovi razdvojeni praznim redom (a strofe sa dva ili više): vraćamo na uobičajeno (stih u redu, prazan red između strofa).
+  const praznine = s.match(/\n+/g) ?? [];
+  const jednostruke = praznine.filter((x) => x.length === 1).length;
+  if (praznine.length >= 6 && jednostruke / praznine.length < 0.2) {
+    s = s.replace(/\n{3,}/g, '\u0000').replace(/\n\n/g, '\n').replace(/\u0000/g, '\n\n');
+    upozorenja.add('стихови су у извору били раздвојени празним редом (сабијено)');
+  }
   s = s.replace(/\n{3,}/g, '\n\n').trim();
   if (/\[\[|\]\]|\{\{|\}\}/.test(s)) upozorenja.add('остао вики-маркап ([[ ]] или {{ }})');
   return s;
@@ -129,24 +139,63 @@ function ocistiBlok(s, upozorenja) {
  * Tekst pesme iz vikiteksta stranice. Uzima sve <poem> blokove; ako ih nema, uzima telo stranice bez zaglavlja.
  * Vraća { tekst, upozorenja: string[], izvor: 'poem' | 'telo' }.
  */
-export function izdvojPesmu(wt) {
+export function izdvojPesmu(wt, naslov = '') {
   const upozorenja = new Set();
-  const blokovi = [...wt.matchAll(/<poem[^>]*>([\s\S]*?)<\/poem>/gi)].map((m) => m[1]);
+  let blokovi = [...wt.matchAll(/<poem[^>]*>([\s\S]*?)<\/poem>/gi)].map((m) => m[1]);
+  let izvor = 'poem';
+  if (!blokovi.length) {
+    blokovi = blokoviSablona(wt, SABLONI_PESME);
+    if (blokovi.length) izvor = 'sablon';
+  }
   let tekst;
-  let izvor;
   if (blokovi.length) {
     tekst = blokovi.map((b) => ocistiBlok(b, upozorenja)).filter(Boolean).join('\n\n');
-    izvor = 'poem';
-    // Tekst van <poem> (npr. naslovi delova) može biti važan
-    const van = ocistiBlok(wt.replace(/<poem[^>]*>[\s\S]*?<\/poem>/gi, ''), new Set()).replace(/^==.*==$/gm, '').trim();
-    if (van.replace(/\s+/g, ' ').length > 40) upozorenja.add('има текста ван <poem> (наслови делова, напомене?)');
+    if (izvor === 'poem') {
+      const van = ocistiBlok(wt.replace(/<poem[^>]*>[\s\S]*?<\/poem>/gi, ''), new Set()).replace(/^==.*==$/gm, '').trim();
+      if (van.replace(/\s+/g, ' ').length > 40) upozorenja.add('има текста ван <poem> (наслови делова, напомене?)');
+    }
   } else {
-    let telo = wt.replace(/\[\[(?:Категорија|Category|Kategorija):[^\]]*\]\]/gi, '');
-    tekst = ocistiBlok(telo, upozorenja);
     izvor = 'telo';
-    upozorenja.add('нема <poem>: узето цело тело странице');
+    let telo = wt.replace(/\[\[(?:Категорија|Category|Kategorija):[^\]]*\]\]/gi, '');
+    telo = telo.replace(/\n==\s*(Извори|Извор|Izvori|Izvor|Напомене|Napomene|Референце|Литература)\s*==[\s\S]*$/i, '');
+    telo = telo.split('\n').filter((r) => !/^;/.test(r)).join('\n');
+    tekst = ocistiBlok(telo, upozorenja);
+    upozorenja.add('нема <poem>: узето тело странице');
+  }
+  // Naslov ponovljen u prvom redu
+  const redovi = tekst.split('\n');
+  const cist = (x) => x.toLowerCase().replace(/\s*\(.*\)\s*$/, '').replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+  if (naslov && redovi.length > 1 && cist(redovi[0]) && cist(redovi[0]) === cist(naslov)) {
+    tekst = redovi.slice(1).join('\n').replace(/^\n+/, '');
+    upozorenja.add('уклоњен наслов из првог реда');
   }
   return { tekst, upozorenja: [...upozorenja], izvor };
+}
+
+/** Prvi pozicioni parametar svih pojava šablona čije ime odgovara regexu (npr. {{Поезија|…}}). */
+export function blokoviSablona(wt, imeRe) {
+  const izlaz = [];
+  let i = 0;
+  while ((i = wt.indexOf('{{', i)) >= 0) {
+    let dubina = 0;
+    let kraj = -1;
+    for (let j = i; j < wt.length - 1; j++) {
+      if (wt[j] === '{' && wt[j + 1] === '{') { dubina++; j++; }
+      else if (wt[j] === '}' && wt[j + 1] === '}') { dubina--; j++; if (dubina === 0) { kraj = j - 1; break; } }
+    }
+    if (kraj < 0) break;
+    const unutra = wt.slice(i + 2, kraj);
+    const delovi = podeliNaVrhu(unutra);
+    const ime = delovi[0].trim().toLowerCase();
+    if (new RegExp(`^(${imeRe.source})$`, 'i').test(ime)) {
+      const poz = delovi.slice(1).filter((d) => !/^\s*[\w-]+\s*=/.test(d));
+      if (poz.length) izlaz.push(poz[0]);
+      i = kraj + 2;
+    } else {
+      i += 2;
+    }
+  }
+  return izlaz;
 }
 
 /** Veze ka stranicama glavnog imenskog prostora, sa naslovom odeljka u kome se nalaze. */

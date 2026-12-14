@@ -117,7 +117,10 @@ for (const pesnik of zaKatalog) {
   ]) {
     if (!a?.[jezik]) continue;
     const autorStr = (await stranice(sajt, [a[jezik]])).get(a[jezik]);
-    if (!autorStr) continue;
+    if (!autorStr) {
+      console.log(`  ! ${pesnik}: страница аутора „${a[jezik]}“ није пронађена на ${sajt}`);
+      continue;
+    }
     let red = vezeSaOdeljcima(autorStr.wt, autorStr.naslov).map((v) => ({ ...v, zbirka: null, dubina: 0 }));
     const vidjeno = new Set([autorStr.naslov]);
     let ukupno = 0;
@@ -133,12 +136,13 @@ for (const pesnik of zaKatalog) {
         if (!s || vidjeno.has('#' + s.naslov)) continue;
         vidjeno.add('#' + s.naslov);
         ukupno++;
-        const { tekst, upozorenja, izvor } = izdvojPesmu(s.wt);
+        const { tekst, upozorenja, izvor } = izdvojPesmu(s.wt, s.naslov);
         const stihovi = tekst.split('\n').filter((r) => r.trim());
         const prosek = stihovi.length ? tekst.replace(/\n/g, '').length / stihovi.length : 999;
-        const jePesma = izvor === 'poem' || (stihovi.length >= 4 && prosek < 70);
         const veze = vezeSaOdeljcima(s.wt, s.naslov).filter((x) => !/^(Аутор|Autor):/.test(x.stranica));
-        if (!jePesma && veze.length >= 3 && v.dubina < 2) {
+        const jeZbirka = izvor === 'telo' && veze.length >= 5;
+        const jePesma = !jeZbirka && (izvor !== 'telo' || (stihovi.length >= 4 && prosek < 70));
+        if (jeZbirka && v.dubina < 2) {
           const zaglavljeZbirke = s.wt.slice(0, 600);
           for (const x of veze) red.push({ ...x, odeljak: v.odeljak, zbirka: s.naslov, zbirkaGodine: godineUTekstu(zaglavljeZbirke), dubina: v.dubina + 1 });
           radovi.push({ sajt, stranica: s.naslov, vrsta: 'збирка', odeljak: v.odeljak, broj_veza: veze.length, godine: godineUTekstu(zaglavljeZbirke) });
@@ -185,7 +189,7 @@ for (const [sajt, lista] of poSajtu) {
       neuspesno.push(`${t.pesnik}/${t.id}: страница „${t.stranica}“ не постоји на ${sajt}`);
       continue;
     }
-    const { tekst, upozorenja, izvor } = izdvojPesmu(s.wt);
+    const { tekst, upozorenja, izvor } = izdvojPesmu(s.wt, s.naslov);
     const zag = parametriSablona(s.wt, /заглавље|zaglavlje|header/) ?? {};
     writeFileSync(join(folder, `${t.id}.txt`), tekst + '\n');
     writeFileSync(
