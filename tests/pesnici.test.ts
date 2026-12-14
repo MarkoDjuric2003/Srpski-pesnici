@@ -26,7 +26,7 @@ test('godine i život', () => {
 test('mesto', () => {
   assert.equal(mestoTekst({ naziv: 'Заблаће', odrednica: 'код Чачка' }), 'Заблаће (код Чачка)');
   assert.equal(mestoTekst({ naziv: 'Нови Сад' }, true), 'Нови Сад (?)');
-  assert.equal(mestoTekst(null), 'непознато');
+  assert.equal(mestoTekst(null), 'место непознато');
 });
 
 test('kratka imena za liniju (kao na mokapu, sa inicijalom kad se ponavlja)', () => {

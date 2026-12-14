@@ -21,13 +21,13 @@ const { trake, izabran } = Astro.props;
 
 const OD = 1580;
 const DO = 1960;
-const SIRINA = 600;
-const VISINA_REDA = 7;
+const SIRINA = 800;
+const VISINA_REDA = 4.5;
 const x = (g: number) => ((g - OD) / (DO - OD)) * SIRINA;
 
 const redovi = rasporediURedove(trake, 1);
 const brojRedova = Math.max(...redovi) + 1;
-const visina = brojRedova * VISINA_REDA + 26;
+const visina = brojRedova * VISINA_REDA + 24;
 const ja = trake.find((t) => t.id === izabran)!;
 const jeSavremenik = (t: Traka) => t.id !== ja.id && t.od <= ja.do && t.do >= ja.od;
 const savremenici = trake.filter(jeSavremenik).sort((a, b) => a.od - b.od);
@@ -57,8 +57,8 @@ const vekovi = [1600, 1700, 1800, 1900];
           x={x(t.od)}
           y={redovi[i]! * VISINA_REDA + 2}
           width={Math.max(2, x(t.do) - x(t.od))}
-          height="4"
-          rx="2"
+          height="3"
+          rx="1.5"
           fill={t.boja}
           opacity={t.id === ja.id ? 1 : jeSavremenik(t) ? 0.55 : 0.18}
         />
@@ -66,9 +66,9 @@ const vekovi = [1600, 1700, 1800, 1900];
     }
     <rect
       x={x(ja.od) - 4}
-      y={iRed * VISINA_REDA - 2}
+      y={iRed * VISINA_REDA - 1}
       width={x(ja.do) - x(ja.od) + 8}
-      height="12"
+      height="9"
       rx="4"
       class="okvir"
     />
@@ -97,6 +97,7 @@ const vekovi = [1600, 1700, 1800, 1900];
   }
   svg {
     width: 100%;
+    max-width: 44rem;
     height: auto;
     display: block;
   }

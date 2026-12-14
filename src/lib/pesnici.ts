@@ -23,9 +23,9 @@ export interface MestoZaPrikaz {
   odrednica?: string;
 }
 
-/** „Заблаће (код Чачка)“, „Нови Сад (?)“, „непознато“. */
+/** „Заблаће (код Чачка)“, „Нови Сад (?)“, „место непознато“. */
 export function mestoTekst(m: MestoZaPrikaz | null | undefined, nesigurno = false): string {
-  if (!m) return 'непознато';
+  if (!m) return 'место непознато';
   let t = m.naziv;
   if (m.odrednica) t += ` (${m.odrednica})`;
   if (nesigurno) t += ' (?)';
