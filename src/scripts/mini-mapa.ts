@@ -27,7 +27,7 @@ document.querySelectorAll<HTMLElement>('.mini-mapa[data-tacke]').forEach((el) =>
       alt: t.naziv,
       keyboard: false,
     })
-      .bindTooltip(`${t.naziv} <span class="vrsta">· ${t.vrste.join(', ')}</span>`, { permanent: true, direction: 'right', offset: [r / 2, 0], className: 'mesto-oznaka' })
+      .bindTooltip(`${t.naziv} <span class="vrsta">· ${t.vrste.join(', ')}</span>`, { permanent: glavno, direction: 'right', offset: [r / 2, 0], className: 'mesto-oznaka' })
       .addTo(mapa);
   }
   const granice = L.latLngBounds(tacke.map((t) => [t.lat, t.lon] as [number, number]));
