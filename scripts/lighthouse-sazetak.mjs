@@ -13,7 +13,19 @@ const KAT = [
   ['best-practices', 'Добра пракса'],
   ['seo', 'SEO'],
 ];
+/** Do 4 konkretne stavke iz detalja (element, adresa ili faza). */
+function detalji(a) {
+  const items = (a.details?.items ?? []).flatMap((x) => (x.items && x.type !== 'table' ? x.items : [x]));
+  return items.slice(0, 4).map((x) => {
+    const node = x.node ?? x.element;
+    const opis = node?.snippet ?? node?.selector ?? x.url ?? x.phase ?? x.label ?? JSON.stringify(x).slice(0, 120);
+    const vr = x.timing ?? x.score ?? x.wastedMs ?? x.totalBytes ?? '';
+    return `${String(opis).replace(/\s+/g, ' ').slice(0, 160)}${vr !== '' ? ` → ${typeof vr === 'number' ? Math.round(vr * 1000) / 1000 : vr}` : ''}`;
+  });
+}
+
 const redovi = [];
+const lcpDetalji = [];
 const problemi = [];
 for (const f of readdirSync(folder).filter((x) => x.endsWith('.json')).sort()) {
   let r;
@@ -25,11 +37,18 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith('.json')).sort()) {
   const strana = r.finalDisplayedUrl?.replace(/\?lh=\d+$/, '') ?? f;
   const ocena = (k) => (r.categories?.[k]?.score == null ? '—' : Math.round(r.categories[k].score * 100));
   redovi.push(`| ${strana.replace('https://markodjuric2003.github.io', '')} | ${KAT.map(([k]) => ocena(k)).join(' | ')} |`);
+  const lcpEl = r.audits['largest-contentful-paint-element'];
+  const bajtovi = r.audits['total-byte-weight']?.numericValue;
+  lcpDetalji.push(
+    `- ${strana.replace('https://markodjuric2003.github.io', '')}: LCP ${r.audits['largest-contentful-paint']?.displayValue ?? '—'}, CLS ${r.audits['cumulative-layout-shift']?.displayValue ?? '—'}, укупно ${bajtovi ? Math.round(bajtovi / 1024) + ' KB' : '—'}`,
+    ...(lcpEl ? detalji(lcpEl).map((x) => `  - ${x}`) : []),
+  );
   for (const [k, naziv] of KAT) {
     for (const ref of r.categories?.[k]?.auditRefs ?? []) {
       const a = r.audits[ref.id];
       if (!a || a.score === null || a.score >= 0.9 || ref.weight === 0) continue;
       problemi.push(`- ${strana.replace('https://markodjuric2003.github.io', '')} · ${naziv}: ${a.title}${a.displayValue ? ` (${a.displayValue})` : ''}`);
+      for (const it of detalji(a)) problemi.push(`  - ${it}`);
     }
   }
 }
@@ -44,6 +63,10 @@ ${redovi.join('\n')}
 ## Ставке које нису прошле
 
 ${problemi.length ? problemi.join('\n') : 'Нема.'}
+
+## Детаљи (LCP елемент и фазе, CLS, величина)
+
+${lcpDetalji.join('\n')}
 `;
 writeFileSync(izlaz, tekst);
 console.log(tekst);

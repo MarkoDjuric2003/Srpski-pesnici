@@ -2,7 +2,7 @@ name: Lighthouse (телефон)
 
 # Мери брзину и приступачност објављеног сајта (као телефон).
 # Покреће се ручно (Actions → Run workflow) или изменом фајла scripts/lighthouse-zahtev.txt.
-# Резултат се уписује у izvestaji/lighthouse.md.
+# Резултат се уписује у izvestaji/lighthouse.md, а провера рада без интернета у izvestaji/pwa-provera.md.
 
 on:
   workflow_dispatch:
@@ -50,4 +50,29 @@ jobs:
           git add izvestaji/lighthouse.md
           git diff --cached --quiet && exit 0
           git commit -m "Lighthouse: резултати [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
+
+  pwa:
+    needs: lighthouse
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Playwright
+        run: |
+          mkdir -p /tmp/pw && cd /tmp/pw && npm init -y >/dev/null && npm install --no-audit --no-fund playwright@1
+          npx playwright install --with-deps chromium
+      - name: Провера рада без интернета
+        run: |
+          cp scripts/pwa-provera.mjs /tmp/pw/
+          cd /tmp/pw && node pwa-provera.mjs "$GITHUB_WORKSPACE/izvestaji/pwa-provera.md"
+      - name: Упис резултата
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add izvestaji/pwa-provera.md
+          git diff --cached --quiet && exit 0
+          git commit -m "PWA провера: резултати [skip ci]"
           for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done
