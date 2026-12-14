@@ -1,87 +1,229 @@
 [
-  {
-    "pesnik": "branko-radicevic", "id": "kad-mlidijah-umreti", "naslov": "Кад млидијах умрети", "godina": null,
-    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": [],
-    "teme": ["smrt-i-prolaznost", "umetnost-i-lepota", "priroda-i-godisnja-doba"],
-    "raspolozenja": ["tuzno"],
-    "obrazlozenje": "Поента је опроштај од живота и од сопствених песама („У траљама отац вас оставља”), па је песма мисаона; јесење лишће на почетку („Лисје жути”) само је оквир за слутњу смрти („Дође доба да идем у гроба”)."
-  },
-  {
-    "pesnik": "jovan-jovanovic-zmaj", "id": "tijo-noci", "tekst_iz": "djulici-33", "naslov": "Тијо, ноћи (Ђулићи XXXIII)", "godina": 1864,
-    "zbirka": "Ђулићи", "ciklus": "Ђулићи",
-    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": [],
-    "teme": ["ljubav", "noc-san-i-secanje"],
-    "raspolozenja": ["nezno"],
-    "obrazlozenje": "Тихо обраћање ноћи да не пробуди вољену („Моје сунце спава”) носи нежну љубавну поенту; ноћ и сан су показатељи друге теме. Класификација прати циклус „Ђулићи” (правило 8).",
-    "napomena": "XXXIII песма циклуса „Ђулићи” (1864, година збирке према Викизворнику)."
-  },
-  {
-    "pesnik": "jovan-jovanovic-zmaj", "id": "evo-njena-maramica", "tekst_iz": "djulici-uveoci-19", "naslov": "Ево њена марамица (Ђулићи увеоци XIX)", "godina": 1882,
-    "zbirka": "Ђулићи увеоци", "ciklus": "Ђулићи увеоци",
-    "rod": "lirska", "glavna_vrsta": "porodicna", "sporedne_vrste": ["ljubavna"],
-    "teme": ["smrt-i-prolaznost", "porodica-i-dom", "ljubav"],
-    "raspolozenja": ["tuzno"],
-    "obrazlozenje": "Ствари покојнице у дому („марамица”, „подножница”) и крик „ал’ ње нема, нема” дају тугу за изгубљеним чланом породице; поента је „лудило очаја”. Класификација прати циклус „Ђулићи увеоци” (правило 8).",
-    "napomena": "XIX песма циклуса „Ђулићи увеоци” (1882, година збирке према Викизворнику)."
-  },
-  {
-    "pesnik": "djura-jaksic", "id": "otadzbina", "naslov": "Отаџбина", "godina": 1875,
-    "rod": "lirska", "glavna_vrsta": "rodoljubiva", "sporedne_vrste": [],
-    "teme": ["otadzbina-i-istorija", "rat-i-stradanje"],
-    "raspolozenja": ["buntovno", "svecano"],
-    "obrazlozenje": "Камен од костију предака („у борби против душмана”) и завршни узвик „Отаџбина је ово Србина!” чине родољубиву поенту; претња непријатељу („Дрзнеш ли даље?… Чућеш громове”) даје бунтован крај после свечаног почетка."
-  },
-  {
-    "pesnik": "laza-kostic", "id": "santa-maria-della-salute", "naslov": "Santa Maria della Salute", "godina": 1909,
-    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": ["religiozna", "misaona"],
-    "teme": ["ljubav", "bog-i-vera", "smrt-i-prolaznost", "noc-san-i-secanje", "umetnost-i-lepota"],
-    "raspolozenja": ["svecano", "setno"], "epoha_pesme": "moderna",
-    "obrazlozenje": "Поента је сједињење са вољеном после смрти („У рај, у рај, у њезин загрљај!”), па је главна врста љубавна; молитва Богородици („Опрости, мајко света”) и борба „мозак и срце” дају религиозну и мисаону споредну врсту. Крај је заносан, а почетак покајнички и сетан."
-  },
-  {
-    "pesnik": "vojislav-ilic", "id": "sivo-sumorno-nebo", "naslov": "Сиво, суморно небо", "godina": 1886,
-    "rod": "lirska", "glavna_vrsta": "pejzazna", "sporedne_vrste": [],
-    "teme": ["priroda-i-godisnja-doba", "smrt-i-prolaznost"],
-    "raspolozenja": ["setno"],
-    "obrazlozenje": "Слика позне јесени („Све мрачна обори јесен”) је циљ песме, а не оквир, па је пејзажна; погреб у киши на крају („убоги спровод”) додаје тему смрти и сетан тон."
-  },
-  {
-    "pesnik": "aleksa-santic", "id": "emina", "naslov": "Емина", "godina": 1903,
-    "rod": "lirsko-epska", "glavna_vrsta": "romansa", "sporedne_vrste": [],
-    "teme": ["ljubav"],
-    "raspolozenja": ["vedro", "nezno"],
-    "obrazlozenje": "Кратак љубавни догађај (сусрет са Емином у башти) препричан у ведром тону, са лирским дивљењем („Замириса коса ко зумбули плави”): романса. Крај је шаљив („Нити хаје, алчак, што за њоме црко’”), па је прво расположење ведро.",
-    "napomena": "Година према категорији на Викизворнику („Шантићеве песме 1903.”)."
-  },
-  {
-    "pesnik": "aleksa-santic", "id": "ostajte-ovdje", "naslov": "Остајте овдје", "godina": null,
-    "rod": "lirska", "glavna_vrsta": "rodoljubiva", "sporedne_vrste": [],
-    "teme": ["zavicaj-i-tudjina", "otadzbina-i-istorija"],
-    "raspolozenja": ["svecano"],
-    "obrazlozenje": "Слике завичаја воде ка позиву да се не одлази („Остајте овдје!”), а земља је „мајка домовина” и „гробља ваших прадједова”: родољубива песма са темом завичаја и туђине; позив даје свечан тон."
-  },
-  {
-    "pesnik": "jovan-ducic", "id": "jablanovi", "tekst_iz": "pesme-sunca-senke-po-vodi-jablanovi", "naslov": "Јабланови", "godina": 1901, "bez_teksta": true,
-    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": ["pejzazna"],
-    "teme": ["priroda-i-godisnja-doba", "smisao-zivota-i-sudbina", "noc-san-i-secanje"],
-    "raspolozenja": ["misticno", "setno"],
-    "obrazlozenje": "Ноћни пејзаж са јаблановима („Зашто ноћас тако шуме јабланови”) одсликава душу, а поента је страх од себе („Ја се ноћас бојим, себе”): мисаона са пејзажном као споредном. Крај је пун слутње, почетак сетан.",
-    "napomena": "Песма је први пут објављена 1901. Викизворник има само верзију из збирке „Песме сунца” (1929), па се текст овде не преноси; разврстано је према тој верзији."
-  },
-  {
-    "pesnik": "vladislav-petkovic-dis", "id": "tamnica", "naslov": "Тамница", "godina": null,
-    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": [],
-    "teme": ["smisao-zivota-i-sudbina", "noc-san-i-secanje"],
-    "raspolozenja": ["misticno", "pesimisticno"],
-    "obrazlozenje": "Пад душе „с невиних даљина” у земаљски живот је мисао о смислу постојања; крај („да слушам биће … к’о једина песма”) је мистичан и сањарски, а почетак („И ја плаках тада”) мрачан.",
-    "napomena": "У извору у претпоследњој строфи стоји „ја почех ја живим”, а у рефрену „почех ја да живим”; текст је пренет без исправки."
-  },
-  {
-    "pesnik": "milutin-bojic", "id": "plava-grobnica", "naslov": "Плава гробница", "godina": 1917,
-    "rod": "lirska", "glavna_vrsta": "rodoljubiva", "sporedne_vrste": [],
-    "teme": ["rat-i-stradanje", "otadzbina-i-istorija", "smrt-i-prolaznost"],
-    "raspolozenja": ["svecano", "tuzno"],
-    "obrazlozenje": "Опело над морем где „лежи гробље храбрих” и вера у „децу што кликћу под окриљем славе” дају родољубиву поенту; узвишен говор („Стојте, галије царске!”) је свечан, са тугом за палима.",
-    "napomena": "Година према категорији на Викизворнику („1917.”)."
-  }
+ {
+  "pesnik": "branko-radicevic",
+  "id": "kad-mlidijah-umreti",
+  "naslov": "Кад млидијах умрети",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "umetnost-i-lepota",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Поента је опроштај од живота и од сопствених песама („У траљама отац вас оставља”), па је песма мисаона; јесење лишће на почетку („Лисје жути”) само је оквир за слутњу смрти („Дође доба да идем у гроба”)."
+ },
+ {
+  "pesnik": "jovan-jovanovic-zmaj",
+  "id": "tijo-noci",
+  "tekst_iz": "djulici-33",
+  "naslov": "Тијо, ноћи (Ђулићи XXXIII)",
+  "godina": 1864,
+  "zbirka": "Ђулићи",
+  "ciklus": "Ђулићи",
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Тихо обраћање ноћи да не пробуди вољену („Моје сунце спава”) носи нежну љубавну поенту; ноћ и сан су показатељи друге теме. Класификација прати циклус „Ђулићи” (правило 8).",
+  "napomena": "XXXIII песма циклуса „Ђулићи” (1864, година збирке према Викизворнику)."
+ },
+ {
+  "pesnik": "jovan-jovanovic-zmaj",
+  "id": "evo-njena-maramica",
+  "tekst_iz": "djulici-uveoci-19",
+  "naslov": "Ево њена марамица (Ђулићи увеоци XIX)",
+  "godina": 1882,
+  "zbirka": "Ђулићи увеоци",
+  "ciklus": "Ђулићи увеоци",
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [
+   "ljubavna"
+  ],
+  "teme": [
+   "smrt-i-prolaznost",
+   "porodica-i-dom",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Ствари покојнице у дому („марамица”, „подножница”) и крик „ал’ ње нема, нема” дају тугу за изгубљеним чланом породице; поента је „лудило очаја”. Класификација прати циклус „Ђулићи увеоци” (правило 8).",
+  "napomena": "XIX песма циклуса „Ђулићи увеоци” (1882, година збирке према Викизворнику)."
+ },
+ {
+  "pesnik": "djura-jaksic",
+  "id": "otadzbina",
+  "naslov": "Отаџбина",
+  "godina": 1875,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "rat-i-stradanje"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "svecano"
+  ],
+  "obrazlozenje": "Камен од костију предака („у борби против душмана”) и завршни узвик „Отаџбина је ово Србина!” чине родољубиву поенту; претња непријатељу („Дрзнеш ли даље?… Чућеш громове”) даје бунтован крај после свечаног почетка."
+ },
+ {
+  "pesnik": "laza-kostic",
+  "id": "santa-maria-della-salute",
+  "naslov": "Santa Maria della Salute",
+  "godina": 1909,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "religiozna",
+   "misaona"
+  ],
+  "teme": [
+   "ljubav",
+   "bog-i-vera",
+   "smrt-i-prolaznost",
+   "noc-san-i-secanje",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "setno"
+  ],
+  "epoha_pesme": "moderna",
+  "obrazlozenje": "Поента је сједињење са вољеном после смрти („У рај, у рај, у њезин загрљај!”), па је главна врста љубавна; молитва Богородици („Опрости, мајко света”) и борба „мозак и срце” дају религиозну и мисаону споредну врсту. Крај је заносан, а почетак покајнички и сетан.",
+  "mesta_u_pesmi": [
+   "santa-maria-della-salute"
+  ]
+ },
+ {
+  "pesnik": "vojislav-ilic",
+  "id": "sivo-sumorno-nebo",
+  "naslov": "Сиво, суморно небо",
+  "godina": 1886,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Слика позне јесени („Све мрачна обори јесен”) је циљ песме, а не оквир, па је пејзажна; погреб у киши на крају („убоги спровод”) додаје тему смрти и сетан тон."
+ },
+ {
+  "pesnik": "aleksa-santic",
+  "id": "emina",
+  "naslov": "Емина",
+  "godina": 1903,
+  "rod": "lirsko-epska",
+  "glavna_vrsta": "romansa",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "vedro",
+   "nezno"
+  ],
+  "obrazlozenje": "Кратак љубавни догађај (сусрет са Емином у башти) препричан у ведром тону, са лирским дивљењем („Замириса коса ко зумбули плави”): романса. Крај је шаљив („Нити хаје, алчак, што за њоме црко’”), па је прво расположење ведро.",
+  "napomena": "Година према категорији на Викизворнику („Шантићеве песме 1903.”)."
+ },
+ {
+  "pesnik": "aleksa-santic",
+  "id": "ostajte-ovdje",
+  "naslov": "Остајте овдје",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "zavicaj-i-tudjina",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Слике завичаја воде ка позиву да се не одлази („Остајте овдје!”), а земља је „мајка домовина” и „гробља ваших прадједова”: родољубива песма са темом завичаја и туђине; позив даје свечан тон."
+ },
+ {
+  "pesnik": "jovan-ducic",
+  "id": "jablanovi",
+  "tekst_iz": "pesme-sunca-senke-po-vodi-jablanovi",
+  "naslov": "Јабланови",
+  "godina": 1901,
+  "bez_teksta": true,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smisao-zivota-i-sudbina",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "setno"
+  ],
+  "obrazlozenje": "Ноћни пејзаж са јаблановима („Зашто ноћас тако шуме јабланови”) одсликава душу, а поента је страх од себе („Ја се ноћас бојим, себе”): мисаона са пејзажном као споредном. Крај је пун слутње, почетак сетан.",
+  "napomena": "Песма је први пут објављена 1901. Викизворник има само верзију из збирке „Песме сунца” (1929), па се текст овде не преноси; разврстано је према тој верзији."
+ },
+ {
+  "pesnik": "vladislav-petkovic-dis",
+  "id": "tamnica",
+  "naslov": "Тамница",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "pesimisticno"
+  ],
+  "obrazlozenje": "Пад душе „с невиних даљина” у земаљски живот је мисао о смислу постојања; крај („да слушам биће … к’о једина песма”) је мистичан и сањарски, а почетак („И ја плаках тада”) мрачан.",
+  "napomena": "У извору у претпоследњој строфи стоји „ја почех ја живим”, а у рефрену „почех ја да живим”; текст је пренет без исправки."
+ },
+ {
+  "pesnik": "milutin-bojic",
+  "id": "plava-grobnica",
+  "naslov": "Плава гробница",
+  "godina": 1917,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "rat-i-stradanje",
+   "otadzbina-i-istorija",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "tuzno"
+  ],
+  "obrazlozenje": "Опело над морем где „лежи гробље храбрих” и вера у „децу што кликћу под окриљем славе” дају родољубиву поенту; узвишен говор („Стојте, галије царске!”) је свечан, са тугом за палима.",
+  "napomena": "Година према категорији на Викизворнику („1917.”).",
+  "mesta_u_pesmi": [
+   "vido"
+  ]
+ }
 ]

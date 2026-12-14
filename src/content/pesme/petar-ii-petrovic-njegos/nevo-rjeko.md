@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","bog-i-vera"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["neva"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%E2%80%9E%D0%9D%D0%B5%D0%B2%D0%BE_%D1%80%E2%80%99%D1%98%D0%B5%D0%BA%D0%BE%2C_%D0%BE%D0%B3%D0%BB%D0%B5%D0%B4%D0%B0%D0%BB%D0%BE_%D1%99%D1%83%D0%B4%D1%81%D1%82%D0%B2%D0%B0%E2%80%9C&oldid=141061","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Ода реци Неви као „срцу славенског племена” и „извору вјере православне”: свесловенска родољубива песма химничког тона."

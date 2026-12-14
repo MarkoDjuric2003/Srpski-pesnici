@@ -12,7 +12,7 @@ sporedne_vrste: ["religiozna","misaona"]
 teme: ["ljubav","bog-i-vera","smrt-i-prolaznost","noc-san-i-secanje","umetnost-i-lepota"]
 raspolozenja: ["svecano","setno"]
 epoha_pesme: "moderna"
-mesta_u_pesmi: []
+mesta_u_pesmi: ["santa-maria-della-salute"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Santa_Maria_della_Salute&oldid=146570","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Поента је сједињење са вољеном после смрти („У рај, у рај, у њезин загрљај!”), па је главна врста љубавна; молитва Богородици („Опрости, мајко света”) и борба „мозак и срце” дају религиозну и мисаону споредну врсту. Крај је заносан, а почетак покајнички и сетан."

@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["setno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%82%D1%80%D1%83_%D1%81_%D0%9A%D0%BE%D1%81%D0%BE%D0%B2%D0%B0&oldid=116421","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Ветар са Косова, „Где се сруши српска слава”, подсећа на страдање под Турцима, а поента је „дрвце више гроба Милошева” које тек расте у ново доба: родољубива песма сетне наде."

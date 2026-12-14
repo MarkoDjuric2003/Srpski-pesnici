@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","bog-i-vera"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["prizren","visoki-decani"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%BD%D0%B0%D0%BC%D0%BE%2C_'%D0%BD%D0%B0%D0%BC%D0%BE&oldid=144533","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Рефрен „Онамо, ’намо… за брда она” позива на поход ка Призрену и „Дечанима светим”: родољубива песма свечаног, позивног тона."

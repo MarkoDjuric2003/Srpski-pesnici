@@ -1,0 +1,260 @@
+[
+ {
+  "pesnik": "stanislav-vinaver",
+  "id": "betoven",
+  "naslov": "Бетовен",
+  "godina": 1909,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno",
+   "misticno"
+  ],
+  "obrazlozenje": "Музика (Clair de lune) преведена је у слике: очајни човек на вису, бесни месец, а на крају вила из мирног мора и зора; песма о моћи музике.",
+  "napomena": "Поднаслов у извору: „(Clair de Lune)“. Објављено у „Српском књижевном гласнику“ 1909 (према извору), дакле пре авангардне фазе."
+ },
+ {
+  "pesnik": "stanislav-vinaver",
+  "id": "reka",
+  "naslov": "Река",
+  "godina": 1919,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Све што „окива” и „спречава” и „старе речи” доводе до питања „Хоће л’ тећи река ведра?”: мисао о застоју и обнови.",
+  "napomena": "Испод песме у извору: „Москва.“ Објављено у „Књижевном југу“ 1919 (према извору)."
+ },
+ {
+  "pesnik": "stanislav-vinaver",
+  "id": "spasenje",
+  "naslov": "Спасење",
+  "godina": 1922,
+  "rod": "lirska",
+  "glavna_vrsta": "satiricna",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Палате и Бетовенова соната припадају „васељенским ћивтицама” које се „одмарају” и „лече … Бетовеном”: сатира на малограђанско присвајање уметности.",
+  "napomena": "Објављено у часопису „Путеви“ 1922 (према извору)."
+ },
+ {
+  "pesnik": "rastko-petrovic",
+  "id": "tajna-rodjenja",
+  "naslov": "Тајна рођења",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "porodica-i-dom",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "misticno"
+  ],
+  "obrazlozenje": "Сећање на „црвену светлост” мајчиног дома и „прашумски занос слободе” сукобљава се са светом „начела и каљача”; мисао о пореклу и телесној слободи.",
+  "napomena": "Из циклуса/збирке „Откровење“ према одељку на страници аутора у извору. Последња два реда у извору („У једној маслиновој шуми заноса, / горчина над Велалуком, на Корчули.“) пренета су као део текста."
+ },
+ {
+  "pesnik": "rastko-petrovic",
+  "id": "noc-pariza",
+  "naslov": "Ноћ Париза",
+  "godina": 1922,
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "porodica-i-dom",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "buntovno"
+  ],
+  "obrazlozenje": "Песник гледа мајчине очи „са слике твоје на самрти” и пита за своје порекло; поента „Материце, ја бих да здерем са тебе ту патњу!” је бунт против патње.",
+  "napomena": "Поднаслов у заглављу извора: „Са последњег снимка материног“. Наслов странице у извору је „Ноћ париза“.",
+  "mesta_u_pesmi": [
+   "pariz"
+  ]
+ },
+ {
+  "pesnik": "rastko-petrovic",
+  "id": "dvadeset-neprikosnovenih-stihova",
+  "naslov": "Двадесет неприкосновених стихова",
+  "godina": null,
+  "odseci_od": "Мојим пријатељима",
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "mladost-i-drustvo"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "vedro"
+  ],
+  "obrazlozenje": "Песник одбацује „велика имена” и прошлост што мирише „на хартију”, а слави „тајанствени живот тела” у „ноћи новога завета”: авангардни манифест у стиху.",
+  "napomena": "Из збирке „Откровење“ према одељку на страници аутора у извору."
+ },
+ {
+  "pesnik": "dusan-vasiljev",
+  "id": "septembar",
+  "naslov": "Септембар",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Топао дан и ласта под стрејом, а поента „пао је први жути лист…” наговештава јесен и пролазност."
+ },
+ {
+  "pesnik": "dusan-vasiljev",
+  "id": "testament",
+  "naslov": "Тестамент",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "bog-i-vera",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "pesimisticno"
+  ],
+  "obrazlozenje": "Песник у „голом, испосничком стану” одбија да клекне „ни пред Богом! Ни пред Женом!” и пише тестамент; мисао о смрти и бунту."
+ },
+ {
+  "pesnik": "dusan-vasiljev",
+  "id": "pevaj-iz-svih-grudi",
+  "naslov": "Певај из свих груди",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "buntovno"
+  ],
+  "obrazlozenje": "Позив „Певај! … Јаче!” да песма врати душу која ишчезава, а поента „Певај као кад се над самртником плаче!” спаја песму и смрт."
+ },
+ {
+  "pesnik": "momcilo-nastasijevic",
+  "id": "frula",
+  "naslov": "Фрула",
+  "godina": null,
+  "bez_teksta": true,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smrt-i-prolaznost",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno",
+   "misticno"
+  ],
+  "obrazlozenje": "Питања фрули зашто радостан дах „жално” звучи завршавају се слутњом „жала за одбеглом тајном”: мисао о песми и тајни.",
+  "napomena": "Година објаве није утврђена из извора; Настасијевићева прва збирка („Пет лирских кругова“) изашла је 1932, па се текст за сада не приказује."
+ },
+ {
+  "pesnik": "momcilo-nastasijevic",
+  "id": "vecernja",
+  "naslov": "Вечерња",
+  "godina": null,
+  "bez_teksta": true,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "misticno"
+  ],
+  "obrazlozenje": "Рефрен „приклони главу рамену мом, горама у руј” у вечерњем самотном пејзажу: нежна љубавна песма тајанственог тона.",
+  "napomena": "Година објаве није утврђена из извора; Настасијевићева прва збирка („Пет лирских кругова“) изашла је 1932, па се текст за сада не приказује."
+ },
+ {
+  "pesnik": "momcilo-nastasijevic",
+  "id": "molitva",
+  "naslov": "Молитва",
+  "godina": null,
+  "bez_teksta": true,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [],
+  "teme": [
+   "bog-i-vera",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Молитва „смерног раба” („Расточи о расточи раба”) у којој и пакао припада Богу: религиозна песма тајанственог тона.",
+  "napomena": "Година објаве није утврђена из извора; Настасијевићева прва збирка („Пет лирских кругова“) изашла је 1932, па се текст за сада не приказује."
+ },
+ {
+  "pesnik": "rade-drainac",
+  "id": "dah-zemlje",
+  "naslov": "Дах земље",
+  "godina": 1940,
+  "bez_teksta": true,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "zavicaj-i-tudjina",
+   "priroda-i-godisnja-doba",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Сећање на младалачки пејзаж у коме „гране цвиле као виолине” завршава се поентом „Дах родне земље у срцу ми се јави”.",
+  "napomena": "Година према заглављу странице у извору; објављено 1943 (према извору). Песма је после 1928, па се текст не приказује."
+ }
+]

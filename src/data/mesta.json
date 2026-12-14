@@ -94,6 +94,22 @@
     "wikidata": "Q2031251"
   },
   {
+    "id": "vido",
+    "naziv": "Видо",
+    "odrednica": "острво код Крфа",
+    "wikidata": "Q68605",
+    "lat": 39.64167,
+    "lon": 19.925
+  },
+  {
+    "id": "visoki-decani",
+    "naziv": "Високи Дечани",
+    "odrednica": "манастир",
+    "wikidata": "Q849517",
+    "lat": 42.54694,
+    "lon": 20.26639
+  },
+  {
     "id": "vranje",
     "naziv": "Врање",
     "lat": 42.55417,
@@ -106,6 +122,13 @@
     "lat": 45.12056,
     "lon": 21.29861,
     "wikidata": "Q209329"
+  },
+  {
+    "id": "gazimestan",
+    "naziv": "Газиместан",
+    "wikidata": "Q963330",
+    "lat": 42.69056,
+    "lon": 21.12361
   },
   {
     "id": "geri",
@@ -129,6 +152,14 @@
     "lat": 44.02115,
     "lon": 20.45595,
     "wikidata": "Q714668"
+  },
+  {
+    "id": "gracanica",
+    "naziv": "Грачаница",
+    "odrednica": "манастир",
+    "wikidata": "Q1137661",
+    "lat": 42.59833,
+    "lon": 21.19333
   },
   {
     "id": "dobrinci",
@@ -198,6 +229,16 @@
     "wikidata": "Q898942"
   },
   {
+    "id": "kosovo-polje",
+    "naziv": "Косово поље",
+    "odrednica": "крашко поље",
+    "wikidata": "Q20988473",
+    "lat": 42.7175,
+    "lon": 21.085,
+    "priblizno": true,
+    "napomena": "Област; тачка је средиште поља према Википодацима."
+  },
+  {
     "id": "kotor",
     "naziv": "Котор",
     "lat": 42.42539,
@@ -247,6 +288,16 @@
     "lat": 43.34361,
     "lon": 17.8075,
     "wikidata": "Q93347"
+  },
+  {
+    "id": "neva",
+    "naziv": "Нева",
+    "odrednica": "река",
+    "wikidata": "Q645",
+    "lat": 59.9447,
+    "lon": 30.3094,
+    "priblizno": true,
+    "napomena": "Река; тачка је ушће у Санкт Петербургу према Википодацима."
   },
   {
     "id": "nis",
@@ -315,6 +366,13 @@
     "wikidata": "Q205432"
   },
   {
+    "id": "pariz",
+    "naziv": "Париз",
+    "wikidata": "Q90",
+    "lat": 48.85667,
+    "lon": 2.35222
+  },
+  {
     "id": "petrovo-selo",
     "naziv": "Петрово Село",
     "odrednica": "код Дубровника",
@@ -335,6 +393,21 @@
     "lat": 44.62,
     "lon": 21.18972,
     "wikidata": "Q199942"
+  },
+  {
+    "id": "prizren",
+    "naziv": "Призрен",
+    "wikidata": "Q200061",
+    "lat": 42.23,
+    "lon": 20.74
+  },
+  {
+    "id": "santa-maria-della-salute",
+    "naziv": "Санта Марија дела Салуте",
+    "odrednica": "црква у Венецији",
+    "wikidata": "Q52531",
+    "lat": 45.43057,
+    "lon": 12.33473
   },
   {
     "id": "sarajevo",
@@ -371,6 +444,13 @@
     "lat": 40.64028,
     "lon": 22.93556,
     "wikidata": "Q17151"
+  },
+  {
+    "id": "spuz",
+    "naziv": "Спуж",
+    "wikidata": "Q3123315",
+    "lat": 42.50806,
+    "lon": 19.19389
   },
   {
     "id": "srbobran",

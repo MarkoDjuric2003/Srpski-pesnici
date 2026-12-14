@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","mladost-i-drustvo"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["prizren"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B8%D1%98%D0%BC%D0%BE_%D0%B2%D0%B8%D0%BD%D0%BE_!&oldid=144532","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Здравица („Пијмо вино … ми смо млади”) прелази у заклетву („Призрен мора бити наш!”), па је поента родољубива."

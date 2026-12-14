@@ -106,7 +106,7 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
       }
       if (z.ukloni_pocetak) {
         const r2 = tekst.split('\n');
-        beleske.push(`Изостављен ${z.pocetak_je || 'наслов'} на почетку текста у извору („${r2.slice(0, z.ukloni_pocetak).filter(Boolean).join(' ')}“).`);
+        beleske.push(`${z.pocetak_opis || 'Изостављен ' + (z.pocetak_je || 'наслов')} на почетку текста у извору („${r2.slice(0, z.ukloni_pocetak).filter(Boolean).join(' ')}“).`);
         tekst = r2.slice(z.ukloni_pocetak).join('\n').replace(/^\n+/, '');
       }
       const nevidljivi = (tekst.match(/[\u200B\uFEFF\u00AD]/g) || []).length;

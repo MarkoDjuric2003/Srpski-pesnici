@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","otadzbina-i-istorija"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["spuz"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D1%82%D0%BE%D0%BF%D1%83_%D1%81%D0%B0_%D0%A1%D0%BF%D1%83%D0%B6%D0%B0&oldid=43799","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Кратак натпис на топу отетом са Спужа слави „јунаштво … Вида и Мирчете” и Црну Гору: родољубива песма свечаног тона."

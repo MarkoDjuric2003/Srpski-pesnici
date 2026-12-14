@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["buntovno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%9A%D0%BE%D1%81%D0%BE%D0%B2%D1%83_%D1%81%D0%BF%D0%BE%D1%82%D0%B0%D0%BA%D0%BD%D0%B5%D0%BC_%D1%81%D0%B5&oldid=128240","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Јуначка кост на Косову „поче тужно да говори”, а поента је позив да се „кости на Косову крвљу прелију”: родољубива, пркосна песма."

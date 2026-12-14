@@ -149,6 +149,9 @@ for (const m of mestaTabela) {
     ...(napomena ? { napomena } : {}),
   });
 }
+// Mesta koja se pominju u pesmama (koordinate sa Wikidata-e, preuzete u pregledaču)
+const mestaPesme = JSON.parse(readFileSync(join(KOREN, 'scripts/mesta-iz-pesama.json'), 'utf8'));
+for (const m of mestaPesme) if (!mesta.some((x) => x.id === m.id)) mesta.push(m);
 mesta.sort((a, b) => a.naziv.localeCompare(b.naziv, 'sr'));
 writeFileSync(join(KOREN, 'src/data/mesta.json'), JSON.stringify(mesta, null, 2) + '\n');
 const qidMesta = Object.fromEntries(mesta.map((m) => [m.id, m.wikidata]));
