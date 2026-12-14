@@ -18,6 +18,48 @@ const prepisi = process.argv.includes('--prepisi');
 const folderKlas = join(KOREN, 'scripts/klasifikacija');
 const NAZIV_IZVORA = { 'sr.wikisource.org': 'Викизворник', 'hr.wikisource.org': 'Wikizvor (хрватски Викизворник)', 'bs.wikisource.org': 'Wikizvor (босански Викизворник)' };
 
+/** Latinična slova koja izgledaju kao ćirilična (homoglifi), u rečima koje su inače ćirilične. */
+const HOMOGLIFI = { A: 'А', B: 'В', C: 'С', E: 'Е', H: 'Н', J: 'Ј', K: 'К', M: 'М', O: 'О', P: 'Р', T: 'Т', X: 'Х', a: 'а', c: 'с', e: 'е', j: 'ј', o: 'о', p: 'р', x: 'х', y: 'у' };
+function ispraviHomoglife(tekst) {
+  let broj = 0;
+  const izlaz = tekst
+    .split('\n')
+    .map((red) => {
+      const cir = (red.match(/[\u0400-\u04FF]/g) ?? []).length;
+      const lat = (red.match(/[A-Za-z]/g) ?? []).length;
+      return red.replace(/[\p{L}’'ʼ]+/gu, (rec) => {
+        const imaCir = /[\u0400-\u04FF]/.test(rec);
+        const imaLat = /[A-Za-z]/.test(rec);
+        if (!imaLat) return rec;
+        const samoHomoglifi = [...rec].every((c) => !/[A-Za-z]/.test(c) || HOMOGLIFI[c]);
+        if (!samoHomoglifi) return rec;
+        // mešana reč, ili kratka „latinična“ reč (O, A, Ko) u redu koji je pretežno ćiriličan
+        if (imaCir || (rec.length <= 2 && cir > lat * 4)) {
+          return [...rec].map((c) => {
+            if (HOMOGLIFI[c]) {
+              broj++;
+              return HOMOGLIFI[c];
+            }
+            return c;
+          }).join('');
+        }
+        return rec;
+      });
+    })
+    .join('\n');
+  return { tekst: izlaz, broj };
+}
+
+/** Datum ili godina u poslednjem redu (npr. „23. октобар 1886.“, „(1844, јан.)“) se izdvaja iz teksta. */
+function izdvojDatum(tekst) {
+  const redovi = tekst.split('\n');
+  const posl = redovi[redovi.length - 1]?.trim() ?? '';
+  if (/^\(?\s*(\d{1,2}\.\s*[\p{L}]+\.?\s*)?\d{4}\.?(,\s*[\p{L}.\s]+)?\s*\)?\.?$/u.test(posl) && /\d{4}/.test(posl)) {
+    return { tekst: redovi.slice(0, -1).join('\n').trimEnd(), datum: posl };
+  }
+  return { tekst, datum: null };
+}
+
 let napravljeno = 0;
 let preskoceno = 0;
 const problemi = [];
@@ -65,7 +107,7 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
       },
       status: 'predlog',
       obrazlozenje: z.obrazlozenje,
-      ...(z.napomena ? { napomena: z.napomena } : {}),
+      ...(beleske.length ? { napomena: beleske.join(' ') } : {}),
       pismo: tekst && !imaCirilice ? 'lat' : 'cir',
       bez_teksta: !!z.bez_teksta,
     };
