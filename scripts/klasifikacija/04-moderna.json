@@ -12,8 +12,7 @@
   "teme": [
    "otadzbina-i-istorija",
    "drustvo-i-vlast",
-   "smrt-i-prolaznost",
-   "bog-i-vera"
+   "smrt-i-prolaznost"
   ],
   "raspolozenja": [
    "buntovno",
@@ -56,8 +55,7 @@
   "teme": [
    "priroda-i-godisnja-doba",
    "bog-i-vera",
-   "drustvo-i-vlast",
-   "noc-san-i-secanje"
+   "drustvo-i-vlast"
   ],
   "raspolozenja": [
    "setno",
@@ -259,8 +257,7 @@
   "teme": [
    "smisao-zivota-i-sudbina",
    "noc-san-i-secanje",
-   "ljubav",
-   "smrt-i-prolaznost"
+   "ljubav"
   ],
   "raspolozenja": [
    "pesimisticno",
@@ -322,8 +319,7 @@
   "teme": [
    "rat-i-stradanje",
    "priroda-i-godisnja-doba",
-   "noc-san-i-secanje",
-   "bog-i-vera"
+   "noc-san-i-secanje"
   ],
   "raspolozenja": [
    "tuzno",
@@ -532,8 +528,7 @@
   "teme": [
    "smisao-zivota-i-sudbina",
    "smrt-i-prolaznost",
-   "umetnost-i-lepota",
-   "priroda-i-godisnja-doba"
+   "umetnost-i-lepota"
   ],
   "raspolozenja": [
    "setno",
@@ -909,7 +904,6 @@
   "id": "kroz-vardarsku-klisuru",
   "naslov": "Кроз Вардарску клисуру",
   "godina": null,
-  "bez_teksta": true,
   "rod": "lirska",
   "glavna_vrsta": "pejzazna",
   "sporedne_vrste": [],
@@ -921,7 +915,7 @@
    "misticno"
   ],
   "obrazlozenje": "Сонет прати Вардар кроз кланац, од дивље струје до мирне воде, а поента је месец који се „сјури” на вале као змај: пејзажна песма тајанственог тона.",
-  "napomena": "Година прве објаве није утврђена (извор је антологија из 1971), па се текст за сада не приказује."
+  "napomena": "Година прве објаве није утврђена (извор је антологија из 1971); текст је уврштен по одлуци аутора пројекта."
  },
  {
   "pesnik": "danica-markovic",
@@ -947,7 +941,6 @@
   "id": "na-bunaru",
   "naslov": "На бунару",
   "godina": null,
-  "bez_teksta": true,
   "rod": "lirska",
   "glavna_vrsta": "ljubavna",
   "sporedne_vrste": [],
@@ -960,14 +953,13 @@
    "setno"
   ],
   "obrazlozenje": "Двоје се на пролећном путу огледају у бунару, а кад утоле жеђ, вода се узнемири и не могу више да виде лица: слика пролазне среће.",
-  "napomena": "Година прве објаве није утврђена (извор је антологија из 1971), па се текст за сада не приказује."
+  "napomena": "Година прве објаве није утврђена (извор је антологија из 1971); текст је уврштен по одлуци аутора пројекта."
  },
  {
   "pesnik": "danica-markovic",
   "id": "letnje-vece",
   "naslov": "Летње вече",
   "godina": null,
-  "bez_teksta": true,
   "rod": "lirska",
   "glavna_vrsta": "pejzazna",
   "sporedne_vrste": [],
@@ -980,6 +972,6 @@
    "setno"
   ],
   "obrazlozenje": "Зрикавац, препелица и месечина над житом буде „покопана деца” маште под „мистичним знаком српастог месеца”: пејзажна песма тајанственог тона.",
-  "napomena": "Година прве објаве није утврђена (извор је антологија из 1971), па се текст за сада не приказује."
+  "napomena": "Година прве објаве није утврђена (извор је антологија из 1971); текст је уврштен по одлуци аутора пројекта."
  }
 ]

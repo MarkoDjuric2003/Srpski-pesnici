@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "ljubavna"
 sporedne_vrste: ["religiozna","misaona"]
-teme: ["ljubav","bog-i-vera","smrt-i-prolaznost","noc-san-i-secanje","umetnost-i-lepota"]
+teme: ["ljubav","bog-i-vera","smrt-i-prolaznost"]
 raspolozenja: ["svecano","setno"]
 epoha_pesme: "moderna"
 mesta_u_pesmi: ["santa-maria-della-salute"]

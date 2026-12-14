@@ -6,16 +6,15 @@ godina: null
 priblizno: false
 zbirka: null
 ciklus: null
-rod: "lirska"
-glavna_vrsta: "satiricna"
-sporedne_vrste: []
+rod: "lirsko-epska"
+glavna_vrsta: "basna"
+sporedne_vrste: ["satiricna"]
 teme: ["drustvo-i-vlast"]
 raspolozenja: ["ironicno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80%D0%B8%D1%9B_(%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%94%D1%80%D0%B0%D0%B3%D0%B0%D1%88%D0%B5%D0%B2%D0%B8%D1%9B)&oldid=134522","pristupljeno":"2026-12-14"}
 status: "predlog"
-obrazlozenje: "Басна у стиху о птицама које бирају цара: славић се лукавством сакрије под орлово крило, а поента „Е што сваки жели, да се владом слади!” исмева властољубље."
-napomena: "Басна; врста „басна” не постоји у речнику, па је сврстана као сатирична (предлог)."
+obrazlozenje: "Басна у стиху о птицама које бирају цара: славић се лукавством сакрије под орлово крило, а поента „Е што сваки жели, да се владом слади!” исмева властољубље; басна са сатиричном споредном врстом."
 pismo: "cir"
 bez_teksta: false
 ---

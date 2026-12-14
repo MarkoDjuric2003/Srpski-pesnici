@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: []
-teme: ["smisao-zivota-i-sudbina","noc-san-i-secanje","ljubav","smrt-i-prolaznost"]
+teme: ["smisao-zivota-i-sudbina","noc-san-i-secanje","ljubav"]
 raspolozenja: ["pesimisticno","misticno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A3%D1%82%D0%BE%D0%BF%D1%99%D0%B5%D0%BD%D0%B5_%D0%B4%D1%83%D1%88%D0%B5&oldid=56693","pristupljeno":"2026-12-14"}

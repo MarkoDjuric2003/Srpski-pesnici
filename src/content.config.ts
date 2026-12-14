@@ -105,7 +105,7 @@ const pesme = defineCollection({
     rod: reference('rodovi'),
     glavna_vrsta: reference('vrste'),
     sporedne_vrste: z.array(reference('vrste')).max(2).default([]),
-    teme: z.array(reference('teme')).min(1).max(5),
+    teme: z.array(reference("teme")).min(1).max(3),
     /** Prvo je raspoloženje kraja, drugo (ako postoji) raspoloženje početka. */
     raspolozenja: z.array(reference('raspolozenja')).min(1).max(2),
     /** Samo ako je pesma nastala u kasnijoj epohi od pesnikove. */

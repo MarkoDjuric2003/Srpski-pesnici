@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: []
-teme: ["noc-san-i-secanje","porodica-i-dom","smisao-zivota-i-sudbina","drustvo-i-vlast"]
+teme: ["noc-san-i-secanje","porodica-i-dom","smisao-zivota-i-sudbina"]
 raspolozenja: ["pesimisticno","misticno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BD%D0%BE%D1%9B&oldid=145485","pristupljeno":"2026-12-14"}

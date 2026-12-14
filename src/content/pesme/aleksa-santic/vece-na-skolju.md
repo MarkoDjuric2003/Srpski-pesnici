@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "pejzazna"
 sporedne_vrste: ["socijalna","religiozna"]
-teme: ["priroda-i-godisnja-doba","bog-i-vera","drustvo-i-vlast","noc-san-i-secanje"]
+teme: ["priroda-i-godisnja-doba","bog-i-vera","drustvo-i-vlast"]
 raspolozenja: ["setno","misticno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%87%D0%B5_%D0%BD%D0%B0_%D1%88%D0%BA%D0%BE%D1%99%D1%83&oldid=144514","pristupljeno":"2026-12-14"}

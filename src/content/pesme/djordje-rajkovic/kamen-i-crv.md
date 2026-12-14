@@ -6,16 +6,15 @@ godina: null
 priblizno: false
 zbirka: null
 ciklus: null
-rod: "lirska"
-glavna_vrsta: "satiricna"
-sporedne_vrste: ["misaona"]
+rod: "lirsko-epska"
+glavna_vrsta: "basna"
+sporedne_vrste: ["satiricna"]
 teme: ["drustvo-i-vlast","priroda-i-godisnja-doba"]
 raspolozenja: ["ironicno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD_%D0%B8_%D1%86%D1%80%D0%B2&oldid=124765","pristupljeno":"2026-12-14"}
 status: "predlog"
-obrazlozenje: "Басна у стиху: камен који се „двеста лета” не миче руга се киши, а црв му показује да је киша нахранила њиву; наравоученије о онима што се хвале службом „а од асне није роду” исмева лењост, па је сатирична."
-napomena: "Басна; врста „басна” не постоји у речнику, па је сврстана као сатирична (предлог)."
+obrazlozenje: "Басна у стиху: камен који се „двеста лета” не миче руга се киши, а црв му показује да је киша нахранила њиву; наравоученије о онима што се хвале службом „а од асне није роду” исмева лењост; басна са сатиричном споредном врстом."
 pismo: "cir"
 bez_teksta: false
 ---

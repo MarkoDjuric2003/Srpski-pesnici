@@ -6,7 +6,7 @@
  * Ova skripta proverava ono što šeme ne mogu: veze između fajlova, brojeve i pravila.
  * Greška (✗) zaustavlja proveru; upozorenje (!) se samo ispisuje.
  *
- * Provere pesama (teme 1–5, raspoloženja 1–2, vrsta pripada rodu…) uključuju se čim postoji prva pesma.
+ * Provere pesama (teme 1–3, raspoloženja 1–2, vrsta pripada rodu…) uključuju se čim postoji prva pesma.
  */
 import { existsSync, readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative, basename } from 'node:path';

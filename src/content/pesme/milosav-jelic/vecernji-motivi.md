@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: ["pejzazna"]
-teme: ["smisao-zivota-i-sudbina","smrt-i-prolaznost","umetnost-i-lepota","priroda-i-godisnja-doba"]
+teme: ["smisao-zivota-i-sudbina","smrt-i-prolaznost","umetnost-i-lepota"]
 raspolozenja: ["setno","misticno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%87%D0%B5%D1%80%D1%9A%D0%B8_%D0%BC%D0%BE%D1%82%D0%B8%D0%B2%D0%B8&oldid=147145","pristupljeno":"2026-12-14"}

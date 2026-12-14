@@ -1,6 +1,6 @@
 /**
  * Provera pesama (poziva je scripts/proveri.mjs čim postoji bar jedna pesma).
- * Pravila iz specifikacije: teme 1–5, raspoloženja 1–2, sporedne vrste ≤ 2, vrsta pripada rodu,
+ * Pravila iz specifikacije: teme 1–3 (odluka autora 14. 12. 2026; ranije 1–5), raspoloženja 1–2, sporedne vrste ≤ 2, vrsta pripada rodu,
  * samo lirske i lirsko-epske pesme, svaka pesma ima izvor, svaki pesnik ima bar 3 pesme (1–2 = upozorenje).
  */
 import { readFileSync } from 'node:fs';
@@ -48,7 +48,7 @@ export function proveriPesme(k) {
       if (v === p.glavna_vrsta) greska(`${ko}: споредна врста је иста као главна`);
     }
     const teme = p.teme ?? [];
-    if (!Array.isArray(teme) || teme.length < 1 || teme.length > 5) greska(`${ko}: тема мора бити 1–5 (има ${teme.length})`);
+    if (!Array.isArray(teme) || teme.length < 1 || teme.length > 3) greska(`${ko}: тема мора бити 1–3 (има ${teme.length})`);
     for (const t of teme) if (!idTema.has(t)) greska(`${ko}: непозната тема „${t}“`);
     if (new Set(teme).size !== teme.length) greska(`${ko}: тема се понавља`);
     const rasp = p.raspolozenja ?? [];

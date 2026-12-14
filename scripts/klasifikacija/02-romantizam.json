@@ -83,8 +83,7 @@
   "teme": [
    "noc-san-i-secanje",
    "porodica-i-dom",
-   "smisao-zivota-i-sudbina",
-   "drustvo-i-vlast"
+   "smisao-zivota-i-sudbina"
   ],
   "raspolozenja": [
    "pesimisticno",
@@ -1149,10 +1148,10 @@
   "id": "kamen-i-crv",
   "naslov": "Камен и црв",
   "godina": null,
-  "rod": "lirska",
-  "glavna_vrsta": "satiricna",
+  "rod": "lirsko-epska",
+  "glavna_vrsta": "basna",
   "sporedne_vrste": [
-   "misaona"
+   "satiricna"
   ],
   "teme": [
    "drustvo-i-vlast",
@@ -1161,24 +1160,24 @@
   "raspolozenja": [
    "ironicno"
   ],
-  "obrazlozenje": "Басна у стиху: камен који се „двеста лета” не миче руга се киши, а црв му показује да је киша нахранила њиву; наравоученије о онима што се хвале службом „а од асне није роду” исмева лењост, па је сатирична.",
-  "napomena": "Басна; врста „басна” не постоји у речнику, па је сврстана као сатирична (предлог)."
+  "obrazlozenje": "Басна у стиху: камен који се „двеста лета” не миче руга се киши, а црв му показује да је киша нахранила њиву; наравоученије о онима што се хвале службом „а од асне није роду” исмева лењост; басна са сатиричном споредном врстом."
  },
  {
   "pesnik": "jovan-dragasevic",
   "id": "caric",
   "naslov": "Царић",
   "godina": null,
-  "rod": "lirska",
-  "glavna_vrsta": "satiricna",
-  "sporedne_vrste": [],
+  "rod": "lirsko-epska",
+  "glavna_vrsta": "basna",
+  "sporedne_vrste": [
+   "satiricna"
+  ],
   "teme": [
    "drustvo-i-vlast"
   ],
   "raspolozenja": [
    "ironicno"
   ],
-  "obrazlozenje": "Басна у стиху о птицама које бирају цара: славић се лукавством сакрије под орлово крило, а поента „Е што сваки жели, да се владом слади!” исмева властољубље.",
-  "napomena": "Басна; врста „басна” не постоји у речнику, па је сврстана као сатирична (предлог)."
+  "obrazlozenje": "Басна у стиху о птицама које бирају цара: славић се лукавством сакрије под орлово крило, а поента „Е што сваки жели, да се владом слади!” исмева властољубље; басна са сатиричном споредном врстом."
  }
 ]
