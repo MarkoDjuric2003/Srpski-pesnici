@@ -1,0 +1,75 @@
+---
+/** Jednostavne linijske ikonice (24×24), bez spoljnih paketa. */
+interface Props {
+  ime: 'pocetna' | 'linija' | 'mapa' | 'pretraga' | 'kviz' | 'knjiga' | 'kocka' | 'nazad';
+  velicina?: number;
+}
+const { ime, velicina = 24 } = Astro.props;
+---
+
+<svg
+  class="ikonica"
+  width={velicina}
+  height={velicina}
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="1.8"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+  aria-hidden="true"
+  focusable="false"
+>
+  {ime === 'pocetna' && (
+    <>
+      <path d="M4 10.5 12 4l8 6.5" />
+      <path d="M6 9v10h4.5v-5.5h3V19H18V9" />
+    </>
+  )}
+  {ime === 'linija' && (
+    <>
+      <path d="M5 7h9" />
+      <path d="M8 12h11" />
+      <path d="M5 17h8" />
+    </>
+  )}
+  {ime === 'mapa' && (
+    <>
+      <path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11Z" />
+      <circle cx="12" cy="10" r="2.4" />
+    </>
+  )}
+  {ime === 'pretraga' && (
+    <>
+      <circle cx="10.5" cy="10.5" r="6" />
+      <path d="m15 15 4.5 4.5" />
+    </>
+  )}
+  {ime === 'kviz' && (
+    <>
+      <circle cx="12" cy="12" r="8.5" />
+      <path d="M9.6 9.4a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.2-2.4 3.7" />
+      <path d="M12 17.2h.01" />
+    </>
+  )}
+  {ime === 'knjiga' && (
+    <>
+      <path d="M3.5 5.5c3-1 5.8-.8 8.5 1v13c-2.7-1.8-5.5-2-8.5-1v-13Z" />
+      <path d="M20.5 5.5c-3-1-5.8-.8-8.5 1v13c2.7-1.8 5.5-2 8.5-1v-13Z" />
+    </>
+  )}
+  {ime === 'kocka' && (
+    <>
+      <rect x="4" y="4" width="16" height="16" rx="3.5" />
+      <path d="M9 9h.01M15 9h.01M9 15h.01M15 15h.01" stroke-width="2.6" />
+    </>
+  )}
+  {ime === 'nazad' && <path d="m14.5 5.5-6.5 6.5 6.5 6.5" />}
+</svg>
+
+<style>
+  .ikonica {
+    flex: none;
+    display: block;
+  }
+</style>

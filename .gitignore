@@ -1,0 +1,15 @@
+# zavisnosti i build
+node_modules/
+dist/
+.astro/
+
+# ulazni fajlovi (seminarski, tabela, klasifikacija) se ne objavljuju
+izvori/
+
+# keš
+.cache/
+
+# sistem
+.DS_Store
+Thumbs.db
+*.log

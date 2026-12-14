@@ -1,0 +1,9 @@
+---
+import Osnova from '../layouts/Osnova.astro';
+import { u } from '../lib/url';
+---
+
+<Osnova naslov="Страница не постоји" noindex>
+  <p>Ова страница не постоји или је премештена.</p>
+  <p><a class="dugme dugme--glavno" href={u('/')}>Почетна</a></p>
+</Osnova>

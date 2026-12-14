@@ -1,0 +1,12 @@
+---
+/** Strana za pregled predloga klasifikacije. Nije u meniju i ne pojavljuje se u pretraživačima. */
+import Osnova from '../layouts/Osnova.astro';
+import Uskoro from '../components/Uskoro.astro';
+---
+
+<Osnova naslov="Провера" naslovStrane="Провера песама" noindex>
+  <Uskoro
+    faza={5}
+    opis="Табела свих песама са статусом (предлог или проверено), класификацијом и линком ка извору, за брз преглед предлога."
+  />
+</Osnova>

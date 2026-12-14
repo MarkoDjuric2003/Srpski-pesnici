@@ -1,0 +1,205 @@
+---
+/**
+ * Osnovni raspored svih stranica.
+ * Računar/tablet: gornji meni. Telefon: naslov strane sa prekidačem ЋИР/LAT i donja traka.
+ */
+import '@fontsource/lora/400.css';
+import '@fontsource/lora/400-italic.css';
+import '@fontsource/lora/600.css';
+import '@fontsource/lora/700.css';
+import '@fontsource/fira-sans/400.css';
+import '@fontsource/fira-sans/500.css';
+import '@fontsource/fira-sans/600.css';
+import '../styles/global.css';
+
+import Zaglavlje from '../components/Zaglavlje.astro';
+import DonjaTraka from '../components/DonjaTraka.astro';
+import PrekidacPisma from '../components/PrekidacPisma.astro';
+import Ikonica from '../components/Ikonica.astro';
+import { u } from '../lib/url';
+
+interface Props {
+  /** Naslov u kartici pregledača (dodaje se „ · Српска поезија“). */
+  naslov: string;
+  /** Glavni naslov strane (h1). Ako se izostavi, koristi se `naslov`. */
+  naslovStrane?: string;
+  /** Mali natpis iznad naslova (npr. datum). */
+  nadnaslov?: string;
+  /** Veza „nazad“ iznad naslova (npr. ka pesniku sa stranice pesme). */
+  nazad?: { href: string; tekst: string };
+  opis?: string;
+  /** Strana bez h1 zaglavlja (npr. mapa preko celog ekrana na telefonu). */
+  bezZaglavljaStrane?: boolean;
+  /** Ne prikazuj u pretraživačima (npr. /provera). */
+  noindex?: boolean;
+  /** Šira površina sadržaja (vremenska linija, mapa). */
+  siroko?: boolean;
+}
+
+const {
+  naslov,
+  naslovStrane = naslov,
+  nadnaslov,
+  nazad,
+  opis = 'Српска поезија од барока до авангарде: песници, песме, временска линија, мапа и квиз.',
+  bezZaglavljaStrane = false,
+  noindex = false,
+  siroko = false,
+} = Astro.props;
+
+const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov} · Српска поезија`;
+---
+
+<!doctype html>
+<html lang="sr-Cyrl" data-pismo="cir">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{punNaslov}</title>
+    <meta name="description" content={opis} />
+    <meta name="theme-color" content="#fbf7ee" />
+    {noindex && <meta name="robots" content="noindex" />}
+    <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
+    <!-- Ako je izabrana latinica, sakrij stranicu dok se ne preslovi (najduže 1,5 s). -->
+    <script is:inline>
+      (function () {
+        try {
+          if (localStorage.getItem('pismo') === 'lat') {
+            var h = document.documentElement;
+            h.classList.add('pismo-ceka');
+            h.dataset.pismo = 'lat';
+            setTimeout(function () {
+              h.classList.remove('pismo-ceka');
+            }, 1500);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="preskoci-link" href="#sadrzaj">Пређи на садржај</a>
+    <Zaglavlje />
+
+    <main id="sadrzaj" class:list={['sadrzaj', { 'sadrzaj--siroko': siroko }]} tabindex="-1">
+      {
+        !bezZaglavljaStrane && (
+          <header class="glava-strane">
+            <div class="glava-strane__red">
+              <div class="glava-strane__levo">
+                {nazad && (
+                  <a class="nazad" href={nazad.href}>
+                    <Ikonica ime="nazad" velicina={20} />
+                    <span>{nazad.tekst}</span>
+                  </a>
+                )}
+                {nadnaslov && <p class="nadnaslov">{nadnaslov}</p>}
+                <h1>{naslovStrane}</h1>
+              </div>
+              <PrekidacPisma klasa="samo-telefon" />
+            </div>
+          </header>
+        )
+      }
+      {
+        bezZaglavljaStrane && (
+          <div class="plutajuci-prekidac samo-telefon">
+            <PrekidacPisma />
+          </div>
+        )
+      }
+      <slot />
+    </main>
+
+    <footer class="podnozje">
+      <div class="podnozje__unutra">
+        <a href={u('/o-projektu/')}>О пројекту</a>
+        <span aria-hidden="true">·</span>
+        <span>Марко Ђурић, ФТН Нови Сад, 2026.</span>
+      </div>
+    </footer>
+
+    <DonjaTraka />
+
+    <script>
+      import '../scripts/pismo-klijent.ts';
+    </script>
+  </body>
+</html>
+
+<style>
+  .sadrzaj {
+    display: block;
+    max-width: var(--sirina-sadrzaja);
+    margin: 0 auto;
+    padding: 2rem 1.5rem 3rem;
+    outline: none;
+  }
+  .sadrzaj--siroko {
+    max-width: none;
+  }
+  .glava-strane {
+    margin-bottom: 1.5rem;
+  }
+  .glava-strane__red {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 1rem;
+  }
+  .glava-strane__levo {
+    min-width: 0;
+  }
+  .glava-strane h1 {
+    margin: 0;
+  }
+  .glava-strane .nadnaslov {
+    margin: 0 0 0.35rem;
+  }
+  .nazad {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    min-height: var(--meta-dodir);
+    margin-bottom: 0.25rem;
+    color: var(--bordo);
+    font-size: 1.05rem;
+    text-decoration: none;
+  }
+  .plutajuci-prekidac {
+    position: fixed;
+    top: 0.75rem;
+    right: 0.75rem;
+    z-index: 55;
+  }
+  .podnozje {
+    border-top: 1px solid var(--linija);
+    color: var(--priguseno);
+    font-size: 0.9rem;
+  }
+  .podnozje__unutra {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    max-width: var(--sirina-sadrzaja);
+    margin: 0 auto;
+    padding: 1.25rem 1.5rem;
+  }
+  .podnozje a {
+    color: var(--priguseno);
+    min-height: var(--meta-dodir);
+    display: inline-flex;
+    align-items: center;
+  }
+
+  @media (max-width: 767px) {
+    .sadrzaj {
+      padding: 1.25rem 1rem 2rem;
+    }
+    .podnozje {
+      padding-bottom: calc(var(--visina-trake) + env(safe-area-inset-bottom));
+    }
+    .podnozje__unutra {
+      padding: 1rem;
+    }
+  }
+</style>

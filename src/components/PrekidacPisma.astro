@@ -1,0 +1,51 @@
+---
+/**
+ * Prekidač ЋИР / LAT. Izbor se čuva u localStorage („pismo“) i važi na svim stranicama.
+ * data-pismo-izvorno: ovaj deo se nikad ne preslovljava (natpis „ЋИР“ mora ostati ćirilicom).
+ */
+interface Props {
+  klasa?: string;
+}
+const { klasa = '' } = Astro.props;
+---
+
+<div class:list={['prekidac-pisma', klasa]} role="group" aria-label="Писмо" data-pismo-izvorno>
+  <button type="button" data-pismo-izbor="cir" aria-pressed="true" lang="sr-Cyrl" title="Ћирилица">ЋИР</button>
+  <button type="button" data-pismo-izbor="lat" aria-pressed="false" lang="sr-Latn" title="Latinica">LAT</button>
+</div>
+
+<style>
+  .prekidac-pisma {
+    display: inline-flex;
+    flex: none;
+    border: 1px solid var(--linija);
+    border-radius: 999px;
+    background: var(--kartica);
+    padding: 2px;
+  }
+  button {
+    min-width: var(--meta-dodir);
+    min-height: 36px;
+    padding: 0 0.8rem;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--priguseno);
+    font: 600 0.875rem/1 var(--font-ui);
+    letter-spacing: 0.04em;
+    cursor: pointer;
+  }
+  button[aria-pressed='true'] {
+    background: var(--mastilo);
+    color: var(--kartica);
+  }
+  button:hover:not([aria-pressed='true']) {
+    color: var(--mastilo);
+  }
+  /* Na telefonu je meta za dodir najmanje 44 px. */
+  @media (max-width: 767px) {
+    button {
+      min-height: var(--meta-dodir);
+    }
+  }
+</style>

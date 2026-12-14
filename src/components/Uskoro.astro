@@ -1,0 +1,24 @@
+---
+/** Privremena kartica za prikaze koji se prave u kasnijim fazama. */
+interface Props {
+  faza: number;
+  opis: string;
+}
+const { faza, opis } = Astro.props;
+---
+
+<section class="uskoro kartica" aria-label="У изради">
+  <p class="nadnaslov">У изради · фаза {faza}</p>
+  <p>{opis}</p>
+  <slot />
+</section>
+
+<style>
+  .uskoro {
+    padding: 1.5rem;
+    max-width: 44rem;
+  }
+  .uskoro p:last-of-type {
+    margin-bottom: 0;
+  }
+</style>

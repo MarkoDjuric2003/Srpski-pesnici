@@ -1,0 +1,148 @@
+---
+/** Gornji meni za računar i tablet (≥ 768 px). Na telefonu se ne prikazuje. */
+import Ikonica from './Ikonica.astro';
+import PrekidacPisma from './PrekidacPisma.astro';
+import { MENI, jeAktivna } from '../lib/navigacija';
+import { u, bezOsnove } from '../lib/url';
+
+const putanja = bezOsnove(Astro.url.pathname);
+---
+
+<header class="zaglavlje samo-racunar">
+  <div class="zaglavlje__unutra">
+    <a class="logo" href={u('/')}>
+      <Ikonica ime="knjiga" velicina={28} />
+      <span>Српска поезија</span>
+    </a>
+
+    <nav aria-label="Главни мени">
+      <ul class="meni">
+        {
+          MENI.map((s) => (
+            <li>
+              <a href={u(s.href)} aria-current={jeAktivna(s, putanja) ? 'page' : undefined}>
+                {s.naziv}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </nav>
+
+    <form class="pretraga-polje" action={u('/pesme/')} method="get" role="search">
+      <label for="zaglavlje-q" class="sr-only">Тражи песника или песму</label>
+      <Ikonica ime="pretraga" velicina={20} />
+      <input id="zaglavlje-q" name="q" type="search" placeholder="Тражи песника или песму…" autocomplete="off" />
+    </form>
+
+    <PrekidacPisma />
+  </div>
+</header>
+
+<style>
+  .zaglavlje {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--kartica) 92%, transparent);
+    backdrop-filter: blur(6px);
+    border-bottom: 1px solid var(--linija);
+  }
+  .zaglavlje__unutra {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    max-width: var(--sirina-sadrzaja);
+    min-height: var(--visina-zaglavlja);
+    margin: 0 auto;
+    padding: 0 1.5rem;
+  }
+  .logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    color: var(--bordo);
+    text-decoration: none;
+    flex: none;
+  }
+  .logo span {
+    font: 600 1.6rem/1 var(--font-tekst);
+    color: var(--mastilo);
+  }
+  .meni {
+    display: flex;
+    gap: 0.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .meni a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--meta-dodir);
+    padding: 0 0.9rem;
+    border-radius: var(--r-malo);
+    color: var(--priguseno);
+    font-size: 1.05rem;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  .meni a:hover {
+    color: var(--mastilo);
+    background: var(--povrsina-2);
+  }
+  .meni a[aria-current='page'] {
+    background: var(--bordo-svetla);
+    color: var(--bordo);
+    font-weight: 600;
+  }
+  .pretraga-polje {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: auto;
+    min-width: 0;
+    width: min(320px, 28vw);
+    min-height: var(--meta-dodir);
+    padding: 0 0.9rem;
+    border: 1px solid var(--linija);
+    border-radius: var(--r-srednje);
+    background: var(--kartica);
+    color: var(--priguseno);
+  }
+  .pretraga-polje:focus-within {
+    border-color: var(--bordo);
+  }
+  .pretraga-polje input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    background: transparent;
+    outline: none;
+    color: var(--mastilo);
+  }
+  .pretraga-polje input::placeholder {
+    color: var(--priguseno);
+  }
+
+  /* Tablet: manje razmaka, bez natpisa pored logotipa i bez polja za pretragu (ima je u meniju „Песме“). */
+  @media (max-width: 1023px) {
+    .zaglavlje__unutra {
+      gap: 0.75rem;
+      padding: 0 1rem;
+    }
+    .logo span {
+      display: none;
+    }
+    .meni a {
+      padding: 0 0.6rem;
+      font-size: 1rem;
+    }
+    .pretraga-polje {
+      display: none;
+    }
+    nav {
+      margin-right: auto;
+    }
+  }
+</style>

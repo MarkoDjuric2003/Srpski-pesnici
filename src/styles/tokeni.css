@@ -1,0 +1,47 @@
+/* Dizajn tokeni: „stara knjiga“ (prema mokapima iz prezentacije, slajdovi 11–14). */
+:root {
+  /* Površine */
+  --papir: #fbf7ee;
+  --povrsina-2: #f4ede0;
+  --kartica: #fffdf8;
+
+  /* Tekst */
+  --mastilo: #2a2420;
+  --priguseno: #6b5e52;
+  --linija: #e6dccb;
+
+  /* Akcenti */
+  --bordo: #8c2f2b;
+  --bordo-tamna: #73241f;
+  --bordo-svetla: #f3e3df;
+  --zlatna: #b38a1e;
+
+  /* Epohe (uz boju uvek ide i naziv) */
+  --epoha-barok: #2c6cb0;
+  --epoha-prosvetiteljstvo: #c96a2e;
+  --epoha-klasicizam: #1e8a6a;
+  --epoha-romantizam: #b38a1e;
+  --epoha-realizam: #bc5f7e;
+  --epoha-moderna: #5e8030;
+  --epoha-avangarda: #6c4fa0;
+
+  /* Tipografija */
+  --font-tekst: 'Lora', Georgia, 'Times New Roman', serif;
+  --font-ui: 'Fira Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --vel-pesma: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem); /* 18–20 px */
+  --sirina-pesme: 38em;
+
+  /* Razmaci i oblici */
+  --r-malo: 8px;
+  --r-srednje: 14px;
+  --r-veliko: 20px;
+  --senka: 0 1px 2px rgb(42 36 32 / 6%), 0 6px 20px rgb(42 36 32 / 6%);
+  --senka-jaka: 0 2px 6px rgb(42 36 32 / 10%), 0 16px 40px rgb(42 36 32 / 12%);
+  --meta-dodir: 44px;
+  --sirina-sadrzaja: 1200px;
+  --visina-zaglavlja: 72px;
+  --visina-trake: 64px;
+}
+
+/* Prelomne tačke (u medijskim upitima se ne mogu koristiti promenljive):
+   telefon < 768 px, tablet 768–1023 px, računar ≥ 1024 px. */
