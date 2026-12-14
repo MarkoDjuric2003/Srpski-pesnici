@@ -15,10 +15,10 @@ mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Pjesnik_pjesnima&oldid=53234","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Песник се обраћа својим „ispraznim” љубавним песмама и каје се за изгубљену младост; поента је ваниталска („ljepos … nije neg zemlja i gnjila”), па је песма мисаона. Почиње подсмехом самом себи, а завршава се мрачно."
+napomena: "Изостављен наслов на почетку текста у извору („PJESNIK PJESNIMA“)."
 pismo: "lat"
 bez_teksta: false
 ---
-PJESNIK PJESNIMA
 Isprazne mê pjesni, kad vas tko upita
 tko s vami tač bjesni i toli mahnita,
 rec'te mu: jedan lud u mlada svâ doba

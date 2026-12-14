@@ -1,0 +1,274 @@
+[
+ {
+  "pesnik": "vojislav-ilic",
+  "id": "jesen",
+  "naslov": "Јесен",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "porodica-i-dom",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Јесен је приказана као „горда царица” са класјем и грожђем, а затим мирно огњиште и вече у коме „сан лагано пада”: пејзажна слика спокојног, ведрог тона."
+ },
+ {
+  "pesnik": "vojislav-ilic",
+  "id": "u-poznu-jesen",
+  "naslov": "У позну јесен",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Ветар, магла, гавран и „убоги и стари дом” граде слику позне јесени, а поновљена прва строфа завршава се стихом „Мутно је небо сво!”: суморна пејзажна песма."
+ },
+ {
+  "pesnik": "vojislav-ilic",
+  "id": "tibulo",
+  "naslov": "Тибуло",
+  "godina": 1883,
+  "rod": "lirsko-epska",
+  "glavna_vrsta": "romansa",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "setno",
+   "ironicno"
+  ],
+  "obrazlozenje": "Кратак догађај из античког Рима: млади квирит заљубљен у Венерин кип, а поента је прекор града „Он љуби хладни кам”. Љубавни догађај са радњом, па је романса."
+ },
+ {
+  "pesnik": "vojislav-ilic",
+  "id": "grm",
+  "naslov": "Грм",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Муњом опаљен грм стоји „к’о црн и мрачан див” док зиме долазе и одлазе, а поента „А он ће бити ту” носи мисао о истрајности; слика природе је главна, мисао споредна.",
+  "napomena": "У заглављу странице у извору стоји наслов „Младост“, а страница и текст су „Грм“."
+ },
+ {
+  "pesnik": "dragutin-ilic",
+  "id": "dockan",
+  "naslov": "Доцкан",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "pesimisticno"
+  ],
+  "obrazlozenje": "Живот је „пустош и беда”, а срећа можда постоји негде другде; поента „Ох, све је прошло! Доцкан је, доцкан сад!” је мрачна мисао о промашеном животу.",
+  "ukloni_pocetak": 1
+ },
+ {
+  "pesnik": "dragutin-ilic",
+  "id": "hram",
+  "naslov": "Храм",
+  "godina": 1882,
+  "odseci_od": "12. Марта 1882",
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "bog-i-vera",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "pesimisticno"
+  ],
+  "obrazlozenje": "Опис порушеног храма прелази у поређење „Нисам ли и ја у самоћи овој ко што је овај напуштени храм”, а крај је гавран који „весело гракћућ здрави густи мрак”.",
+  "napomena": "Година и место према запису испод песме у извору. У извору стоји „прошлсст“ (словна грешка), пренето без измене."
+ },
+ {
+  "pesnik": "dragutin-ilic",
+  "id": "molitva-bogu",
+  "naslov": "Молитва Богу",
+  "godina": 1892,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "ljubavna"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "nezno"
+  ],
+  "obrazlozenje": "Молитва „свевишњој сили” да чува „анђела милог” кога је Бог дао песнику, и да их обоје прими у смрти: религиозна песма са љубавном споредном врстом.",
+  "napomena": "У запису испод песме у извору стоји „Аирила“ (словна грешка за „Априла“)."
+ },
+ {
+  "pesnik": "kosta-abrasevic",
+  "id": "na-mome-grobu",
+  "naslov": "На моме гробу",
+  "godina": 1894,
+  "odseci_od": "1894 г.",
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "smisao-zivota-i-sudbina",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Име на гробу време брише, а поента је да природа чини помен уместо „грешног света”: мисаона песма о смрти и забораву.",
+  "napomena": "Година према запису испод песме у извору (написано 1894, објављено у „Звезди“ 1899, Шабац).",
+  "ukloni_pocetak": 1
+ },
+ {
+  "pesnik": "kosta-abrasevic",
+  "id": "put-u-zavicaj",
+  "naslov": "Пут у завичај",
+  "godina": 1892,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "zavicaj-i-tudjina",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Рефрен „Плови, плови, моја лађо” и поента „Однеси ме право у мој мили завичај!” изражавају жељу за завичајем; тон је полетан.",
+  "ukloni_pocetak": 1
+ },
+ {
+  "pesnik": "kosta-abrasevic",
+  "id": "radnik-na-radu",
+  "naslov": "Радник на раду",
+  "godina": 1893,
+  "odseci_od": "1893 г.",
+  "rod": "lirska",
+  "glavna_vrsta": "socijalna",
+  "sporedne_vrste": [],
+  "teme": [
+   "drustvo-i-vlast",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "tuzno"
+  ],
+  "obrazlozenje": "„Раденика крвав зној сјајани диже двор” док други „срамно благују”: социјална песма о беди радника, са рефреном „Беда је само, патња, јад!”.",
+  "napomena": "Година према запису испод песме у извору (1893, „Први мај“ — 1902, Шабац).",
+  "ukloni_pocetak": 1
+ },
+ {
+  "pesnik": "milorad-mitrovic",
+  "id": "kraj-mora",
+  "naslov": "Крај мора",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Тихо море у коме „бура спава” на крају постаје „слика дана наших” којој нико не сме да верује: пејзаж је оквир, а поента мисао о варљивом миру.",
+  "ukloni_pocetak": 1
+ },
+ {
+  "pesnik": "milorad-mitrovic",
+  "id": "ne-nikada-nece-moja-lira",
+  "naslov": "Не, никада неће моја лира…",
+  "godina": null,
+  "ukloni_pocetak": 1,
+  "pocetak_je": "знак",
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "socijalna"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "buntovno"
+  ],
+  "obrazlozenje": "Песничко начело: лира никада неће „зазвонити у славу кумира”, а савест води песника „крај патника”; мисаона песма са социјалном споредном врстом.",
+  "napomena": "У последњој строфи у извору нема почетног „А“ („ја мрзим подле славопоје“), за разлику од прве строфе; пренето без измене."
+ },
+ {
+  "pesnik": "milorad-mitrovic",
+  "id": "oblak",
+  "naslov": "Облак",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Облак „жртва” ветрова, пред којим се „храшће страви”, а цвеће га „мирисом својим здрави”: слика природе са скривеном мишљу о судбини.",
+  "ukloni_pocetak": 1
+ },
+ {
+  "pesnik": "borisav-stankovic",
+  "id": "pocuj-pesmu",
+  "naslov": "Почуј песму…",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "umetnost-i-lepota",
+   "zavicaj-i-tudjina"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Песма „из даљина, мога краја, мога села” блажи ране „српског сина” и спрема „ускрснуће лепших дана”; поента „Идеја си! Вечна ти си!” је свечана."
+ }
+]
