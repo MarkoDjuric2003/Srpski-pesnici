@@ -93,6 +93,15 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
       if (r.length > 2 && r[1].trim() === '' && (cist(r[0]) === cist(z.naslov) || cist(r[0]) === cist(meta.stranica.replace(/\s*\(.*\)\s*$/, '')))) {
         tekst = r.slice(2).join('\n');
       }
+      if (z.izvod) {
+        // Samo deo teksta iz izvora (npr. strofa navedena u predgovoru): od reda koji počinje sa `od` do reda koji sadrži `do`.
+        const redovi = tekst.split('\n');
+        const a = redovi.findIndex((r) => r.trim().startsWith(z.izvod.od));
+        const b = a < 0 ? -1 : redovi.findIndex((r, i) => i >= a && r.includes(z.izvod.do));
+        if (a < 0 || b < 0) throw new Error(`${z.pesnik}/${z.id}: izvod („${z.izvod.od}“ … „${z.izvod.do}“) nije pronađen`);
+        tekst = redovi.slice(a, b + 1).join('\n');
+        beleske.push('Пренет је само одломак текста из извора.');
+      }
       if (z.odseci_od) {
         const i = tekst.indexOf(z.odseci_od);
         if (i < 0) throw new Error(`${z.pesnik}/${z.id}: odseci_od „${z.odseci_od}“ nije pronađen`);
