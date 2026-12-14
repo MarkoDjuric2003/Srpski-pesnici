@@ -8,7 +8,7 @@
   "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%BC%D0%BE%D0%BC%D0%B5_%D0%B3%D1%80%D0%BE%D0%B1%D1%83&oldid=63441",
   "preuzeto": "2026-12-14",
   "izvor_teksta": "sablon",
-  "stihova": 29,
+  "stihova": 30,
   "godine": [],
   "zaglavlje": {
     "претходна": "",
@@ -18,7 +18,5 @@
     "аутор": "Коста Абрашевић",
     "белешке": ""
   },
-  "upozorenja": [
-    "уклоњен наслов из првог реда"
-  ]
+  "upozorenja": []
 }

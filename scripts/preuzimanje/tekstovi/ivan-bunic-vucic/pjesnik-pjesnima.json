@@ -8,7 +8,7 @@
   "trajna_veza": "https://sr.wikisource.org/w/index.php?title=Pjesnik_pjesnima&oldid=53234",
   "preuzeto": "2026-12-14",
   "izvor_teksta": "sablon",
-  "stihova": 14,
+  "stihova": 15,
   "godine": [],
   "zaglavlje": {
     "претходна": "",
@@ -18,7 +18,5 @@
     "аутор": "Иван Бунић Вучић",
     "белешке": ""
   },
-  "upozorenja": [
-    "уклоњен наслов из првог реда"
-  ]
+  "upozorenja": []
 }

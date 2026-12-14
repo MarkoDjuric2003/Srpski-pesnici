@@ -8,7 +8,7 @@
   "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%94%D0%BE%D1%86%D0%BA%D0%B0%D0%BD&oldid=66156",
   "preuzeto": "2026-12-14",
   "izvor_teksta": "sablon",
-  "stihova": 12,
+  "stihova": 13,
   "godine": [
     1858,
     1926,
@@ -22,7 +22,5 @@
     "аутор": "Драгутин Илић",
     "белешке": ""
   },
-  "upozorenja": [
-    "уклоњен наслов из првог реда"
-  ]
+  "upozorenja": []
 }

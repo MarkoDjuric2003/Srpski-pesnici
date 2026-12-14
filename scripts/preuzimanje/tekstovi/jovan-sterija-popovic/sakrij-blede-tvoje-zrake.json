@@ -8,7 +8,7 @@
   "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B0%D0%BA%D1%80%D0%B8%D1%98_%D0%B1%D0%BB%D0%B5%D0%B4%D0%B5_%D1%82%D0%B2%D0%BE%D1%98%D0%B5_%D0%B7%D1%80%D0%B0%D0%BA%D0%B5...&oldid=115091",
   "preuzeto": "2026-12-14",
   "izvor_teksta": "poem",
-  "stihova": 20,
+  "stihova": 21,
   "godine": [
     1964,
     1856
@@ -22,7 +22,6 @@
     "белешке": ""
   },
   "upozorenja": [
-    "има текста ван <poem> (наслови делова, напомене?)",
-    "уклоњен наслов из првог реда"
+    "има текста ван <poem> (наслови делова, напомене?)"
   ]
 }

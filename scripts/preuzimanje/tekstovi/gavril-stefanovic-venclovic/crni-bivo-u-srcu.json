@@ -8,7 +8,7 @@
   "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A6%D0%A0%D0%9D%D0%98_%D0%91%D0%98%D0%92%D0%9E_%D0%A3_%D0%A1%D0%A0%D0%A6%D0%A3&oldid=135748",
   "preuzeto": "2026-12-14",
   "izvor_teksta": "sablon",
-  "stihova": 18,
+  "stihova": 19,
   "godine": [
     1749
   ],
@@ -20,7 +20,5 @@
     "аутор": "Гаврил Стефановић Венцловић",
     "белешке": ""
   },
-  "upozorenja": [
-    "уклоњен наслов из првог реда"
-  ]
+  "upozorenja": []
 }

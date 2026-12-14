@@ -8,7 +8,7 @@
   "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B2%D0%BE_%D0%B2%D0%B8%D1%92%D0%B5%D1%9A%D0%B5&oldid=127851",
   "preuzeto": "2026-12-14",
   "izvor_teksta": "sablon",
-  "stihova": 40,
+  "stihova": 41,
   "godine": [
     1838
   ],
@@ -20,7 +20,5 @@
     "аутор": "Матија Бан",
     "белешке": ""
   },
-  "upozorenja": [
-    "уклоњен наслов из првог реда"
-  ]
+  "upozorenja": []
 }

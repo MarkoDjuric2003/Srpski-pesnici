@@ -8,7 +8,7 @@
   "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%80%D1%83%D0%B1%D0%B0%D1%87&oldid=58516",
   "preuzeto": "2026-12-14",
   "izvor_teksta": "sablon",
-  "stihova": 14,
+  "stihova": 15,
   "godine": [],
   "zaglavlje": {
     "претходна": "",
@@ -18,7 +18,5 @@
     "аутор": "Војислав Илић Млађи",
     "белешке": ""
   },
-  "upozorenja": [
-    "уклоњен наслов из првог реда"
-  ]
+  "upozorenja": []
 }
