@@ -1,0 +1,30 @@
+{
+  "pesnik": "jovan-ducic",
+  "id": "zalazak-sunca-1901",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Залазак сунца (1901)",
+  "revid": 143762,
+  "url": "https://sr.wikisource.org/wiki/%D0%97%D0%B0%D0%BB%D0%B0%D0%B7%D0%B0%D0%BA_%D1%81%D1%83%D0%BD%D1%86%D0%B0_(1901)",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0%D0%BB%D0%B0%D0%B7%D0%B0%D0%BA_%D1%81%D1%83%D0%BD%D1%86%D0%B0_(1901)&oldid=143762",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 32,
+  "godine": [
+    1901,
+    1929,
+    1943
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Залазак сунца",
+    "одељак": "",
+    "аутор": "Јован Дучић",
+    "преводилац": "",
+    "година": "1901",
+    "белешке": "<center>Види још: [[Песме сунца/Сенке по води/Залазак сунца|Залазак сунца]] (1929)</center>"
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

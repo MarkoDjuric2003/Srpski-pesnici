@@ -1,0 +1,29 @@
+{
+  "pesnik": "sima-milutinovic-sarajlija",
+  "id": "razvrat",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Разврат",
+  "revid": 145735,
+  "url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B7%D0%B2%D1%80%D0%B0%D1%82",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%B2%D1%80%D0%B0%D1%82&oldid=145735",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 28,
+  "godine": [
+    1817,
+    1964,
+    1847
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Разврат",
+    "одељак": "",
+    "аутор": "Сима Милутиновић Сарајлија",
+    "година": "1817",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

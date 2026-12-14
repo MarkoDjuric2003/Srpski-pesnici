@@ -1,0 +1,27 @@
+{
+  "pesnik": "sima-milutinovic-sarajlija",
+  "id": "moto",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Мото",
+  "revid": 115049,
+  "url": "https://sr.wikisource.org/wiki/%D0%9C%D0%BE%D1%82%D0%BE",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%82%D0%BE&oldid=115049",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 14,
+  "godine": [
+    1964,
+    1847
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Мото",
+    "одељак": "",
+    "аутор": "Сима Милутиновић Сарајлија",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

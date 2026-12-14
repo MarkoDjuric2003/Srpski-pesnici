@@ -1,0 +1,27 @@
+{
+  "pesnik": "danica-markovic",
+  "id": "letnje-vece",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Летње вече",
+  "revid": 109310,
+  "url": "https://sr.wikisource.org/wiki/%D0%9B%D0%B5%D1%82%D1%9A%D0%B5_%D0%B2%D0%B5%D1%87%D0%B5",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%B5%D1%82%D1%9A%D0%B5_%D0%B2%D0%B5%D1%87%D0%B5&oldid=109310",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 20,
+  "godine": [
+    1971,
+    1932
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Летње вече",
+    "одељак": "",
+    "аутор": "Даница Марковић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

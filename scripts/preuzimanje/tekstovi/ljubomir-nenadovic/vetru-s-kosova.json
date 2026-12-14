@@ -1,0 +1,28 @@
+{
+  "pesnik": "ljubomir-nenadovic",
+  "id": "vetru-s-kosova",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Ветру с Косова",
+  "revid": 116421,
+  "url": "https://sr.wikisource.org/wiki/%D0%92%D0%B5%D1%82%D1%80%D1%83_%D1%81_%D0%9A%D0%BE%D1%81%D0%BE%D0%B2%D0%B0",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%82%D1%80%D1%83_%D1%81_%D0%9A%D0%BE%D1%81%D0%BE%D0%B2%D0%B0&oldid=116421",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 38,
+  "godine": [
+    1889,
+    1892,
+    1895
+  ],
+  "zaglavlje": {
+    "претходна": "[[Венац (Љубомир Ненадовић)|Венац]]",
+    "следећа": "[[Где је најбоље]]",
+    "наслов": "Ветру с Косова",
+    "аутор": "Љубомир Ненадовић",
+    "преводилац": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "pesnik": "jovan-subotic",
+  "id": "zetelacka",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Жетелачка",
+  "revid": 32922,
+  "url": "https://sr.wikisource.org/wiki/%D0%96%D0%B5%D1%82%D0%B5%D0%BB%D0%B0%D1%87%D0%BA%D0%B0",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%96%D0%B5%D1%82%D0%B5%D0%BB%D0%B0%D1%87%D0%BA%D0%B0&oldid=32922",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 24,
+  "godine": [
+    1855,
+    1858,
+    1886
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Жетелачка",
+    "одељак": "",
+    "аутор": "Јован Суботић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

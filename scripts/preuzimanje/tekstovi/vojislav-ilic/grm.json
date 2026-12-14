@@ -1,0 +1,25 @@
+{
+  "pesnik": "vojislav-ilic",
+  "id": "grm",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Грм",
+  "revid": 34706,
+  "url": "https://sr.wikisource.org/wiki/%D0%93%D1%80%D0%BC",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%93%D1%80%D0%BC&oldid=34706",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "telo",
+  "stihova": 8,
+  "godine": [],
+  "zaglavlje": {
+    "наслов": "Младост",
+    "аутор": "Војислав Илић",
+    "претходна": "",
+    "следећа": "",
+    "година": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице"
+  ]
+}

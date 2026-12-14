@@ -1,0 +1,27 @@
+{
+  "pesnik": "nikanor-grujic",
+  "id": "idealu",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Идеалу",
+  "revid": 115144,
+  "url": "https://sr.wikisource.org/wiki/%D0%98%D0%B4%D0%B5%D0%B0%D0%BB%D1%83",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%98%D0%B4%D0%B5%D0%B0%D0%BB%D1%83&oldid=115144",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 29,
+  "godine": [
+    1964,
+    1887
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Идеалу",
+    "одељак": "",
+    "аутор": "Никанор Грујић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

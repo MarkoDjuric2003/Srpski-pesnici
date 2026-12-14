@@ -1,0 +1,26 @@
+{
+  "pesnik": "milica-stojadinovic-srpkinja",
+  "id": "karadjordju",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Карађорђу",
+  "revid": 114827,
+  "url": "https://sr.wikisource.org/wiki/%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D1%83",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D1%83&oldid=114827",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 21,
+  "godine": [
+    1878
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Карађорђу",
+    "одељак": "",
+    "аутор": "Милица Стојадиновић Српкиња",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "pesnik": "jovan-pacic",
+  "id": "ispoved",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Исповед",
+  "revid": 115078,
+  "url": "https://sr.wikisource.org/wiki/%D0%98%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%98%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4&oldid=115078",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 15,
+  "godine": [
+    1964,
+    1849
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Исповед",
+    "одељак": "",
+    "аутор": "Јован Пачић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

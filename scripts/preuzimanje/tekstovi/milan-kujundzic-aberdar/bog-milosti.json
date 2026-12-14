@@ -1,0 +1,27 @@
+{
+  "pesnik": "milan-kujundzic-aberdar",
+  "id": "bog-milosti",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Бог милости",
+  "revid": 118750,
+  "url": "https://sr.wikisource.org/wiki/%D0%91%D0%BE%D0%B3_%D0%BC%D0%B8%D0%BB%D0%BE%D1%81%D1%82%D0%B8",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%B3_%D0%BC%D0%B8%D0%BB%D0%BE%D1%81%D1%82%D0%B8&oldid=118750",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 15,
+  "godine": [
+    1862,
+    1893
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Бог милости",
+    "одељак": "",
+    "аутор": "Милан Кујунџић Абердар",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

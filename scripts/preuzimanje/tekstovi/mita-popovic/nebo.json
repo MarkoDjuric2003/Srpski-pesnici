@@ -1,0 +1,29 @@
+{
+  "pesnik": "mita-popovic",
+  "id": "nebo",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Небо",
+  "revid": 120348,
+  "url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B5%D0%B1%D0%BE",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D0%B1%D0%BE&oldid=120348",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 8,
+  "godine": [
+    1868,
+    1900
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Јадике",
+    "одељак": "Небо",
+    "аутор": "Јован Сундечић",
+    "преводилац": "",
+    "година": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

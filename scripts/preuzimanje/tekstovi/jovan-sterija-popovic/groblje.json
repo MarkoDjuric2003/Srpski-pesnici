@@ -1,0 +1,27 @@
+{
+  "pesnik": "jovan-sterija-popovic",
+  "id": "groblje",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Гробље",
+  "revid": 115107,
+  "url": "https://sr.wikisource.org/wiki/%D0%93%D1%80%D0%BE%D0%B1%D1%99%D0%B5",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%93%D1%80%D0%BE%D0%B1%D1%99%D0%B5&oldid=115107",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 45,
+  "godine": [
+    1964,
+    1856
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Гробље",
+    "одељак": "",
+    "аутор": "Јован Стерија Поповић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

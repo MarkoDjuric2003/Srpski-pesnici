@@ -1,0 +1,29 @@
+{
+  "pesnik": "milorad-petrovic-seljancica",
+  "id": "njoj",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Њој (Милорад М. Петровић)",
+  "revid": 105563,
+  "url": "https://sr.wikisource.org/wiki/%D0%8A%D0%BE%D1%98_(%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9C._%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B)",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%8A%D0%BE%D1%98_(%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9C._%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=105563",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 12,
+  "godine": [
+    1899,
+    1921
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Њој",
+    "одељак": "",
+    "аутор": "Милорад М. Петровић",
+    "преводилац": "",
+    "година": "1899",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

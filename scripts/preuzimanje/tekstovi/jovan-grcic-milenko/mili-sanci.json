@@ -1,0 +1,26 @@
+{
+  "pesnik": "jovan-grcic-milenko",
+  "id": "mili-sanci",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Мили санци",
+  "revid": 115199,
+  "url": "https://sr.wikisource.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B8_%D1%81%D0%B0%D0%BD%D1%86%D0%B8",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D0%BB%D0%B8_%D1%81%D0%B0%D0%BD%D1%86%D0%B8&oldid=115199",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 17,
+  "godine": [
+    1875
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Мили санци",
+    "одељак": "",
+    "аутор": "Јован Грчић Миленко",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

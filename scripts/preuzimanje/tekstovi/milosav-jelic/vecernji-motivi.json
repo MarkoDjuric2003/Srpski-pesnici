@@ -1,0 +1,28 @@
+{
+  "pesnik": "milosav-jelic",
+  "id": "vecernji-motivi",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Вечерњи мотиви",
+  "revid": 147145,
+  "url": "https://sr.wikisource.org/wiki/%D0%92%D0%B5%D1%87%D0%B5%D1%80%D1%9A%D0%B8_%D0%BC%D0%BE%D1%82%D0%B8%D0%B2%D0%B8",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%87%D0%B5%D1%80%D1%9A%D0%B8_%D0%BC%D0%BE%D1%82%D0%B8%D0%B2%D0%B8&oldid=147145",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 16,
+  "godine": [
+    1904,
+    1947
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Вечерњи мотиви",
+    "одељак": "",
+    "аутор": "Милосав Јелић",
+    "година": "1904",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

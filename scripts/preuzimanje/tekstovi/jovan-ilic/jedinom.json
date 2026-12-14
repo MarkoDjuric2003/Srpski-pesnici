@@ -1,0 +1,28 @@
+{
+  "pesnik": "jovan-ilic",
+  "id": "jedinom",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Једином",
+  "revid": 128220,
+  "url": "https://sr.wikisource.org/wiki/%D0%88%D0%B5%D0%B4%D0%B8%D0%BD%D0%BE%D0%BC",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D0%B4%D0%B8%D0%BD%D0%BE%D0%BC&oldid=128220",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "telo",
+  "stihova": 14,
+  "godine": [
+    1854
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Једином",
+    "одељак": "",
+    "аутор": "Јован Илић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице",
+    "уклоњен наслов из првог реда"
+  ]
+}

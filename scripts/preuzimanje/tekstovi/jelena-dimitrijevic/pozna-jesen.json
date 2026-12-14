@@ -1,0 +1,29 @@
+{
+  "pesnik": "jelena-dimitrijevic",
+  "id": "pozna-jesen",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Позна јесен",
+  "revid": 102332,
+  "url": "https://sr.wikisource.org/wiki/%D0%9F%D0%BE%D0%B7%D0%BD%D0%B0_%D1%98%D0%B5%D1%81%D0%B5%D0%BD",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%B7%D0%BD%D0%B0_%D1%98%D0%B5%D1%81%D0%B5%D0%BD&oldid=102332",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 12,
+  "godine": [
+    1903,
+    1945
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Позна јесен",
+    "одељак": "",
+    "аутор": "Јелена Ј. Димитријевић",
+    "преводилац": "",
+    "година": "1903",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "pesnik": "jovan-ducic",
+  "id": "himera",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Химера (Невидљивом сунцу, 1908)",
+  "revid": 146207,
+  "url": "https://sr.wikisource.org/wiki/%D0%A5%D0%B8%D0%BC%D0%B5%D1%80%D0%B0_(%D0%9D%D0%B5%D0%B2%D0%B8%D0%B4%D1%99%D0%B8%D0%B2%D0%BE%D0%BC_%D1%81%D1%83%D0%BD%D1%86%D1%83%2C_1908)",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B8%D0%BC%D0%B5%D1%80%D0%B0_(%D0%9D%D0%B5%D0%B2%D0%B8%D0%B4%D1%99%D0%B8%D0%B2%D0%BE%D0%BC_%D1%81%D1%83%D0%BD%D1%86%D1%83%2C_1908)&oldid=146207",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 24,
+  "godine": [
+    1908,
+    1929,
+    1943
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Химера",
+    "одељак": "",
+    "аутор": "Јован Дучић",
+    "преводилац": "",
+    "година": "1908",
+    "белешке": "<center>Види још: [[Химера (Невидљивом сунцу, 1929)|Химера]] (1929)</center>"
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "pesnik": "mileta-jaksic",
+  "id": "veselo-je",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Весело је",
+  "revid": 115909,
+  "url": "https://sr.wikisource.org/wiki/%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%BE_%D1%98%D0%B5",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%81%D0%B5%D0%BB%D0%BE_%D1%98%D0%B5&oldid=115909",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 12,
+  "godine": [
+    1984,
+    1935
+  ],
+  "zaglavlje": {
+    "претходна": "[[Писмо из манастира]]",
+    "следећа": "",
+    "наслов": "Весело је",
+    "аутор": "Милета Јакшић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

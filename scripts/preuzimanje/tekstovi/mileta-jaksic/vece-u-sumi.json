@@ -1,0 +1,26 @@
+{
+  "pesnik": "mileta-jaksic",
+  "id": "vece-u-sumi",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Вече у шуми",
+  "revid": 115842,
+  "url": "https://sr.wikisource.org/wiki/%D0%92%D0%B5%D1%87%D0%B5_%D1%83_%D1%88%D1%83%D0%BC%D0%B8",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%87%D0%B5_%D1%83_%D1%88%D1%83%D0%BC%D0%B8&oldid=115842",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 25,
+  "godine": [
+    1984,
+    1935
+  ],
+  "zaglavlje": {
+    "претходна": "[[Бог тихи]]",
+    "следећа": "[[Не могу ти рећи]]",
+    "наслов": "Вече у шуми",
+    "аутор": "Милета Јакшић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

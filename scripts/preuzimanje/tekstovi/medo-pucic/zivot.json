@@ -1,0 +1,27 @@
+{
+  "pesnik": "medo-pucic",
+  "id": "zivot",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Живот (Медо Пуцић)",
+  "revid": 115399,
+  "url": "https://sr.wikisource.org/wiki/%D0%96%D0%B8%D0%B2%D0%BE%D1%82_(%D0%9C%D0%B5%D0%B4%D0%BE_%D0%9F%D1%83%D1%86%D0%B8%D1%9B)",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%96%D0%B8%D0%B2%D0%BE%D1%82_(%D0%9C%D0%B5%D0%B4%D0%BE_%D0%9F%D1%83%D1%86%D0%B8%D1%9B)&oldid=115399",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 14,
+  "godine": [
+    1847,
+    1882
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Живот",
+    "одељак": "",
+    "аутор": "Медо Пуцић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

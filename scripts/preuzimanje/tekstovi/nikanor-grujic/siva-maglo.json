@@ -1,0 +1,27 @@
+{
+  "pesnik": "nikanor-grujic",
+  "id": "siva-maglo",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Сива магло...",
+  "revid": 115146,
+  "url": "https://sr.wikisource.org/wiki/%D0%A1%D0%B8%D0%B2%D0%B0_%D0%BC%D0%B0%D0%B3%D0%BB%D0%BE...",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B8%D0%B2%D0%B0_%D0%BC%D0%B0%D0%B3%D0%BB%D0%BE...&oldid=115146",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 12,
+  "godine": [
+    1964,
+    1887
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Сива магло...",
+    "одељак": "",
+    "аутор": "Никанор Грујић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

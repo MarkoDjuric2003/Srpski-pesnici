@@ -1,0 +1,29 @@
+{
+  "pesnik": "djordje-rajkovic",
+  "id": "kamen-i-crv",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Камен и црв",
+  "revid": 124765,
+  "url": "https://sr.wikisource.org/wiki/%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD_%D0%B8_%D1%86%D1%80%D0%B2",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%BC%D0%B5%D0%BD_%D0%B8_%D1%86%D1%80%D0%B2&oldid=124765",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 29,
+  "godine": [
+    1860,
+    1886
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Камен и црв (''-{Камень и Червяк}-'')",
+    "одељак": "",
+    "аутор": "Иван Крилов",
+    "преводилац": "Ђорђе Рајковић",
+    "година": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

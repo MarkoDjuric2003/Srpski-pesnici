@@ -1,0 +1,28 @@
+{
+  "pesnik": "stanislav-vinaver",
+  "id": "spasenje",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Спасење",
+  "revid": 146588,
+  "url": "https://sr.wikisource.org/wiki/%D0%A1%D0%BF%D0%B0%D1%81%D0%B5%D1%9A%D0%B5",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BF%D0%B0%D1%81%D0%B5%D1%9A%D0%B5&oldid=146588",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 30,
+  "godine": [
+    1922,
+    1955
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Спасење",
+    "одељак": "",
+    "аутор": "Станислав Винавер",
+    "година": "1922",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

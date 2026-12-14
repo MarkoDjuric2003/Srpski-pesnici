@@ -1,0 +1,27 @@
+{
+  "pesnik": "jovan-pacic",
+  "id": "tuga-za-ljubicom",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Туга за Љубицом",
+  "revid": 114911,
+  "url": "https://sr.wikisource.org/wiki/%D0%A2%D1%83%D0%B3%D0%B0_%D0%B7%D0%B0_%D0%89%D1%83%D0%B1%D0%B8%D1%86%D0%BE%D0%BC",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D0%B3%D0%B0_%D0%B7%D0%B0_%D0%89%D1%83%D0%B1%D0%B8%D1%86%D0%BE%D0%BC&oldid=114911",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 35,
+  "godine": [
+    1967,
+    1849
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Туга за Љубицом",
+    "одељак": "",
+    "аутор": "Јован Пачић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

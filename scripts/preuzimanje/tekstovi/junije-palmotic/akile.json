@@ -1,0 +1,24 @@
+{
+  "pesnik": "junije-palmotic",
+  "id": "akile",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Акиле",
+  "revid": 64642,
+  "url": "https://sr.wikisource.org/wiki/%D0%90%D0%BA%D0%B8%D0%BB%D0%B5",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%90%D0%BA%D0%B8%D0%BB%D0%B5&oldid=64642",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 16,
+  "godine": [],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "[[АКИЛЕ/Пролог|Пролог]]",
+    "наслов": "АКИЛЕ",
+    "одељак": "",
+    "аутор": "Џоно (Јуније) Палмотић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

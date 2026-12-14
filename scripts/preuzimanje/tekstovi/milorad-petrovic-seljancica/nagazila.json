@@ -1,0 +1,29 @@
+{
+  "pesnik": "milorad-petrovic-seljancica",
+  "id": "nagazila",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Нагазила",
+  "revid": 102094,
+  "url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BB%D0%B0",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BB%D0%B0&oldid=102094",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 12,
+  "godine": [
+    1898,
+    1921
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Нагазила",
+    "одељак": "",
+    "аутор": "Милорад М. Петровић",
+    "преводилац": "",
+    "година": "1898",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

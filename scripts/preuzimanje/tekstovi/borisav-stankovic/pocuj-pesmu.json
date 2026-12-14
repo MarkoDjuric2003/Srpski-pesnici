@@ -1,0 +1,29 @@
+{
+  "pesnik": "borisav-stankovic",
+  "id": "pocuj-pesmu",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Почуј песму",
+  "revid": 135584,
+  "url": "https://sr.wikisource.org/wiki/%D0%9F%D0%BE%D1%87%D1%83%D1%98_%D0%BF%D0%B5%D1%81%D0%BC%D1%83",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%87%D1%83%D1%98_%D0%BF%D0%B5%D1%81%D0%BC%D1%83&oldid=135584",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 20,
+  "godine": [
+    1896,
+    1927
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "* * * (Почуј песму)",
+    "одељак": "",
+    "аутор": "Борисав Станковић",
+    "преводилац": "",
+    "година": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

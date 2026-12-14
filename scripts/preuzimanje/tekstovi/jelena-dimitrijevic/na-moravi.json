@@ -1,0 +1,29 @@
+{
+  "pesnik": "jelena-dimitrijevic",
+  "id": "na-moravi",
+  "sajt": "sr.wikisource.org",
+  "stranica": "На Морави",
+  "revid": 140671,
+  "url": "https://sr.wikisource.org/wiki/%D0%9D%D0%B0_%D0%9C%D0%BE%D1%80%D0%B0%D0%B2%D0%B8",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%9C%D0%BE%D1%80%D0%B0%D0%B2%D0%B8&oldid=140671",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 12,
+  "godine": [
+    1900,
+    1945
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "На Морави",
+    "одељак": "",
+    "аутор": "Јелена Ј. Димитријевић",
+    "преводилац": "",
+    "година": "1900",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

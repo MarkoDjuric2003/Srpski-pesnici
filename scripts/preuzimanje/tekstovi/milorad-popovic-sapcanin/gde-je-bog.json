@@ -1,0 +1,27 @@
+{
+  "pesnik": "milorad-popovic-sapcanin",
+  "id": "gde-je-bog",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Где је Бог?",
+  "revid": 128222,
+  "url": "https://sr.wikisource.org/wiki/%D0%93%D0%B4%D0%B5_%D1%98%D0%B5_%D0%91%D0%BE%D0%B3%3F",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%93%D0%B4%D0%B5_%D1%98%D0%B5_%D0%91%D0%BE%D0%B3%3F&oldid=128222",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 33,
+  "godine": [
+    1860,
+    1895
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Где је Бог?",
+    "одељак": "",
+    "аутор": "Милорад Поповић Шапчанин",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

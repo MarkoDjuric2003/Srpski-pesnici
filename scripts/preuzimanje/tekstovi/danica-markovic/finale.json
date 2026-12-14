@@ -1,0 +1,27 @@
+{
+  "pesnik": "danica-markovic",
+  "id": "finale",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Finale",
+  "revid": 135404,
+  "url": "https://sr.wikisource.org/wiki/Finale",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=Finale&oldid=135404",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 24,
+  "godine": [
+    1919,
+    1932
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "-{Finale}-",
+    "одељак": "",
+    "аутор": "Даница Марковић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

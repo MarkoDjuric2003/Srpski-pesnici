@@ -1,0 +1,24 @@
+{
+  "pesnik": "laza-kostic",
+  "id": "sinoc",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Синоћ (Костић, 1862)",
+  "revid": 141634,
+  "url": "https://sr.wikisource.org/wiki/%D0%A1%D0%B8%D0%BD%D0%BE%D1%9B_(%D0%9A%D0%BE%D1%81%D1%82%D0%B8%D1%9B%2C_1862)",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B8%D0%BD%D0%BE%D1%9B_(%D0%9A%D0%BE%D1%81%D1%82%D0%B8%D1%9B%2C_1862)&oldid=141634",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 54,
+  "godine": [
+    1862,
+    1910
+  ],
+  "zaglavlje": {
+    "аутор": "Лаза Костић",
+    "година": "1862",
+    "наслов": "Синоћ"
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

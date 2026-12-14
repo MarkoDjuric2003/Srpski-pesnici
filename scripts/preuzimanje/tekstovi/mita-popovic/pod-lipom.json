@@ -1,0 +1,29 @@
+{
+  "pesnik": "mita-popovic",
+  "id": "pod-lipom",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Под липом",
+  "revid": 136024,
+  "url": "https://sr.wikisource.org/wiki/%D0%9F%D0%BE%D0%B4_%D0%BB%D0%B8%D0%BF%D0%BE%D0%BC",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%B4_%D0%BB%D0%B8%D0%BF%D0%BE%D0%BC&oldid=136024",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 12,
+  "godine": [
+    1866,
+    1893
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Под липом",
+    "одељак": "",
+    "аутор": "Исидор Ћирић",
+    "преводилац": "",
+    "година": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

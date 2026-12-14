@@ -1,0 +1,29 @@
+{
+  "pesnik": "mita-popovic",
+  "id": "raka-i-ruza",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Рака и ружа",
+  "revid": 145508,
+  "url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%BA%D0%B0_%D0%B8_%D1%80%D1%83%D0%B6%D0%B0",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%BA%D0%B0_%D0%B8_%D1%80%D1%83%D0%B6%D0%B0&oldid=145508",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 13,
+  "godine": [
+    1879,
+    1888
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Рака и ружа (''-{???}-'')",
+    "одељак": "",
+    "аутор": "Виктор Иго",
+    "преводилац": "Мита Поповић",
+    "година": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

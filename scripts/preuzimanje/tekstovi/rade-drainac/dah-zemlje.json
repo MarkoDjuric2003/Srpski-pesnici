@@ -1,0 +1,28 @@
+{
+  "pesnik": "rade-drainac",
+  "id": "dah-zemlje",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Дах земље",
+  "revid": 140773,
+  "url": "https://sr.wikisource.org/wiki/%D0%94%D0%B0%D1%85_%D0%B7%D0%B5%D0%BC%D1%99%D0%B5",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B0%D1%85_%D0%B7%D0%B5%D0%BC%D1%99%D0%B5&oldid=140773",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 11,
+  "godine": [
+    1940,
+    1943
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Дах земље",
+    "аутор": "Раде Драинац",
+    "преводилац": "",
+    "година": "1940",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

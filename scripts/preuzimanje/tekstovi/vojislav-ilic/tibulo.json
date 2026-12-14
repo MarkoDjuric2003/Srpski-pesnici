@@ -1,0 +1,28 @@
+{
+  "pesnik": "vojislav-ilic",
+  "id": "tibulo",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Тибуло",
+  "revid": 38072,
+  "url": "https://sr.wikisource.org/wiki/%D0%A2%D0%B8%D0%B1%D1%83%D0%BB%D0%BE",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A2%D0%B8%D0%B1%D1%83%D0%BB%D0%BE&oldid=38072",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "telo",
+  "stihova": 15,
+  "godine": [
+    1883
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Тибуло",
+    "одељак": "",
+    "аутор": "Војислав Илић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице",
+    "уклоњен наслов из првог реда"
+  ]
+}

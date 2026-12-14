@@ -1,0 +1,27 @@
+{
+  "pesnik": "nikanor-grujic",
+  "id": "moj-grob",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Мој гроб",
+  "revid": 115147,
+  "url": "https://sr.wikisource.org/wiki/%D0%9C%D0%BE%D1%98_%D0%B3%D1%80%D0%BE%D0%B1",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98_%D0%B3%D1%80%D0%BE%D0%B1&oldid=115147",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 26,
+  "godine": [
+    1964,
+    1887
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Мој гроб",
+    "одељак": "",
+    "аутор": "Никанор Грујић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

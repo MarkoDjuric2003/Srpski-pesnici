@@ -1,0 +1,29 @@
+{
+  "pesnik": "jovan-dragasevic",
+  "id": "caric",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Царић (Јован Драгашевић)",
+  "revid": 134522,
+  "url": "https://sr.wikisource.org/wiki/%D0%A6%D0%B0%D1%80%D0%B8%D1%9B_(%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%94%D1%80%D0%B0%D0%B3%D0%B0%D1%88%D0%B5%D0%B2%D0%B8%D1%9B)",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80%D0%B8%D1%9B_(%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%94%D1%80%D0%B0%D0%B3%D0%B0%D1%88%D0%B5%D0%B2%D0%B8%D1%9B)&oldid=134522",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 54,
+  "godine": [
+    1872,
+    1915
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Царић",
+    "одељак": "",
+    "аутор": "Јован Драгашевић",
+    "преводилац": "",
+    "година": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

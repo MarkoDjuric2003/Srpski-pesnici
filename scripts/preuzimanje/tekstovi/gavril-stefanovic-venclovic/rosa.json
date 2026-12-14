@@ -1,0 +1,27 @@
+{
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "rosa",
+  "sajt": "sr.wikisource.org",
+  "stranica": "РОСА",
+  "revid": 113222,
+  "url": "https://sr.wikisource.org/wiki/%D0%A0%D0%9E%D0%A1%D0%90",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%9E%D0%A1%D0%90&oldid=113222",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 10,
+  "godine": [
+    1972,
+    1749
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "РОСА",
+    "одељак": "",
+    "аутор": "Гаврил Стефановић Венцловић",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

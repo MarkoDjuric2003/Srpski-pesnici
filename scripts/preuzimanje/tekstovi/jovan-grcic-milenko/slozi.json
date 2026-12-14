@@ -1,0 +1,28 @@
+{
+  "pesnik": "jovan-grcic-milenko",
+  "id": "slozi",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Слози",
+  "revid": 41644,
+  "url": "https://sr.wikisource.org/wiki/%D0%A1%D0%BB%D0%BE%D0%B7%D0%B8",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BB%D0%BE%D0%B7%D0%B8&oldid=41644",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "telo",
+  "stihova": 21,
+  "godine": [
+    1864
+  ],
+  "zaglavlje": {
+    "претходна": "",
+    "следећа": "",
+    "наслов": "Слози",
+    "одељак": "",
+    "аутор": "Јован Грчић Миленко",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице",
+    "уклоњен наслов из првог реда"
+  ]
+}
