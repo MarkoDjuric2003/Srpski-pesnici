@@ -1,0 +1,51 @@
+{
+ "pesnik": "jovan-djordjevic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Јован Ђорђевић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Боже правде",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": null,
+   "stihova": 38,
+   "prvi_stih": "Боже правде, ти што спасе",
+   "godine": [],
+   "kategorije": [
+    "Химне"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{наслов}}",
+    "уклоњен шаблон {{википедија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Чучук-Стана",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 19,
+   "prvi_stih": "{{Навигација глава",
+   "godine": [
+    1884,
+    1900
+   ],
+   "kategorije": [
+    "Српска књижевност",
+    "Српске цртице",
+    "Жене"
+   ],
+   "upozorenja": [
+    "остао вики-маркап ([[ ]] или {{ }})",
+    "нема <poem>: узето цело тело странице"
+   ]
+  }
+ ]
+}

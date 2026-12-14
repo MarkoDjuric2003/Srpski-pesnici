@@ -1,0 +1,108 @@
+{
+ "pesnik": "dositej-obradovic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Доситеј Обрадовић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Востани Сербије",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 49,
+   "prvi_stih": "ПЈЕСНА НА ИНСУРЕКЦИЈУ СЕРБИЈАНОВ",
+   "godine": [
+    1804
+   ],
+   "kategorije": [
+    "Поезија",
+    "Доситеј Обрадовић",
+    "1804.",
+    "Родољубиве песме"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Живот и прикљученија",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "*Живот и прикљученија Димитрија Обрадовича наречног у калуђерству Доситеја њим и",
+   "godine": [
+    1783
+   ],
+   "kategorije": [
+    "Доситеј Обрадовић"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Љубезни Харалампије",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 50,
+   "prvi_stih": "Ево време златно и весело,",
+   "godine": [
+    1783,
+    1784
+   ],
+   "kategorije": [
+    "Писма",
+    "Доситеј Обрадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Све што мене окружава...",
+   "vrsta": "друго",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 3,
+   "prvi_stih": "1793.",
+   "godine": [
+    1793,
+    1964,
+    1811
+   ],
+   "kategorije": [
+    "Доситеј Обрадовић"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Езопове басне",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": null,
+   "stihova": 163,
+   "prvi_stih": "*Љубезна сербска јуносте!",
+   "godine": [],
+   "kategorije": [
+    "Басне",
+    "Доситеј Обрадовић"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  }
+ ]
+}

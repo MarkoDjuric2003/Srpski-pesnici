@@ -1,0 +1,120 @@
+{
+ "pesnik": "milorad-petrovic-seljancica",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Милорад М. Петровић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Бог да прости!",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Пео сам се на све горе",
+   "godine": [
+    1898,
+    1921
+   ],
+   "kategorije": [
+    "Милорад М. Петровић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Играле се делије",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Играле се делије",
+   "godine": [
+    1921
+   ],
+   "kategorije": [
+    "Српска поезија",
+    "Милорад М. Петровић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јесен стиже, дуњо моја",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 18,
+   "prvi_stih": "Јесен стиже, дуњо моја,",
+   "godine": [
+    1921
+   ],
+   "kategorije": [
+    "Милорад М. Петровић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Нагазила",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Нане нане ш’ће да прајим,",
+   "godine": [
+    1898,
+    1921
+   ],
+   "kategorije": [
+    "Милорад М. Петровић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "На омарини",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 19,
+   "prvi_stih": "Усијала се земља од сунчане јаре,",
+   "godine": [
+    1900,
+    1921
+   ],
+   "kategorije": [
+    "Милорад М. Петровић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Њој (Милорад М. Петровић)",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Жалим душо, жалићу до века, —",
+   "godine": [
+    1899,
+    1921
+   ],
+   "kategorije": [
+    "Милорад М. Петровић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

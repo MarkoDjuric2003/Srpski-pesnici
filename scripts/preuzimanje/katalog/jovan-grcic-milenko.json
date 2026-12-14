@@ -1,0 +1,2821 @@
+{
+ "pesnik": "jovan-grcic-milenko",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Јован Грчић Миленко",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Не бој ми се",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 25,
+   "prvi_stih": "Не бој ми се...",
+   "godine": [
+    1863
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кад сам био",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "Кад сам био...",
+   "godine": [
+    1863,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Питао сам",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 18,
+   "prvi_stih": "Питао сам...",
+   "godine": [
+    1864,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слози",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 26,
+   "prvi_stih": "Слози",
+   "godine": [
+    1864
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мојој вили (Ј.Г. Миленко)",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "== Напомене ==",
+   "godine": [
+    1864
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "На Давидовцу",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "== Напомене ==",
+   "godine": [],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Тужне песме",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "== Напомене ==",
+   "godine": [],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Заплакаће",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "== Напомене ==",
+   "godine": [
+    1865
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "У поноћи",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "== Напомене ==",
+   "godine": [],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Тужно сећање",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "== Напомене ==",
+   "godine": [
+    1865
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Љубичице",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 32,
+   "prvi_stih": "I",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Даници на нову годину",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 37,
+   "prvi_stih": "На ливади красној",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Љубичице (Ј.Г. Миленко)",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "Зелено брдо, зелена доља,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ево ти песме",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Ево ти песме, песмо моја!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Враголан славуј",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 31,
+   "prvi_stih": "Мили славујак",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мили санци",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 17,
+   "prvi_stih": "Сневао сам звезде, што ’но",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Болном злату",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "О, расклопи трепавице,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Птица на грани",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 53,
+   "prvi_stih": "Са истока ведра, мила,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Раздраганој браћи",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "Das Leben ist der Güter höchstes nicht.",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пламенови I—IV",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 472,
+   "prvi_stih": "Пламенови, пламенови,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кад кишица сипи",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 19,
+   "prvi_stih": "Шта ти с’ лепше чини, лане,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Растанак с драгом",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "Бледо вече задрхтало",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Коло Срданово",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 53,
+   "prvi_stih": "Ко то ситно коло води",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Миле сљанке",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "== Напомене ==",
+   "godine": [
+    1868,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пролеће усрећило пастира",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 48,
+   "prvi_stih": "Пастирче се замислило,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пролеће на гробљу",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 55,
+   "prvi_stih": "Сунце, мило сунце, што сијаш овде?",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пролог (Ј.Г. Миленко)",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 94,
+   "prvi_stih": "Здрављам те, српска беседо,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Предговор збирци од 1869",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 47,
+   "prvi_stih": "С књигом овом излазим први пут пред српску",
+   "godine": [
+    1869,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Песникова срећа",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 38,
+   "prvi_stih": "Што ме, брате, одговараш",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Моје селанце",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 29,
+   "prvi_stih": "Бела птица крај Дунава",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "На чесми",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 40,
+   "prvi_stih": "Стара чесма засузила",
+   "godine": [
+    1868,
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "1868."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Девојка и суза јој",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 9,
+   "prvi_stih": "Цурица је сузу лила,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Летња ноћ у Фрушкој Гори",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 49,
+   "prvi_stih": "I",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ох, како сам срећан био",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 37,
+   "prvi_stih": "Ох, како сам срећан био",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Путник (Ј.Г. Миленко)",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 29,
+   "prvi_stih": "Разбол’о се млади путник,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Несташна девојка",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "Бацала се девојчица снегом,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Стари звонар",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 29,
+   "prvi_stih": "Што је звоно заплакало?",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Заљубљена девојчица",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "Купала се два лабуда",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Одбијена грана",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 43,
+   "prvi_stih": "(Алегорија.)",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Заборављена вереница на самрти",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Куцај, срце, дуго куцат’ нећеш!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Млади Волујар",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 44,
+   "prvi_stih": "Пада киша каблом из облака,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пакосна девојка",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 14,
+   "prvi_stih": "Везак везла пакосна девојка:",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ивањско цвеће",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 76,
+   "prvi_stih": "I.",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сунце за гором",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 44,
+   "prvi_stih": "Јасно сунце узда’нуло",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Славујев сватовац на јорговану",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 9,
+   "prvi_stih": "»О, шта ми, птицо, сладиш",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Девојкин сватовац",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 18,
+   "prvi_stih": "Сви ће ми свати",
+   "godine": [
+    1868,
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "1868.",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Груда снега поврх планине",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 29,
+   "prvi_stih": "Заостала груда снега",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Убијен голуб",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 95,
+   "prvi_stih": "I.",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Регрут",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 66,
+   "prvi_stih": "I.",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прстен (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Младожењи прстен с руке спао,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сирочад",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "Снуждиле се до две сиротице",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Девојка и зумбул",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 11,
+   "prvi_stih": "Девојка је зумбул хтела брати,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шајка на Дунаву",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 18,
+   "prvi_stih": "Шајка плови тихо низ Дунаво..",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Задовољна река",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 85,
+   "prvi_stih": "Сунце седа, ветрић пири,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Девојка несрећне руке",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "Девојка је цвеће брала,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Девојка драгог куша",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 19,
+   "prvi_stih": "Ој, мој брато, моје злато,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Девојка драгог ишчекује",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 9,
+   "prvi_stih": "Што је цура на прозорић стала?",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звезда (Ј.Г. Миленко)",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 62,
+   "prvi_stih": "Ноћ jе тија, звезде трепћy,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Брига материна",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 8,
+   "prvi_stih": "Ужежи, ћерко, кандило!",
+   "godine": [
+    1868,
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "1868."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Бербанска ноћ",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 61,
+   "prvi_stih": "Месец се небом шеће,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пастиркино »младо« и »старо« сунце",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 9,
+   "prvi_stih": "Пастирка јутро воли,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мајкина душица",
+   "vrsta": "песма",
+   "odeljak": "I Село — Девојачке песме",
+   "zbirka": null,
+   "stihova": 10,
+   "prvi_stih": "„Ћери моја, мој милостан сине,",
+   "godine": [
+    1868,
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "1868."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Српски дан",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 13,
+   "prvi_stih": "Кад поносна зора сване,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мајко моја, српска славо!",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Мајко моја, српска славо!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Невера Вук",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 103,
+   "prvi_stih": "(Фантазија у очи Видов-дана.)",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Вилина суза",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 9,
+   "prvi_stih": "На чело моје, вило,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "О Видову дну",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 33,
+   "prvi_stih": "Хеј, Косово, јади наши!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Девет девојака",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 130,
+   "prvi_stih": "Питало се девет девојака,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Соколови",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 130,
+   "prvi_stih": "Кад се оно небо наоблачи",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Заход сунца",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 75,
+   "prvi_stih": "Убава Фрушко, милото моја!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Рајина суза",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 95,
+   "prvi_stih": "(Алегорија.)",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Светковина душе",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 102,
+   "prvi_stih": "Голема тама — а ноћца није,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Моја и њена срећа",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 17,
+   "prvi_stih": "У красном врту моје лепојке",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Попирни ветре, додирни лишће",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 27,
+   "prvi_stih": "Попирни ветре, додирни лишће,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Чедо вилино",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 80,
+   "prvi_stih": "Шта се оно витла под облаком?",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кандијот",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 33,
+   "prvi_stih": "Хај, Мустафо, крвопијо,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Три ковача",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 38,
+   "prvi_stih": "(Алегорија).",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Српкиње на збору",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 26,
+   "prvi_stih": "(У Н. Саду, 17 марта 1868).",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пехар (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 78,
+   "prvi_stih": "(Пунила га јава, испио га сан).",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Свети оци",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 13,
+   "prvi_stih": "Ко то сабор саборише?",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Тамо, тамо — преко Саве!",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 13,
+   "prvi_stih": "Куд ме вучеш, срце врело,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Усрећен јавор",
+   "vrsta": "песма",
+   "odeljak": "II Патриотске песме",
+   "zbirka": null,
+   "stihova": 10,
+   "prvi_stih": "На јавору лишће задрхтало...",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Моја добра и лепа девојчица",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Имам девојку",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сећање (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Сећаш ли се, чедо моје,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Срца куцање — драгог уздање",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 8,
+   "prvi_stih": "Сунашце сија, славујак пева,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кроз тијану",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 13,
+   "prvi_stih": "Кроз тиjану нојцу гледим",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "У зору (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Кад у зору славуј пева кроз горичин зелен вео,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Тебе нема",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Китњасто се коло, ено,",
+   "godine": [
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Роса и суза",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 9,
+   "prvi_stih": "На цветићу роса трепти,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Венац",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "Оплео сам венац бујни",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Моја ружа",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "Имам, браћо, једну ружу,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ох, како ми перо дрхће",
+   "vrsta": "песма",
+   "odeljak": "III Тужан љубавни спомен",
+   "zbirka": null,
+   "stihova": 8,
+   "prvi_stih": "Ох, како ми перо дршће!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пролетња зора (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Излетела зора, златокоса, ра̑на,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пролетњи дан",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 35,
+   "prvi_stih": "Ох, пролеће поносито,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Љубичице (Гле, долина загрила...)",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 10,
+   "prvi_stih": "Гле, долина загрлила",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Путници",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "Путник",
+   "godine": [
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Царска круна",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Красни цвете, царска круно,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шева",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 23,
+   "prvi_stih": "О, шево мила! Зашт’ небу лећеш",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пчела",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Полети, драга пчело, полети!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Зрачна свила",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "По зрачноме свету",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Висибаба",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 56,
+   "prvi_stih": "»Висибаба«, стара баба,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Љубимче пролећа",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 10,
+   "prvi_stih": "Ружо, љубимче мало, не вени,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Птице у гори",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 19,
+   "prvi_stih": "Горина децо, тице умилне!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Несташни дечаци",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 30,
+   "prvi_stih": "Лаку игру удесили",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Роса",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "Сјајна росо, на шареном цвећу!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Облаци (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "О, лакше, лакше, облаци мали,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пролеће вида девојку",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 122,
+   "prvi_stih": "I",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лахор и његове сасе",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 9,
+   "prvi_stih": "»Хеј, лахоре, лакше море!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ђурђев-дан",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 30,
+   "prvi_stih": "I",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Хајдуци на рочишту",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 33,
+   "prvi_stih": "Четобаша.",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ласте (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 32,
+   "prvi_stih": "»’Оди брже, Милче, ’оди:",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Киша пролетница на селу",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "На кровови сиромашни",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "После кише",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Ох, како сунце сија",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Дуга (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 23,
+   "prvi_stih": "— Гле дуге, децо! о, глете дуге!...",
+   "godine": [
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лепа бубарица",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 7,
+   "prvi_stih": "Бубарице, дангубице, куда ли ћеш, куда?",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Врбица (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 15,
+   "prvi_stih": "(Из мога детињства.)",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Коларић",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 70,
+   "prvi_stih": "У колара красна кола,",
+   "godine": [
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Тежакова песма у пролеће",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 40,
+   "prvi_stih": "Зелени се мио брег,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Опроштај (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "IV Пролеће",
+   "zbirka": null,
+   "stihova": 19,
+   "prvi_stih": "Па доста нек је, песмице моје!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мојој старој мајци",
+   "vrsta": "друго",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 2,
+   "prvi_stih": "== Извори ==",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Река",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 19,
+   "prvi_stih": "Реко, мила реко, камо се журиш?",
+   "godine": [
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Спомен (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 49,
+   "prvi_stih": "Ој! кад мајка мило дете",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Митров-дан",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Гора је мирна...",
+   "godine": [
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мојој срећи",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "И теби, срећо несрећна,",
+   "godine": [
+    1866,
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "1866."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Поточара",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 44,
+   "prvi_stih": "У зеленој дољи поточара мала",
+   "godine": [
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Доситију",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 25,
+   "prvi_stih": "На дан 15 августа 1867.",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "На гробу Бранка Радичевића",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 42,
+   "prvi_stih": "»Млого ’тео, млого започео,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јесење лишће",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "== Напомене ==",
+   "godine": [],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Венци",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 89,
+   "prvi_stih": "I",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Поговор збирци од 1869",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 13,
+   "prvi_stih": "Рекао сам у предговору, којега писах онда кад сам",
+   "godine": [
+    1869,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Бадњи-дан у туђини",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 115,
+   "prvi_stih": "Звездо моја на висини",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сирота девојка (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 81,
+   "prvi_stih": "Девојка Бога молила:",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шала и збиља",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Знаш, неверо, како си се клео:",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Две гранчице",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 37,
+   "prvi_stih": "Прелетеле преко мора",
+   "godine": [
+    1885,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "1885."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звоно (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 33,
+   "prvi_stih": "I",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Санак јаву посестрио",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 254,
+   "prvi_stih": "Кад на кули звоно плаче,",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Заљубљен гајдаш",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 60,
+   "prvi_stih": "Девојане ситно коло",
+   "godine": [
+    1971,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Брзојавне песме",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 53,
+   "prvi_stih": "I",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мозаик",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 307,
+   "prvi_stih": "Дар пријатељу моме, а песнику нашем",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мозаик (друга група)",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 69,
+   "prvi_stih": "I",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Себично дете",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 8,
+   "prvi_stih": "К'о дете ја сам хтео,",
+   "godine": [
+    1885,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Моје срце",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 8,
+   "prvi_stih": "Срце је моје слабо,",
+   "godine": [
+    1885,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Страсна недеља",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 38,
+   "prvi_stih": "Страсна недеља",
+   "godine": [],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Са Фрушке Горе",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 15,
+   "prvi_stih": "Са Фрушке Горе ...",
+   "godine": [
+    1904,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "У болести (Јован Грчић Миленко)",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 13,
+   "prvi_stih": "Надо моја — рашчупани венче!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Летњи снег",
+   "vrsta": "песма",
+   "odeljak": "V Разне песме",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "У лето снежак пао",
+   "godine": [
+    1872,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Змијина кошуљица",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Био један цар, па је боловао од љуте главобоље. Све се царство већ уплашило било",
+   "godine": [
+    1868,
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Беседа у Великој Кикинди",
+   "vrsta": "песма",
+   "odeljak": "Дописи",
+   "zbirka": null,
+   "stihova": 78,
+   "prvi_stih": "Хеј, Косово, туго наша!",
+   "godine": [
+    1875
+   ],
+   "kategorije": [
+    "Јован Грчић Миленко"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

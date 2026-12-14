@@ -1,0 +1,51 @@
+{
+ "pesnik": "medo-pucic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Медо Пуцић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Бродар (Медо Пуцић)",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 17,
+   "prvi_stih": "Ливорно, 1848.",
+   "godine": [
+    1847,
+    1882
+   ],
+   "kategorije": [
+    "Медо Пуцић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Живот (Медо Пуцић)",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 14,
+   "prvi_stih": "Шта je живот? њека л’јепа нада",
+   "godine": [
+    1847,
+    1882
+   ],
+   "kategorije": [
+    "Медо Пуцић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

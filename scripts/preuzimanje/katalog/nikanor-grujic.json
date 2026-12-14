@@ -1,0 +1,111 @@
+{
+ "pesnik": "nikanor-grujic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Никанор Грујић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Варалици нади",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 67,
+   "prvi_stih": "Куд нас мамиш с умиљатим лицем,",
+   "godine": [
+    1964,
+    1887
+   ],
+   "kategorije": [
+    "Никанор Грујић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Идеалу",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 29,
+   "prvi_stih": "Полету мисли виспрених, танког из",
+   "godine": [
+    1964,
+    1887
+   ],
+   "kategorije": [
+    "Никанор Грујић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мој гроб",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 26,
+   "prvi_stih": "Биће па ће проћи све то кано сан,",
+   "godine": [
+    1964,
+    1887
+   ],
+   "kategorije": [
+    "Никанор Грујић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прстен",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 35,
+   "prvi_stih": "Иди к драгој, међ високе, ој прстене, стене,",
+   "godine": [
+    1964,
+    1887
+   ],
+   "kategorije": [
+    "Никанор Грујић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сива магло...",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Сива магло, ти не падај на ме!",
+   "godine": [
+    1964,
+    1887
+   ],
+   "kategorije": [
+    "Никанор Грујић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+{
+ "pesnik": "stevan-vladislav-kacanski",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Стеван Владислав Каћански",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Хај",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "Де је србска Војводина?",
+   "godine": [
+    1861,
+    1890
+   ],
+   "kategorije": [
+    "Стеван Владислав Каћански",
+    "Родољубиве песме"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Збогом!...",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "Збогом, сунце мојих дана!",
+   "godine": [
+    1967,
+    1890
+   ],
+   "kategorije": [
+    "Стеван Владислав Каћански"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мој свет",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "Бог је из саме љубави",
+   "godine": [
+    1967,
+    1890
+   ],
+   "kategorije": [
+    "Стеван Владислав Каћански"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Моје срце (С.В. Каћански)",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 15,
+   "prvi_stih": "За чим бије срце моје?",
+   "godine": [
+    1847,
+    1890
+   ],
+   "kategorije": [
+    "Стеван Владислав Каћански"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ој облаци мутна ока",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 30,
+   "prvi_stih": "Ој облаци мутна ока,",
+   "godine": [
+    1872,
+    1890
+   ],
+   "kategorije": [
+    "Стеван Владислав Каћански"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

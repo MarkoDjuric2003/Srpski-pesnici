@@ -1,0 +1,31 @@
+{
+ "pesnik": "luka-milovanov-georgijevic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Лука Милованов Георгијевић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "На књижицу за новољетни дар",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 30,
+   "prvi_stih": "Дјечици младој",
+   "godine": [
+    1810,
+    1972,
+    1828
+   ],
+   "kategorije": [
+    "Лука Милованов Георгијевић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

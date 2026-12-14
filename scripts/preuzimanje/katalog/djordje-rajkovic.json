@@ -1,0 +1,121 @@
+{
+ "pesnik": "djordje-rajkovic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Ђорђе Рајковић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лошем певцу",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 8,
+   "prvi_stih": "Симу фале, ал’ сад нема,",
+   "godine": [
+    1860,
+    1886
+   ],
+   "kategorije": [
+    "Ђорђе Рајковић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лудо питање",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "„Одкуд вам толике",
+   "godine": [
+    1860,
+    1886
+   ],
+   "kategorije": [
+    "Ђорђе Рајковић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Књига за добре цели",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "Ој, некол’ко Срба!",
+   "godine": [
+    1860,
+    1886
+   ],
+   "kategorije": [
+    "Ђорђе Рајковић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Метафора",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 2,
+   "prvi_stih": "Ка’ деца се иста живе муж и жена, тако м’ вере!",
+   "godine": [
+    1860,
+    1886
+   ],
+   "kategorije": [
+    "Ђорђе Рајковић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Српске народне песме (женске)",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 298,
+   "prvi_stih": "== Српске народне песме (женске), већином их у Славонији скупио Ђорђе Рајковић. ",
+   "godine": [
+    1869
+   ],
+   "kategorije": [
+    "Збирке народних песама",
+    "Збирка песама Ђорђа Рајковића"
+   ],
+   "upozorenja": [
+    "уклоњена фуснота (<ref>)",
+    "уклоњен шаблон {{reflist}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Камен и црв",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": null,
+   "stihova": 29,
+   "prvi_stih": "„Вељим шумом излила се",
+   "godine": [
+    1860,
+    1886
+   ],
+   "kategorije": [
+    "Иван Крилов",
+    "Ђорђе Рајковић",
+    "Преводи"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

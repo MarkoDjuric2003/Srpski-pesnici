@@ -1,0 +1,110 @@
+{
+ "pesnik": "vasilije-zivkovic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Васа Живковић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Љубопевац",
+   "vrsta": "друго",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 3,
+   "prvi_stih": "1839.",
+   "godine": [],
+   "kategorije": [
+    "Васа Живковић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{википедија}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Младој невести",
+   "vrsta": "друго",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 3,
+   "prvi_stih": "1845.",
+   "godine": [],
+   "kategorije": [
+    "Васа Живковић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{википедија}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "У ноћи (Васа Живковић)",
+   "vrsta": "друго",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 3,
+   "prvi_stih": "1857.",
+   "godine": [],
+   "kategorije": [
+    "Васа Живковић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{википедија}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Цвет (Васа Живковић)",
+   "vrsta": "друго",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 3,
+   "prvi_stih": "Октобра 1842.",
+   "godine": [
+    1842,
+    1964
+   ],
+   "kategorije": [
+    "Васа Живковић",
+    "Поезија"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{википедија}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Милетићева песма",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 6,
+   "prvi_stih": "Орао кликће са висине,",
+   "godine": [
+    1891
+   ],
+   "kategorije": [
+    "Поезија",
+    "Српска поезија",
+    "Српска уметничка поезија",
+    "Родољубиве песме",
+    "Васа Живковић"
+   ],
+   "upozorenja": []
+  }
+ ]
+}

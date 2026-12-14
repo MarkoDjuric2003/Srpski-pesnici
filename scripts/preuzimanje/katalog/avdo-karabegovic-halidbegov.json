@@ -1,0 +1,44 @@
+{
+ "pesnik": "avdo-karabegovic-halidbegov",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Авдо Карабеговић Халидбегов",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ох, та љубим те...",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "Ох, та љубим те,",
+   "godine": [
+    1908
+   ],
+   "kategorije": [
+    "Авдо Карабеговић Халидбегов"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "У очи Видова 1898.",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "Што то тутњи са далеких страна?",
+   "godine": [
+    1898,
+    1908
+   ],
+   "kategorije": [
+    "Авдо Карабеговић Халидбегов"
+   ],
+   "upozorenja": []
+  }
+ ]
+}

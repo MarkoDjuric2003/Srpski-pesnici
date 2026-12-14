@@ -1,0 +1,462 @@
+{
+ "pesnik": "junije-palmotic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Џоно (Јуније) Палмотић",
+  "hr": "Autor:Junije Palmotić",
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Atalanta",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 51,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [],
+   "kategorije": [
+    "Atalanta"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pavlimir",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 23,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [
+    1632
+   ],
+   "kategorije": [
+    "Pavlimir"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Акиле",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Пролог: ПРОТЕО",
+   "godine": [],
+   "kategorije": [
+    "Акиле"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Natjecanje Ajača i Ulisa za oružje Akilovo",
+   "vrsta": "друго",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 0,
+   "prvi_stih": "",
+   "godine": [],
+   "kategorije": [
+    "Џоно (Јуније) Палмотић"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{stih}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 42,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 54,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 40,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 44,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Captislava",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 59,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 56,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ипсипиле",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "Јуније Палмотић:",
+   "godine": [],
+   "kategorije": [
+    "Ипсипиле"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 27,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Glas",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "=== Rukopisi ===",
+   "godine": [],
+   "kategorije": [
+    "Дубровачка драма",
+    "Џоно (Јуније) Палмотић",
+    "Српскa драма"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{stih}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Kolombo",
+   "vrsta": "друго",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 3,
+   "prvi_stih": "KOLOMBO",
+   "godine": [],
+   "kategorije": [
+    "Дубровачка драма",
+    "Џоно (Јуније) Палмотић",
+    "Српскa драма"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{stih}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 40,
+   "prvi_stih": "Јуније Палмотић:",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "O rijeko, ka tvoreć",
+   "vrsta": "друго",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 1,
+   "prvi_stih": "hr:O rijeko, ka tvoreć",
+   "godine": [
+    1657
+   ],
+   "kategorije": [
+    "Џоно (Јуније) Палмотић"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{stih}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Muze na piru",
+   "vrsta": "друго",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 2,
+   "prvi_stih": "Muze na piru",
+   "godine": [],
+   "kategorije": [
+    "Џоно (Јуније) Палмотић"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{stih}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Gomnaida",
+   "vrsta": "друго",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 2,
+   "prvi_stih": "Gomnaida",
+   "godine": [],
+   "kategorije": [
+    "Џоно (Јуније) Палмотић"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{stih}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Kraljici Kristini",
+   "vrsta": "друго",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 2,
+   "prvi_stih": "Kraljici Kristini",
+   "godine": [],
+   "kategorije": [
+    "Џоно (Јуније) Палмотић"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{stih}}",
+    "уклоњен шаблон {{поезија}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Kristijada",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 32,
+   "prvi_stih": "CHRISTIADE",
+   "godine": [],
+   "kategorije": [
+    "Atalanta"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pavlimir",
+   "vrsta": "песма",
+   "odeljak": "Drame",
+   "zbirka": null,
+   "stihova": 23,
+   "prvi_stih": "Junije Palmotić:",
+   "godine": [
+    1632
+   ],
+   "kategorije": [
+    "Pavlimir",
+    "Hrvatsko 17. stoljeće"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "O rieko, ka tvoreć'",
+   "vrsta": "песма",
+   "odeljak": "Pjesme",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "O rieko, ka tvoreć' romone svim mile,",
+   "godine": [],
+   "kategorije": [
+    "Hrvatsko 17. stoljeće"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Muze na piru",
+   "vrsta": "друго",
+   "odeljak": "Pjesme",
+   "zbirka": null,
+   "stihova": 1,
+   "prvi_stih": "sr:Muze na piru",
+   "godine": [],
+   "kategorije": [
+    "Hrvatska poezija",
+    "Hrvatsko 17. stoljeće"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{stih}}",
+    "уклоњен шаблон {{poezija}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Gomnaida",
+   "vrsta": "песма",
+   "odeljak": "Pjesme",
+   "zbirka": null,
+   "stihova": 630,
+   "prvi_stih": "Govnušinu pripijevati",
+   "godine": [],
+   "kategorije": [
+    "Hrvatsko 17. stoljeće"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "In obitu Michaelis Gradii epicedion Junii Palmottae",
+   "vrsta": "друго",
+   "odeljak": "Pjesme",
+   "zbirka": null,
+   "stihova": 1,
+   "prvi_stih": "sr:In obitu Michaelis Gradii Epicedion Junii Palmottae",
+   "godine": [
+    1995
+   ],
+   "kategorije": [
+    "Hrvatska poezija",
+    "Hrvatsko 17. stoljeće"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{stih}}",
+    "уклоњен шаблон {{poezija}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Kraljici Kristini",
+   "vrsta": "песма",
+   "odeljak": "Pjesme",
+   "zbirka": null,
+   "stihova": 44,
+   "prvi_stih": "O Kristina, ke svud pieva",
+   "godine": [],
+   "kategorije": [
+    "Hrvatsko 17. stoljeće"
+   ],
+   "upozorenja": []
+  }
+ ]
+}

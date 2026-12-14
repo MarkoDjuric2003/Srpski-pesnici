@@ -1,0 +1,50 @@
+{
+ "pesnik": "rade-drainac",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Раде Драинац (Радојко Јовановић)",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Банкет (збирка)",
+   "vrsta": "друго",
+   "odeljak": "Збирке",
+   "zbirka": null,
+   "stihova": 0,
+   "prvi_stih": "",
+   "godine": [
+    1930
+   ],
+   "kategorije": [
+    "Раде Драинац"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{poezija}}",
+    "уклоњен шаблон {{redakcija}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Дах земље",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 11,
+   "prvi_stih": "Једном,",
+   "godine": [
+    1940,
+    1943
+   ],
+   "kategorije": [
+    "Раде Драинац"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

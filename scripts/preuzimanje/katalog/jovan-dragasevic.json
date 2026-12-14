@@ -1,0 +1,30 @@
+{
+ "pesnik": "jovan-dragasevic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Јован Драгашевић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Царић (Јован Драгашевић)",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 54,
+   "prvi_stih": "Тице свакојаке: косови и чавке",
+   "godine": [
+    1872,
+    1915
+   ],
+   "kategorije": [
+    "Јован Драгашевић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

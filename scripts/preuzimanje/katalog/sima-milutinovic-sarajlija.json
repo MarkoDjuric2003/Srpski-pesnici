@@ -1,0 +1,90 @@
+{
+ "pesnik": "sima-milutinovic-sarajlija",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Сима Милутиновић Сарајлија",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пјеванија црногорска и херцеговачка",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 175,
+   "prvi_stih": "Сима Милутиновић Сарајлија, Пјеванија црногорска и херцеговачка, приредио Добрил",
+   "godine": [
+    1990,
+    1837
+   ],
+   "kategorije": [
+    "Збирке народних песама",
+    "Пјеванија црногорска и херцеговачка"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мото",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 14,
+   "prvi_stih": "на серпску перву Пјеснарицу",
+   "godine": [
+    1964,
+    1847
+   ],
+   "kategorije": [
+    "Сима Милутиновић Сарајлија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Непознатој",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 18,
+   "prvi_stih": "(У Скели под Видином смишљена)",
+   "godine": [
+    1817,
+    1964,
+    1847
+   ],
+   "kategorije": [
+    "Сима Милутиновић Сарајлија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Разврат",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "Шта је слава и јунаштво,",
+   "godine": [
+    1817,
+    1964,
+    1847
+   ],
+   "kategorije": [
+    "Сима Милутиновић Сарајлија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

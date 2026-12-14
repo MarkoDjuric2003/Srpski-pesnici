@@ -1,0 +1,744 @@
+{
+ "pesnik": "ljubomir-nenadovic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Љубомир Ненадовић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јуначки одговор",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Пружило се поље равно",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лаури",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 62,
+   "prvi_stih": "VI",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Морске песме",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 117,
+   "prvi_stih": "-{I.}-",
+   "godine": [
+    1859,
+    1860
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Последња песма",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 88,
+   "prvi_stih": "Ходи ми, ходи, стара лиро моја,",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ал’",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 9,
+   "prvi_stih": "Небо, земља, месец, сунце сјајно,",
+   "godine": [
+    1889,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Бој петлова",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 249,
+   "prvi_stih": "Пет’о петлу поручује",
+   "godine": [
+    1889,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Босна",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 4,
+   "prvi_stih": "Босна може да се односи на:",
+   "godine": [],
+   "kategorije": [],
+   "upozorenja": [
+    "уклоњен шаблон {{вишезначна одредница}}",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Венац (Љубомир Ненадовић)",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "„Пастири, пастири!",
+   "godine": [
+    1889,
+    1844,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ветру с Косова",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 38,
+   "prvi_stih": "Духај, ветре, духај тио,",
+   "godine": [
+    1889,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Две руже (Љубомир Ненадовић)",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 8,
+   "prvi_stih": "Ружо бела, вода те однела,",
+   "godine": [
+    1847,
+    1912,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Доситејева реч",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 46,
+   "prvi_stih": "Кад последњи часак куцне,",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Задовољство (Љубомир Ненадовић)",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Ао празна моја мисли,",
+   "godine": [
+    1843,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Једној Пољкињи",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 64,
+   "prvi_stih": "О девојко, сузна лица,",
+   "godine": [
+    1846,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кнез Лазар",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Ноћ престаје, зора свиће,",
+   "godine": [
+    1844,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Марко",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 40,
+   "prvi_stih": "Над Прилипом небо ведро,",
+   "godine": [
+    1844,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мрав (Љубомир Ненадовић)",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 8,
+   "prvi_stih": "Који створи небо, земљу,",
+   "godine": [
+    1844,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Надежда",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Кад надежде нема човек,",
+   "godine": [
+    1843,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Невиност",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Уснила сам ноћас",
+   "godine": [
+    1844,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Нећу чекати",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Лука широка,",
+   "godine": [
+    1844,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ништа",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 56,
+   "prvi_stih": "Грешни људи, зар мислите",
+   "godine": [
+    1846,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Остављена (Љубомир Ненадовић)",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Тихо ветрић око мене шушти,",
+   "godine": [
+    1846,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Острву Ригену",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Збогом, збогом, навек збогом,",
+   "godine": [
+    1846,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Песма жалосна",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 70,
+   "prvi_stih": "Браћо тужна, приближ’те се амо,",
+   "godine": [
+    1847,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Под воћком",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 80,
+   "prvi_stih": "Воћко мила, воћко млада,",
+   "godine": [
+    1847,
+    1912,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Походе",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 22,
+   "prvi_stih": "Сестра се брату жалила:",
+   "godine": [
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Приморју",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 40,
+   "prvi_stih": "Ој Приморје мило моје",
+   "godine": [
+    1845,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пролеће (Љубомир Ненадовић)",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Веће преста бурно време,",
+   "godine": [
+    1843,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Роса (Љубомир Ненадовић)",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 25,
+   "prvi_stih": "Прозерпина Церере",
+   "godine": [
+    1843,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сласт у отрову",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "Час за часом страшниј’ куца",
+   "godine": [
+    1844,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сонет г. Мишељу",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 14,
+   "prvi_stih": "О ти! што си чувства подигао наша,",
+   "godine": [
+    1847,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Теби само",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Ново лето нови дан времена,",
+   "godine": [
+    1848,
+    1912,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Уздисај из вароши",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 48,
+   "prvi_stih": "Пастирски је живот радост",
+   "godine": [
+    1846,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Учитељ и црквењак",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Нек је тако, Миловане,",
+   "godine": [
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Црногорски ускок",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Заклела ме мајка",
+   "godine": [
+    1843,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шта желиш?",
+   "vrsta": "песма",
+   "odeljak": "Свеска прва",
+   "zbirka": null,
+   "stihova": 48,
+   "prvi_stih": "Прође и оде година стара,",
+   "godine": [
+    1846,
+    1892,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић",
+    "Адам Мицкјевич"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Гавран и лисица",
+   "vrsta": "песма",
+   "odeljak": "Свеска друга",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Са комадом меса, а у кљуну своме,",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лав и миш (Љубомир Ненадовић)",
+   "vrsta": "песма",
+   "odeljak": "Свеска друга",
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "Млада децо! Чујте приповетку једну",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Обштинска кућа",
+   "vrsta": "песма",
+   "odeljak": "Свеска трећа",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Просуло се вино из Маркове чаше,",
+   "godine": [
+    1866,
+    1895
+   ],
+   "kategorije": [
+    "Љубомир Ненадовић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  }
+ ]
+}

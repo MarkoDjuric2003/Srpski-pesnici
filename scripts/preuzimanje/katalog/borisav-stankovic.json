@@ -1,0 +1,524 @@
+{
+ "pesnik": "borisav-stankovic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Борисав Станковић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Почуј песму",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Почуј песму слатка мира,",
+   "godine": [
+    1896,
+    1927
+   ],
+   "kategorije": [
+    "Борисав Станковић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Из старог јеванђеља",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 4,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ђурђевдан (Борисав Станковић)",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 71,
+   "prvi_stih": "Ако икада срце заболи, душа се раздрага и слатка ту га обузме душе  то је при у",
+   "godine": [
+    1999
+   ],
+   "kategorije": [
+    "Борисав Станковић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прва суза",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 85,
+   "prvi_stih": "Чим дође недеља или други који празничан дан, после ручка, за време највеће врел",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић",
+    "Из старог јеванђеља"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "У ноћи (Борислав Станковић)",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 90,
+   "prvi_stih": "На њиви је седесањивим погледом у топлу, тамну ноћ. По пољу, свуда око ње, виђах",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Станоја",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 79,
+   "prvi_stih": "Цела га је чаршија и доња махала знала. Кад дође пазарни дан, узајми ма од кога ",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Увела ружа",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 263,
+   "prvi_stih": "I",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић",
+    "Из старог јеванђеља"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 29,
+   "prvi_stih": "{{Навигација глава",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић",
+    "Божји људи"
+   ],
+   "upozorenja": [
+    "остао вики-маркап ([[ ]] или {{ }})",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/I Задужница",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/II Манасије",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/III Љубав и наза",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/IV Таја",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/V Митка",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/VI Бекче",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/VII",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 17,
+   "prvi_stih": "{{Навигација глава",
+   "godine": [],
+   "kategorije": [
+    "Божји људи"
+   ],
+   "upozorenja": [
+    "остао вики-маркап ([[ ]] или {{ }})",
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/VIII Биљарица",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/IX Парапута",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/X Јован",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XI Менко",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XII Цопа",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XIII Станко „чисто брашно“",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XIV Ч'а Михајло",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XV Масе",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XVI Марко",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XVII",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XVIII Луди Стеван",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XIX Деда Веса",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XX",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи/XXI",
+   "vrsta": "збирка",
+   "odeljak": "Приповетке",
+   "broj_veza": 3,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи (верзија)",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "I Задушница (верзија)",
+   "godine": [],
+   "kategorije": [],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божји људи (верзија)/I Задушница (верзија)",
+   "vrsta": "друго",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 88,
+   "prvi_stih": "Једна пада у зиму, друга у лето, пред летњег св. Николу. А то је онда кад",
+   "godine": [],
+   "kategorije": [],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Стари дани",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 98,
+   "prvi_stih": "Шта има сад тамо да видите? Ништа. Проста, мала варошица, опкољена виноградима и",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Риста кријумчар",
+   "vrsta": "друго",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 0,
+   "prvi_stih": "",
+   "godine": [],
+   "kategorije": [
+    "Риста кријумчар"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Баба Стана",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 45,
+   "prvi_stih": "Баба-Стана је живела толико, да је готово и себе преживела. Давно су у ње изумрл",
+   "godine": [
+    1894,
+    1897,
+    1908
+   ],
+   "kategorije": [
+    "Радоје Домановић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Стојанке, бела Врањанке",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 19,
+   "prvi_stih": "Стојанке, бела Врањанке",
+   "godine": [],
+   "kategorije": [
+    "Изворне песме",
+    "Станиша Стошић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Његова Белка",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 35,
+   "prvi_stih": "Драги отац!",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Наступ",
+   "vrsta": "песма",
+   "odeljak": "Приповетке",
+   "zbirka": null,
+   "stihova": 9,
+   "prvi_stih": "Кад неко добије изненада грчеве у стомаку, таква болест се назива наступ.",
+   "godine": [
+    1982
+   ],
+   "kategorije": [
+    "Народне басме и бајања"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{font color}}",
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Коштана",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 5,
+   "prvi_stih": "Лица",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић",
+    "Коштана"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ташана",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 6,
+   "prvi_stih": "Лица",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић",
+    "Ташана"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јовча",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": null,
+   "stihova": 25,
+   "prvi_stih": "ЛИЦА:",
+   "godine": [
+    1927
+   ],
+   "kategorije": [
+    "Јовча"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Нечиста крв",
+   "vrsta": "песма",
+   "odeljak": "Романи",
+   "zbirka": null,
+   "stihova": 34,
+   "prvi_stih": "Садржај:",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић",
+    "Нечиста крв"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето цело тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Газда Младен",
+   "vrsta": "песма",
+   "odeljak": "Романи",
+   "zbirka": null,
+   "stihova": 19,
+   "prvi_stih": "{{Навигација глава",
+   "godine": [],
+   "kategorije": [
+    "Борисав Станковић",
+    "Газда Младен"
+   ],
+   "upozorenja": [
+    "остао вики-маркап ([[ ]] или {{ }})",
+    "нема <poem>: узето цело тело странице"
+   ]
+  }
+ ]
+}

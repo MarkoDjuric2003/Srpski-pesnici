@@ -1,0 +1,864 @@
+{
+ "pesnik": "milan-rakic",
+ "preuzeto": "2026-12-14",
+ "autor": {
+  "sr": "Аутор:Милан Ракић",
+  "hr": null,
+  "bs": null
+ },
+ "radovi": [
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Песнику",
+   "vrsta": "песма",
+   "odeljak": "Дела",
+   "zbirka": null,
+   "stihova": 13,
+   "prvi_stih": "Господ ти је дао свету искру. Кресни,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кондир",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 25,
+   "prvi_stih": "Почује драга, речи искрене и јасне",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Серенада",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 78,
+   "prvi_stih": "I",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Чежња (Милан Ракић)",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Данас ћу ти дати, када вече падне,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сетна песма",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Дошло је време кад нам коса седи,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Љубавна песма",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 26,
+   "prvi_stih": "Шуме бокори цветног јоргована,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Искрена песма",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "О склопи усне, не говори, ћути,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Варијације",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 42,
+   "prvi_stih": "Твоје је лице као љупка фреска",
+   "godine": [
+    1905,
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Далида",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Ко печат сам те метнуо на срце,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "На једном примерку",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 17,
+   "prvi_stih": "„CYRANO DE BERGERAC“",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Поносна песма",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 33,
+   "prvi_stih": "Безбројне су очи по твом стасу пале",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кинески мадригали",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 14,
+   "prvi_stih": "Celle que j’aime est â prêsent en Chine",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Призив",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Помени ме у молитвама твојим",
+   "godine": [
+    1967,
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Чекање (Милан Ракић)",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "Чекам у сенци једног старог дуда",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сентиментална песма",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "По месецу ти шаљем уздах један,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Очајна песма",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Упиј се у мене загрљајем једним,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лепота (Милан Ракић)",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Јест, нема на теби ниједнога дела",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић",
+    "Љубавна поезија",
+    "Српска љубавна поезија"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Обнова",
+   "vrsta": "песма",
+   "odeljak": "Љубавне песме",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Хоћу на једноме свечаном опелу",
+   "godine": [
+    1967,
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Силно задовољство",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Ја имам часова дугог очајања,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Зимска ноћ",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 18,
+   "prvi_stih": "Пало је иње. Ко сабласти беле,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Као бајка",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Хтео бих једну ноћ кад месец куња,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Долап",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 44,
+   "prvi_stih": "Ја знам један долап. Црн, гломазан, труо,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Роса пада",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Небо је сиво, месец блед,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Драгим покојницима",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 25,
+   "prvi_stih": "Верујем да негде ван нашега круга,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сонети",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 46,
+   "prvi_stih": "I",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мутна импресија",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Данас, драга моја, пољем пада слана,",
+   "godine": [
+    1967,
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Жеља (Милан Ракић)",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 34,
+   "prvi_stih": "Кад и мени дође час да мрети треба,",
+   "godine": [
+    1967,
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Површни утисци",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 46,
+   "prvi_stih": "I",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Једној покојници",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Oскудна природа роднога ти краја,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Старост",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 48,
+   "prvi_stih": "I",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Обична песма",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "Наша је љубав била кратког века,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Једна жеља",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 25,
+   "prvi_stih": "Ја бих, у ноћима страшног искушења,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прелазно поколење",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Господ је тако хтео да ме створи",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "У квргама",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "У кврге су ме бацили, о срама!",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Туга (Милан Ракић)",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "У ведрој ноћи, покрај мене,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мисао (Милан Ракић)",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 32,
+   "prvi_stih": "Ја поимам добро неминовност зала,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Освит",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "Кад дође ноћ и широм целог света",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Суморни дани",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 58,
+   "prvi_stih": "I",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Три писма",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 96,
+   "prvi_stih": "I",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Орхидеја",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "Кад сам те видо крај мирисиих леја,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Помрчина",
+   "vrsta": "песма",
+   "odeljak": "Друге песме",
+   "zbirka": null,
+   "stihova": 71,
+   "prvi_stih": "I",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Божур",
+   "vrsta": "песма",
+   "odeljak": "Косовски циклус",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Како је лепа ова ноћ! Гле, свуда,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Симонида",
+   "vrsta": "песма",
+   "odeljak": "Косовски циклус",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "(Фреска у Грачаници)",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "На Гази-Местану",
+   "vrsta": "песма",
+   "odeljak": "Косовски циклус",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Силни оклопници, без мане и страха,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић",
+    "Родољубиве песме"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Наслеђе",
+   "vrsta": "песма",
+   "odeljak": "Косовски циклус",
+   "zbirka": null,
+   "stihova": 24,
+   "prvi_stih": "Ја осећам данас да у мени тече",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јефимија",
+   "vrsta": "песма",
+   "odeljak": "Косовски циклус",
+   "zbirka": null,
+   "stihova": 20,
+   "prvi_stih": "Јефимија, ћерка господара Драме",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Напуштена црква",
+   "vrsta": "песма",
+   "odeljak": "Косовски циклус",
+   "zbirka": null,
+   "stihova": 14,
+   "prvi_stih": "Лежи стара слика распетога Христа.",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Минаре",
+   "vrsta": "песма",
+   "odeljak": "Косовски циклус",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Стрчи минаре изнад црних кућа,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Опроштајна песма",
+   "vrsta": "песма",
+   "odeljak": "Опроштајна песма",
+   "zbirka": null,
+   "stihova": 48,
+   "prvi_stih": "Ево ме, Госпо, након триест лета",
+   "godine": [
+    1929,
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "На Капитолу",
+   "vrsta": "песма",
+   "odeljak": "Објављене после песникове смрти",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Ко огромна сабласт Вечна Варош спава,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "* * * (Тај огромни месец лимунове боје)",
+   "vrsta": "песма",
+   "odeljak": "Објављене после песникове смрти",
+   "zbirka": null,
+   "stihova": 29,
+   "prvi_stih": "*  *  *",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јасика",
+   "vrsta": "песма",
+   "odeljak": "Објављене после песникове смрти",
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "Над крововима небо сиво,",
+   "godine": [
+    1938
+   ],
+   "kategorije": [
+    "Милан Ракић"
+   ],
+   "upozorenja": []
+  }
+ ]
+}
