@@ -4,7 +4,7 @@
   "prezime_za_sortiranje": "Обрадовић",
   "rodjen": {
     "godina": 1739,
-    "priblizno": false
+    "priblizno": true
   },
   "umro": {
     "godina": 1811,

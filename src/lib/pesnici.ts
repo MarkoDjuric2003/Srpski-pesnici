@@ -6,16 +6,16 @@ export interface Godina {
   tekst?: string;
 }
 
-/** „1876“, „око 1680“, „после 1749“. */
+/** „1876“, „око 1680“, „после 1749“; približna godina bez zapisa iz tabele → „око 1871“. */
 export function godinaTekst(g: Godina): string {
-  return g.tekst ?? String(g.godina);
+  return g.tekst ?? (g.priblizno ? `око ${g.godina}` : String(g.godina));
 }
 
 /** „1876–1938“ ili „око 1680 – после 1749“. */
 export function zivotTekst(rodjen: Godina, umro: Godina): string {
   const a = godinaTekst(rodjen);
   const b = godinaTekst(umro);
-  return rodjen.tekst || umro.tekst ? `${a} – ${b}` : `${a}–${b}`;
+  return rodjen.priblizno || umro.priblizno ? `${a} – ${b}` : `${a}–${b}`;
 }
 
 export interface MestoZaPrikaz {

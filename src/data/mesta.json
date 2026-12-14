@@ -50,6 +50,20 @@
     "wikidata": "Q2186284"
   },
   {
+    "id": "budim",
+    "naziv": "Будим",
+    "lat": 47.46667,
+    "lon": 19.05,
+    "wikidata": "Q193478"
+  },
+  {
+    "id": "budimpesta",
+    "naziv": "Будимпешта",
+    "lat": 47.49833,
+    "lon": 19.04083,
+    "wikidata": "Q1781"
+  },
+  {
     "id": "bukovac",
     "naziv": "Буковац",
     "odrednica": "код Петроварадина",

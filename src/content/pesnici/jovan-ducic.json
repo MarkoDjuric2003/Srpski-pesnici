@@ -4,7 +4,7 @@
   "prezime_za_sortiranje": "Дучић",
   "rodjen": {
     "godina": 1871,
-    "priblizno": false
+    "priblizno": true
   },
   "umro": {
     "godina": 1943,

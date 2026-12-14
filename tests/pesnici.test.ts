@@ -16,6 +16,7 @@ test('slug: latinica bez dijakritika', () => {
 test('godine i život', () => {
   assert.equal(godinaTekst({ godina: 1876, priblizno: false }), '1876');
   assert.equal(godinaTekst({ godina: 1680, priblizno: true, tekst: 'око 1680' }), 'око 1680');
+  assert.equal(godinaTekst({ godina: 1871, priblizno: true }), 'око 1871');
   assert.equal(zivotTekst({ godina: 1876, priblizno: false }, { godina: 1938, priblizno: false }), '1876–1938');
   assert.equal(
     zivotTekst({ godina: 1680, priblizno: true, tekst: 'око 1680' }, { godina: 1749, priblizno: true, tekst: 'после 1749' }),

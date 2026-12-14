@@ -120,11 +120,15 @@ for (const red of pesnici.slice(1)) {
   const putanja = join(FOLDER_PESNIKA, `${id}.json`);
   const stari = existsSync(putanja) ? JSON.parse(readFileSync(putanja, 'utf8')) : {};
 
+  // Kad beleška kaže da godina rođenja nije sigurna (npr. Dositej, Dučić), godina se označava kao približna.
+  const rodj = godina(rodjen, upozorenja, ime);
+  if (rodj && /година рођења/.test(napomena)) rodj.priblizno = true;
+
   const zapis = {
     id,
     ime,
     prezime_za_sortiranje: prezimeZaSortiranje(ime),
-    rodjen: godina(rodjen, upozorenja, ime),
+    rodjen: rodj,
     umro: godina(umro, upozorenja, ime),
     mesto_rodjenja: mr ? idMesta(mr) : null,
     ...(mr?.nesigurno ? { mesto_rodjenja_nesigurno: true } : {}),

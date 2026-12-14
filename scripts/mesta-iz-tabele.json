@@ -118,10 +118,6 @@
         "uloga": "smrt"
       },
       {
-        "pesnik": "mita-popovic",
-        "uloga": "smrt"
-      },
-      {
         "pesnik": "milan-kujundzic-aberdar",
         "uloga": "rodjenje"
       },
@@ -179,10 +175,6 @@
       },
       {
         "pesnik": "stevan-m-lukovic",
-        "uloga": "rodjenje"
-      },
-      {
-        "pesnik": "stevan-m-lukovic",
         "uloga": "smrt"
       },
       {
@@ -223,12 +215,16 @@
       {
         "pesnik": "jovan-pacic",
         "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "mita-popovic",
+        "uloga": "rodjenje"
       }
     ]
   },
   {
-    "id": "pesta",
-    "naziv": "Пешта",
+    "id": "budim",
+    "naziv": "Будим",
     "odrednica": null,
     "pesnici": [
       {
@@ -236,7 +232,7 @@
         "uloga": "smrt"
       },
       {
-        "pesnik": "mihailo-vitkovic",
+        "pesnik": "luka-milovanov-georgijevic",
         "uloga": "smrt"
       }
     ]
@@ -249,6 +245,17 @@
       {
         "pesnik": "mihailo-vitkovic",
         "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "pesta",
+    "naziv": "Пешта",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "mihailo-vitkovic",
+        "uloga": "smrt"
       }
     ]
   },
@@ -411,10 +418,6 @@
       },
       {
         "pesnik": "jovan-jovanovic-zmaj",
-        "uloga": "rodjenje"
-      },
-      {
-        "pesnik": "mita-popovic",
         "uloga": "rodjenje"
       },
       {
@@ -594,6 +597,17 @@
     ]
   },
   {
+    "id": "budimpesta",
+    "naziv": "Будимпешта",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "mita-popovic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
     "id": "cerevic",
     "naziv": "Черевић",
     "odrednica": null,
@@ -735,6 +749,21 @@
     ]
   },
   {
+    "id": "cacak",
+    "naziv": "Чачак",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "stevan-m-lukovic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "danica-markovic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
     "id": "oreovica",
     "naziv": "Ореовица",
     "odrednica": null,
@@ -753,17 +782,6 @@
       {
         "pesnik": "avdo-karabegovic-halidbegov",
         "uloga": "smrt"
-      }
-    ]
-  },
-  {
-    "id": "cacak",
-    "naziv": "Чачак",
-    "odrednica": null,
-    "pesnici": [
-      {
-        "pesnik": "danica-markovic",
-        "uloga": "rodjenje"
       }
     ]
   },

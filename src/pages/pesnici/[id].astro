@@ -27,7 +27,13 @@ const trake = sviPesnici.map((x) => ({
   boja: x.epohaPodaci.boja,
 }));
 const nazivIzvora = (url: string) =>
-  url.includes('wikidata.org') ? 'Википодаци' : url.includes('wikipedia.org') ? 'Википедија (српска)' : url;
+  url.includes('wikidata.org')
+    ? 'Википодаци'
+    : url.includes('wikipedia.org')
+      ? 'Википедија (српска)'
+      : url.includes('0352-78401501018S')
+        ? 'А. Стојановић, „Eugenics and racial hygiene…“, Acta historiae medicinae 34 (2015)'
+        : url;
 ---
 
 <Osnova
