@@ -7,6 +7,7 @@ import Uskoro from '../../components/Uskoro.astro';
 import { ucitajOsnovu, type Pesnik } from '../../lib/podaci';
 import { godinaTekst, mestoTekst } from '../../lib/pesnici';
 import { u } from '../../lib/url';
+import { getCollection } from 'astro:content';
 
 export async function getStaticPaths() {
   const { pesnici } = await ucitajOsnovu();
@@ -26,6 +27,15 @@ const trake = sviPesnici.map((x) => ({
   do: x.umro.godina,
   boja: x.epohaPodaci.boja,
 }));
+const [svePesme, vrste, raspolozenja] = await Promise.all([
+  getCollection('pesme', (e) => e.data.pesnik.id === p.id),
+  getCollection('vrste'),
+  getCollection('raspolozenja'),
+]);
+const nazivVrste = new Map(vrste.map((v) => [v.id, v.data.kratko ?? v.data.naziv]));
+const nazivRasp = new Map(raspolozenja.map((r) => [r.id, r.data.kratko ?? r.data.naziv]));
+const pesme = svePesme.sort((a, b) => (a.data.godina ?? 9999) - (b.data.godina ?? 9999) || a.data.naslov.localeCompare(b.data.naslov, 'sr'));
+
 const nazivIzvora = (url: string) =>
   url.includes('wikidata.org')
     ? 'Википодаци'
@@ -78,7 +88,28 @@ const nazivIzvora = (url: string) =>
 
     <section aria-labelledby="pesme">
       <h2 id="pesme" class="nadnaslov">Песме</h2>
-      <Uskoro faza={3} opis="Песме овог песника (3–5, са текстом, класификацијом и извором) уносе се у фази 3." />
+      {
+        pesme.length === 0 ? (
+          <p class="bez-pesama">За овог песника још нема песама са слободним извором текста.</p>
+        ) : (
+          <ul class="pesme">
+            {pesme.map((e) => (
+              <li>
+                <a class="pesma__naslov" href={e.data.izvor.url} rel="noopener" target="_blank">
+                  „{e.data.naslov}“
+                </a>
+                {e.data.godina && <span class="pesma__godina">{e.data.priblizno ? 'око ' : ''}{e.data.godina}.</span>}
+                <span class="pesma__oznake">
+                  <span class="oznaka">{nazivVrste.get(e.data.glavna_vrsta.id)}</span>
+                  {e.data.raspolozenja.slice(0, 1).map((r) => <span class="oznaka">{nazivRasp.get(r.id)}</span>)}
+                  {e.data.status === 'predlog' && <span class="oznaka oznaka--neprovereno">непроверено</span>}
+                </span>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+      <p class="napomena-faza">Странице песама са текстом и класификацијом стижу у фази 4; до тада наслов води ка извору текста.</p>
     </section>
 
     <section aria-labelledby="mapa">
@@ -154,6 +185,54 @@ const nazivIzvora = (url: string) =>
   .pesnik__izvori h2 {
     font-family: var(--font-ui);
     margin-bottom: 0.75rem;
+  }
+  .pesme {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    max-width: 44rem;
+  }
+  .pesme li {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: 0.25rem 0.75rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--linija);
+  }
+  .pesma__naslov {
+    font: 400 1.25rem/1.3 var(--font-tekst);
+    color: var(--mastilo);
+    text-decoration: none;
+    min-height: 32px;
+    display: inline-flex;
+    align-items: center;
+  }
+  .pesma__naslov:hover {
+    color: var(--bordo);
+  }
+  .pesma__godina {
+    color: var(--priguseno);
+    font-size: 0.9rem;
+  }
+  .pesma__oznake {
+    display: inline-flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-left: auto;
+  }
+  .pesma__oznake .oznaka {
+    min-height: 26px;
+    font-size: 0.8rem;
+  }
+  .oznaka--neprovereno {
+    border-style: dashed;
+    color: var(--priguseno);
+  }
+  .bez-pesama,
+  .napomena-faza {
+    color: var(--priguseno);
+    font-size: 0.9rem;
   }
   .pesnik__izvori {
     border-top: 1px solid var(--linija);
