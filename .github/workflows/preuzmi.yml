@@ -1,0 +1,37 @@
+name: Преузимање текстова са Викизворника
+
+# Покреће се кад се промени захтев (scripts/preuzimanje/zahtev.json).
+# Резултат (каталог и текстови) се уписује назад у репозиторијум.
+on:
+  push:
+    branches: [main]
+    paths: ['scripts/preuzimanje/zahtev.json']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: preuzimanje
+  cancel-in-progress: false
+
+jobs:
+  preuzmi:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+      - name: Преузимање
+        run: node scripts/preuzmi.mjs
+      - name: Упис у репозиторијум
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898732+github-actions[bot]@users.noreply.github.com"
+          git add scripts/preuzimanje
+          if git diff --cached --quiet; then echo "Нема промена."; exit 0; fi
+          git commit -m "Преузети текстови са Викизворника [skip ci]"
+          for i in 1 2 3; do git pull --rebase && git push && exit 0; sleep 5; done
+          exit 1
