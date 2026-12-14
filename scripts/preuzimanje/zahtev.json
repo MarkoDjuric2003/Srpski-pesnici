@@ -1,7 +1,5 @@
 {
- "katalog": [
-  "*"
- ],
+ "katalog": [],
  "tekstovi": [
   {
    "pesnik": "branko-radicevic",
@@ -925,6 +923,1038 @@
    "pesnik": "milutin-bojic",
    "id": "plava-grobnica",
    "stranica": "Плава гробница",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ivan-gundulic",
+   "id": "himna-slobodi",
+   "stranica": "Химна слободи",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ivan-gundulic",
+   "id": "pjesni-pokorne-kralja-davida-pjesan-prva",
+   "stranica": "Pjesni pokorne kralja Davida/Pjesan prva",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ivan-gundulic",
+   "id": "pjesni-pokorne-kralja-davida-pjesan-sesta",
+   "stranica": "Pjesni pokorne kralja Davida/Pjesan šesta",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ivan-bunic-vucic",
+   "id": "cim-ljepir-doleti-na-plamen-od-svijece",
+   "stranica": "Čim ljepir doleti na plamen od svijeće",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ivan-bunic-vucic",
+   "id": "pjesnik-pjesnima",
+   "stranica": "Pjesnik pjesnima",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ivan-bunic-vucic",
+   "id": "usred-poludna",
+   "stranica": "Usred poludna",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "junije-palmotic",
+   "id": "o-rijeko-ka-tvorec",
+   "stranica": "O rijeko, ka tvoreć",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "junije-palmotic",
+   "id": "kraljici-kristini",
+   "stranica": "Kraljici Kristini",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "junije-palmotic",
+   "id": "akile",
+   "stranica": "Акиле",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ignjat-djurdjevic",
+   "id": "pjesan-xxi",
+   "stranica": "Pjesan XXI",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ignjat-djurdjevic",
+   "id": "pjesan-xxii",
+   "stranica": "Pjesan XXII",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ignjat-djurdjevic",
+   "id": "pjesan-xxiii",
+   "stranica": "Pjesan XXIII",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ignjat-djurdjevic",
+   "id": "pjesan-li-saltijer-slovinski",
+   "stranica": "Pjesan LI (Saltijer slovinski)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "gavril-stefanovic-venclovic",
+   "id": "crni-bivo-u-srcu",
+   "stranica": "ЦРНИ БИВО У СРЦУ",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "gavril-stefanovic-venclovic",
+   "id": "hvatanje-senke",
+   "stranica": "ХВАТАЊЕ СЕНКЕ",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "gavril-stefanovic-venclovic",
+   "id": "rosa",
+   "stranica": "РОСА",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "dositej-obradovic",
+   "id": "vostani-serbije",
+   "stranica": "Востани Сербије",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "dositej-obradovic",
+   "id": "sve-sto-mene-okruzava",
+   "stranica": "Све што мене окружава...",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-pacic",
+   "id": "pri-koncu-leta-1825",
+   "stranica": "При концу лета 1825",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-pacic",
+   "id": "tuga-za-ljubicom",
+   "stranica": "Туга за Љубицом",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-pacic",
+   "id": "ispoved",
+   "stranica": "Исповед",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mihailo-vitkovic",
+   "id": "ljubovi",
+   "stranica": "Љубови",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mihailo-vitkovic",
+   "id": "letopis-matice-srpske-1832-1-2-a-1",
+   "stranica": "Летопис Матице српске (1832–1)/2.А.1",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "luka-milovanov-georgijevic",
+   "id": "na-knjizicu-za-novoljetni-dar",
+   "stranica": "На књижицу за новољетни дар",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-sterija-popovic",
+   "id": "groblje",
+   "stranica": "Гробље",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-sterija-popovic",
+   "id": "sakrij-blede-tvoje-zrake",
+   "stranica": "Сакриј бледе твоје зраке...",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-sterija-popovic",
+   "id": "mojim-pesmama",
+   "stranica": "Мојим песмама",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-sterija-popovic",
+   "id": "cestoljupcu",
+   "stranica": "Честољупцу",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "branko-radicevic",
+   "id": "pevam-danju-pevam-nocu",
+   "stranica": "(Певам дању, певам ноћу)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "branko-radicevic",
+   "id": "molitva",
+   "stranica": "Молитва (Бранко Радичевић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "branko-radicevic",
+   "id": "zelja",
+   "stranica": "Жеља (Бранко Радичевић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "djura-jaksic",
+   "id": "na-liparu",
+   "stranica": "На Липару",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "djura-jaksic",
+   "id": "ponoc",
+   "stranica": "Поноћ",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "djura-jaksic",
+   "id": "vece",
+   "stranica": "Вече (Ђура Јакшић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-jovanovic-zmaj",
+   "id": "pacija-skola",
+   "stranica": "Пачија школа",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-jovanovic-zmaj",
+   "id": "bojna-pesma",
+   "stranica": "Бојна песма (Ј. Ј. Змај)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "laza-kostic",
+   "id": "medju-javom-i-med-snom",
+   "stranica": "Међу јавом и мед сном",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "laza-kostic",
+   "id": "u-noci",
+   "stranica": "У ноћи (Лаза Костић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "laza-kostic",
+   "id": "sinoc",
+   "stranica": "Синоћ (Костић, 1862)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "petar-ii-petrovic-njegos",
+   "id": "noc-skuplja-vijeka",
+   "stranica": "Ноћ скупља вијека",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "petar-ii-petrovic-njegos",
+   "id": "nevo-r-jeko-ogledalo-ljudstva",
+   "stranica": "„Нево р’јеко, огледало људства“",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "petar-ii-petrovic-njegos",
+   "id": "na-topu-sa-spuza",
+   "stranica": "На топу са Спужа",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "sima-milutinovic-sarajlija",
+   "id": "nepoznatoj",
+   "stranica": "Непознатој",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "sima-milutinovic-sarajlija",
+   "id": "razvrat",
+   "stranica": "Разврат",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "sima-milutinovic-sarajlija",
+   "id": "moto",
+   "stranica": "Мото",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "nikanor-grujic",
+   "id": "siva-maglo",
+   "stranica": "Сива магло...",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "nikanor-grujic",
+   "id": "moj-grob",
+   "stranica": "Мој гроб",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "nikanor-grujic",
+   "id": "idealu",
+   "stranica": "Идеалу",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-subotic",
+   "id": "malom-zarku-kad-spava",
+   "stranica": "Малом Жарку кад спава",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-subotic",
+   "id": "zetelacka",
+   "stranica": "Жетелачка",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-subotic",
+   "id": "kolo",
+   "stranica": "Коло (Јован Суботић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "matija-ban",
+   "id": "prvo-vidjenje",
+   "stranica": "Прво виђење",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "matija-ban",
+   "id": "ljubi-me",
+   "stranica": "Љуби ме!",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "matija-ban",
+   "id": "mreza",
+   "stranica": "Мрежа",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vasilije-zivkovic",
+   "id": "cvet",
+   "stranica": "Цвет (Васа Живковић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vasilije-zivkovic",
+   "id": "u-noci",
+   "stranica": "У ноћи (Васа Живковић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vasilije-zivkovic",
+   "id": "ljubopevac",
+   "stranica": "Љубопевац",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "medo-pucic",
+   "id": "brodar",
+   "stranica": "Бродар (Медо Пуцић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "medo-pucic",
+   "id": "zivot",
+   "stranica": "Живот (Медо Пуцић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-ilic",
+   "id": "jedinom",
+   "stranica": "Једином",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-ilic",
+   "id": "sonet-srpstvu",
+   "stranica": "Сонет српству",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-ilic",
+   "id": "zima",
+   "stranica": "Зима (Јован Илић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "djordje-rajkovic",
+   "id": "losem-pevcu",
+   "stranica": "Лошем певцу",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "djordje-rajkovic",
+   "id": "kamen-i-crv",
+   "stranica": "Камен и црв",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "djordje-rajkovic",
+   "id": "ludo-pitanje",
+   "stranica": "Лудо питање",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-sundecic",
+   "id": "mornar-na-povratku",
+   "stranica": "Морнар на повратку",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-sundecic",
+   "id": "djevojka-i-more",
+   "stranica": "Дјевојка и море",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-sundecic",
+   "id": "sin-putnik",
+   "stranica": "Син путник",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ljubomir-nenadovic",
+   "id": "vetru-s-kosova",
+   "stranica": "Ветру с Косова",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ljubomir-nenadovic",
+   "id": "dve-ruze",
+   "stranica": "Две руже (Љубомир Ненадовић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "ljubomir-nenadovic",
+   "id": "ostavljena",
+   "stranica": "Остављена (Љубомир Ненадовић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-djordjevic",
+   "id": "boze-pravde",
+   "stranica": "Боже правде",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milica-stojadinovic-srpkinja",
+   "id": "pevam-pesmu",
+   "stranica": "Певам песму",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milica-stojadinovic-srpkinja",
+   "id": "karadjordju",
+   "stranica": "Карађорђу",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milica-stojadinovic-srpkinja",
+   "id": "molitva",
+   "stranica": "Молитва (Милица Стојадиновић Српкиња)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "stevan-vladislav-kacanski",
+   "id": "oj-oblaci-mutna-oka",
+   "stranica": "Ој облаци мутна ока",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "stevan-vladislav-kacanski",
+   "id": "moje-srce",
+   "stranica": "Моје срце (С.В. Каћански)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "stevan-vladislav-kacanski",
+   "id": "haj",
+   "stranica": "Хај",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-dragasevic",
+   "id": "caric",
+   "stranica": "Царић (Јован Драгашевић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "nikola-i-petrovic-njegos",
+   "id": "onamo-namo",
+   "stranica": "Онамо, 'намо",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "nikola-i-petrovic-njegos",
+   "id": "pijmo-vino",
+   "stranica": "Пијмо вино !",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milorad-popovic-sapcanin",
+   "id": "kakve-li-su-pesme-moje",
+   "stranica": "Какве ли су песме моје?",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milorad-popovic-sapcanin",
+   "id": "na-kosovu-spotaknem-se",
+   "stranica": "На Косову спотакнем се",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milorad-popovic-sapcanin",
+   "id": "gde-je-bog",
+   "stranica": "Где је Бог?",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mita-popovic",
+   "id": "nebo",
+   "stranica": "Небо",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mita-popovic",
+   "id": "pod-lipom",
+   "stranica": "Под липом",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mita-popovic",
+   "id": "raka-i-ruza",
+   "stranica": "Рака и ружа",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milan-kujundzic-aberdar",
+   "id": "prvoj-zeni",
+   "stranica": "Првој жени",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milan-kujundzic-aberdar",
+   "id": "bog-milosti",
+   "stranica": "Бог милости",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milan-kujundzic-aberdar",
+   "id": "sabljo-nasa",
+   "stranica": "Сабљо наша!",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-grcic-milenko",
+   "id": "tuzno-secanje",
+   "stranica": "Тужно сећање",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-grcic-milenko",
+   "id": "mili-sanci",
+   "stranica": "Мили санци",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-grcic-milenko",
+   "id": "slozi",
+   "stranica": "Слози",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "dragutin-ilic",
+   "id": "dockan",
+   "stranica": "Доцкан",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "dragutin-ilic",
+   "id": "molitva-bogu",
+   "stranica": "Молитва Богу",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "dragutin-ilic",
+   "id": "hram",
+   "stranica": "Храм (Драгутин Илић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vojislav-ilic",
+   "id": "jesen",
+   "stranica": "Јесен (Војислав Илић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vojislav-ilic",
+   "id": "grm",
+   "stranica": "Грм",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vojislav-ilic",
+   "id": "tibulo",
+   "stranica": "Тибуло",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vojislav-ilic",
+   "id": "u-poznu-jesen",
+   "stranica": "У позну јесен",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milorad-mitrovic",
+   "id": "ne-nikada-nece-moja-lira",
+   "stranica": "(Не, никада неће моја лира...)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milorad-mitrovic",
+   "id": "kraj-mora",
+   "stranica": "Крај мора",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milorad-mitrovic",
+   "id": "oblak",
+   "stranica": "Облак (Милорад Митровић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "borisav-stankovic",
+   "id": "pocuj-pesmu",
+   "stranica": "Почуј песму",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "borisav-stankovic",
+   "id": "baba-stana",
+   "stranica": "Баба Стана",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "borisav-stankovic",
+   "id": "njegova-belka",
+   "stranica": "Његова Белка",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "kosta-abrasevic",
+   "id": "put-u-zavicaj",
+   "stranica": "Пут у завичај",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "kosta-abrasevic",
+   "id": "radnik-na-radu",
+   "stranica": "Радник на раду",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "kosta-abrasevic",
+   "id": "na-mome-grobu",
+   "stranica": "На моме гробу",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "avdo-karabegovic-halidbegov",
+   "id": "oh-ta-ljubim-te",
+   "stranica": "Ох, та љубим те...",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "avdo-karabegovic-halidbegov",
+   "id": "u-oci-vidova-1898",
+   "stranica": "У очи Видова 1898.",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jelena-dimitrijevic",
+   "id": "pozna-jesen",
+   "stranica": "Позна јесен",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jelena-dimitrijevic",
+   "id": "na-moravi",
+   "stranica": "На Морави",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jelena-dimitrijevic",
+   "id": "siromah-sam",
+   "stranica": "Сиромах сам (Јелена Димитријевић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mileta-jaksic",
+   "id": "vece-u-sumi",
+   "stranica": "Вече у шуми",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mileta-jaksic",
+   "id": "bog-tihi",
+   "stranica": "Бог тихи",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mileta-jaksic",
+   "id": "veselo-je",
+   "stranica": "Весело је",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "aleksa-santic",
+   "id": "vece-na-skolju",
+   "stranica": "Вече на шкољу",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "aleksa-santic",
+   "id": "mi-znamo-sudbu",
+   "stranica": "Ми знамо судбу...",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "aleksa-santic",
+   "id": "o-klasje-moje",
+   "stranica": "О класје моје",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-ducic",
+   "id": "zalazak-sunca-1901",
+   "stranica": "Залазак сунца (1901)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-ducic",
+   "id": "himera",
+   "stranica": "Химера (Невидљивом сунцу, 1908)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "jovan-ducic",
+   "id": "pesme-sunca-senke-po-vodi-jablanovi",
+   "stranica": "Песме сунца/Сенке по води/Јабланови",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milorad-petrovic-seljancica",
+   "id": "jesen-stize-dunjo-moja",
+   "stranica": "Јесен стиже, дуњо моја",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milorad-petrovic-seljancica",
+   "id": "nagazila",
+   "stranica": "Нагазила",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milorad-petrovic-seljancica",
+   "id": "njoj",
+   "stranica": "Њој (Милорад М. Петровић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milan-rakic",
+   "id": "iskrena-pesma",
+   "stranica": "Искрена песма",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milan-rakic",
+   "id": "ocajna-pesma",
+   "stranica": "Очајна песма",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milan-rakic",
+   "id": "simonida",
+   "stranica": "Симонида",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milan-rakic",
+   "id": "na-gazi-mestanu",
+   "stranica": "На Гази-Местану",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milan-rakic",
+   "id": "jefimija",
+   "stranica": "Јефимија",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "svetislav-stefanovic",
+   "id": "kroz-vardarsku-klisuru",
+   "stranica": "Кроз Вардарску клисуру",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "svetislav-stefanovic",
+   "id": "mesecina",
+   "stranica": "Месечина (Светислав Стефановић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "svetislav-stefanovic",
+   "id": "pred-kraj-leta",
+   "stranica": "Пред крај лета",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "stevan-m-lukovic",
+   "id": "jesenje-jutro",
+   "stranica": "Јесење јутро",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "stevan-m-lukovic",
+   "id": "nocne-arije",
+   "stranica": "Ноћне арије",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "stevan-m-lukovic",
+   "id": "za-nestalim-snom",
+   "stranica": "За несталим сном",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vojislav-ilic-mladji",
+   "id": "trubac",
+   "stranica": "Трубач",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vojislav-ilic-mladji",
+   "id": "pozdrav-proleca-tobdzijama",
+   "stranica": "Поздрав пролећа тобџијама",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vojislav-ilic-mladji",
+   "id": "vojnikov-oprostaj",
+   "stranica": "Војников опроштај",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "danica-markovic",
+   "id": "finale",
+   "stranica": "Finale",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "danica-markovic",
+   "id": "letnje-vece",
+   "stranica": "Летње вече",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "danica-markovic",
+   "id": "na-bunaru",
+   "stranica": "На бунару (Даница Марковић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "velimir-rajic",
+   "id": "na-dan-njenog-vencanja",
+   "stranica": "На дан њеног венчања",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "velimir-rajic",
+   "id": "zavet",
+   "stranica": "Завет (Велимир Рајић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "velimir-rajic",
+   "id": "moja-pesma",
+   "stranica": "Моја песма (Велимир Рајић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "osman-djikic",
+   "id": "pred-osvit",
+   "stranica": "Пред освит (Осман Ђикић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "osman-djikic",
+   "id": "ja-sam-mlado-hercegovce",
+   "stranica": "Ја сам младо херцеговче",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "osman-djikic",
+   "id": "branku",
+   "stranica": "Бранку (Осман Ђикић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vladislav-petkovic-dis",
+   "id": "mozda-spava",
+   "stranica": "Можда спава",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vladislav-petkovic-dis",
+   "id": "mi-cekamo-cara",
+   "stranica": "Ми чекамо цара",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vladislav-petkovic-dis",
+   "id": "utopljene-duse",
+   "stranica": "Утопљене душе",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "vladislav-petkovic-dis",
+   "id": "nirvana",
+   "stranica": "Нирвана",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milosav-jelic",
+   "id": "vecernji-motivi",
+   "stranica": "Вечерњи мотиви",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milosav-jelic",
+   "id": "rasuo-se-biser",
+   "stranica": "Расуо се бисер...",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milosav-jelic",
+   "id": "nikad-vise",
+   "stranica": "Никад више",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milutin-bojic",
+   "id": "svakidasnja-pesma",
+   "stranica": "Свакидашња песма",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milutin-bojic",
+   "id": "sumadijska-noc",
+   "stranica": "Шумадијска ноћ",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "milutin-bojic",
+   "id": "pod-letnjim-suncem",
+   "stranica": "Под летњим сунцем",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "stanislav-vinaver",
+   "id": "betoven",
+   "stranica": "Бетовен",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "stanislav-vinaver",
+   "id": "reka",
+   "stranica": "Река (Винавер)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "stanislav-vinaver",
+   "id": "spasenje",
+   "stranica": "Спасење",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "momcilo-nastasijevic",
+   "id": "frula",
+   "stranica": "Фрула",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "momcilo-nastasijevic",
+   "id": "vecernja",
+   "stranica": "Вечерња",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "momcilo-nastasijevic",
+   "id": "molitva",
+   "stranica": "Молитва (Настасијевић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "rastko-petrovic",
+   "id": "tajna-rodjenja",
+   "stranica": "Тајна рођења",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "rastko-petrovic",
+   "id": "noc-pariza",
+   "stranica": "Ноћ париза",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "rastko-petrovic",
+   "id": "dvadeset-neprikosnovenih-stihova",
+   "stranica": "Двадесет неприкосновених стихова",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "rade-drainac",
+   "id": "dah-zemlje",
+   "stranica": "Дах земље",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "dusan-vasiljev",
+   "id": "septembar",
+   "stranica": "Септембар",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "dusan-vasiljev",
+   "id": "pevaj-iz-svih-grudi",
+   "stranica": "Певај из свих груди",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "dusan-vasiljev",
+   "id": "testament",
+   "stranica": "Тестамент",
    "sajt": "sr.wikisource.org"
   }
  ]

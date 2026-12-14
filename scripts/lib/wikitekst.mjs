@@ -97,6 +97,8 @@ function ukloniSablone(s, upozorenja) {
 
 function ocistiBlok(s, upozorenja) {
   s = s.replace(/<!--[\s\S]*?-->/g, '');
+  // Oznaka jezičkog pretvarača: -{tekst}- (tekst koji se ne preslovljava)
+  s = s.replace(/-\{(?:[a-z-]+;)?([^{}]*?)\}-/g, '$1');
   s = s.replace(/<ref\b[^>]*\/>/gi, '');
   s = s.replace(/<ref\b[^>]*>[\s\S]*?<\/ref>/gi, () => {
     upozorenja.add('уклоњена фуснота (<ref>)');
