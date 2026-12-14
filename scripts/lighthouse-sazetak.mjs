@@ -15,7 +15,8 @@ const KAT = [
 ];
 /** Do 4 konkretne stavke iz detalja (element, adresa ili faza). */
 function detalji(a) {
-  const items = (a.details?.items ?? []).flatMap((x) => (x.items && x.type !== 'table' ? x.items : [x]));
+  const ravno = (l) => l.flatMap((x) => (x && (x.type === 'table' || x.type === 'list') && Array.isArray(x.items) ? ravno(x.items) : [x]));
+  const items = ravno(a.details?.items ?? []);
   return items.slice(0, 4).map((x) => {
     const node = x.node ?? x.element;
     const opis = node?.snippet ?? node?.selector ?? x.url ?? x.phase ?? x.label ?? JSON.stringify(x).slice(0, 120);
@@ -41,7 +42,8 @@ for (const f of readdirSync(folder).filter((x) => x.endsWith('.json')).sort()) {
   const bajtovi = r.audits['total-byte-weight']?.numericValue;
   lcpDetalji.push(
     `- ${strana.replace('https://markodjuric2003.github.io', '')}: LCP ${r.audits['largest-contentful-paint']?.displayValue ?? '—'}, CLS ${r.audits['cumulative-layout-shift']?.displayValue ?? '—'}, укупно ${bajtovi ? Math.round(bajtovi / 1024) + ' KB' : '—'}`,
-    ...(lcpEl ? detalji(lcpEl).map((x) => `  - ${x}`) : []),
+    ...(lcpEl ? detalji(lcpEl).map((x) => `  - LCP: ${x}`) : []),
+    ...((r.audits['cumulative-layout-shift']?.numericValue ?? 0) > 0.05 && r.audits['layout-shifts'] ? detalji(r.audits['layout-shifts']).map((x) => `  - помак: ${x}`) : []),
   );
   for (const [k, naziv] of KAT) {
     for (const ref of r.categories?.[k]?.auditRefs ?? []) {

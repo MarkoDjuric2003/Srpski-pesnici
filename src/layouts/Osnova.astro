@@ -17,7 +17,8 @@ import DonjaTraka from '../components/DonjaTraka.astro';
 import PrekidacPisma from '../components/PrekidacPisma.astro';
 import Ikonica from '../components/Ikonica.astro';
 import { u } from '../lib/url';
-import { pwaInfo } from 'virtual:pwa-info';
+import firaRegular from '@fontsource/fira-sans/files/fira-sans-cyrillic-400-normal.woff2?url';
+import loraNaslov from '@fontsource/lora/files/lora-cyrillic-600-normal.woff2?url';
 
 interface Props {
   /** Naslov u kartici pregledača (dodaje se „ · Српска поезија“). */
@@ -69,7 +70,10 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={u('/apple-touch-icon.png')} />
     {mapa && <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin="anonymous" />}
-    {pwaInfo && <Fragment set:html={pwaInfo.webManifest.linkTag} />}
+    <link rel="manifest" href={u('/manifest.webmanifest')} />
+    <!-- Glavni fontovi (ćirilica) se učitavaju odmah, da se tekst ne pomera kad stignu. -->
+    <link rel="preload" as="font" type="font/woff2" href={firaRegular} crossorigin="anonymous" />
+    <link rel="preload" as="font" type="font/woff2" href={loraNaslov} crossorigin="anonymous" />
     <!-- Ako je izabrana latinica, sakrij stranicu dok se ne preslovi (najduže 1,5 s). -->
     <script is:inline>
       (function () {

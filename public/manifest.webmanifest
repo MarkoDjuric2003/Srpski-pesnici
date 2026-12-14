@@ -1,0 +1,20 @@
+{
+  "id": "/Srpski-pesnici/",
+  "name": "Српска поезија од барока до авангарде",
+  "short_name": "Српска поезија",
+  "description": "Песници, песме, временска линија, мапа и квиз о српској поезији од барока до авангарде.",
+  "lang": "sr-Cyrl",
+  "dir": "ltr",
+  "start_url": "/Srpski-pesnici/",
+  "scope": "/Srpski-pesnici/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbf7ee",
+  "theme_color": "#fbf7ee",
+  "categories": ["education", "books"],
+  "icons": [
+    { "src": "ikonica-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "ikonica-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "ikonica-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
