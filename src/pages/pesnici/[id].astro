@@ -3,7 +3,6 @@ import Osnova from '../../layouts/Osnova.astro';
 import Portret from '../../components/Portret.astro';
 import EpohaOznaka from '../../components/EpohaOznaka.astro';
 import MiniLinija from '../../components/MiniLinija.astro';
-import Uskoro from '../../components/Uskoro.astro';
 import { ucitajOsnovu, type Pesnik } from '../../lib/podaci';
 import { godinaTekst, mestoTekst } from '../../lib/pesnici';
 import { u } from '../../lib/url';
@@ -35,6 +34,21 @@ const [svePesme, vrste, raspolozenja] = await Promise.all([
 const nazivVrste = new Map(vrste.map((v) => [v.id, v.data.kratko ?? v.data.naziv]));
 const nazivRasp = new Map(raspolozenja.map((r) => [r.id, r.data.kratko ?? r.data.naziv]));
 const pesme = svePesme.sort((a, b) => (a.data.godina ?? 9999) - (b.data.godina ?? 9999) || a.data.naslov.localeCompare(b.data.naslov, 'sr'));
+
+// Tačke za malu mapu: rođenje, smrt i mesta iz pesama (isto mesto se spaja).
+const [svaMesta] = await Promise.all([getCollection('mesta')]);
+const mestoPo = new Map(svaMesta.map((m) => [m.id, m.data]));
+const tacke = new Map<string, { naziv: string; lat: number; lon: number; vrste: string[] }>();
+const dodajTacku = (id: string | undefined | null, vrsta: string) => {
+  if (!id || !mestoPo.has(id)) return;
+  const m = mestoPo.get(id)!;
+  const t = tacke.get(id) ?? { naziv: m.naziv, lat: m.lat, lon: m.lon, vrste: [] };
+  if (!t.vrste.includes(vrsta)) t.vrste.push(vrsta);
+  tacke.set(id, t);
+};
+dodajTacku(p.mestoRodjenja?.id, 'рођење');
+dodajTacku(p.mestoSmrti?.id, 'смрт');
+for (const e of pesme) for (const m of e.data.mesta_u_pesmi) dodajTacku(m.id, 'у песми');
 
 const nazivIzvora = (url: string) =>
   url.includes('wikidata.org')
@@ -95,7 +109,7 @@ const nazivIzvora = (url: string) =>
           <ul class="pesme">
             {pesme.map((e) => (
               <li>
-                <a class="pesma__naslov" href={e.data.izvor.url} rel="noopener" target="_blank">
+                <a class="pesma__naslov" href={u(`/pesme/${p.id}/${e.data.id}/`)}>
                   „{e.data.naslov}“
                 </a>
                 {e.data.godina && <span class="pesma__godina">{e.data.priblizno ? 'око ' : ''}{e.data.godina}.</span>}
@@ -109,12 +123,21 @@ const nazivIzvora = (url: string) =>
           </ul>
         )
       }
-      <p class="napomena-faza">Странице песама са текстом и класификацијом стижу у фази 4; до тада наслов води ка извору текста.</p>
     </section>
 
     <section aria-labelledby="mapa">
       <h2 id="mapa" class="nadnaslov">На мапи</h2>
-      <Uskoro faza={4} opis="Мала мапа са местом рођења и смрти, и местима из песама." />
+      {
+        tacke.size > 0 ? (
+          <>
+            <div class="mini-mapa" data-tacke={JSON.stringify([...tacke.values()])} aria-hidden="true" />
+            <p class="sr-only">Места: {[...tacke.values()].map((t) => `${t.naziv} (${t.vrste.join(', ')})`).join('; ')}.</p>
+            <p class="mini-mapa__veza"><a href={u('/mapa/') + `?pesnik=${p.id}`}>Отвори на великој мапи</a></p>
+          </>
+        ) : (
+          <p class="bez-pesama">Места рођења и смрти нису позната.</p>
+        )
+      }
     </section>
 
     <footer class="pesnik__izvori">
@@ -135,7 +158,57 @@ const nazivIzvora = (url: string) =>
   </article>
 </Osnova>
 
+<script>
+  import '../../scripts/mini-mapa.ts';
+</script>
+
 <style>
+  .mini-mapa {
+    height: 280px;
+    max-width: 44rem;
+    border-radius: var(--r-srednje);
+    border: 1px solid var(--linija);
+    overflow: hidden;
+    background: #efe6d6;
+  }
+  .mini-mapa :global(.leaflet-tile-pane) {
+    filter: sepia(0.45) saturate(0.75) brightness(1.04) contrast(0.92);
+  }
+  .mini-mapa :global(.mesto-ikona) {
+    background: none;
+    border: 0;
+  }
+  .mini-mapa :global(.krug) {
+    display: block;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: var(--bordo);
+    border: 2px solid #fffdf8;
+    box-shadow: 0 1px 3px rgb(42 36 32 / 25%);
+  }
+  .mini-mapa :global(.krug--pesma) {
+    background: var(--zlatna);
+  }
+  .mini-mapa :global(.mesto-oznaka) {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding: 0 0 0 2px;
+    font: 500 13px var(--font-ui);
+    color: var(--mastilo);
+    text-shadow: 0 0 3px #fbf7ee, 0 0 3px #fbf7ee, 0 0 2px #fbf7ee;
+  }
+  .mini-mapa :global(.mesto-oznaka::before) {
+    display: none;
+  }
+  .mini-mapa :global(.vrsta) {
+    color: var(--priguseno);
+    font-weight: 400;
+  }
+  .mini-mapa__veza {
+    margin-top: 0.5rem;
+  }
   .pesnik {
     max-width: 52rem;
   }

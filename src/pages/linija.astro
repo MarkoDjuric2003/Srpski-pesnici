@@ -1,14 +1,593 @@
 ---
+/**
+ * Vremenska linija. Računar i tablet: SVG sa trakama (d3-scale, d3-zoom), filteri levo.
+ * Telefon (i bez JavaScript-a): spisak po epohama sa malim trakama na zajedničkoj skali.
+ */
 import Osnova from '../layouts/Osnova.astro';
-import Uskoro from '../components/Uskoro.astro';
+import PodaciZaKlijent from '../components/PodaciZaKlijent.astro';
+import { klijentPodaci } from '../lib/klijent-podaci';
 import { u } from '../lib/url';
+
+const kp = await klijentPodaci();
+const MIN = 1580;
+const MAX = 1960;
+const proc = (g: number) => ((g - MIN) / (MAX - MIN)) * 100;
+const poEpohi = kp.epohe.map((e) => ({ e, pesnici: kp.pesnici.filter((p) => p.e === e.id) }));
+const brojPesama = (id: string) => kp.pesme.filter((s) => s.p === id).length;
+const temeUPesmama = kp.teme.filter((t) => kp.pesme.some((s) => s.t.includes(t.id)));
 ---
 
-<Osnova naslov="Временска линија" siroko>
-  <Uskoro
-    faza={4}
-    opis="Сви песници као траке од рођења до смрти, у боји своје епохе, распоређени у редове без преклапања. Зум и померање, шрафиран несигуран датум, клик отвара картицу песника, филтери по епохи и теми. На телефону усправни приказ по епохама."
-  >
-    <p>Док линија не буде готова, сви песници су на <a href={u('/pesnici/')}>списку по епохама</a>.</p>
-  </Uskoro>
+<Osnova naslov="Временска линија" bezZaglavljaStrane siroko opis="Сви песници на временској линији од барока до авангарде, у боји своје епохе.">
+  <PodaciZaKlijent />
+  <div class="linija" data-mapa={u('/mapa/')} data-pesme={u('/pesme/')}>
+    <h1 class="linija__naslov">Временска линија</h1>
+
+    <aside class="linija__filteri" aria-label="Филтери">
+      <fieldset class="grupa" data-grupa="epoha">
+        <legend class="nadnaslov">Епохе</legend>
+        <ul class="epohe-lista">
+          {
+            poEpohi.map(({ e, pesnici }) => (
+              <li>
+                <button type="button" class="epoha-dugme" data-id={e.id} aria-pressed="false" style={`--boja-epohe: ${e.boja}`}>
+                  <span class="kvadrat" aria-hidden="true" />
+                  <span class="epoha-dugme__naziv">{e.naziv}</span>
+                  <span class="epoha-dugme__broj">{pesnici.length}</span>
+                </button>
+              </li>
+            ))
+          }
+        </ul>
+      </fieldset>
+      <fieldset class="grupa samo-racunar-tablet" data-grupa="tema">
+        <legend class="nadnaslov">Теме</legend>
+        <div class="cipovi">
+          {
+            temeUPesmama.map((t, i) => (
+              <button type="button" class:list={['cip', { 'cip--skriven': i >= 5 }]} data-id={t.id} aria-pressed="false">
+                {t.naziv}
+              </button>
+            ))
+          }
+          {temeUPesmama.length > 5 && <button type="button" class="cip cip--jos" aria-expanded="false">још {temeUPesmama.length - 5}</button>}
+        </div>
+      </fieldset>
+      <fieldset class="grupa samo-racunar-tablet" data-grupa="rasp">
+        <legend class="nadnaslov">Расположење</legend>
+        <div class="cipovi">
+          {
+            kp.raspolozenja.map((r, i) => (
+              <button type="button" class:list={['cip', { 'cip--skriven': i >= 5 }]} data-id={r.id} aria-pressed="false">
+                {r.kratko}
+              </button>
+            ))
+          }
+          <button type="button" class="cip cip--jos" aria-expanded="false">још {kp.raspolozenja.length - 5}</button>
+        </div>
+      </fieldset>
+      <p class="legenda samo-racunar-tablet">
+        <svg width="28" height="12" aria-hidden="true"><rect width="28" height="12" fill="url(#srafura-legenda)" /><defs><pattern id="srafura-legenda" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#f4ede0" /><line x1="0" y1="0" x2="0" y2="5" stroke="#6b5e52" stroke-width="2" /></pattern></defs></svg>
+        Шрафиран почетак или крај траке: година рођења или смрти није сигурна.
+      </p>
+      <p class="legenda samo-racunar-tablet">Зум: Ctrl + точкић или дугмад + и −; померање: превлачење.</p>
+      <div class="veze">
+        <a class="dugme" id="veza-mapa" href={u('/mapa/')}>Прикажи на мапи</a>
+        <a class="dugme" id="veza-pesme" href={u('/pesme/')}>Прикажи песме</a>
+      </div>
+    </aside>
+
+    <section class="linija__platno" aria-label="Песници на временској линији">
+      <div class="alati samo-racunar-tablet" role="toolbar" aria-label="Зум">
+        <button type="button" class="dugme alat" data-zum="vise" aria-label="Увећај">+</button>
+        <button type="button" class="dugme alat" data-zum="manje" aria-label="Умањи">−</button>
+        <button type="button" class="dugme alat alat--tekst" data-zum="sve">Цео распон</button>
+      </div>
+      <div class="svg-okvir" id="svg-okvir"></div>
+      <div class="kartica-pesnika kartica" id="kartica" hidden role="dialog" aria-modal="false" aria-labelledby="kartica-ime"></div>
+
+      <!-- Spisak po epohama: telefon, i računar bez JavaScript-a -->
+      <div class="po-epohama">
+        <div class="skala" aria-hidden="true">
+          {[1600, 1700, 1800, 1900].map((g) => <span style={`left: ${proc(g)}%`}>{g}</span>)}
+        </div>
+        {
+          poEpohi.map(({ e, pesnici }) => (
+            <section class="epoha-odeljak" data-epoha={e.id} style={`--boja-epohe: ${e.boja}`}>
+              <h2>
+                <span class="kvadrat" aria-hidden="true" />
+                {e.naziv}
+                <span class="epoha-odeljak__raspon">
+                  {e.od}–{e.do} · {pesnici.length} {pesnici.length === 1 ? 'песник' : 'песника'}
+                </span>
+              </h2>
+              <ul>
+                {pesnici.map((p) => (
+                  <li data-pesnik={p.id}>
+                    <a href={u(`/pesnici/${p.id}/`)}>
+                      <span class="ime">{p.ime}</span>
+                      <span class="godine">
+                        {p.odT}–{p.doT}
+                        {brojPesama(p.id) > 0 && ` · ${brojPesama(p.id)} ${brojPesama(p.id) === 1 ? 'песма' : brojPesama(p.id) < 5 ? 'песме' : 'песама'}`}
+                      </span>
+                      <span class="mini-traka" aria-hidden="true">
+                        <span
+                          class:list={['mini-traka__zivot', { 'od-p': p.odP, 'do-p': p.doP }]}
+                          style={`left: ${proc(p.od)}%; width: ${Math.max(proc(p.do) - proc(p.od), 0.8)}%`}
+                        />
+                      </span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))
+        }
+      </div>
+
+      <div class="dno samo-racunar-tablet">
+        <span class="dno__raspon">Распон <strong id="raspon">1580 — 1960</strong></span>
+        <div class="dno__traka" id="traka-epoha" aria-hidden="true"></div>
+        <span class="dno__broj" id="prikazano" aria-live="polite">приказано {kp.pesnici.length} од {kp.pesnici.length} песника</span>
+      </div>
+    </section>
+  </div>
 </Osnova>
+
+<script>
+  import '../scripts/linija.ts';
+</script>
+
+<style>
+  .linija {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 0 2rem;
+    align-items: start;
+  }
+  .linija__naslov {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .linija__filteri {
+    position: sticky;
+    top: calc(var(--visina-zaglavlja) + 1rem);
+    max-height: calc(100vh - var(--visina-zaglavlja) - 2rem);
+    overflow: auto;
+  }
+  .grupa {
+    border: 0;
+    margin: 0 0 1.25rem;
+    padding: 0;
+    min-width: 0;
+  }
+  .grupa legend {
+    padding: 0;
+    margin-bottom: 0.5rem;
+  }
+  .epohe-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0 0 1rem;
+    border-bottom: 1px solid var(--linija);
+  }
+  .epoha-dugme {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    width: 100%;
+    min-height: 40px;
+    padding: 0 0.5rem;
+    border: 1px solid transparent;
+    border-radius: var(--r-malo);
+    background: none;
+    font-size: 1.05rem;
+    text-align: left;
+    cursor: pointer;
+  }
+  .epoha-dugme:hover {
+    background: var(--povrsina-2);
+  }
+  .epoha-dugme[aria-pressed='true'] {
+    background: color-mix(in srgb, var(--boja-epohe) 14%, var(--kartica));
+    border-color: color-mix(in srgb, var(--boja-epohe) 50%, var(--linija));
+    font-weight: 600;
+  }
+  .epoha-dugme__naziv {
+    flex: 1;
+  }
+  .epoha-dugme__broj {
+    color: var(--priguseno);
+    font-size: 0.95rem;
+  }
+  .kvadrat {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+    background: var(--boja-epohe);
+    flex: none;
+  }
+  .cipovi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .cip {
+    display: inline-flex;
+    align-items: center;
+    min-height: 38px;
+    padding: 0 0.8rem;
+    border: 1px solid var(--linija);
+    border-radius: 999px;
+    background: var(--kartica);
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  .cip[aria-pressed='true'] {
+    background: var(--bordo);
+    border-color: var(--bordo);
+    color: #fff;
+  }
+  .cip--skriven {
+    display: none;
+  }
+  .grupa.otvorena .cip--skriven,
+  .cip--skriven[aria-pressed='true'] {
+    display: inline-flex;
+  }
+  .cip--jos {
+    border-style: dashed;
+    color: var(--priguseno);
+  }
+  .legenda {
+    display: flex;
+    gap: 0.6rem;
+    align-items: flex-start;
+    color: var(--priguseno);
+    font-size: 0.88rem;
+    line-height: 1.45;
+  }
+  .legenda svg {
+    flex: none;
+    margin-top: 0.2rem;
+    border-radius: 2px;
+  }
+  .veze {
+    display: grid;
+    gap: 0.5rem;
+    margin-top: 1rem;
+  }
+  .linija__platno {
+    position: relative;
+    min-width: 0;
+  }
+  .alati {
+    position: absolute;
+    right: 0;
+    top: 0;
+    z-index: 2;
+    display: flex;
+    gap: 0.35rem;
+  }
+  .alat {
+    min-width: 40px;
+    min-height: 36px;
+    padding: 0 0.6rem;
+    font-size: 1.2rem;
+    background: color-mix(in srgb, var(--kartica) 90%, transparent);
+  }
+  .alat--tekst {
+    font-size: 0.9rem;
+  }
+  .svg-okvir {
+    width: 100%;
+    touch-action: pan-y;
+    user-select: none;
+  }
+  .svg-okvir :global(svg) {
+    display: block;
+    width: 100%;
+    overflow: visible;
+  }
+  .svg-okvir :global(.traka) {
+    cursor: pointer;
+  }
+  .svg-okvir :global(.traka:focus) {
+    outline: none;
+  }
+  .svg-okvir :global(.traka:focus-visible .traka__pozadina) {
+    stroke: var(--bordo);
+    stroke-width: 2;
+  }
+  .svg-okvir :global(.traka.prigusena) {
+    opacity: 0.16;
+    pointer-events: none;
+  }
+  .svg-okvir :global(.traka__ime) {
+    font: 500 13px var(--font-ui);
+    fill: var(--mastilo);
+    pointer-events: none;
+  }
+  .svg-okvir :global(.traka.izabrana .traka__ime) {
+    fill: #fff;
+    font-weight: 600;
+  }
+  .svg-okvir :global(.osa text) {
+    font: 400 13px var(--font-ui);
+    fill: var(--priguseno);
+  }
+  .svg-okvir :global(.osa line) {
+    stroke: var(--linija);
+  }
+  .svg-okvir :global(.osa .osa__glavna) {
+    stroke: #d9ccb6;
+  }
+  .kartica-pesnika {
+    position: absolute;
+    z-index: 5;
+    width: min(380px, 100%);
+    padding: 1.1rem 1.2rem;
+    box-shadow: var(--senka-jaka);
+  }
+  .kartica-pesnika :global(.kp-glava) {
+    display: flex;
+    gap: 0.9rem;
+    align-items: flex-start;
+  }
+  .kartica-pesnika :global(.kp-portret) {
+    flex: none;
+    display: grid;
+    place-items: center;
+    width: 64px;
+    height: 80px;
+    border: 2px dashed color-mix(in srgb, var(--boja-epohe) 50%, var(--linija));
+    border-radius: var(--r-malo);
+    background: var(--povrsina-2);
+    color: var(--boja-epohe);
+    font: 600 1.3rem var(--font-tekst);
+  }
+  .kartica-pesnika :global(h2) {
+    font-size: 1.45rem;
+    margin: 0 0 0.2rem;
+  }
+  .kartica-pesnika :global(.kp-zivot) {
+    color: var(--priguseno);
+    margin: 0 0 0.5rem;
+    font-size: 0.95rem;
+  }
+  .kartica-pesnika :global(.kp-epoha) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 30px;
+    padding: 0 0.7rem;
+    border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--boja-epohe) 45%, var(--linija));
+    background: color-mix(in srgb, var(--boja-epohe) 14%, var(--kartica));
+    font-size: 0.9rem;
+  }
+  .kartica-pesnika :global(.kp-pesme) {
+    margin: 0.85rem 0 0.9rem;
+  }
+  .kartica-pesnika :global(.kp-pesme p) {
+    color: var(--priguseno);
+    font-size: 0.9rem;
+    margin: 0 0 0.25rem;
+  }
+  .kartica-pesnika :global(.kp-pesme a) {
+    font: 400 1.05rem/1.5 var(--font-tekst);
+    color: var(--mastilo);
+  }
+  .kartica-pesnika :global(.kp-dugmad) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .kartica-pesnika :global(.kp-zatvori) {
+    position: absolute;
+    top: 0.4rem;
+    right: 0.4rem;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    background: none;
+    font-size: 1.4rem;
+    color: var(--priguseno);
+    cursor: pointer;
+    border-radius: 50%;
+  }
+  .kartica-pesnika :global(.kp-zatvori:hover) {
+    background: var(--povrsina-2);
+  }
+  .dno {
+    position: sticky;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    padding: 0.9rem 0;
+    margin-top: 0.5rem;
+    background: color-mix(in srgb, var(--papir) 94%, transparent);
+    border-top: 1px solid var(--linija);
+    color: var(--priguseno);
+    z-index: 3;
+  }
+  .dno strong {
+    color: var(--mastilo);
+  }
+  .dno__traka {
+    position: relative;
+    flex: 1;
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--povrsina-2);
+  }
+  .dno__traka :global(span) {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+  }
+
+  /* Spisak po epohama */
+  .po-epohama {
+    display: none;
+  }
+  .linija:not([data-spremno]) .po-epohama {
+    display: block;
+  }
+  .skala {
+    position: relative;
+    height: 1.4rem;
+    margin-left: 0;
+    color: var(--priguseno);
+    font-size: 0.8rem;
+  }
+  .skala span {
+    position: absolute;
+    transform: translateX(-50%);
+  }
+  .epoha-odeljak {
+    margin-bottom: 1.25rem;
+  }
+  .epoha-odeljak h2 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 1.25rem;
+    margin: 0 0 0.4rem;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid var(--boja-epohe);
+  }
+  .epoha-odeljak__raspon {
+    font: 400 0.85rem var(--font-ui);
+    color: var(--priguseno);
+    margin-left: auto;
+  }
+  .epoha-odeljak ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .epoha-odeljak li[hidden] {
+    display: none;
+  }
+  .epoha-odeljak a {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 0 0.5rem;
+    padding: 0.45rem 0 0.55rem;
+    border-bottom: 1px solid var(--linija);
+    color: var(--mastilo);
+    text-decoration: none;
+    min-height: var(--meta-dodir);
+  }
+  .ime {
+    font-weight: 500;
+  }
+  .godine {
+    color: var(--priguseno);
+    font-size: 0.88rem;
+    text-align: right;
+  }
+  .mini-traka {
+    grid-column: 1 / -1;
+    position: relative;
+    height: 6px;
+    margin-top: 0.35rem;
+    border-radius: 3px;
+    background: var(--povrsina-2);
+  }
+  .mini-traka__zivot {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    border-radius: 3px;
+    background: var(--boja-epohe);
+  }
+  .mini-traka__zivot.od-p {
+    background: linear-gradient(90deg, color-mix(in srgb, var(--boja-epohe) 35%, transparent), var(--boja-epohe) 30%);
+  }
+  .mini-traka__zivot.do-p {
+    background: linear-gradient(90deg, var(--boja-epohe) 70%, color-mix(in srgb, var(--boja-epohe) 35%, transparent));
+  }
+
+  @media (max-width: 1023px) {
+    .linija {
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 0 1.25rem;
+    }
+  }
+  @media (max-width: 767px) {
+    .linija {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .linija__naslov {
+      position: static;
+      width: auto;
+      height: auto;
+      clip: auto;
+      overflow: visible;
+      font-size: 2rem;
+      margin: 0 0 0.75rem;
+      padding-right: 7rem;
+    }
+    .linija__filteri {
+      position: static;
+      max-height: none;
+      overflow: visible;
+    }
+    .samo-racunar-tablet,
+    .svg-okvir {
+      display: none !important;
+    }
+    .linija .po-epohama {
+      display: block;
+    }
+    .epohe-lista {
+      display: flex;
+      gap: 0.4rem;
+      overflow-x: auto;
+      padding-bottom: 0.6rem;
+      margin-bottom: 0.25rem;
+      border-bottom: 0;
+      scrollbar-width: thin;
+    }
+    .epoha-dugme {
+      width: auto;
+      white-space: nowrap;
+      border: 1px solid var(--linija);
+      border-radius: 999px;
+      font-size: 0.95rem;
+      min-height: 40px;
+      padding: 0 0.8rem;
+      background: var(--kartica);
+    }
+    .kvadrat {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    .grupa {
+      margin-bottom: 0.5rem;
+    }
+    .grupa legend {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+    }
+    .veze {
+      grid-template-columns: 1fr 1fr;
+      margin: 0 0 1rem;
+    }
+    .veze .dugme {
+      padding: 0 0.5rem;
+      font-size: 0.92rem;
+    }
+  }
+</style>

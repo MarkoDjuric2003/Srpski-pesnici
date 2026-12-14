@@ -1,11 +1,489 @@
 ---
+/**
+ * Mapa: mesta rođenja, smrti i mesta iz pesama (Leaflet + OpenStreetMap u sepiji).
+ * Veličina kruga je broj pesnika (ili pesama); klik otvara spisak. Stanje je u URL-u.
+ */
 import Osnova from '../layouts/Osnova.astro';
-import Uskoro from '../components/Uskoro.astro';
+import PodaciZaKlijent from '../components/PodaciZaKlijent.astro';
+import { klijentPodaci } from '../lib/klijent-podaci';
+import { u } from '../lib/url';
+
+const kp = await klijentPodaci();
+// Spisak mesta rođenja za prikaz bez JavaScript-a (skripta ga zamenjuje).
+const brojRodjenih = new Map<string, number>();
+for (const p of kp.pesnici) if (p.mr) brojRodjenih.set(p.mr, (brojRodjenih.get(p.mr) ?? 0) + 1);
+const mestoPo = new Map(kp.mesta.map((m) => [m.id, m]));
+const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || mestoPo.get(a[0])!.naziv.localeCompare(mestoPo.get(b[0])!.naziv, 'sr'));
 ---
 
-<Osnova naslov="Мапа" siroko>
-  <Uskoro
-    faza={4}
-    opis="Места рођења, смрти и места из песама (прекидач). Величина круга је број песника, клик отвара списак, избор епохе. Подлога је OpenStreetMap у благој сепији. На телефону мапа преко целог екрана и доњи панел са списком."
-  />
+<Osnova naslov="Мапа" bezZaglavljaStrane siroko opis="Места рођења и смрти српских песника и места која се помињу у песмама.">
+  <PodaciZaKlijent />
+  <div class="mapa-strana" data-linija={u('/linija/')}>
+    <h1 class="mapa__naslov">Мапа</h1>
+
+    <aside class="mapa__strana" aria-label="Приказ и списак места">
+      <div class="prikaz" role="radiogroup" aria-labelledby="prikaz-naslov">
+        <p class="nadnaslov samo-racunar" id="prikaz-naslov">Приказ</p>
+        <button type="button" role="radio" class="prikaz__dugme" data-prikaz="rodjenje" aria-checked="true">
+          <span class="samo-racunar">Места рођења</span><span class="samo-telefon">Рођење</span>
+        </button>
+        <button type="button" role="radio" class="prikaz__dugme" data-prikaz="smrt" aria-checked="false">
+          <span class="samo-racunar">Места смрти</span><span class="samo-telefon">Смрт</span>
+        </button>
+        <button type="button" role="radio" class="prikaz__dugme" data-prikaz="pesme" aria-checked="false">
+          <span class="samo-racunar">Места из песама</span><span class="samo-telefon">Из песама</span>
+        </button>
+      </div>
+
+      <div class="filter-pesnik" id="filter-pesnik" hidden></div>
+
+      <section class="spisak samo-racunar" aria-labelledby="spisak-naslov">
+        <h2 class="nadnaslov" id="spisak-naslov">Места рођења</h2>
+        <ul id="spisak-mesta">
+          {
+            pocetniSpisak.map(([id, n]) => (
+              <li>
+                <span>{mestoPo.get(id)!.naziv}</span>
+                <span class="broj">{n}</span>
+              </li>
+            ))
+          }
+        </ul>
+        <p class="legenda" id="legenda">Величина круга је број песника. Клик на место отвара списак песника и њихових песама.</p>
+      </section>
+    </aside>
+
+    <section class="mapa__glavno" aria-label="Мапа">
+      <div class="mapa__okvir">
+        <div id="mapa" class="mapa" role="application" aria-label="Мапа места; за списак места користите списак поред мапе."></div>
+        <div class="van-okvira" id="van-okvira" aria-label="Места ван приказа"></div>
+        <div class="mesto-kartica kartica" id="mesto-kartica" hidden role="region" aria-live="polite"></div>
+        <noscript><p class="bez-js">За мапу је потребан JavaScript. Сва места су на списку.</p></noscript>
+      </div>
+      <div class="mapa__dno">
+        <span class="nadnaslov">Епоха</span>
+        <div class="epohe" id="epohe">
+          {
+            kp.epohe.map((e) => (
+              <button type="button" class="epoha-cip" data-id={e.id} aria-pressed="false" style={`--boja-epohe: ${e.boja}`}>
+                {e.naziv}
+              </button>
+            ))
+          }
+        </div>
+        <span class="raspon" id="raspon-filter" hidden></span>
+        <a class="veza-linija" id="veza-linija" href={u('/linija/')}>повезано са временском линијом</a>
+      </div>
+    </section>
+  </div>
 </Osnova>
+
+<script>
+  import '../scripts/mapa.ts';
+</script>
+
+<style>
+  .mapa-strana {
+    display: grid;
+    grid-template-columns: 270px minmax(0, 1fr);
+    gap: 0 2rem;
+    align-items: start;
+  }
+  .mapa__naslov {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .mapa__strana {
+    position: sticky;
+    top: calc(var(--visina-zaglavlja) + 1rem);
+    max-height: calc(100vh - var(--visina-zaglavlja) - 2rem);
+    overflow: auto;
+  }
+  .prikaz {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 1.25rem;
+  }
+  .prikaz .nadnaslov {
+    width: 100%;
+    margin: 0 0 0.1rem;
+  }
+  .prikaz__dugme {
+    min-height: 40px;
+    padding: 0 0.9rem;
+    border: 1px solid var(--linija);
+    border-radius: 999px;
+    background: var(--kartica);
+    font-size: 0.98rem;
+    cursor: pointer;
+  }
+  .prikaz__dugme[aria-checked='true'] {
+    background: var(--bordo);
+    border-color: var(--bordo);
+    color: #fff;
+  }
+  .filter-pesnik {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    margin-bottom: 1rem;
+    padding: 0.6rem 0.8rem;
+    border-radius: var(--r-malo);
+    background: var(--bordo-svetla);
+  }
+  .filter-pesnik[hidden] {
+    display: none;
+  }
+  .filter-pesnik :global(button) {
+    margin-left: auto;
+    min-height: 36px;
+    border: 0;
+    background: none;
+    color: var(--bordo);
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  .spisak ul {
+    list-style: none;
+    margin: 0 0 1rem;
+    padding: 0;
+  }
+  .spisak li {
+    display: flex;
+    justify-content: space-between;
+  }
+  .spisak :global(li > span),
+  .spisak :global(li > button) {
+    flex: 1;
+  }
+  .spisak :global(button) {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    min-height: 38px;
+    padding: 0 0.4rem;
+    border: 0;
+    border-radius: var(--r-malo);
+    background: none;
+    font-size: 1.02rem;
+    text-align: left;
+    cursor: pointer;
+  }
+  .spisak :global(button:hover) {
+    background: var(--povrsina-2);
+  }
+  .spisak :global(button[aria-current='true']) {
+    font-weight: 600;
+    background: var(--bordo-svetla);
+  }
+  .spisak :global(.broj) {
+    color: var(--priguseno);
+  }
+  .legenda {
+    color: var(--priguseno);
+    font-size: 0.88rem;
+    line-height: 1.5;
+  }
+  .mapa__glavno {
+    min-width: 0;
+  }
+  .mapa__okvir {
+    position: relative;
+    height: clamp(460px, calc(100vh - var(--visina-zaglavlja) - 8rem), 900px);
+    border-radius: var(--r-srednje);
+    overflow: hidden;
+    border: 1px solid var(--linija);
+    background: var(--povrsina-2);
+  }
+  .mapa {
+    position: absolute;
+    inset: 0;
+    background: #efe6d6;
+  }
+  .mapa :global(.leaflet-tile-pane) {
+    filter: sepia(0.45) saturate(0.75) brightness(1.04) contrast(0.92);
+  }
+  .mapa :global(.leaflet-container) {
+    font-family: var(--font-ui);
+  }
+  .mapa :global(.mesto-ikona) {
+    background: none;
+    border: 0;
+  }
+  .mapa :global(.krug) {
+    display: grid;
+    place-items: center;
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    background: color-mix(in srgb, var(--bordo) var(--jacina, 55%), #e9c9bf);
+    border: 2px solid #fffdf8;
+    color: #fff;
+    font: 600 12px var(--font-ui);
+    box-shadow: 0 1px 3px rgb(42 36 32 / 25%);
+  }
+  .mapa :global(.krug.izabran) {
+    background: var(--bordo);
+    outline: 3px solid var(--mastilo);
+  }
+  .mapa :global(.leaflet-marker-icon:focus-visible .krug) {
+    outline: 3px solid var(--mastilo);
+  }
+  .mapa :global(.mesto-oznaka) {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding: 0 0 0 2px;
+    font: 500 13px var(--font-ui);
+    color: var(--mastilo);
+    text-shadow: 0 0 3px #fbf7ee, 0 0 3px #fbf7ee, 0 0 2px #fbf7ee;
+  }
+  .mapa :global(.mesto-oznaka::before) {
+    display: none;
+  }
+  .van-okvira {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    z-index: 500;
+  }
+  .van-okvira :global(button) {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    pointer-events: auto;
+    min-height: 32px;
+    padding: 0 0.55rem;
+    border: 1px solid var(--linija);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--kartica) 92%, transparent);
+    color: var(--priguseno);
+    font-size: 0.85rem;
+    white-space: nowrap;
+    cursor: pointer;
+  }
+  .van-okvira :global(button:hover) {
+    color: var(--bordo);
+    border-color: var(--bordo);
+  }
+  .mesto-kartica {
+    position: absolute;
+    z-index: 600;
+    top: 1rem;
+    right: 1rem;
+    width: min(380px, calc(100% - 2rem));
+    max-height: calc(100% - 2rem);
+    overflow: auto;
+    padding: 1rem 1.2rem;
+    box-shadow: var(--senka-jaka);
+  }
+  .mesto-kartica :global(h2) {
+    font-size: 1.5rem;
+    margin: 0;
+    padding-right: 2.5rem;
+  }
+  .mesto-kartica :global(.mk-pod) {
+    color: var(--priguseno);
+    margin: 0.1rem 0 0.6rem;
+  }
+  .mesto-kartica :global(ul) {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .mesto-kartica :global(li) {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    border-bottom: 1px solid var(--linija);
+  }
+  .mesto-kartica :global(li a) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex: 1;
+    min-height: 40px;
+    color: var(--mastilo);
+    text-decoration: none;
+  }
+  .mesto-kartica :global(li a:hover) {
+    color: var(--bordo);
+  }
+  .mesto-kartica :global(.tacka) {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex: none;
+    background: var(--boja-epohe);
+  }
+  .mesto-kartica :global(.mk-epoha) {
+    color: var(--priguseno);
+    font-size: 0.85rem;
+    white-space: nowrap;
+  }
+  .mesto-kartica :global(.mk-zatvori) {
+    position: absolute;
+    top: 0.4rem;
+    right: 0.4rem;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    font-size: 1.4rem;
+    color: var(--priguseno);
+    cursor: pointer;
+  }
+  .mesto-kartica :global(.mk-napomena) {
+    color: var(--priguseno);
+    font-size: 0.85rem;
+    margin: 0.6rem 0 0;
+  }
+  .mapa__dno {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.6rem 1rem;
+    padding: 0.9rem 0;
+  }
+  .mapa__dno .nadnaslov {
+    margin: 0;
+  }
+  .epohe {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .epoha-cip {
+    min-height: 38px;
+    padding: 0 0.85rem;
+    border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--boja-epohe) 40%, var(--linija));
+    background: color-mix(in srgb, var(--boja-epohe) 12%, var(--kartica));
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  .epoha-cip[aria-pressed='true'] {
+    background: var(--boja-epohe);
+    border-color: var(--boja-epohe);
+    color: #fff;
+  }
+  .raspon {
+    padding: 0.3rem 0.7rem;
+    border-radius: 999px;
+    background: var(--bordo-svetla);
+    color: var(--bordo-tamna);
+    font-size: 0.9rem;
+  }
+  .raspon :global(button) {
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+    min-width: 28px;
+    min-height: 28px;
+  }
+  .veza-linija {
+    margin-left: auto;
+    color: var(--priguseno);
+  }
+  .bez-js {
+    padding: 2rem;
+  }
+
+  @media (max-width: 1023px) {
+    .mapa-strana {
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 0 1.25rem;
+    }
+  }
+  @media (max-width: 767px) {
+    .mapa-strana {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .mapa__naslov {
+      position: static;
+      width: auto;
+      height: auto;
+      clip: auto;
+      overflow: visible;
+      font-size: 2rem;
+      margin: 0 0 0.75rem;
+      padding-right: 7rem;
+    }
+    .mapa__strana {
+      position: static;
+      max-height: none;
+      overflow: visible;
+    }
+    .prikaz {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 0;
+      border: 1px solid var(--linija);
+      border-radius: var(--r-srednje);
+      overflow: hidden;
+      margin-bottom: 0.75rem;
+    }
+    .prikaz__dugme {
+      border: 0;
+      border-radius: 0;
+      min-height: var(--meta-dodir);
+      font-weight: 600;
+      color: var(--priguseno);
+    }
+    .prikaz__dugme[aria-checked='true'] {
+      background: var(--mastilo);
+      color: #fff;
+    }
+    .mapa__glavno {
+      display: flex;
+      flex-direction: column-reverse;
+    }
+    .mapa__dno {
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      padding: 0 0 0.6rem;
+    }
+    .mapa__dno .nadnaslov,
+    .veza-linija {
+      display: none;
+    }
+    .epohe {
+      flex-wrap: nowrap;
+    }
+    .epoha-cip {
+      white-space: nowrap;
+    }
+    .mapa__okvir {
+      height: calc(100dvh - 15rem - var(--visina-trake));
+      min-height: 380px;
+    }
+    .mesto-kartica {
+      top: auto;
+      bottom: 0;
+      right: 0;
+      left: 0;
+      width: auto;
+      max-height: 55%;
+      border-radius: var(--r-veliko) var(--r-veliko) 0 0;
+      padding-top: 1.25rem;
+    }
+    .mesto-kartica::before {
+      content: '';
+      position: absolute;
+      top: 0.45rem;
+      left: 50%;
+      width: 44px;
+      height: 4px;
+      margin-left: -22px;
+      border-radius: 2px;
+      background: var(--linija);
+    }
+  }
+</style>

@@ -1,0 +1,451 @@
+---
+/**
+ * Pretraga i filteri. Svi rezultati su već u HTML-u (radi i bez JavaScript-a);
+ * skripta ih sakriva, ređa i dopisuje odlomak stiha. Filteri se čuvaju u adresi strane.
+ */
+import Osnova from '../../layouts/Osnova.astro';
+import Ikonica from '../../components/Ikonica.astro';
+import PodaciZaKlijent from '../../components/PodaciZaKlijent.astro';
+import { klijentPodaci } from '../../lib/klijent-podaci';
+import { u } from '../../lib/url';
+
+const kp = await klijentPodaci();
+const epohaPo = new Map(kp.epohe.map((e) => [e.id, e]));
+const pesnikPo = new Map(kp.pesnici.map((p) => [p.id, p]));
+const redPesnika = new Map(kp.pesnici.map((p, i) => [p.id, i]));
+const vrstaPo = new Map(kp.vrste.map((v) => [v.id, v]));
+const raspPo = new Map(kp.raspolozenja.map((r) => [r.id, r]));
+const pesme = [...kp.pesme].sort(
+  (a, b) => redPesnika.get(a.p)! - redPesnika.get(b.p)! || (a.g ?? 9999) - (b.g ?? 9999) || a.n.localeCompare(b.n, 'sr'),
+);
+const broj = (pred: (s: (typeof pesme)[number]) => boolean) => pesme.filter(pred).length;
+
+const grupe = [
+  { kljuc: 'epoha', naslov: 'Епоха', vidljivo: 7, stavke: kp.epohe.map((e) => ({ id: e.id, naziv: e.naziv, boja: e.boja, n: broj((s) => s.e === e.id) })) },
+  { kljuc: 'tema', naslov: 'Тема', vidljivo: 5, stavke: kp.teme.map((t) => ({ id: t.id, naziv: t.naziv, boja: null, n: broj((s) => s.t.includes(t.id)) })) },
+  { kljuc: 'rasp', naslov: 'Расположење', vidljivo: 5, stavke: kp.raspolozenja.map((r) => ({ id: r.id, naziv: r.kratko, boja: null, n: broj((s) => s.ra.includes(r.id)) })) },
+];
+const dodatne = [
+  { kljuc: 'vrsta', naslov: 'Врста', vidljivo: 99, stavke: kp.vrste.map((v) => ({ id: v.id, naziv: v.kratko, boja: null, n: broj((s) => s.v === v.id || s.sv.includes(v.id)) })) },
+  { kljuc: 'rod', naslov: 'Род', vidljivo: 99, stavke: kp.rodovi.map((r) => ({ id: r.id, naziv: r.naziv, boja: null, n: broj((s) => s.r === r.id) })) },
+];
+const pesniciPoEpohi = kp.epohe
+  .map((e) => ({ e, pesnici: kp.pesnici.filter((p) => p.e === e.id && pesme.some((s) => s.p === p.id)) }))
+  .filter((x) => x.pesnici.length);
+---
+
+<Osnova naslov="Песме" naslovStrane="Претрага" opis="Претрага песама по наслову, песнику или стиху, са филтерима по епохи, теми, расположењу и врсти.">
+  <PodaciZaKlijent />
+  <div class="pretraga" data-stihovi={u('/podaci/stihovi.json')}>
+    <form class="polje" role="search" action={u('/pesme/')} method="get">
+      <label for="q" class="sr-only">Песма, песник или стих</label>
+      <Ikonica ime="pretraga" velicina={22} />
+      <input id="q" name="q" type="search" placeholder="Песма, песник или стих…" autocomplete="off" spellcheck="false" enterkeyhint="search" />
+    </form>
+
+    <aside class="filteri" aria-label="Филтери">
+      {
+        [...grupe].map((g) => (
+          <fieldset class="grupa" data-grupa={g.kljuc}>
+            <legend class="nadnaslov">{g.naslov}</legend>
+            <div class="cipovi">
+              {g.stavke.map((s, i) => (
+                <button
+                  type="button"
+                  class:list={['cip', { 'cip--skriven': i >= g.vidljivo }]}
+                  data-id={s.id}
+                  aria-pressed="false"
+                  disabled={s.n === 0}
+                  style={s.boja ? `--boja-epohe: ${s.boja}` : undefined}
+                >
+                  {s.boja && <span class="cip__tacka" aria-hidden="true" />}
+                  {s.naziv}
+                </button>
+              ))}
+              {g.stavke.length > g.vidljivo && (
+                <button type="button" class="cip cip--jos" aria-expanded="false">
+                  још {g.stavke.length - g.vidljivo}
+                </button>
+              )}
+            </div>
+          </fieldset>
+        ))
+      }
+      <details class="jos-filtera">
+        <summary>Врста, род, песник, године</summary>
+        {
+          dodatne.map((g) => (
+            <fieldset class="grupa" data-grupa={g.kljuc}>
+              <legend class="nadnaslov">{g.naslov}</legend>
+              <div class="cipovi">
+                {g.stavke.map((s) => (
+                  <button type="button" class="cip" data-id={s.id} aria-pressed="false" disabled={s.n === 0}>
+                    {s.naziv}
+                  </button>
+                ))}
+              </div>
+            </fieldset>
+          ))
+        }
+        <div class="grupa">
+          <label class="nadnaslov" for="pesnik">Песник</label>
+          <select id="pesnik">
+            <option value="">сви песници</option>
+            {
+              pesniciPoEpohi.map(({ e, pesnici }) => (
+                <optgroup label={e.naziv}>
+                  {pesnici.map((p) => (
+                    <option value={p.id}>{p.ime}</option>
+                  ))}
+                </optgroup>
+              ))
+            }
+          </select>
+        </div>
+        <div class="grupa godine">
+          <span class="nadnaslov">Године</span>
+          <label>од <input id="od" type="number" inputmode="numeric" min="1500" max="1960" step="1" /></label>
+          <label>до <input id="do" type="number" inputmode="numeric" min="1500" max="1960" step="1" /></label>
+        </div>
+      </details>
+    </aside>
+
+    <section class="rezultati" aria-label="Резултати">
+      <div class="stanje">
+        <p class="broj" aria-live="polite" id="broj"><strong>{pesme.length} песама</strong></p>
+        <div class="aktivni" id="aktivni" hidden></div>
+      </div>
+      <div class="pesnici-pogoci" id="pesnici-pogoci" hidden>
+        <h2 class="nadnaslov">Песници</h2>
+        <ul></ul>
+      </div>
+      <p class="slicni" id="slicni" hidden>Нема тачних погодака; приказане су песме са сличним насловом или именом.</p>
+      <ol class="lista" id="lista">
+        {
+          pesme.map((s) => {
+            const p = pesnikPo.get(s.p)!;
+            const e = epohaPo.get(s.e)!;
+            return (
+              <li class="rezultat" data-k={s.k} style={`--boja-epohe: ${e.boja}`}>
+                <a href={u(`/pesme/${s.k}/`)}>
+                  <span class="rezultat__naslov">„{s.n}“</span>
+                  <span class="rezultat__opis">
+                    {p.ime} · {vrstaPo.get(s.v)?.kratko} · {raspPo.get(s.ra[0])?.kratko}
+                  </span>
+                  <span class="rezultat__odlomak" hidden />
+                </a>
+              </li>
+            );
+          })
+        }
+      </ol>
+      <p class="prazno" id="prazno" hidden>Ниједна песма не одговара филтерима. <button type="button" class="veza-dugme" data-obrisi>Обриши филтере</button></p>
+      <button type="button" class="dugme jos-rezultata" id="jos" hidden>Прикажи још</button>
+    </section>
+  </div>
+</Osnova>
+
+<script>
+  import '../../scripts/pretraga.ts';
+</script>
+
+<style>
+  .pretraga {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    grid-template-areas:
+      'filteri polje'
+      'filteri rezultati';
+    gap: 1.25rem 2.5rem;
+    align-items: start;
+  }
+  .polje {
+    grid-area: polje;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    min-height: 52px;
+    padding: 0 1rem;
+    background: var(--kartica);
+    border: 1px solid var(--linija);
+    border-radius: var(--r-srednje);
+    color: var(--priguseno);
+  }
+  .polje:focus-within {
+    border-color: var(--bordo);
+    box-shadow: 0 0 0 3px var(--bordo-svetla);
+  }
+  .polje input {
+    flex: 1;
+    min-width: 0;
+    border: 0;
+    background: transparent;
+    font-size: 1.1rem;
+    outline: none;
+    color: var(--mastilo);
+  }
+  .filteri {
+    grid-area: filteri;
+    position: sticky;
+    top: calc(var(--visina-zaglavlja) + 1rem);
+    max-height: calc(100vh - var(--visina-zaglavlja) - 2rem);
+    overflow: auto;
+    padding-right: 0.25rem;
+  }
+  .rezultati {
+    grid-area: rezultati;
+    min-width: 0;
+  }
+  .grupa {
+    border: 0;
+    margin: 0 0 1rem;
+    padding: 0;
+    min-width: 0;
+  }
+  .grupa legend,
+  .grupa > .nadnaslov {
+    display: block;
+    padding: 0;
+    margin-bottom: 0.5rem;
+  }
+  .cipovi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+  .cip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 40px;
+    padding: 0 0.85rem;
+    border: 1px solid var(--linija);
+    border-radius: 999px;
+    background: var(--kartica);
+    font-size: 0.95rem;
+    cursor: pointer;
+  }
+  .cip:hover:not([disabled]) {
+    border-color: var(--priguseno);
+  }
+  .cip[aria-pressed='true'] {
+    background: var(--bordo);
+    border-color: var(--bordo);
+    color: #fff;
+  }
+  .cip[disabled] {
+    opacity: 0.45;
+    cursor: default;
+  }
+  .cip--skriven {
+    display: none;
+  }
+  .grupa.otvorena .cip--skriven,
+  .cip--skriven[aria-pressed='true'] {
+    display: inline-flex;
+  }
+  .cip--jos {
+    border-style: dashed;
+    color: var(--priguseno);
+  }
+  .cip__tacka {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--boja-epohe);
+  }
+  .cip[aria-pressed='true'] .cip__tacka {
+    box-shadow: 0 0 0 2px #fff;
+  }
+  .jos-filtera summary {
+    min-height: var(--meta-dodir);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    color: var(--bordo);
+    font-weight: 500;
+    margin-bottom: 0.5rem;
+  }
+  select,
+  .godine input {
+    min-height: 40px;
+    border: 1px solid var(--linija);
+    border-radius: var(--r-malo);
+    background: var(--kartica);
+    padding: 0 0.5rem;
+  }
+  select {
+    width: 100%;
+  }
+  .godine {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 0.75rem;
+  }
+  .godine .nadnaslov {
+    width: 100%;
+    margin: 0;
+  }
+  .godine input {
+    width: 5.5rem;
+  }
+  .stanje {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem 1rem;
+    margin-bottom: 0.75rem;
+  }
+  .broj {
+    margin: 0;
+    color: var(--priguseno);
+  }
+  .broj strong {
+    color: var(--mastilo);
+  }
+  .aktivni {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+  }
+  .aktivni :global(button) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 32px;
+    padding: 0 0.6rem;
+    border-radius: 999px;
+    border: 1px solid var(--bordo);
+    background: var(--bordo-svetla);
+    color: var(--bordo-tamna);
+    font-size: 0.85rem;
+    cursor: pointer;
+  }
+  .aktivni :global(.obrisi-sve) {
+    border-color: transparent;
+    background: transparent;
+    text-decoration: underline;
+  }
+  .pesnici-pogoci ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0 0 1rem;
+    padding: 0;
+  }
+  .pesnici-pogoci :global(a) {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    min-height: 40px;
+    padding: 0 0.85rem;
+    border: 1px solid var(--linija);
+    border-radius: 999px;
+    background: var(--kartica);
+    color: var(--mastilo);
+    text-decoration: none;
+  }
+  .pesnici-pogoci :global(a:hover) {
+    border-color: var(--bordo);
+  }
+  .pesnici-pogoci :global(.tacka) {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--boja-epohe);
+  }
+  .slicni {
+    color: var(--priguseno);
+    font-size: 0.92rem;
+  }
+  .lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 0.6rem;
+  }
+  .rezultat a {
+    display: block;
+    padding: 0.8rem 1.1rem 0.85rem;
+    background: var(--kartica);
+    border: 1px solid var(--linija);
+    border-left: 5px solid var(--boja-epohe);
+    border-radius: var(--r-srednje);
+    color: var(--mastilo);
+    text-decoration: none;
+  }
+  .rezultat a:hover {
+    border-color: var(--priguseno);
+    border-left-color: var(--boja-epohe);
+    box-shadow: var(--senka);
+  }
+  .rezultat__naslov {
+    display: block;
+    font: 600 1.3rem/1.3 var(--font-tekst);
+  }
+  .rezultat__opis {
+    display: block;
+    color: var(--priguseno);
+    font-size: 0.95rem;
+    margin-top: 0.15rem;
+  }
+  .rezultat__odlomak {
+    display: block;
+    margin-top: 0.4rem;
+    font: italic 400 1.02rem/1.45 var(--font-tekst);
+    color: var(--mastilo);
+  }
+  .rezultat__odlomak::before {
+    content: '… ';
+    color: var(--priguseno);
+  }
+  .rezultat__odlomak :global(mark) {
+    background: var(--bordo-svetla);
+    color: inherit;
+    border-radius: 3px;
+    padding: 0 0.1em;
+  }
+  .prazno {
+    color: var(--priguseno);
+  }
+  .veza-dugme {
+    border: 0;
+    background: none;
+    color: var(--bordo);
+    text-decoration: underline;
+    cursor: pointer;
+    min-height: var(--meta-dodir);
+  }
+  .jos-rezultata {
+    margin-top: 1rem;
+    width: 100%;
+  }
+
+  @media (max-width: 1023px) {
+    .pretraga {
+      grid-template-columns: 220px minmax(0, 1fr);
+      gap: 1rem 1.5rem;
+    }
+  }
+  @media (max-width: 767px) {
+    .pretraga {
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-areas: 'polje' 'filteri' 'rezultati';
+      gap: 1rem;
+    }
+    .filteri {
+      position: static;
+      max-height: none;
+      overflow: visible;
+    }
+    .grupa {
+      margin-bottom: 0.75rem;
+    }
+    .rezultat__naslov {
+      font-size: 1.2rem;
+    }
+  }
+</style>

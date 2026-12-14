@@ -1,0 +1,363 @@
+---
+/** Stranica pesme: tekst, klasifikacija, obrazloženje, izvor i slične pesme. */
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Osnova from '../../../layouts/Osnova.astro';
+import Stihovi from '../../../components/Stihovi.astro';
+import EpohaOznaka from '../../../components/EpohaOznaka.astro';
+import { ucitajOsnovu } from '../../../lib/podaci';
+import { klijentPodaci, kljucPesme } from '../../../lib/klijent-podaci';
+import { slicnePesme, uParametre } from '../../../lib/filteri';
+import { zivotTekst } from '../../../lib/pesnici';
+import { u } from '../../../lib/url';
+
+export async function getStaticPaths() {
+  const pesme = await getCollection('pesme');
+  return pesme.map((e) => ({ params: { pesnik: e.data.pesnik.id, pesma: e.data.id }, props: { e } }));
+}
+
+interface Props {
+  e: CollectionEntry<'pesme'>;
+}
+const { e } = Astro.props;
+const d = e.data;
+
+const [{ pesnici, epohe, mesta }, kp, rodovi, vrste, teme, raspolozenja] = await Promise.all([
+  ucitajOsnovu(),
+  klijentPodaci(),
+  getCollection('rodovi'),
+  getCollection('vrste'),
+  getCollection('teme'),
+  getCollection('raspolozenja'),
+]);
+const naziv = (lista: { id: string; data: { naziv: string; kratko?: string } }[]) =>
+  new Map(lista.map((x) => [x.id, x.data]));
+const nRod = naziv(rodovi);
+const nVrsta = naziv(vrste);
+const nTema = naziv(teme);
+const nRasp = naziv(raspolozenja);
+
+const p = pesnici.find((x) => x.id === d.pesnik.id)!;
+const epohaPesme = d.epoha_pesme ? epohe.get(d.epoha_pesme.id)! : null;
+const kljuc = kljucPesme(e);
+const ova = kp.pesme.find((x) => x.k === kljuc)!;
+const slicne = slicnePesme(ova, kp.pesme);
+const imePesnika = new Map(kp.pesnici.map((x) => [x.id, x.ime]));
+const mestaPesme = d.mesta_u_pesmi.map((m) => ({ id: m.id, ...mesta.get(m.id)! }));
+
+const datum = (iso: string) => {
+  const [g, m, dan] = iso.split('-').map(Number);
+  return `${dan}. ${m}. ${g}.`;
+};
+const opis = `„${d.naslov}“, ${p.ime}. ${nVrsta.get(d.glavna_vrsta.id)?.naziv} песма; теме: ${d.teme
+  .map((t) => nTema.get(t.id)?.naziv)
+  .join(', ')}.`;
+const upit = (f: Parameters<typeof uParametre>[0]) => u('/pesme/') + uParametre(f);
+---
+
+<Osnova naslov={`${d.naslov} — ${p.ime}`} naslovStrane={d.naslov} nazad={{ href: u(`/pesnici/${p.id}/`), tekst: p.ime }} opis={opis}>
+  <div class="pesma">
+    <div class="pesma__glavno">
+      <p class="pesma__podnaslov">
+        <a href={u(`/pesnici/${p.id}/`)}>{p.ime}</a>
+        <span aria-hidden="true"> · </span>
+        <span>{p.epohaPodaci.naziv.toLowerCase()}</span>
+        {d.godina && (
+          <>
+            <span aria-hidden="true"> · </span>
+            <span>{d.priblizno ? 'око ' : ''}{d.godina}.</span>
+          </>
+        )}
+        {d.status === 'predlog' && (
+          <span class="oznaka oznaka--neprovereno" title="Класификацију је предложио Claude; аутор пројекта је још није проверио.">
+            непроверено
+          </span>
+        )}
+      </p>
+
+      {
+        d.bez_teksta ? (
+          <div class="bez-teksta kartica">
+            <p class="nadnaslov">Текст није приказан</p>
+            <p>
+              {d.godina && d.godina >= 1929
+                ? `Песма је објављена ${d.godina}. године, а сајт за сада преноси само песме објављене до 1928.`
+                : 'Сајт за сада преноси само песме објављене до 1928, а за ову песму то није потврђено.'}
+            </p>
+            <a class="dugme" href={d.izvor.url} rel="noopener" target="_blank">
+              Прочитај у извору ({d.izvor.naziv})
+            </a>
+          </div>
+        ) : (
+          <Stihovi tekst={e.body ?? ''} pismo={d.pismo} />
+        )
+      }
+
+      <section class="obrazlozenje" aria-labelledby="zasto">
+        <h2 id="zasto" class="nadnaslov">Зашто {nVrsta.get(d.glavna_vrsta.id)?.naziv}</h2>
+        <p>{d.obrazlozenje}</p>
+      </section>
+    </div>
+
+    <aside class="pesma__strana">
+      <section class="klasifikacija kartica" aria-labelledby="klasifikacija">
+        <h2 id="klasifikacija" class="nadnaslov">Класификација</h2>
+        <dl>
+          <div class="red">
+            <dt>Род</dt>
+            <dd><a href={upit({ rod: [d.rod.id] })}>{nRod.get(d.rod.id)?.naziv}</a></dd>
+          </div>
+          <div class="red">
+            <dt>Врста</dt>
+            <dd>
+              <a href={upit({ vrsta: [d.glavna_vrsta.id] })}><strong>{nVrsta.get(d.glavna_vrsta.id)?.naziv}</strong></a>
+              {d.sporedne_vrste.length > 0 && (
+                <span class="sporedne">
+                  (+{' '}
+                  {d.sporedne_vrste.map((v, i) => (
+                    <>
+                      {i > 0 && ', '}
+                      <a href={upit({ vrsta: [v.id] })}>{nVrsta.get(v.id)?.naziv}</a>
+                    </>
+                  ))}
+                  )
+                </span>
+              )}
+            </dd>
+          </div>
+          <div class="red">
+            <dt>Епоха</dt>
+            <dd class="epohe">
+              <EpohaOznaka naziv={p.epohaPodaci.naziv} boja={p.epohaPodaci.boja} />
+              {epohaPesme && (
+                <span class="epoha-pesme">
+                  песма: <EpohaOznaka naziv={epohaPesme.naziv} boja={epohaPesme.boja} druga />
+                </span>
+              )}
+            </dd>
+          </div>
+          <div class="blok">
+            <dt>Теме</dt>
+            <dd class="cipovi">
+              {d.teme.map((t) => (
+                <a class="oznaka" href={upit({ tema: [t.id] })}>
+                  {nTema.get(t.id)?.naziv}
+                </a>
+              ))}
+            </dd>
+          </div>
+          <div class="blok">
+            <dt>Расположење</dt>
+            <dd class="cipovi">
+              {d.raspolozenja.map((r, i) => (
+                <a class="oznaka" href={upit({ rasp: [r.id] })} title={i === 0 ? 'расположење краја песме' : 'расположење почетка'}>
+                  {nRasp.get(r.id)?.kratko ?? nRasp.get(r.id)?.naziv}
+                </a>
+              ))}
+            </dd>
+          </div>
+          {mestaPesme.length > 0 && (
+            <div class="blok">
+              <dt>Места у песми</dt>
+              <dd class="cipovi">
+                {mestaPesme.map((m) => (
+                  <a class="oznaka" href={u('/mapa/') + `?prikaz=pesme&mesto=${m.id}`}>
+                    {m.naziv}
+                  </a>
+                ))}
+              </dd>
+            </div>
+          )}
+        </dl>
+      </section>
+
+      {
+        slicne.length > 0 && (
+          <section class="slicne" aria-labelledby="slicne">
+            <h2 id="slicne" class="nadnaslov">Сличне песме</h2>
+            <ul>
+              {slicne.map((s) => (
+                <li>
+                  <a href={u(`/pesme/${s.k}/`)}>„{s.n}“</a>
+                  <span class="slicne__pesnik"> — {imePesnika.get(s.p)}</span>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+
+      <section class="izvor" aria-labelledby="izvor">
+        <h2 id="izvor" class="nadnaslov">Извор</h2>
+        <p>
+          <a href={d.izvor.url} rel="noopener" target="_blank">{d.izvor.naziv}</a>, приступљено {datum(d.izvor.pristupljeno)}
+          {!d.bez_teksta && <><br />Текст је пренет дословно из извора.</>}
+        </p>
+        {d.napomena && <p class="napomena"><strong>Напомена:</strong> {d.napomena}</p>}
+        <p class="zivot">{p.ime}, {zivotTekst(p.rodjen, p.umro)}</p>
+      </section>
+    </aside>
+  </div>
+</Osnova>
+
+<style>
+  .pesma {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(260px, 340px);
+    gap: 2.5rem;
+    align-items: start;
+  }
+  .pesma__podnaslov {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.3rem;
+    color: var(--priguseno);
+    font-size: 1.05rem;
+    margin-top: -0.75rem;
+    margin-bottom: 1.5rem;
+  }
+  .pesma__podnaslov a {
+    color: var(--priguseno);
+  }
+  .pesma__podnaslov .oznaka {
+    margin-left: 0.5rem;
+  }
+  .oznaka--neprovereno {
+    min-height: 26px;
+    font-size: 0.8rem;
+    border-style: dashed;
+    color: var(--priguseno);
+  }
+  .bez-teksta {
+    padding: 1.25rem 1.5rem;
+    max-width: var(--sirina-pesme);
+    margin-bottom: 1.5rem;
+  }
+  .obrazlozenje {
+    max-width: var(--sirina-pesme);
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--linija);
+  }
+  .obrazlozenje p {
+    font-size: 1.02rem;
+    line-height: 1.6;
+  }
+  .pesma__strana {
+    display: grid;
+    gap: 1.5rem;
+    position: sticky;
+    top: calc(var(--visina-zaglavlja) + 1rem);
+  }
+  .klasifikacija {
+    padding: 1.1rem 1.25rem;
+  }
+  .klasifikacija dl {
+    margin: 0;
+  }
+  .red {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+    padding: 0.6rem 0;
+    border-bottom: 1px solid var(--linija);
+  }
+  .red dd {
+    text-align: right;
+  }
+  .blok {
+    padding: 0.6rem 0 0.2rem;
+  }
+  dt {
+    color: var(--priguseno);
+  }
+  dd {
+    margin: 0;
+  }
+  dd a {
+    color: var(--mastilo);
+    text-decoration: none;
+  }
+  dd a:hover {
+    color: var(--bordo);
+    text-decoration: underline;
+  }
+  .sporedne {
+    color: var(--bordo);
+  }
+  .sporedne a {
+    color: var(--bordo);
+  }
+  .epohe {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.35rem;
+  }
+  .epoha-pesme {
+    color: var(--priguseno);
+    font-size: 0.85rem;
+  }
+  .cipovi {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin-top: 0.45rem;
+  }
+  .cipovi .oznaka {
+    min-height: 36px;
+  }
+  .cipovi .oznaka:hover {
+    border-color: var(--bordo);
+    text-decoration: none;
+  }
+  .slicne ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .slicne li {
+    padding: 0.3rem 0;
+  }
+  .slicne a {
+    font: 400 1.15rem/1.35 var(--font-tekst);
+    color: var(--mastilo);
+    text-decoration: none;
+    display: inline-flex;
+    min-height: 36px;
+    align-items: center;
+  }
+  .slicne a:hover {
+    color: var(--bordo);
+  }
+  .slicne__pesnik {
+    color: var(--priguseno);
+  }
+  .izvor {
+    color: var(--priguseno);
+    font-size: 0.92rem;
+  }
+  .izvor p {
+    margin-bottom: 0.6rem;
+  }
+  .napomena {
+    line-height: 1.5;
+  }
+
+  @media (max-width: 1023px) {
+    .pesma {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+    }
+    .pesma__strana {
+      position: static;
+    }
+  }
+  @media (max-width: 767px) {
+    .pesma__podnaslov {
+      margin-top: -0.5rem;
+      font-size: 0.95rem;
+    }
+  }
+</style>

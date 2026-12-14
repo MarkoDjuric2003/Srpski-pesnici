@@ -1,0 +1,47 @@
+---
+/**
+ * Tekst pesme: strofe su razdvojene praznim redom, svaki stih je poseban red.
+ * Uvlačenje na početku stiha se čuva; dug stih se lomi sa uvučenim nastavkom.
+ */
+interface Props {
+  tekst: string;
+  /** „lat“ za pesme koje postoje samo latinicom. */
+  pismo?: 'cir' | 'lat';
+}
+const { tekst, pismo = 'cir' } = Astro.props;
+
+const strofe = tekst
+  .replace(/\r/g, '')
+  .split(/\n\s*\n/)
+  .map((s) => s.split('\n').map((r) => r.replace(/\s+$/, '')).filter((r) => r.trim() !== ''))
+  .filter((s) => s.length > 0);
+---
+
+<div class="stihovi" lang={pismo === 'lat' ? 'sr-Latn' : undefined}>
+  {
+    strofe.map((s) => (
+      <p class="strofa">
+        {s.map((r) => (
+          <span class="stih">{r}</span>
+        ))}
+      </p>
+    ))
+  }
+</div>
+
+<style>
+  .stihovi {
+    font: 400 var(--vel-pesma) / 1.65 var(--font-tekst);
+    max-width: var(--sirina-pesme);
+    color: var(--mastilo);
+  }
+  .strofa {
+    margin: 0 0 1.15em;
+  }
+  .stih {
+    display: block;
+    white-space: pre-wrap;
+    padding-left: 1.5em;
+    text-indent: -1.5em;
+  }
+</style>

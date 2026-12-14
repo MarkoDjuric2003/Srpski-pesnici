@@ -1,0 +1,7 @@
+---
+/** Upisuje sažete podatke (pesnici, pesme, mesta, rečnici) u stranicu, za ostrva. */
+import { klijentPodaci, jsonZaSkriptu } from '../lib/klijent-podaci';
+const podaci = await klijentPodaci();
+---
+
+<script type="application/json" id="podaci" set:html={jsonZaSkriptu(podaci)} />
