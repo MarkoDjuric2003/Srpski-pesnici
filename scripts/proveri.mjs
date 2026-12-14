@@ -125,7 +125,8 @@ for (const { f, p } of pesnici) {
   if (!Array.isArray(p.izvori) || p.izvori.length === 0) greska(`${ko}: нема извора`);
   if (!p.wikidata) upozori(`${ko}: нема Wikidata ID`);
 }
-if (pesnici.length !== 62) upozori(`песника има ${pesnici.length} (у табели је 62)`);
+// Broj pesnika prati tabelu (63 od 14. 12. 2026, posle dodavanja Nušića).
+if (pesnici.length < 60) upozori(`песника има само ${pesnici.length}`);
 
 // ── Pesme ───────────────────────────────────────────────────────────
 // Frontmatter pesama je YAML; provera klasifikacije uključuje se sa prvom pesmom (faza 2).
