@@ -1,0 +1,24 @@
+{
+  "pesnik": "branislav-nusic",
+  "id": "pogreb-dva-raba",
+  "sajt": "nusicfondacija.rs",
+  "naziv": "Фондација „Нушић“: Бранислав Ђ. Нушић, Песме (прир. Дејан Јаћимовић, 2025), стр. 96–97",
+  "stranica": "Погреб два „раба“",
+  "url": "https://nusicfondacija.rs/nusic-kao-pesnik/",
+  "trajna_veza": "https://nusicfondacija.rs/wp-content/uploads/2026/01/pesme.pdf#page=96",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "pdf",
+  "nacin": "Текстуални слој PDF-а (pdf.js у прегледачу, стране 96–97); SHA-256 текста у прегледачу и у овом фајлу: f1c094dee068dfebe46ff4811c78ca3344732231bdcc45f6350a0e0396b3a33f. Уклоњени су само бројеви страна и празан ред на прелому стране 96/97 (усред строфе), као и ознака дела „II“; ознака „I“ и потпис су изван исеченог дела.",
+  "stihova": 34,
+  "godine": [
+    1887
+  ],
+  "zaglavlje": {
+    "naslov": "Погреб два „раба“*",
+    "podnaslov": "(басна)",
+    "delovi": ["I", "II"],
+    "ispod": ["Београд, 2. мај 1887.", "(потпис: Гасарче)"],
+    "objavljeno": "Нови београдски дневник, VI/1887, бр. 98, 6. мај, стр. 2."
+  },
+  "upozorenja": []
+}

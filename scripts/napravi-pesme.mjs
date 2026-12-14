@@ -2,7 +2,8 @@
 /**
  * Pravi fajlove pesama (src/content/pesme/<pesnik>/<id>.md) iz:
  *   - klasifikacije: scripts/klasifikacija/*.json  (predlozi; niz zapisa po epohi)
- *   - tekstova:      scripts/preuzimanje/tekstovi/<pesnik>/<id>.txt + .json (mašinski preuzeti sa Wikizvornika)
+ *   - tekstova:      scripts/preuzimanje/tekstovi/<pesnik>/<id>.txt + .json (mašinski preuzeti sa Wikizvornika;
+ *                    izuzetak je Nušićev „Pogreb dva „raba““, izvučen iz PDF-a Fondacije „Nušić“, vidi polje `nacin` u .json)
  *
  *   node scripts/napravi-pesme.mjs            pravi samo pesme koje još ne postoje
  *   node scripts/napravi-pesme.mjs --prepisi  prepisuje i postojeće, OSIM onih sa statusom „provereno“
@@ -148,7 +149,7 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
       ...(z.epoha_pesme ? { epoha_pesme: z.epoha_pesme } : {}),
       mesta_u_pesmi: z.mesta_u_pesmi ?? [],
       izvor: {
-        naziv: NAZIV_IZVORA[meta.sajt] ?? meta.sajt,
+        naziv: meta.naziv ?? NAZIV_IZVORA[meta.sajt] ?? meta.sajt,
         url: z.bez_teksta ? meta.url : meta.trajna_veza,
         pristupljeno: meta.preuzeto,
       },
