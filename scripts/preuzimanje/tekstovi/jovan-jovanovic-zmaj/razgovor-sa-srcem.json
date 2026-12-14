@@ -1,0 +1,26 @@
+{
+  "pesnik": "jovan-jovanovic-zmaj",
+  "id": "razgovor-sa-srcem",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Разговор са срцем",
+  "revid": 39478,
+  "url": "https://sr.wikisource.org/wiki/%D0%A0%D0%B0%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D1%80_%D1%81%D0%B0_%D1%81%D1%80%D1%86%D0%B5%D0%BC",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D1%80_%D1%81%D0%B0_%D1%81%D1%80%D1%86%D0%B5%D0%BC&oldid=39478",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 56,
+  "godine": [
+    1904
+  ],
+  "zaglavlje": {
+    "наслов": "Разговор са срцем",
+    "аутор": "Јован Јовановић Змај",
+    "претходна": "",
+    "следећа": "",
+    "година": "",
+    "белешке": ""
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

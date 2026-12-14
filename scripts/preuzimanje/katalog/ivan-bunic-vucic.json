@@ -13,16 +13,14 @@
    "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 7,
-   "prvi_stih": "=== Напомене ===",
+   "stihova": 14,
+   "prvi_stih": "Isprazne mê pjesni, kad vas tko upita",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -31,26 +29,22 @@
    "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 7,
-   "prvi_stih": "Skladno ti te narav mila",
+   "stihova": 21,
+   "prvi_stih": "[2]",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Nemoj se čuditi, izbrani cvijete moj",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Nemoj se čuditi, izbrani cvijete moj",
+   "stihova": 9,
+   "prvi_stih": "jer želim viditi veseli pogled tvoj;",
    "godine": [
     1658
    ],
@@ -58,18 +52,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ili mi, gospoje, me srce povrati",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ili mi, gospoje, me srce povrati",
+   "stihova": 7,
+   "prvi_stih": "ili mi toj tvoje za uzdar htjej dati;",
    "godine": [
     1658
    ],
@@ -77,71 +70,65 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "O snježane...",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "O snježane...",
+   "stihova": 71,
+   "prvi_stih": "prsi izbrane",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ah, Rakle, ne bježi...",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ah, Rakle, ne bježi...",
+   "stihova": 4,
+   "prvi_stih": "Ah, Rakle, ne bježi, ah, Rakle, čekaj me,",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Nemoj, lijepa Rakle moja",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Nemoj, lijepa Rakle moja",
+   "stihova": 27,
+   "prvi_stih": "u mlados se toli uzdati,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ako hoć, gospoje, da budem živiti",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ako hoć, gospoje, da budem živiti",
+   "stihova": 7,
+   "prvi_stih": "ljeposti tej tvoje nemoj mi braniti;",
    "godine": [
     1658
    ],
@@ -149,35 +136,33 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Već ostajte sve gospoje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Već ostajte sve gospoje",
+   "stihova": 51,
+   "prvi_stih": "eto 'e Rakle mene mila",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Glad mene mori sad, a ljubav zlo davi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Glad mene mori sad, a ljubav zlo davi",
+   "stihova": 1,
+   "prvi_stih": "nu mogu trpjet glad, ne mogu ljubavi.",
    "godine": [
     1658
    ],
@@ -185,18 +170,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ubiraj, diklice, dočim je proljetje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ubiraj, diklice, dočim je proljetje",
+   "stihova": 3,
+   "prvi_stih": "tej lijepe ružice i rano toj cvijetje,",
    "godine": [
     1658
    ],
@@ -204,18 +188,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Čim ljepir doleti na plamen od svijeće",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Čim ljepir doleti na plamen od svijeće",
+   "stihova": 13,
+   "prvi_stih": "biješe mu vidjeti dvije zrake poveće.",
    "godine": [
     1658
    ],
@@ -223,52 +206,47 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ah, kada će brijeme priti",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ah, kada će brijeme priti",
+   "stihova": 77,
+   "prvi_stih": "kad, gospoje moja draga,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ljuveno uživan'je",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ljuveno uživan'je",
+   "stihova": 60,
+   "prvi_stih": "Ljubav draga mene stavi",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "U svakoj prilici slikuješ, gospoje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "U svakoj prilici slikuješ, gospoje",
+   "stihova": 9,
+   "prvi_stih": "zloj zmiji ljutici pustoši ku goje:",
    "godine": [
     1658
    ],
@@ -276,18 +254,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Što si, lijepa Rakle moja",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Što si, lijepa Rakle mojaa",
+   "stihova": 11,
+   "prvi_stih": "tvoj smijeh slatki pripravila,",
    "godine": [
     1658
    ],
@@ -295,18 +272,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Je li tko, gospoje, od leda na svijeti",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Je li tko, gospoje, od leda na svijeti",
+   "stihova": 5,
+   "prvi_stih": "ko dike tej tvoje ne želi vidjeti?",
    "godine": [
     1658
    ],
@@ -314,35 +290,33 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "U koj strani od nebesi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "U koj strani od nebesi",
+   "stihova": 35,
+   "prvi_stih": "iznašla si, o naravi,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Prsi ima od leda vil moja gizdava",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Prsi ima od leda vil moja gizdava",
+   "stihova": 5,
+   "prvi_stih": "a sred nje pogleda živa je žerava.",
    "godine": [
     1658
    ],
@@ -350,18 +324,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Kada, cvijete moj ljuveni",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Kada, cvijete moj ljuvenia",
+   "stihova": 11,
+   "prvi_stih": "ukažeš mi lice bilo,",
    "godine": [
     1658
    ],
@@ -369,35 +342,33 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Blažen dan, hip i čas u ki me postavi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Blažen dan, hip i čas u ki me postavi",
+   "stihova": 17,
+   "prvi_stih": "pod tvoju slavnu vlas, moguća Ljubavi!",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Moj oganj ljuveni, kijem srce me gori",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Moj oganj ljuveni, kijem srce me gori",
+   "stihova": 7,
+   "prvi_stih": "ali je pakljeni, ali je odzgori.",
    "godine": [
     1658
    ],
@@ -405,52 +376,49 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Slatko dobro",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Slatko dobro",
+   "stihova": 59,
+   "prvi_stih": "koje sam obro",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Rakle lijepa i ljuvena",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Rakle lijepa i ljuvena",
+   "stihova": 47,
+   "prvi_stih": "svoga draga tjerajući,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Rakle, eto sada ti zakle se da meni",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Rakle, eto sada ti zakle se da meni",
+   "stihova": 5,
+   "prvi_stih": "jedan ćeš sam dati tvoj celov medeni;",
    "godine": [
     1658
    ],
@@ -458,18 +426,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Usred poludna",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Usred poludna",
+   "stihova": 27,
+   "prvi_stih": "Rakle razbludna",
    "godine": [
     1658
    ],
@@ -477,35 +444,33 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "O vesela mâ diklice",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "O vesela mâ diklice",
+   "stihova": 27,
+   "prvi_stih": "s ke se život moj zamrsi,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Bio je vidjeti kada se raskrili",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Bio je vidjeti kada se raskrili",
+   "stihova": 11,
+   "prvi_stih": "i hoće letjeti lijepi kuf pribili;",
    "godine": [
     1658
    ],
@@ -513,18 +478,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Čim gledam ja ružicu",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Čim gledam ja ružicu",
+   "stihova": 5,
+   "prvi_stih": "koja ti zene u licu",
    "godine": [
     1658
    ],
@@ -532,18 +496,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "O gospoje svijeh gospoja",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "O gospoje svijeh gospoja",
+   "stihova": 19,
+   "prvi_stih": "nemoj branit željnu meni",
    "godine": [
     1658
    ],
@@ -551,35 +514,33 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ljepahna ti ve mi si",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ljepahna ti ve mi si",
+   "stihova": 29,
+   "prvi_stih": "diklice moja mila,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ah, pridrago dobro moje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ah, pridrago dobro moje",
+   "stihova": 15,
+   "prvi_stih": "tužbe ustavi, već ne cvili,",
    "godine": [
     1658
    ],
@@ -587,18 +548,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "O snježane ruke bile",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "O snježane ruke bile",
+   "stihova": 15,
+   "prvi_stih": "slatke uze me ljubljene,",
    "godine": [
     1658
    ],
@@ -606,103 +566,95 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Knjiga",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Knjiga",
+   "stihova": 104,
+   "prvi_stih": "Znam, dobro jedino, da želiš, cvijete moj,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Uzazno si, slatki brače",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Uzazno si, slatki brače",
+   "stihova": 103,
+   "prvi_stih": "kako draga tvoja gine,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pokli, dušo mâ ljubljena",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pokli, dušo mâ ljubljena",
+   "stihova": 35,
+   "prvi_stih": "hoćeš slugu umorena,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Neka druzi hvale i slave",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Neka druzi hvale i slave",
+   "stihova": 43,
+   "prvi_stih": "sve gospoje bijelo lice,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Nemoj, nemoj, mâ Ljubice",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Nemoj, nemoj, mâ Ljubice",
+   "stihova": 27,
+   "prvi_stih": "u bistru viru virovati",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Eto već, diklice, dzora je pribila",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Eto već, diklice, dzora je pribila",
+   "stihova": 5,
+   "prvi_stih": "s vjenačcem ružice pram zlatni razvila.",
    "godine": [
     1658
    ],
@@ -710,69 +662,65 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ostaj s Bogom, dušo moja",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ostaj s Bogom, dušo moja",
+   "stihova": 47,
+   "prvi_stih": "ja se dijelim, mâ gospoje,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Mlađahna Rakle mâ, ka ne zna ljubavi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Mlađahna Rakle mâ, ka ne zna ljubavi",
+   "stihova": 15,
+   "prvi_stih": "medenijem ustima srce mi zatravi;",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Sveđ lakoma vila ova",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Sveđ lakoma vila ova",
+   "stihova": 75,
+   "prvi_stih": "zlato ište, zlato pita,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Mlađahna vil moja sveđ mene prikara",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Mlađahna vil moja sveđ mene prikara",
+   "stihova": 13,
+   "prvi_stih": "er ljubim još ju ja, sudeć me za stara.",
    "godine": [
     1658
    ],
@@ -780,18 +728,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Kad Ljubmir uteče od Rakle nemile",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Kad Ljubmir uteče od Rakle nemile",
+   "stihova": 7,
+   "prvi_stih": "da smrtim najpreče prikrati sve cvile,",
    "godine": [
     1658
    ],
@@ -799,52 +746,49 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pokli me ostavi, mlače nemili",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pokli me ostavi, mlače nemili",
+   "stihova": 39,
+   "prvi_stih": "ter se darovo drugoj si vili,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ah, da 'e meni na svijet dano",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ah, da 'e meni na svijet dano",
+   "stihova": 23,
+   "prvi_stih": "razgledati sve me vike",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "O dzore svijetle i mile",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "O dzore svijetle i mile",
+   "stihova": 23,
+   "prvi_stih": "dvije oči me vile,",
    "godine": [
     1658
    ],
@@ -852,35 +796,33 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Komu hoćeš, mâ ljubice",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Komu hoćeš, mâ ljubice",
+   "stihova": 29,
+   "prvi_stih": "dati usti tve medene",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Bijeloga čemina za drag dar ljuveni",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Bijeloga čemina za drag dar ljuveni",
+   "stihova": 7,
+   "prvi_stih": "vil moja jedina darova sad meni.",
    "godine": [
     1658
    ],
@@ -888,35 +830,33 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Gledaj, Rakle, dobro moje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Gledaj, Rakle, dobro moje",
+   "stihova": 23,
+   "prvi_stih": "oni suhi bor gorjeti,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Gdje kraljestvo tve postavi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Gdje kraljestvo tve postavi",
+   "stihova": 11,
+   "prvi_stih": "al sred oči mile moje,",
    "godine": [
     1658
    ],
@@ -924,69 +864,65 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "I mogla si, moja mila",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "I mogla si, moja mila",
+   "stihova": 47,
+   "prvi_stih": "ti ikada posumnjiti",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ah, ne rekoh ja istinu",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ah, ne rekoh ja istinu",
+   "stihova": 23,
+   "prvi_stih": "kad ti rekoh, o Ljubavi,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Lijepe vile i gizdave",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Lijepe vile i gizdave",
+   "stihova": 39,
+   "prvi_stih": "koje slatke moje pjesni,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Razbludna mâ vila celiva i mili",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Razbludna mâ vila celiva i mili",
+   "stihova": 11,
+   "prvi_stih": "sred draga nje krila djetečce ke cvili,",
    "godine": [
     1658
    ],
@@ -994,18 +930,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Mâ mila Nevenka ustima od meda",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Mâ mila Nevenka ustima od meda",
+   "stihova": 7,
+   "prvi_stih": "celiva Miljenka, a mene pogleda.",
    "godine": [
     1658
    ],
@@ -1013,18 +948,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Miljenko, iz krila moje vil sad bježi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Miljenko, iz krila moje vil sad bježi",
+   "stihova": 7,
+   "prvi_stih": "er ona nemila cvili te, ne tješi.",
    "godine": [
     1658
    ],
@@ -1032,18 +966,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Tvrđa je vil moja tvrdoga mramora",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Tvrđa je vil moja tvrdoga mramora",
+   "stihova": 9,
+   "prvi_stih": "tvrđi sam vele ja od hridnijeh od gora.",
    "godine": [
     1658
    ],
@@ -1051,35 +984,33 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Slatka dušo mom životu",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Slatka dušo mom životu",
+   "stihova": 51,
+   "prvi_stih": "ah, drago ti traviš mene",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ljubljena gospoje, dosle sam cvilio",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ljubljena gospoje, dosle sam cvilio",
+   "stihova": 5,
+   "prvi_stih": "er vodih dni moje ni drag ti ni mio;",
    "godine": [
     1658
    ],
@@ -1087,18 +1018,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Izidi veće van, o dzoro pribila",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Izidi veće van, o dzoro pribila",
+   "stihova": 7,
+   "prvi_stih": "dovedi svijetli dan, diklice mâ mila.",
    "godine": [
     1658
    ],
@@ -1106,18 +1036,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Zima 'e sve sledila, svakomu zima je",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Zima 'e sve sledila, svakomu zima je",
+   "stihova": 11,
+   "prvi_stih": "a samo mâ mila zime se ne haje.",
    "godine": [
     1658
    ],
@@ -1125,69 +1054,65 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Poraza od moga kriviću mu vilu",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Poraza od moga kriviću mu vilu",
+   "stihova": 17,
+   "prvi_stih": "al mene istoga, al ljubav nemilu?",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Za vernu mu službu plate mi kad ne bi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Za vernu mu službu plate mi kad ne bi",
+   "stihova": 17,
+   "prvi_stih": "vapiću mu tužbu i zemlji i nebi;",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Viđ'te dara moje sreće",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Viđ'te dara moje sreće",
+   "stihova": 27,
+   "prvi_stih": "kô mâ draga trud mi plaća,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Nepravo svjedoči ko veli da strile",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Nepravo svjedoči ko veli da strile",
+   "stihova": 13,
+   "prvi_stih": "strijeljaju iz oči ljubljene me vile;",
    "godine": [
     1658
    ],
@@ -1195,18 +1120,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Snijegu je s planine na gori visokoj",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Snijegu je s planine na gori visokoj",
+   "stihova": 11,
+   "prvi_stih": "nad stvari sve ine priličan život moj:",
    "godine": [
     1658
    ],
@@ -1214,18 +1138,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Srdačce zlo boli razbludnu moju vil",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Srdačce zlo boli razbludnu moju vil",
+   "stihova": 7,
+   "prvi_stih": "ka dosle se oholi da ne zna ljuven stril.",
    "godine": [
     1658
    ],
@@ -1233,18 +1156,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "S bolesti vil moja kôm bolim sad gine",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "S bolesti vil moja kôm bolim sad gine",
+   "stihova": 9,
+   "prvi_stih": "neg što sveđ gorim ja, a ona sveđ stine.",
    "godine": [
     1658
    ],
@@ -1252,54 +1174,49 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "O ovčice, krotko stado",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "O ovčice, krotko stado",
+   "stihova": 27,
+   "prvi_stih": "moji jaganjci, mirna obćino,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Počašnica",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Počašnica",
+   "stihova": 20,
+   "prvi_stih": "O diklo mlada,",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Kamenito je srce u tebi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Kamenito je srce u tebi",
+   "stihova": 7,
+   "prvi_stih": "mâ diklice od kamena,",
    "godine": [
     1658
    ],
@@ -1307,18 +1224,17 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Omekšajte, suze moje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Omekšajte, suze moje",
+   "stihova": 11,
+   "prvi_stih": "vi omekšajte vašijem cvili",
    "godine": [
     1658
    ],
@@ -1326,42 +1242,39 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "O prilijepe i primile",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "O prilijepe i primile",
+   "stihova": 55,
+   "prvi_stih": "usti drage i rumene,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Prilijepa Elena, ka bi cvijet ljeposti",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Prilijepa Elena, ka bi cvijet ljeposti",
+   "stihova": 17,
+   "prvi_stih": "videć se satrena od teške starosti,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -1473,386 +1386,325 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "I u smrt kapetana Matije Martini",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "I u smrt kapetana Matije Martini",
+   "stihova": 24,
+   "prvi_stih": "Evo ovdi smrt dotjera",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "U smrt gospođe Slave Ruski",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "U smrt gospođe Slave Ruski",
+   "stihova": 76,
+   "prvi_stih": "Kon tekuća bistra vira",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "U smrt gospođe Paule Dunka Fačende",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "U smrt gospođe Paule Dunka Fačende",
+   "stihova": 6,
+   "prvi_stih": "Sve stvari umrle podloži Bog smrti,",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Istoj (1)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Istoj",
+   "stihova": 10,
+   "prvi_stih": "Velika milos bi i čudo nad svima",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Istoj (2)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Istoj",
+   "stihova": 12,
+   "prvi_stih": "U ovemu životu ko hoće poznati",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Istoj u smrt",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Istoj u smrt",
+   "stihova": 12,
+   "prvi_stih": "Čim slavna Venere, božica od ljubavi,",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "U prinesen'je tijela gospođe Marije Frana Lukarevića",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "U prinesen'je tijela gospođe Marije Frana Lukarevića",
+   "stihova": 12,
+   "prvi_stih": "Sveti vez ljubavi združi ih skladno oba,",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Nadgrobje gospodinu Stijepu Giorgi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Nadgrobje gospodinu Stijepu Giorgi",
+   "stihova": 14,
+   "prvi_stih": "Na milos Orfeo svojijem skladnijem pjesnima",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Razmišljan'je vrhu smrti",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Razmišljan'je vrhu smrti",
+   "stihova": 32,
+   "prvi_stih": "Vrhu kola od požude",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Vrhu smrti",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Vrhu smrti",
+   "stihova": 16,
+   "prvi_stih": "Budi nam spomena: ljudcka su godišta",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Vrhu svetoga križa",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Vrhu svetoga križa",
+   "stihova": 20,
+   "prvi_stih": "Za Marijom mož se rijeti",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Vrhu grijeha",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Vrhu grijeha",
+   "stihova": 32,
+   "prvi_stih": "Sve živine Stvorac stvori",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Vrhu lakomosti",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Vrhu lakomosti",
+   "stihova": 40,
+   "prvi_stih": "O umrli tašti ljudi,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Kuda srneš, dušo moja?",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Kuda srneš, dušo moja?",
+   "stihova": 31,
+   "prvi_stih": "Da li jedan obraz lijepi",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Na mrtvi dan",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Na mrtvi dan",
+   "stihova": 20,
+   "prvi_stih": "Lijepe vile i ljuvene,",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Život slikovan plavi u valima morskijem",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Život slikovan plavi u valima morskijem",
+   "stihova": 14,
+   "prvi_stih": "Slaba plav od moga života, Bože moj,",
    "godine": [
     1658
    ],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Bog je prava istina",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Bog je prava istina",
+   "stihova": 60,
+   "prvi_stih": "O nesvijesne i mahnite",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Od pravoga stravljene duše puta",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Od pravoga stravljene duše puta",
+   "stihova": 36,
+   "prvi_stih": "Višnji pastijer tankijem prutom",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Boj života ljudskoga",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Boj života ljudskoga",
+   "stihova": 44,
+   "prvi_stih": "Ko godi je prvi bio",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Svemogujstvo božje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Svemogujstvo božje",
+   "stihova": 72,
+   "prvi_stih": "Svemogući višnji Bože,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Zazvan'je grešnika",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Zazvan'je grešnika",
+   "stihova": 52,
+   "prvi_stih": "O grešniče, ustavi se!",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pomrčan'je dana i pak rasvanuće na 17 dečembra 1631.",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pomrčan'je dana i pak rasvanuće na 17 dečembra 1631.",
+   "stihova": 10,
+   "prvi_stih": "Evo dan viđeni, vjerovat ko će moć,",
    "godine": [
     1631,
     1658
@@ -1860,138 +1712,116 @@
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Milosrdje božje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Milosrdje božje",
+   "stihova": 28,
+   "prvi_stih": "Zgradit vas svijet vrh ničesa,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Jasnijeh zvijezda od nebesa",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Jasnijeh zvijezda od nebesa",
+   "stihova": 23,
+   "prvi_stih": "draga svjetlos nam ne siva",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Vrh svete pelenice",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Vrh svete pelenice",
+   "stihova": 48,
+   "prvi_stih": "O prisveta pelenice,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Mihajlu arkanđelu",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Mihajlu arkanđelu",
+   "stihova": 32,
+   "prvi_stih": "Slavni Mihajle Arkanđele,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Domine, ne in furore tuo arguas me",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Domine, ne in furore tuo arguas me",
+   "stihova": 44,
+   "prvi_stih": "Nemoj, slatki Gospodine,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "De profundis clamavi ad te, Domine",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "De profundis clamavi ad te, Domine",
+   "stihova": 36,
+   "prvi_stih": "Iz ponora od dubine,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Miserere mei, Deus",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Miserere mei, Deus",
+   "stihova": 80,
+   "prvi_stih": "Smili mi se, Bože, smili",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Trojstvo, Djeva i dva Ivana",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Trojstvo, Djeva i dva Ivana",
+   "stihova": 3,
+   "prvi_stih": "Dubrovniče, tebi su odi",
    "godine": [
     1658
    ],
@@ -1999,116 +1829,95 @@
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Cviljenje prvo",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "Cviljenje prvo",
+   "stihova": 348,
+   "prvi_stih": "Erat mulier in civitate",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Cviljenje drugo",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "Cviljenje tretje",
+   "stihova": 367,
+   "prvi_stih": "Attulit alabastrum etc.",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Cviljenje tretje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "Cviljenje tretje",
+   "stihova": 427,
+   "prvi_stih": "Tulerunt Dominum meum etc.",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Neznani s Mandalijeni",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "Neznani s Mandalijeni",
+   "stihova": 24,
+   "prvi_stih": "Ako želiš, diklo slavna,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ljubav draga mene stavi",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Ljubav draga mene stavi",
+   "stihova": 59,
+   "prvi_stih": "Među rajske dvije vile,",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Tko godi je prvi bio",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Tko godi je prvi bio",
+   "stihova": 43,
+   "prvi_stih": "Ki iznađe slikovati",
    "godine": [],
    "kategorije": [
     "Иван Бунић Вучић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -2132,15 +1941,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 20,
-   "prvi_stih": "Skladno ti te narav mila,",
+   "stihova": 19,
+   "prvi_stih": "o ljubljena ma diklice,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić",
     "Pjesme (Bunić Vučić)"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -2149,13 +1958,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 10,
-   "prvi_stih": "Nemoj se čuditi, izbrani cviete moj,",
+   "stihova": 9,
+   "prvi_stih": "jer želim viditi veseli pogled tvoj ;",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2163,13 +1974,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Ili mi, gospoje, me srce povrati,",
+   "stihova": 7,
+   "prvi_stih": "ili mi toj tvoje za uzdar htiej dati ;",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2177,13 +1990,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 72,
-   "prvi_stih": "O sniežane",
+   "stihova": 71,
+   "prvi_stih": "prsi izbrane",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2205,13 +2020,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 28,
-   "prvi_stih": "Nemoj, liepa Rakle moja,",
+   "stihova": 27,
+   "prvi_stih": "u mlados' se toli uzdati,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2219,13 +2036,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Ako hoć', gospoje, da budem živiti,",
+   "stihova": 7,
+   "prvi_stih": "lieposti tej tvoje nemoj mi braniti ;",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2233,13 +2052,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 52,
-   "prvi_stih": "Već ostajte sve gospoje,",
+   "stihova": 51,
+   "prvi_stih": "eto 'e Rakle mene mila",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2247,13 +2068,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Glad mene mori sad, a ljubav zlo davi,",
+   "stihova": 1,
+   "prvi_stih": "nu mogu trpiet' glad, ne mogu ljubavi.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2261,13 +2084,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Ubiraj, diklice, dočim je prolietje",
+   "stihova": 3,
+   "prvi_stih": "tej liepe ružice i rano toj cvietje,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2275,13 +2100,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 14,
-   "prvi_stih": "Čim liepir doleti na plamen od svieće,",
+   "stihova": 13,
+   "prvi_stih": "bieše mu vidieti dvie zrake poveće.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2289,13 +2116,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 78,
-   "prvi_stih": "Ah, kada će brieme priti",
+   "stihova": 77,
+   "prvi_stih": "kad, gospoje moja draga,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2317,13 +2146,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 10,
-   "prvi_stih": "U svakoj prilici slikuješ, gospoje,",
+   "stihova": 9,
+   "prvi_stih": "zloj zmiji ljutici pustoši ku goje :",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2331,13 +2162,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 12,
-   "prvi_stih": "Što si, liepa Rakle moja,",
+   "stihova": 11,
+   "prvi_stih": "tvoj smieh slatki pripravila,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2345,13 +2178,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 6,
-   "prvi_stih": "Je li tko, gospoje, od leda na svieti",
+   "stihova": 5,
+   "prvi_stih": "ko dike tej tvoje ne želi vidieti ?",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2359,13 +2194,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 36,
-   "prvi_stih": "U koj strani od nebesi",
+   "stihova": 35,
+   "prvi_stih": "iznašla si, o naravi,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2373,13 +2210,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 6,
-   "prvi_stih": "Prsi ima od leda vil moja gizdava,",
+   "stihova": 5,
+   "prvi_stih": "a sred nje pogleda živa je žerava.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2387,13 +2226,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 12,
-   "prvi_stih": "Kada, cviete moj ljuveni,",
+   "stihova": 11,
+   "prvi_stih": "ukažeš mi lice bilo,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2401,13 +2242,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 18,
-   "prvi_stih": "Blažen dan, hip i čas u ki me postavi",
+   "stihova": 17,
+   "prvi_stih": "pod tvoju slavnu vlas', moguća Ljubavi!",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2415,13 +2258,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Moj oganj ljuveni, kiem srce me gori,",
+   "stihova": 7,
+   "prvi_stih": "ali je pakljeni, ali je odzgori.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2429,13 +2274,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 60,
-   "prvi_stih": "Slatko dobro",
+   "stihova": 59,
+   "prvi_stih": "koje sam obr'o",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2443,13 +2290,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 48,
-   "prvi_stih": "Rakle liepa i ljuvena,",
+   "stihova": 47,
+   "prvi_stih": "svoga draga tierajući,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2457,13 +2306,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 6,
-   "prvi_stih": "Rakle, eto sada ti zakle se da meni",
+   "stihova": 5,
+   "prvi_stih": "jedan ćeš sam dati tvoj celov medeni;",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2471,13 +2322,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 28,
-   "prvi_stih": "Usred poludna",
+   "stihova": 27,
+   "prvi_stih": "Rakle razbludna",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2485,13 +2338,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 28,
-   "prvi_stih": "\"O vesela ma diklice,",
+   "stihova": 27,
+   "prvi_stih": "s ke se život moj zamrsi,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2499,13 +2354,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 12,
-   "prvi_stih": "Bio je vidieti kada se raskrili",
+   "stihova": 11,
+   "prvi_stih": "i hoće letieti liepi kuf pribili ;",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2513,13 +2370,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 6,
-   "prvi_stih": "Čim gledam ja ružicu",
+   "stihova": 5,
+   "prvi_stih": "koja ti zene u licu",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2527,13 +2386,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 20,
-   "prvi_stih": "O gospoje svieh gospoja,",
+   "stihova": 19,
+   "prvi_stih": "nemoj branit' željnu meni",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2541,13 +2402,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 30,
-   "prvi_stih": "Liepahna ti ve mi si,",
+   "stihova": 29,
+   "prvi_stih": "diklice moja mila,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2555,13 +2418,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 16,
-   "prvi_stih": "Ah, pridrago dobro moje,",
+   "stihova": 15,
+   "prvi_stih": "tužbe ustavi, već ne cvili,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2569,13 +2434,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 16,
-   "prvi_stih": "O sniežane ruke bile,",
+   "stihova": 15,
+   "prvi_stih": "slatke uze me ljubljene,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2597,13 +2464,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 104,
-   "prvi_stih": "Uzazno si, slatki brače,",
+   "stihova": 103,
+   "prvi_stih": "kako draga tvoja gine,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2611,13 +2480,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 36,
-   "prvi_stih": "Pokli, dušo ma ljubljena,",
+   "stihova": 35,
+   "prvi_stih": "hoćeš slugu umorena,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2625,13 +2496,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 44,
-   "prvi_stih": "Neka druzi hvale i slave",
+   "stihova": 43,
+   "prvi_stih": "sve gospoje bielo lice,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2653,13 +2526,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 6,
-   "prvi_stih": "Eto već, diklice, dzora je pribila",
+   "stihova": 5,
+   "prvi_stih": "s vienačcem ružice pram zlatni razvila.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2667,13 +2542,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 48,
-   "prvi_stih": "Ostaj s Bogom, dušo moja,",
+   "stihova": 47,
+   "prvi_stih": "ja se dielim, ma gospoje,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2681,13 +2558,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 16,
-   "prvi_stih": "Mlađahna Rakle ma, ka ne zna ljubavi,",
+   "stihova": 15,
+   "prvi_stih": "medeniem ustima srce mi zatravi ;",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2695,13 +2574,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 76,
-   "prvi_stih": "Sveđ lakoma vila ova",
+   "stihova": 75,
+   "prvi_stih": "zlato ište, zlato pita,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2709,13 +2590,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 14,
-   "prvi_stih": "Mlađahna vil moja sveđ mene prikara",
+   "stihova": 13,
+   "prvi_stih": "er ljubim još ju ja, sudeć' me za stara.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2723,13 +2606,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Kad Ljubmir uteče od Rakle nemile",
+   "stihova": 7,
+   "prvi_stih": "da smrtim najpreče prikrati sve cvile,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2737,13 +2622,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 40,
-   "prvi_stih": "Pokli me ostavi, mlače nemili,",
+   "stihova": 39,
+   "prvi_stih": "ter se darovo drugoj si vili,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2751,13 +2638,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 24,
-   "prvi_stih": "Ah, da 'e meni na svijet dano",
+   "stihova": 23,
+   "prvi_stih": "razgledati sve me vike",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2765,13 +2654,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 24,
-   "prvi_stih": "O dzore svijetle i mile,",
+   "stihova": 23,
+   "prvi_stih": "dvije oči me vile,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2779,13 +2670,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 30,
-   "prvi_stih": "Komu hoćeš, mâ Ljubice,",
+   "stihova": 29,
+   "prvi_stih": "dati usti tve medene",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2793,13 +2686,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Bijeloga čemina za drag dar ljuveni",
+   "stihova": 7,
+   "prvi_stih": "vil moja jedina darova sad meni.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2807,13 +2702,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 24,
-   "prvi_stih": "Gledaj, Rakle, dobro moje,",
+   "stihova": 23,
+   "prvi_stih": "oni suhi bor gorjeti,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2821,13 +2718,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 12,
-   "prvi_stih": "Gdje kraljestvo tve postavi:",
+   "stihova": 11,
+   "prvi_stih": "al sred oči mile moje,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2835,13 +2734,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 48,
-   "prvi_stih": "I mogla si, moja mila,",
+   "stihova": 47,
+   "prvi_stih": "ti ikada posumnjiti",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2849,13 +2750,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 24,
-   "prvi_stih": "Ah, ne rekoh ja istinu",
+   "stihova": 23,
+   "prvi_stih": "kad ti rekoh, o Ljubavi,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2863,13 +2766,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 40,
-   "prvi_stih": "Liepe vile i gizdave,",
+   "stihova": 39,
+   "prvi_stih": "koje slatke moje piesni,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2877,13 +2782,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 12,
-   "prvi_stih": "Razbludna mâ vila celiva i mili",
+   "stihova": 11,
+   "prvi_stih": "sred draga nje krila djetečce ke cvili,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2891,13 +2798,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Mâ mila Nevenka ustima od meda",
+   "stihova": 7,
+   "prvi_stih": "celiva Miljenka, a mene pogleda.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2905,13 +2814,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Miljenko, iz krila moje vil sad bježi,",
+   "stihova": 7,
+   "prvi_stih": "er ona nemila cvili te, ne tješi.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2919,13 +2830,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 10,
-   "prvi_stih": "Tvrđa je vil moja tvrdoga mramora,",
+   "stihova": 9,
+   "prvi_stih": "tvrđi sam vele ja od hridnijeh od gora.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2933,13 +2846,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 52,
-   "prvi_stih": "Slatka dušo mom životu,",
+   "stihova": 51,
+   "prvi_stih": "ah, drago ti traviš mene",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2947,13 +2862,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 6,
-   "prvi_stih": "Ljubljena gospoje, dosle sam cvilio",
+   "stihova": 5,
+   "prvi_stih": "er vodih dni moje ni drag ti ni mio;",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2961,13 +2878,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Izidi veće van, o dzoro pribila,",
+   "stihova": 7,
+   "prvi_stih": "dovedi svijetli dan, diklice mâ mila.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2975,13 +2894,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 12,
-   "prvi_stih": "Zima 'e sve sledila, svakomu zima je,",
+   "stihova": 11,
+   "prvi_stih": "a samo ma mila zime se ne haje.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2989,13 +2910,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 18,
-   "prvi_stih": "Poraza od moga kriviću mu vilu,",
+   "stihova": 17,
+   "prvi_stih": "al mene istoga, al ljubav nemilu?",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3003,13 +2926,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 18,
-   "prvi_stih": "Za vernu mu službu plate mi kad ne bi,",
+   "stihova": 17,
+   "prvi_stih": "vapiću mu tužbu i zemlji i nebi;",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3017,13 +2942,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 28,
-   "prvi_stih": "Viđ'te dara moje sreće",
+   "stihova": 27,
+   "prvi_stih": "kô mâ draga trud mi plaća,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3031,13 +2958,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 14,
-   "prvi_stih": "Nepravo svjedoči ko veli da strile",
+   "stihova": 13,
+   "prvi_stih": "strijeljaju iz oči ljubljene me vile;",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3045,13 +2974,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 12,
-   "prvi_stih": "Snijegu je s planine na gori visokoj",
+   "stihova": 11,
+   "prvi_stih": "nad stvari sve ine priličan život moj:",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3059,13 +2990,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Srdačce zlo boli razbludnu moju vil",
+   "stihova": 7,
+   "prvi_stih": "ka dosle se oholi da ne zna ljuven stril.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3073,13 +3006,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 10,
-   "prvi_stih": "S bolesti vil moja kôm bolim sad gine,",
+   "stihova": 9,
+   "prvi_stih": "neg što sveđ gorim ja, a ona sveđ stine.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3087,13 +3022,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 28,
-   "prvi_stih": "O ovčice, krotko stado,",
+   "stihova": 27,
+   "prvi_stih": "moji jaganjci, mirna obćino,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3115,13 +3052,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Kamenito je srce u tebi,",
+   "stihova": 7,
+   "prvi_stih": "mâ diklice od kamena,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3129,13 +3068,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 12,
-   "prvi_stih": "Omekšajte, suze moje,",
+   "stihova": 11,
+   "prvi_stih": "vi omekšajte vašiem' cvili",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3143,13 +3084,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 56,
-   "prvi_stih": "O, prilijepe i primile",
+   "stihova": 55,
+   "prvi_stih": "usti drage i rumene,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3157,14 +3100,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 18,
-   "prvi_stih": "Prilijepa Elena, ka bi cvijet ljeposti,",
+   "stihova": 17,
+   "prvi_stih": "videć se satrena od teške starosti,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
    "upozorenja": [
-    "има текста ван <poem> (наслови делова, напомене?)"
+    "има текста ван <poem> (наслови делова, напомене?)",
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -3449,13 +3393,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 32,
-   "prvi_stih": "Kuda srneš, dušo moja?",
+   "stihova": 31,
+   "prvi_stih": "Da li jedan obraz lijepi",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3595,13 +3541,15 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 24,
-   "prvi_stih": "Jasnijeh zvijezda od nebesa",
+   "stihova": 23,
+   "prvi_stih": "draga svjetlos nam ne siva",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3679,8 +3627,24 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Trojstvo, Djeva i dva Ivana,",
+   "stihova": 3,
+   "prvi_stih": "Dubrovniče, tebi su odi",
+   "godine": [],
+   "kategorije": [
+    "Ivan Bunić Vučić"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Cviljenje drugo",
+   "vrsta": "песма",
+   "odeljak": "Pjesme",
+   "zbirka": null,
+   "stihova": 428,
+   "prvi_stih": "Attulit alabastrum etc.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
@@ -3689,57 +3653,31 @@
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Cviljenje drugo",
-   "vrsta": "друго",
-   "odeljak": "Pjesme",
-   "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "sr:Trojstvo, Djeva i dva Ivana",
-   "godine": [],
-   "kategorije": [
-    "Ivan Bunić Vučić"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "hr.wikisource.org",
    "stranica": "Cviljenje tretje",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 427,
+   "prvi_stih": "Tulerunt Dominum meum etc.",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Neznani s Mandalijeni",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "Neznani s Mandalijeni",
+   "stihova": 24,
+   "prvi_stih": "Ako želiš, diklo slavna,",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3747,35 +3685,32 @@
    "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 60,
-   "prvi_stih": "Ljubav draga mene stavi",
+   "stihova": 59,
+   "prvi_stih": "Među rajske dvie vile,",
    "godine": [],
    "kategorije": [
     "Pjesme (Bunić Vučić)",
     "Ivan Bunić Vučić"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Tko godi je prvi bio",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "sr:Tko godi je prvi bio",
+   "stihova": 43,
+   "prvi_stih": "Ki iznađe slikovati",
    "godine": [],
    "kategorije": [
     "Ivan Bunić Vučić",
     "Pjesme (Bunić Vučić)"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   }
  ]

@@ -13,15 +13,17 @@
    "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 28,
-   "prvi_stih": "Ох, та љубим те,",
+   "stihova": 27,
+   "prvi_stih": "Љубим, жаром срца,",
    "godine": [
     1908
    ],
    "kategorije": [
     "Авдо Карабеговић Халидбегов"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",

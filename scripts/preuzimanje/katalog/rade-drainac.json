@@ -10,11 +10,11 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Банкет (збирка)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Збирке",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 269,
+   "prvi_stih": "Теби, драга Цицо, овај пенушави",
    "godine": [
     1930
    ],
@@ -22,9 +22,8 @@
     "Раде Драинац"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{poezija}}",
-    "уклоњен шаблон {{redakcija}}",
-    "нема <poem>: узето цело тело странице"
+    "остала HTML ознака у тексту",
+    "уклоњен шаблон {{redakcija}}"
    ]
   },
   {

@@ -10,11 +10,11 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Морнар на повратку",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Поморкиње",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "Тихо дува вјетрић с горе,",
    "godine": [
     1889,
     1900
@@ -23,18 +23,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Морнар и риба",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Поморкиње",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 22,
+   "prvi_stih": "Морнар спусти удицу,",
    "godine": [
     1889,
     1900
@@ -43,18 +42,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Морнарове жеље",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Поморкиње",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 12,
+   "prvi_stih": "Морнар тихо морем пловио,",
    "godine": [
     1889,
     1900
@@ -63,18 +61,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Морнар и ласта",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Поморкиње",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 13,
+   "prvi_stih": "Зраком лети ластавица,",
    "godine": [
     1889,
     1900
@@ -83,18 +80,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Вилин прстен",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Поморкиње",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 17,
+   "prvi_stih": "Златан прстен кује вила,",
    "godine": [
     1889,
     1900
@@ -103,18 +99,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Морнар и вила",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Поморкиње",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 15,
+   "prvi_stih": "Испод горе низ крај мора",
    "godine": [
     1889,
     1900
@@ -123,35 +118,33 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Дјевојка и море",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Поморкиње",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 21,
+   "prvi_stih": "Сједила је крај мора дјевојка,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Морнар се морем возио",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Поморкиње",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 9,
+   "prvi_stih": "Морнар се морем возио;",
    "godine": [
     1889,
     1900
@@ -160,35 +153,33 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Морнар и море",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Поморкиње",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 19,
+   "prvi_stih": "Спремао се морнар преко мора,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Јање и чобаница",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 14,
+   "prvi_stih": "Чобаница стадо пасла,",
    "godine": [
     1889,
     1900
@@ -197,35 +188,33 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Вила и тица",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 19,
+   "prvi_stih": "Тамновала у горици вила,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Чобаница и вила",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 15,
+   "prvi_stih": "Код оваца чобаница",
    "godine": [
     1889,
     1900
@@ -234,18 +223,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Син путник",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 14,
+   "prvi_stih": "Јунак језди горицом,",
    "godine": [
     1889,
     1900
@@ -254,18 +242,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Лијер и гора",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 18,
+   "prvi_stih": "Раста' лијер бијели",
    "godine": [
     1889,
     1900
@@ -274,18 +261,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Гавран (Јован Сундечић)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 10,
+   "prvi_stih": "Црн' гаврану на ум пало",
    "godine": [
     1889,
     1900
@@ -294,35 +280,33 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Вила доморотка",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 23,
+   "prvi_stih": "Тамо доље к сињем мору",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Славуј и јастреб (Јован Сундечић)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 13,
+   "prvi_stih": "Горица се зелени,",
    "godine": [
     1889,
     1900
@@ -331,35 +315,33 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Црна горо, што си тако тужна?...",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 18,
+   "prvi_stih": "„Црна горо, што си тако тужна?",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Што је, вило?",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 5,
+   "prvi_stih": "„Што је, вило, што ти прија гора,",
    "godine": [
     1889,
     1900
@@ -368,35 +350,33 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Дјевојка и тица",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Горске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 25,
+   "prvi_stih": "Сједило младо дјевојче",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Сукоб очију",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 12,
+   "prvi_stih": "Кад се око сретне с оком,",
    "godine": [
     1889,
     1900
@@ -405,18 +385,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Љубав незатајна",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 12,
+   "prvi_stih": "Ман ми кријеш љубав твоју,",
    "godine": [
     1889,
     1900
@@ -425,103 +404,97 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Мољено недомољено",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 15,
+   "prvi_stih": "Хај, мјесече, зв'јездâ супарнице,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Нема, нема...",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "Нема ока, твога ока,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Робињици",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 76,
+   "prvi_stih": "Робињицо сиња!",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Знам и не знам",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 56,
+   "prvi_stih": "Знам, Енеас да је химбом",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ох! брже ходи...",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 24,
+   "prvi_stih": "Ужељен твога лица,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Мома и љубидраг",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 4,
+   "prvi_stih": "Питала је мома љубидрага:",
    "godine": [
     1889,
     1900
@@ -530,18 +503,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Пељен и дјевојчица",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 6,
+   "prvi_stih": "Хај, пељенче, горко цв'јеће!",
    "godine": [
     1889,
     1900
@@ -550,18 +522,17 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Зумбул и дјева",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "Зумбуле цв'јеће!",
    "godine": [
     1889,
     1900
@@ -570,35 +541,33 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Дјевојка и јоргован",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "Јорговане, отпале ти гране!.. \"",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Божји цвијет",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 34,
+   "prvi_stih": "свијетла књагињица Марија Петровић Његош",
    "godine": [
     1869,
     1885
@@ -607,212 +576,199 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Побољела тица мала",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 32,
+   "prvi_stih": "Побољела тица мала,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ко рад није",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 28,
+   "prvi_stih": "Ко рад није да подлегне",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Логом лежи",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 32,
+   "prvi_stih": "Логом лежи млад голубак;",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Посљедњи тренуци",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "*) Овога Пера, којег сам изгубио у његовој 5, години живота, не треба помијешати",
+   "stihova": 49,
+   "prvi_stih": "мојега синчића Пера*",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Јунак",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 32,
+   "prvi_stih": "Облаци се муте,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Пјесник (Јован Сундечић)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 95,
+   "prvi_stih": "˝.........de’ Numi e dono",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Тражио сам",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 58,
+   "prvi_stih": "Тражио сам мира души",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Црногорац",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 82,
+   "prvi_stih": "Црна гора љути камен,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Жабљак",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 44,
+   "prvi_stih": "Завези се танком лађом",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ловћен",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 100,
+   "prvi_stih": "Диже се Ловћен поносна гора",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Кали-мегдан",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 122,
+   "prvi_stih": "Испред града Београда,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Косово (Јован Сундечић)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "* * *",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 192,
+   "prvi_stih": "(Даворија)",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -1445,11 +1401,11 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Народно вјеровање",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "У урвини високој",
    "godine": [
     1889,
     1900
@@ -1458,144 +1414,135 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Иванбеговичино врело",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 33,
+   "prvi_stih": "(на Цетињу)",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Јабука неслоге",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 63,
+   "prvi_stih": "(Алегорија)",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Дијете у колијевци",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 42,
+   "prvi_stih": "У кол'јевци лежи д'јете,",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Свјет мишке мишићима",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 75,
+   "prvi_stih": "(Басна)",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Џемила и Гелал-Един",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 57,
+   "prvi_stih": "(Балада)",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Двије вјеридбе",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 160,
+   "prvi_stih": "(Балада)",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Поморчева љуба",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 85,
+   "prvi_stih": "(Слика из живота)",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Крвава кошуља",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епске пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 361,
+   "prvi_stih": "I Сан",
    "godine": [],
    "kategorije": [
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   }
  ]

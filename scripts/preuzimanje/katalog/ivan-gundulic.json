@@ -10,36 +10,20 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesni pokorne kralja Davida",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Епови, поеме и песме",
-   "zbirka": null,
-   "stihova": 9,
-   "prvi_stih": "== Sadržaj ==",
+   "broj_veza": 9,
    "godine": [
     1621
-   ],
-   "kategorije": [
-    "Pjesni pokorne kralja Davida"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Suze sina razmetnoga",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Епови, поеме и песме",
-   "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "== Sadržaj ==",
-   "godine": [],
-   "kategorije": [
-    "Suze sina razmetnoga"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 5,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -52,58 +36,49 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Od veličanstva božijeh",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епови, поеме и песме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 124,
+   "prvi_stih": "Naredbeno sveđ vrteći",
    "godine": [],
    "kategorije": [
     "Иван Гундулић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{tab}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{tab}}"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ljubovnik sramežljiv",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епови, поеме и песме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 292,
+   "prvi_stih": "Pođi, liste moj ljuveni,",
    "godine": [],
    "kategorije": [
     "Иван Гундулић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{tab}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{tab}}"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "U smrt Marije Kalandrice",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епови, поеме и песме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 348,
+   "prvi_stih": "Silni udes silnom vlasti",
    "godine": [],
    "kategorije": [
     "Иван Гундулић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{tab}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{tab}}"
    ]
   },
   {
@@ -112,68 +87,59 @@
    "vrsta": "песма",
    "odeljak": "Епови, поеме и песме",
    "zbirka": null,
-   "stihova": 253,
-   "prvi_stih": "Visini privedroj Ferdinanda II. velikoga kneza od Toskane",
+   "stihova": 252,
+   "prvi_stih": "Zaleti se strelovita",
    "godine": [],
    "kategorije": [
     "Иван Гундулић"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице",
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Химна слободи",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Епови, поеме и песме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 6,
+   "prvi_stih": "О лијепа, о драга, о слатка слободо,",
    "godine": [],
    "kategorije": [
     "Иван Гундулић",
     "Српске химне"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Dubravka",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 1978,
+   "prvi_stih": "IMENA KOJA ULAZE U OVO PRIKAZAN'JE",
    "godine": [],
    "kategorije": [
     "Иван Гундулић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Дијана",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 102,
+   "prvi_stih": "ДИЈАНА (ГОВОРИ ЕНДИМИЈОНУ):",
    "godine": [],
    "kategorije": [
     "Иван Гундулић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{стих}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -207,6 +173,215 @@
   },
   {
    "sajt": "sr.wikisource.org",
+   "stranica": "Pjesni pokorne kralja Davida/Posveta, predgovor i pohvalnice",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Pjesni pokorne kralja Davida",
+   "stihova": 153,
+   "prvi_stih": "PJESNI POKORNE KRALJA DAVIDA",
+   "godine": [
+    1621
+   ],
+   "kategorije": [
+    "Pjesni pokorne kralja Davida"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesni pokorne kralja Davida/Pjesan prva",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Pjesni pokorne kralja Davida",
+   "stihova": 49,
+   "prvi_stih": "\"Domine ne in furore\". Psal. 6.",
+   "godine": [
+    1621
+   ],
+   "kategorije": [
+    "Pjesni pokorne kralja Davida"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesni pokorne kralja Davida/Pjesan druga",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Pjesni pokorne kralja Davida",
+   "stihova": 81,
+   "prvi_stih": "\"Beati, quorum remissae sunt iniquitates\". Psal. 31",
+   "godine": [
+    1621
+   ],
+   "kategorije": [
+    "Pjesni pokorne kralja Davida"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesni pokorne kralja Davida/Pjesan tretja",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Pjesni pokorne kralja Davida",
+   "stihova": 109,
+   "prvi_stih": "\"Domine ne in furore\". Psal 37.",
+   "godine": [
+    1621
+   ],
+   "kategorije": [
+    "Pjesni pokorne kralja Davida"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesni pokorne kralja Davida/Pjesan četvrta",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Pjesni pokorne kralja Davida",
+   "stihova": 105,
+   "prvi_stih": "\"Miserere mei Deus\". Psal. 50.",
+   "godine": [
+    1621
+   ],
+   "kategorije": [
+    "Pjesni pokorne kralja Davida"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesni pokorne kralja Davida/Pjesan peta",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Pjesni pokorne kralja Davida",
+   "stihova": 133,
+   "prvi_stih": "\"Domine exaudi orationem meam\". Psal. 101.",
+   "godine": [
+    1621
+   ],
+   "kategorije": [
+    "Pjesni pokorne kralja Davida"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesni pokorne kralja Davida/Pjesan šesta",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Pjesni pokorne kralja Davida",
+   "stihova": 37,
+   "prvi_stih": "\"De profundis clamavi ad te domine\". Psal. 129.",
+   "godine": [
+    1621
+   ],
+   "kategorije": [
+    "Pjesni pokorne kralja Davida"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesni pokorne kralja Davida/Pjesan sedma",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Pjesni pokorne kralja Davida",
+   "stihova": 73,
+   "prvi_stih": "\"Domine exaudi orationem meam\". Psal. 141.",
+   "godine": [
+    1621
+   ],
+   "kategorije": [
+    "Pjesni pokorne kralja Davida"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Suze sina razmetnoga/Evanđelje po Luki, XV. 18.",
+   "vrsta": "друго",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Suze sina razmetnoga",
+   "stihova": 5,
+   "prvi_stih": "\"Jedan čovjek imaše dva sina, i reče mlađi od njih ocu: Oče, daj mi dio od imanj",
+   "godine": [],
+   "kategorije": [
+    "Suze sina razmetnoga"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Suze sina razmetnoga/Plač prvi: SAGRIJEŠENJE",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Suze sina razmetnoga",
+   "stihova": 444,
+   "prvi_stih": "Grozno suzim gor'k plač sada,",
+   "godine": [],
+   "kategorije": [
+    "Suze sina razmetnoga"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Suze sina razmetnoga/Plač drugi: SPOZNANJE",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Suze sina razmetnoga",
+   "stihova": 398,
+   "prvi_stih": "__NOTOC__",
+   "godine": [],
+   "kategorije": [
+    "Suze sina razmetnoga"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{напомена}}",
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Suze sina razmetnoga/Plač treći: SKRUŠENJE",
+   "vrsta": "песма",
+   "odeljak": "Епови, поеме и песме",
+   "zbirka": "Suze sina razmetnoga",
+   "stihova": 650,
+   "prvi_stih": "__NOTOC__",
+   "godine": [],
+   "kategorije": [
+    "Suze sina razmetnoga"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{напомена}}",
+    "уклоњен шаблон {{напомене}}",
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
    "stranica": "Osman/1. pjevanje",
    "vrsta": "песма",
    "odeljak": "Епови, поеме и песме",
@@ -219,7 +394,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -235,7 +410,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -251,7 +426,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -267,7 +442,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -283,7 +458,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -299,7 +474,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -315,7 +490,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -331,7 +506,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -347,7 +522,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -363,7 +538,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -379,7 +554,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -395,7 +570,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -411,7 +586,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -430,7 +605,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -449,16 +624,22 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Osman/14. pjevanje (Sorkočević)",
-   "vrsta": "збирка",
+   "vrsta": "песма",
    "odeljak": "Епови, поеме и песме",
-   "broj_veza": 4,
-   "godine": []
+   "zbirka": "Osman",
+   "stihova": 580,
+   "prvi_stih": "Ali u to crnci uzdani,",
+   "godine": [],
+   "kategorije": [
+    "Osman"
+   ],
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -474,7 +655,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -491,7 +672,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -508,7 +689,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -525,7 +706,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -542,46 +723,39 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Himna slobodi (Ivan Gundulić)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 6,
+   "prvi_stih": "O lijepa, o draga, o slatka slobodo,",
    "godine": [
     1938
    ],
    "kategorije": [
     "Hrvatske himne"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Ljubovnik sramežljiv",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 292,
+   "prvi_stih": "Podji, liste moj ljuveni,",
    "godine": [],
    "kategorije": [
     "Ivan Gundulić"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{tab}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{tab}}"
    ]
   },
   {
@@ -595,47 +769,41 @@
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesni pokorne kralja Davida",
-   "vrsta": "збирка",
-   "odeljak": "",
-   "broj_veza": 8,
-   "godine": []
-  },
-  {
-   "sajt": "hr.wikisource.org",
-   "stranica": "Suze sina razmetnoga",
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "== Sadržaj ==",
+   "stihova": 8,
+   "prvi_stih": "* Posveta, predgovor i pohvalnice",
    "godine": [],
    "kategorije": [
     "Hrvatska poezija",
     "Hrvatsko 17. stoljeće",
-    "Suze sina razmetnoga"
+    "Pjesni pokorne kralja Davida"
    ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Suze sina razmetnoga",
+   "vrsta": "збирка",
+   "odeljak": "",
+   "broj_veza": 5,
+   "godine": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "U smrt Marije Kalandrice",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 348,
+   "prvi_stih": "Silni udes silnom vlasti",
    "godine": [],
    "kategorije": [
     "Ivan Gundulić"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{tab}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{tab}}"
    ]
   },
   {
@@ -644,32 +812,30 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 253,
-   "prvi_stih": "Visini privedroj Ferdinanda II. velikoga kneza od Toskane",
+   "stihova": 252,
+   "prvi_stih": "Zaleti se strelovita",
    "godine": [],
    "kategorije": [
     "Ivan Gundulić"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице",
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Dubravka",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 1978,
+   "prvi_stih": "IMENA KOJA ULAZE U OVO PRIKAZAN'JE",
    "godine": [],
    "kategorije": [
     "Ivan Gundulić"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
@@ -685,28 +851,21 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Autor:Ivan Mažuranić",
-   "vrsta": "песма",
-   "odeljak": null,
-   "zbirka": "Osman",
-   "stihova": 10,
-   "prvi_stih": "Pjesme",
+   "vrsta": "збирка",
+   "odeljak": "",
+   "broj_veza": 9,
    "godine": [
     1814,
     1891,
     1890,
     1873,
-    1880,
-    1886
-   ],
-   "kategorije": [],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    1880
    ]
   },
   {
@@ -722,7 +881,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -738,7 +897,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -754,7 +913,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -770,7 +929,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -786,7 +945,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -802,7 +961,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -818,7 +977,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -834,7 +993,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -850,7 +1009,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -866,7 +1025,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -882,7 +1041,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -898,7 +1057,7 @@
     "Osman"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -917,7 +1076,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -936,7 +1095,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -953,7 +1112,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -970,7 +1129,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -987,7 +1146,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -1004,7 +1163,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -1021,136 +1180,243 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Pjesni pokorne kralja Davida/Posveta, predgovor i pohvalnice",
+   "stranica": "Suze sina razmetnoga/Evanđelje po Luki, XV. 18.",
+   "vrsta": "збирка",
+   "odeljak": "",
+   "broj_veza": 5,
+   "godine": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Suze sina razmetnoga/Plač prvi: SAGRIJEŠENJE",
    "vrsta": "песма",
    "odeljak": null,
-   "zbirka": "Pjesni pokorne kralja Davida",
-   "stihova": 153,
-   "prvi_stih": "PJESNI POKORNE KRALJA DAVIDA",
+   "zbirka": "Suze sina razmetnoga",
+   "stihova": 444,
+   "prvi_stih": "Grozno suzim gor'k plač sada,",
    "godine": [],
    "kategorije": [
-    "Pjesni pokorne kralja Davida"
+    "Suze sina razmetnoga"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Suze sina razmetnoga/Plač drugi: SPOZNANJE",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": "Suze sina razmetnoga",
+   "stihova": 398,
+   "prvi_stih": "__NOTOC__",
+   "godine": [],
+   "kategorije": [
+    "Suze sina razmetnoga"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{fusg}}",
+    "уклоњен шаблон {{fusd}}",
+    "уклоњен шаблон {{predložak:podnožje2}}",
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Pjesni pokorne kralja Davida/Pjesan prva",
+   "stranica": "Suze sina razmetnoga/Plač treći: SKRUŠENJE",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": "Suze sina razmetnoga",
+   "stihova": 651,
+   "prvi_stih": "__NOTOC__",
+   "godine": [],
+   "kategorije": [
+    "Suze sina razmetnoga"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{fusg}}",
+    "уклоњен шаблон {{fusd}}",
+    "уклоњен шаблон {{predložak:podnožje}}",
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pisma od Vinodolca školana",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": "Autor:Ivan Mažuranić",
+   "stihova": 72,
+   "prvi_stih": "Vinodolski dolče, da si zdravo!",
+   "godine": [
+    1830,
+    1814,
+    1891,
+    1890,
+    1873,
+    1880
+   ],
+   "kategorije": [
+    "Hrvatska poezija",
+    "Hrvatsko 19. stoljeće",
+    "Pjesme (I. Mažuranić)"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Nenadović Rade",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": "Autor:Ivan Mažuranić",
+   "stihova": 128,
+   "prvi_stih": "Strašna ti je gora Kunovica,",
+   "godine": [
+    1814,
+    1891,
+    1890,
+    1873,
+    1880
+   ],
+   "kategorije": [
+    "Hrvatska poezija",
+    "Hrvatsko 19. stoljeće",
+    "Pjesme (I. Mažuranić)"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Javor",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": "Autor:Ivan Mažuranić",
+   "stihova": 115,
+   "prvi_stih": "Gdi je ono uzraso javore,",
+   "godine": [
+    1814,
+    1891,
+    1890,
+    1873,
+    1880
+   ],
+   "kategorije": [
+    "Hrvatska poezija",
+    "Hrvatsko 19. stoljeće",
+    "Pjesme (I. Mažuranić)"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Blagotvornost",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": "Autor:Ivan Mažuranić",
+   "stihova": 16,
+   "prvi_stih": "Blagotvoran Bog je svijetu,",
+   "godine": [
+    1814,
+    1891,
+    1890,
+    1873,
+    1880
+   ],
+   "kategorije": [
+    "Hrvatska poezija",
+    "Hrvatsko 19. stoljeće",
+    "Pjesme (I. Mažuranić)"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Smrt Smail-age Čengića",
    "vrsta": "друго",
    "odeljak": null,
-   "zbirka": "Pjesni pokorne kralja Davida",
-   "stihova": 1,
-   "prvi_stih": "\"Domine ne in furore\". Psal. 6.",
-   "godine": [],
+   "zbirka": "Autor:Ivan Mažuranić",
+   "stihova": 0,
+   "prvi_stih": "",
+   "godine": [
+    1840,
+    1814,
+    1891,
+    1890,
+    1873,
+    1880
+   ],
    "kategorije": [
-    "Pjesni pokorne kralja Davida"
+    "Smrt Smail-age Čengića",
+    "Hrvatska_poezija",
+    "Hrvatsko 19. stoljeće"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{dijelovi}}",
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Pjesni pokorne kralja Davida/Pjesan druga",
+   "stranica": "Govor Ivana Mažuranića u Saboru 13. prosinca 1886.",
    "vrsta": "песма",
    "odeljak": null,
-   "zbirka": "Pjesni pokorne kralja Davida",
-   "stihova": 81,
-   "prvi_stih": "\"Beati, quorum remissae sunt iniquitates\". Psal. 31",
-   "godine": [],
+   "zbirka": "Autor:Ivan Mažuranić",
+   "stihova": 25,
+   "prvi_stih": "Vjerujem u Hrvatsku, u njezinu prošlost, u njezinu sadašnjost i u njezinu budućn",
+   "godine": [
+    1886,
+    1814,
+    1891,
+    1890,
+    1873,
+    1880
+   ],
    "kategorije": [
-    "Pjesni pokorne kralja Davida"
+    "Hrvatsko 19. stoljeće",
+    "Govori"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "стихови су у извору били раздвојени празним редом (сабијено)"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Pjesni pokorne kralja Davida/Pjesan tretja",
-   "vrsta": "песма",
+   "stranica": "Evanđelje po Luki (Šarić)/Glava 15.",
+   "vrsta": "друго",
    "odeljak": null,
-   "zbirka": "Pjesni pokorne kralja Davida",
-   "stihova": 109,
-   "prvi_stih": "\"Domine ne in furore\". Psal 37.",
+   "zbirka": "Suze sina razmetnoga/Evanđelje po Luki, XV. 18.",
+   "stihova": 32,
+   "prvi_stih": "1 Svakojaki carinici i grješnici približavali su se k njemu, da ga čuju.",
    "godine": [],
    "kategorije": [
-    "Pjesni pokorne kralja Davida"
+    "Evanđelje po Luki (Šarić)"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{niz}}",
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Pjesni pokorne kralja Davida/Pjesan četvrta",
-   "vrsta": "песма",
+   "stranica": "Prispodoba o ponovo nađenom sinu",
+   "vrsta": "друго",
    "odeljak": null,
-   "zbirka": "Pjesni pokorne kralja Davida",
-   "stihova": 105,
-   "prvi_stih": "\"Miserere mei Deus\". Psal. 50.",
+   "zbirka": "Suze sina razmetnoga/Evanđelje po Luki, XV. 18.",
+   "stihova": 22,
+   "prvi_stih": "*11 On još reče: » Jedan čovjek imaše dva sina.",
    "godine": [],
    "kategorije": [
-    "Pjesni pokorne kralja Davida"
+    "Evanđelje prema Luki"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "hr.wikisource.org",
-   "stranica": "Pjesni pokorne kralja Davida/Pjesan peta",
-   "vrsta": "песма",
-   "odeljak": null,
-   "zbirka": "Pjesni pokorne kralja Davida",
-   "stihova": 133,
-   "prvi_stih": "\"Domine exaudi orationem meam\". Psal. 101.",
-   "godine": [],
-   "kategorije": [
-    "Pjesni pokorne kralja Davida"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "hr.wikisource.org",
-   "stranica": "Pjesni pokorne kralja Davida/Pjesan šesta",
-   "vrsta": "песма",
-   "odeljak": null,
-   "zbirka": "Pjesni pokorne kralja Davida",
-   "stihova": 37,
-   "prvi_stih": "\"De profundis clamavi ad te domine\". Psal. 129.",
-   "godine": [],
-   "kategorije": [
-    "Pjesni pokorne kralja Davida"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "hr.wikisource.org",
-   "stranica": "Pjesni pokorne kralja Davida/Pjesan sedma",
-   "vrsta": "песма",
-   "odeljak": null,
-   "zbirka": "Pjesni pokorne kralja Davida",
-   "stihova": 73,
-   "prvi_stih": "\"Domine exaudi orationem meam\". Psal. 141.",
-   "godine": [],
-   "kategorije": [
-    "Pjesni pokorne kralja Davida"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{crocorn_gornji}}",
+    "уклоњен шаблон {{crocorn_donji}}",
+    "нема <poem>: узето тело странице",
+    "уклоњен наслов из првог реда"
    ]
   }
  ]

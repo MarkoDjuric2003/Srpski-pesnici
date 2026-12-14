@@ -1,0 +1,26 @@
+{
+  "pesnik": "jovan-jovanovic-zmaj",
+  "id": "djulici-56",
+  "sajt": "sr.wikisource.org",
+  "stranica": "ЂУЛИЋИ LVI",
+  "revid": 39458,
+  "url": "https://sr.wikisource.org/wiki/%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_LVI",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_LVI&oldid=39458",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 36,
+  "godine": [
+    1904
+  ],
+  "zaglavlje": {
+    "наслов": "LVI",
+    "аутор": "Јован Јовановић Змај",
+    "претходна": "",
+    "следећа": "",
+    "година": "",
+    "белешке": "Ђулићи"
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

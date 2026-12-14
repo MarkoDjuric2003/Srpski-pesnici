@@ -10,35 +10,19 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Atalanta",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 51,
-   "prvi_stih": "Junije Palmotić:",
-   "godine": [],
-   "kategorije": [
-    "Atalanta"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 27,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pavlimir",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 23,
-   "prvi_stih": "Junije Palmotić:",
+   "broj_veza": 6,
    "godine": [
     1632
-   ],
-   "kategorije": [
-    "Pavlimir"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
@@ -60,154 +44,88 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Natjecanje Ajača i Ulisa za oružje Akilovo",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 1056,
+   "prvi_stih": "KRALJ AGAMEMNON, VIJEĆE VITEZOVA GRČKIJEH, KOR BOJNIKA, AJAČ I ULISE",
    "godine": [],
    "kategorije": [
     "Џоно (Јуније) Палмотић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Elena ugrabjena",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 42,
-   "prvi_stih": "Junije Palmotić:",
-   "godine": [],
-   "kategorije": [
-    "Elena ugrabjena"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 17,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Danica",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 54,
-   "prvi_stih": "Junije Palmotić:",
+   "broj_veza": 30,
    "godine": [
     1644
-   ],
-   "kategorije": [
-    "Danica"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Alčina",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 40,
-   "prvi_stih": "Junije Palmotić:",
+   "broj_veza": 19,
    "godine": [
     1647
-   ],
-   "kategorije": [
-    "Alčina"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Lavinija",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 44,
-   "prvi_stih": "Junije Palmotić:",
+   "broj_veza": 22,
    "godine": [
     1648
-   ],
-   "kategorije": [
-    "Lavinija"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Captislava",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 59,
-   "prvi_stih": "Junije Palmotić:",
-   "godine": [],
-   "kategorije": [
-    "Bisernica"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 30,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Bisernica",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 56,
-   "prvi_stih": "Junije Palmotić:",
-   "godine": [],
-   "kategorije": [
-    "Bisernica"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 23,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ипсипиле",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 21,
-   "prvi_stih": "Јуније Палмотић:",
-   "godine": [],
-   "kategorije": [
-    "Ипсипиле"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 6,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Armida",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 27,
-   "prvi_stih": "Junije Palmotić:",
-   "godine": [],
-   "kategorije": [
-    "Armida"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 11,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -215,8 +133,8 @@
    "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "=== Rukopisi ===",
+   "stihova": 350,
+   "prvi_stih": "Ja sam vrijedni glas čestiti,",
    "godine": [],
    "kategorije": [
     "Дубровачка драма",
@@ -224,154 +142,2068 @@
     "Српскa драма"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Kolombo",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "KOLOMBO",
+   "stihova": 129,
+   "prvi_stih": "PRIKAZANJE:",
    "godine": [],
    "kategorije": [
     "Дубровачка драма",
     "Џоно (Јуније) Палмотић",
     "Српскa драма"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Андромеда",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 40,
-   "prvi_stih": "Јуније Палмотић:",
-   "godine": [],
-   "kategorije": [
-    "Андромеда"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 18,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "O rijeko, ka tvoreć",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "hr:O rijeko, ka tvoreć",
+   "stihova": 8,
+   "prvi_stih": "O vrla, nemila, žestoka Ljubavi,",
    "godine": [
     1657
    ],
    "kategorije": [
     "Џоно (Јуније) Палмотић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Muze na piru",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Muze na piru",
+   "stihova": 52,
+   "prvi_stih": "Mi smo tebe, druže mili",
    "godine": [],
    "kategorije": [
     "Џоно (Јуније) Палмотић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Gomnaida",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Gomnaida",
+   "stihova": 630,
+   "prvi_stih": "Govnušinu pripijevati",
    "godine": [],
    "kategorije": [
     "Џоно (Јуније) Палмотић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Kraljici Kristini",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Kraljici Kristini",
+   "stihova": 44,
+   "prvi_stih": "O Kristina, ke svud pjeva",
    "godine": [],
    "kategorije": [
     "Џоно (Јуније) Палмотић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Kristijada",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Песме",
-   "zbirka": null,
-   "stihova": 32,
-   "prvi_stih": "CHRISTIADE",
+   "broj_veza": 25,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Atalanta/Prologo",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Atalanta",
+   "stihova": 111,
+   "prvi_stih": "PROLOGO",
    "godine": [],
    "kategorije": [
     "Atalanta"
    ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
-   "sajt": "hr.wikisource.org",
-   "stranica": "Pavlimir",
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pavlimir/Prolog",
    "vrsta": "песма",
-   "odeljak": "Drame",
-   "zbirka": null,
-   "stihova": 23,
-   "prvi_stih": "Junije Palmotić:",
+   "odeljak": "Драме",
+   "zbirka": "Pavlimir",
+   "stihova": 128,
+   "prvi_stih": "Ja sam, drazi moji građani,",
+   "godine": [
+    1657,
+    1632
+   ],
+   "kategorije": [
+    "Pavlimir"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pavlimir/Činjen'je prvo",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Pavlimir",
+   "stihova": 848,
+   "prvi_stih": "O Sniježnice, drugo hitra,",
    "godine": [
     1632
    ],
    "kategorije": [
-    "Pavlimir",
-    "Hrvatsko 17. stoljeće"
+    "Pavlimir"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pavlimir/Činjen'je drugo",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Pavlimir",
+   "stihova": 1234,
+   "prvi_stih": "Lijepe i mirne strane od svita!",
+   "godine": [
+    1632
+   ],
+   "kategorije": [
+    "Pavlimir"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pavlimir/Činjen'je treće",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Pavlimir",
+   "stihova": 1484,
+   "prvi_stih": "Ah, ljudska umrla",
+   "godine": [
+    1632
+   ],
+   "kategorije": [
+    "Pavlimir"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena/Prolog",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 45,
+   "prvi_stih": "KUPIDO:",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena1/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 96,
+   "prvi_stih": "ČINJEN'JE PRVO",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena1/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 258,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena1/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 63,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena1/SKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 124,
+   "prvi_stih": "SKAZANJE ČETVRTO",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena2/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 151,
+   "prvi_stih": "ČINJEN'JE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena2/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 289,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena2/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 114,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena3/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 172,
+   "prvi_stih": "ČINJEN'JE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena3/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 151,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena3/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 62,
+   "prvi_stih": "PRIKAZANJE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena3/SKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 36,
+   "prvi_stih": "PRIKAZANJE ČETVRTO",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena3/SKAZANJE PETO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 32,
+   "prvi_stih": "PRIKAZANJE PETO",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena3/SKAZANJE ŠESTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 48,
+   "prvi_stih": "PRIKAZANJE ŠESTO",
+   "godine": [
+    1500,
+    1505
+   ],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena3/SKAZANJE SEDMO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 107,
+   "prvi_stih": "SKAZANJE SEDMO",
+   "godine": [
+    1535,
+    1540,
+    1545
+   ],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Elena ugrabjena3/SKAZANJE OSMO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Elena ugrabjena",
+   "stihova": 116,
+   "prvi_stih": "SKAZANJE OSMO",
+   "godine": [
+    1630,
+    1635,
+    1636
+   ],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": [
+    "уклоњена фуснота (<ref>)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica/Prolog",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 5,
+   "prvi_stih": "Čitava strofa u rukopisu c:",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica1/PRIKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 175,
+   "prvi_stih": "ČINJEN'JE PRVO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica1/PRIKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 70,
+   "prvi_stih": "PRIKAZANJE DRUGO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica1/PRIKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 385,
+   "prvi_stih": "PRIKAZANJE TREĆE",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{}}"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica1/PRIKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 227,
+   "prvi_stih": "PRIKAZANJE ČETVRTO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica2/PRIKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 201,
+   "prvi_stih": "ČINJEN'JE DRUGO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica2/PRIKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 155,
+   "prvi_stih": "PRIKAZANJE DRUGO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica2/PRIKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 66,
+   "prvi_stih": "PRIKAZANJE TREĆE",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica2/PRIKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 242,
+   "prvi_stih": "PRIKAZANJE ČETVRTO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica4/PRIKAZANJE DESETO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 115,
+   "prvi_stih": "PRIKAZANJE DESETO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica4/PRIKAZANJE JEDANESTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 127,
+   "prvi_stih": "PRIKAZANJE JEDANESTO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica5/PRIKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 93,
+   "prvi_stih": "ČINJEN'JE PETO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica5/PRIKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 87,
+   "prvi_stih": "PRIKAZANJE DRUGO",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Danica5/PRIKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Danica",
+   "stihova": 54,
+   "prvi_stih": "PRIKAZANJE TREĆE",
+   "godine": [
+    1644
+   ],
+   "kategorije": [
+    "Danica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina/Prolog",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 175,
+   "prvi_stih": "PROLOG",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina1/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 150,
+   "prvi_stih": "ČINJENJE PRVO",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina1/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 129,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina1/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 147,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina2/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 75,
+   "prvi_stih": "ČINENJE DRUGO",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina2/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 107,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina2/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 180,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina3/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 145,
+   "prvi_stih": "ČINEN'JE TREĆE",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina3/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 90,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina3/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 214,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina4/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 206,
+   "prvi_stih": "ČINEN'JE ČETVRTO",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina4/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 133,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [
+    1525,
+    1530,
+    1535,
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina4/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 87,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [
+    1640,
+    1645,
+    1650,
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina4/SKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 267,
+   "prvi_stih": "SKAZANJE ČETVRTO",
+   "godine": [
+    1720,
+    1725,
+    1730,
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina5/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 63,
+   "prvi_stih": "ČINEN'JE PETO",
+   "godine": [
+    1975,
+    1980,
+    1985,
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina5/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 208,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina5/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 80,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Alčina5/SKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Alčina",
+   "stihova": 176,
+   "prvi_stih": "SKAZANJE ČETVRTO",
+   "godine": [
+    1647
+   ],
+   "kategorije": [
+    "Alčina"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija/Prolog",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 186,
+   "prvi_stih": "PROLOG",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija1/PRIKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 185,
+   "prvi_stih": "ČINJEN'JE PRVO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija1/PRIKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 172,
+   "prvi_stih": "PRIKAZANJE DRUGO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija1/PRIKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 58,
+   "prvi_stih": "PRIKAZANJE TREĆE",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija1/PRIKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 141,
+   "prvi_stih": "PRIKAZANJE ČETVRTO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija1/PRIKAZANJE PETO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 124,
+   "prvi_stih": "PRIKAZANJE PETO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija2/PRIKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 366,
+   "prvi_stih": "ČINENJE DRUGO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija2/PRIKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 108,
+   "prvi_stih": "PRIKAZANJE DRUGO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija2/PRIKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 104,
+   "prvi_stih": "PRIKAZANJE TREĆE",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija2/PRIKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 106,
+   "prvi_stih": "PRIKAZANJE ČETVRTO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija2/PRIKAZANJE PETO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 46,
+   "prvi_stih": "PRIKAZANJE PETO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija2/PRIKAZANJE ŠESTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 124,
+   "prvi_stih": "PRIKAZANJE ŠESTO",
+   "godine": [
+    1525,
+    1530,
+    1535,
+    1540,
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija2/PRIKAZANJE SEDMO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 111,
+   "prvi_stih": "PRIKAZANJE SEDMO",
+   "godine": [
+    1645,
+    1650,
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija3/PRIKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 258,
+   "prvi_stih": "ČINJEN'JE TREĆE",
+   "godine": [
+    1745,
+    1750,
+    1755,
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija3/PRIKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 50,
+   "prvi_stih": "PRIKAZANJE DRUGO",
+   "godine": [
+    1990,
+    1995,
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija3/PRIKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 50,
+   "prvi_stih": "PRIKAZANJE TREĆE",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija3/PRIKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 130,
+   "prvi_stih": "PRIKAZANJE ČETVRTO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija3/PRIKAZANJE PETO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 134,
+   "prvi_stih": "PRIKAZANJE PETO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija3/PRIKAZANJE ŠESTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 66,
+   "prvi_stih": "PRIKAZANJE ŠESTO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija3/PRIKAZANJE SEDMO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 129,
+   "prvi_stih": "PRIKAZANJE SEDMO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Lavinija3/PRIKAZANJE OSMO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Lavinija",
+   "stihova": 205,
+   "prvi_stih": "PRIKAZANJE OSMO",
+   "godine": [
+    1648
+   ],
+   "kategorije": [
+    "Lavinija"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica/Prolog",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 178,
+   "prvi_stih": "PROLOG",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica1/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 170,
+   "prvi_stih": "ČINJENJE PRVO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica1/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 102,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica1/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 164,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica2/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 127,
+   "prvi_stih": "ČINJEN'JE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica2/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 72,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica2/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 138,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica2/SKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 185,
+   "prvi_stih": "SKAZANJE ČETVRTO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica2/SKAZANJE PETO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 90,
+   "prvi_stih": "SKAZANJE PETO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica3/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 253,
+   "prvi_stih": "ČINJEN'JE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica3/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 133,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica3/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 98,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [
+    1515,
+    1520,
+    1525
+   ],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": [
+    "уклоњена фуснота (<ref>)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica3/SKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 75,
+   "prvi_stih": "SKAZANE ČETVRTO",
+   "godine": [
+    1610,
+    1615
+   ],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica4/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 92,
+   "prvi_stih": "ČINJEN'JE ČETVRTO",
+   "godine": [
+    1675,
+    1680,
+    1685
+   ],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica4/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 166,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [
+    1760,
+    1765,
+    1770
+   ],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica4/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 95,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [
+    1915,
+    1920
+   ],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica5/SKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 154,
+   "prvi_stih": "ČINJEN'JE PETO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica5/SKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 192,
+   "prvi_stih": "SKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{}}"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica5/SKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 69,
+   "prvi_stih": "SKAZANJE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica5/SKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 54,
+   "prvi_stih": "SKAZANE ČETVRTO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica5/SKAZANJE PETO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 103,
+   "prvi_stih": "SKAZANE PETO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Bisernica5/SKAZANJE ŠESTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Bisernica",
+   "stihova": 227,
+   "prvi_stih": "SKAZANE ŠESTO",
+   "godine": [],
+   "kategorije": [
+    "Bisernica"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ипсипиле/ПРОЛОГ",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ипсипиле",
+   "stihova": 189,
+   "prvi_stih": "ПРОЛОГ",
+   "godine": [],
+   "kategorije": [
+    "Ипсипиле"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ипсипиле/ЧИЊЕН’ЈЕ ПРВО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ипсипиле",
+   "stihova": 551,
+   "prvi_stih": "ЧИЊЕН’ЈЕ ПРВО",
+   "godine": [],
+   "kategorije": [
+    "Ипсипиле"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ипсипиле/ЧИЊЕН’ЈЕ ДРУГО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ипсипиле",
+   "stihova": 371,
+   "prvi_stih": "ЧИЊЕН’ЈЕ ДРУГО",
+   "godine": [],
+   "kategorije": [
+    "Ипсипиле"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ипсипиле/ЧИЊЕН’ЈЕ ТРЕЋЕ",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ипсипиле",
+   "stihova": 609,
+   "prvi_stih": "ЧИЊЕН’ЈЕ ТРЕЋЕ",
+   "godine": [],
+   "kategorije": [
+    "Ипсипиле"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida/Prolog",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 158,
+   "prvi_stih": "PROLOG",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida1/PRIKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 150,
+   "prvi_stih": "ČINJEN'JE PRVO",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida1/PRIKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 137,
+   "prvi_stih": "PRIKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida2/PRIKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 159,
+   "prvi_stih": "ČINJEN'JE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida2/PRIKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 71,
+   "prvi_stih": "PRIKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida2/PRIKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 86,
+   "prvi_stih": "PRIKAZANJE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida3/PRIKAZANJE PRVO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 296,
+   "prvi_stih": "ČINJEN'JE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida3/PRIKAZANJE DRUGO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 71,
+   "prvi_stih": "PRIKAZANJE DRUGO",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida3/PRIKAZANJE TREĆE",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 74,
+   "prvi_stih": "PRIKAZANJE TREĆE",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Armida3/PRIKAZANJE ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Armida",
+   "stihova": 31,
+   "prvi_stih": "PRIKAZANJE ČETVRTO",
+   "godine": [],
+   "kategorije": [
+    "Armida"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда/ПАЛАДЕ ПРОЛОГ",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 66,
+   "prvi_stih": "АТ ПРВИ",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда1/ПРИКАЗАЊЕ ПРВО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 115,
+   "prvi_stih": "ПРИКАЗАЊЕ ПРВО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда1/ПРИКАЗАЊЕ ДРУГО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 126,
+   "prvi_stih": "ПРИКАЗАЊЕ ДРУГО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда1/ПРИКАЗАЊЕ ТРЕЋЕ",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 80,
+   "prvi_stih": "ПРИКАЗАЊЕ ТРЕЋЕ",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда1/ПРИКАЗАЊЕ ЧЕТВРТО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 105,
+   "prvi_stih": "ПРИКАЗАЊЕ ЧЕТВРТО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда1/ПРИКАЗАЊЕ ПЕТО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 65,
+   "prvi_stih": "ПРИКАЗАЊЕ ПЕТО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда2/ПРИКАЗАЊЕ ПРВО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 109,
+   "prvi_stih": "ПРИКАЗАЊЕ ПРВО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда2/ПРИКАЗАЊЕ ДРУГО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 176,
+   "prvi_stih": "ПРИКАЗАЊЕ ДРУГО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда2/ПРИКАЗАЊЕ ТРЕЋЕ",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 120,
+   "prvi_stih": "ПРИКАЗАЊЕ ТРЕЋЕ",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда2/ПРИКАЗАЊЕ ЧЕТВРТО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 122,
+   "prvi_stih": "ПРИКАЗАЊЕ ЧЕТВРТО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда2/ПРИКАЗАЊЕ ПЕТО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 106,
+   "prvi_stih": "ПРИКАЗАЊЕ ПЕТО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{}}"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда3/ПРИКАЗАЊЕ ПРВО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 117,
+   "prvi_stih": "ПРИКАЗАЊЕ ПРВО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда3/ПРИКАЗАЊЕ ДРУГО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 23,
+   "prvi_stih": "ПРИКАЗАЊЕ ДРУГО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда3/ПРИКАЗАЊЕ ТРЕЋЕ",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 65,
+   "prvi_stih": "ПРИКАЗАЊЕ ТРЕЋЕ",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда3/ПРИКАЗАЊЕ ЧЕТВРТО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 117,
+   "prvi_stih": "ПРИКАЗАЊЕ ЧЕТВРТО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Андромеда3/ПРИКАЗАЊЕ ПЕТО",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Андромеда",
+   "stihova": 273,
+   "prvi_stih": "ПРИКАЗАЊЕ ПЕТО",
+   "godine": [],
+   "kategorije": [
+    "Андромеда"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Kristijada/PJEVANJE DVAESTI I ČETVRTO",
+   "vrsta": "песма",
+   "odeljak": "Песме",
+   "zbirka": "Kristijada",
+   "stihova": 324,
+   "prvi_stih": "PJEVANJE DVAESTI I ČETVRTO",
+   "godine": [],
+   "kategorije": [
+    "Elena ugrabjena"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pavlimir",
+   "vrsta": "збирка",
+   "odeljak": "Drame",
+   "broj_veza": 6,
+   "godine": [
+    1632
    ]
   },
   {
@@ -391,21 +2223,17 @@
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Muze na piru",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "sr:Muze na piru",
+   "stihova": 52,
+   "prvi_stih": "Mi smo tebe, druže mili",
    "godine": [],
    "kategorije": [
     "Hrvatska poezija",
     "Hrvatsko 17. stoljeće"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
@@ -426,11 +2254,11 @@
   {
    "sajt": "hr.wikisource.org",
    "stranica": "In obitu Michaelis Gradii epicedion Junii Palmottae",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Pjesme",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "sr:In obitu Michaelis Gradii Epicedion Junii Palmottae",
+   "stihova": 787,
+   "prvi_stih": "Iam satis obstrictam tenuere silentia uocem,",
    "godine": [
     1995
    ],
@@ -438,11 +2266,7 @@
     "Hrvatska poezija",
     "Hrvatsko 17. stoljeće"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
@@ -457,6 +2281,76 @@
     "Hrvatsko 17. stoljeće"
    ],
    "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pavlimir/Prolog",
+   "vrsta": "песма",
+   "odeljak": "Drame",
+   "zbirka": "Pavlimir",
+   "stihova": 128,
+   "prvi_stih": "Ja sam, drazi moji građani,",
+   "godine": [
+    1632
+   ],
+   "kategorije": [
+    "Pavlimir"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pavlimir/Činjen'je prvo",
+   "vrsta": "песма",
+   "odeljak": "Drame",
+   "zbirka": "Pavlimir",
+   "stihova": 848,
+   "prvi_stih": "O Sniježnice, drugo hitra,",
+   "godine": [
+    1632
+   ],
+   "kategorije": [
+    "Pavlimir"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pavlimir/Činjen'je drugo",
+   "vrsta": "песма",
+   "odeljak": "Drame",
+   "zbirka": "Pavlimir",
+   "stihova": 1234,
+   "prvi_stih": "Lijepe i mirne strane od svita!",
+   "godine": [
+    1632
+   ],
+   "kategorije": [
+    "Pavlimir"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pavlimir/Činjen'je treće",
+   "vrsta": "песма",
+   "odeljak": "Drame",
+   "zbirka": "Pavlimir",
+   "stihova": 1484,
+   "prvi_stih": "Ah, ljudska umrla",
+   "godine": [
+    1632
+   ],
+   "kategorije": [
+    "Pavlimir"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
   }
  ]
 }

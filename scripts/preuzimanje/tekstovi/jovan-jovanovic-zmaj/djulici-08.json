@@ -1,0 +1,26 @@
+{
+  "pesnik": "jovan-jovanovic-zmaj",
+  "id": "djulici-08",
+  "sajt": "sr.wikisource.org",
+  "stranica": "ЂУЛИЋИ VIII",
+  "revid": 39406,
+  "url": "https://sr.wikisource.org/wiki/%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_VIII",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_VIII&oldid=39406",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 20,
+  "godine": [
+    1904
+  ],
+  "zaglavlje": {
+    "наслов": "III",
+    "аутор": "Јован Јовановић Змај",
+    "претходна": "",
+    "следећа": "",
+    "година": "",
+    "белешке": "Ђулићи"
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

@@ -41,7 +41,7 @@
    ],
    "upozorenja": [
     "остала HTML ознака у тексту",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -60,6 +60,7 @@
     "Лажни цар Шћепан Мали"
    ],
    "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
     "има текста ван <poem> (наслови делова, напомене?)"
    ]
   },
@@ -69,45 +70,37 @@
    "vrsta": "песма",
    "odeljak": "Главна дјела",
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 166,
+   "prvi_stih": "Синови Обилића",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош",
     "Огледало српско"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Црмничани",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 75,
+   "prvi_stih": "Чету купи Лекић Хасан-бего",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{стих}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Нова пјесна црногорска о војни Русах и Тураках почетој у 1828. году",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "== Напомене ==",
+   "stihova": 778,
+   "prvi_stih": "Нова пјесна црногорска",
    "godine": [
     1828
    ],
@@ -115,340 +108,271 @@
     "Петар II Петровић Његош"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{напомена}}",
-    "уклоњен шаблон {{напомене}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{напомена}}"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Мали Радојица (Његош)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 258,
+   "prvi_stih": "Мушки плачу тридесет хајдуках",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{стих}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Бјелице",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 78,
+   "prvi_stih": "Подиже се Кузман од Бјелицах",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{стих}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Кавајка",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "===Извор===",
+   "stihova": 75,
+   "prvi_stih": "д Каваје књигу була пише,",
    "godine": [],
    "kategorije": [
     "Српске епске народне песме",
     "Пјеванија црногорска и херцеговачка"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{font color}}",
-    "уклоњен шаблон {{стих}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{font color}}"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "На топу са Спужа",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 5,
+   "prvi_stih": "Јунаштво те Вида и Мирчете",
    "godine": [
     1833
    ],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Епископу Никифору",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 10,
+   "prvi_stih": "Име ми је вјерољуб,",
    "godine": [
     1833
    ],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "„Ко је оно на високом брду“",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 30,
+   "prvi_stih": "попео се на крутој литици,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Србин Србима на части захваљује",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 70,
+   "prvi_stih": "Како одох из слободних горах,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "„Србин српском роду своме“",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 5,
+   "prvi_stih": "ово дјелце посвјећује.",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Црногорац к свемогућем Богу",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 160,
+   "prvi_stih": "О ти бићем бесконачни",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ода на дан рођења сверусијског Императора Николаја Првога",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 128,
+   "prvi_stih": "Славенство, штоно јеси",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "„Одјекуј ми гласе, свиро“",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 42,
+   "prvi_stih": "Шта ћеш мају плести в'јенац",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ода на дан рођења насљедника рускога престола Цесаревича Великога Књаза Александра Николајевића",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 77,
+   "prvi_stih": "Што се сјевер, св'јету страшни,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Књазу Александру Николајевићу Галицину",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 21,
+   "prvi_stih": "Добродјетељ дар је велик, зна се,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Степану Дмитријевићу Нечајеву Оберпрокурору Свјатјејшаго Синода",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 16,
+   "prvi_stih": "Друже људства и истине праве",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "„Нево р’јеко, огледало људства“",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 51,
+   "prvi_stih": "Ти ћеш тећи у океан славе",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "„Дуну вјетар јаки пут Русије“",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 34,
+   "prvi_stih": "Ко оће превеће,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Заробљен Црногорац од виле",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 298,
+   "prvi_stih": "Једну вече, ка обично чобан,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ода султану турскоме",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 23,
+   "prvi_stih": "Сунце сјајно јеси над сунцима,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -456,139 +380,105 @@
    "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 7,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 151,
+   "prvi_stih": "Вино пили двије четобаше,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош",
     "Лијек јарости турске"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Вјерни син ноћи пјева похвалу мислима",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "== Напомене ==",
+   "stihova": 90,
+   "prvi_stih": "Лакокрила божествена шћери,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{напомена}}",
-    "уклоњен шаблон {{напомене}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{напомена}}"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ода сунцу",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 80,
+   "prvi_stih": "Сине неба, дијадимо Зевса,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Кула Ђуришића",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 606,
+   "prvi_stih": "Књигу пише скадарски везире,",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Чардак Алексића",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": ";Петар II Петровић Његош",
+   "stihova": 367,
+   "prvi_stih": "Љуто цвили Ченгићу Дед-ага",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Слободијада",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Пјесме",
-   "zbirka": null,
-   "stihova": 13,
-   "prvi_stih": ";Петар II Петровић Његош",
-   "godine": [
-    1851
-   ],
-   "kategorije": [
-    "Петар II Петровић Његош",
-    "Слободијада"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 11,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ноћ скупља вијека",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "Ноћ скупља вијека",
+   "stihova": 65,
+   "prvi_stih": "Плава луна ведрим зраком у прелести дивно тече",
    "godine": [],
    "kategorije": [
     "Петар II Петровић Његош",
     "Љубавна поезија",
     "Српска љубавна поезија"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Полазак Помпеја",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме",
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "Његово Велич. Фердинанд II, краљ од обје Сицилије, благоволио је да се једне кућ",
+   "stihova": 117,
+   "prvi_stih": "У, ха, ха, ха! Чуда!",
    "godine": [
     1851
    ],
@@ -596,56 +486,177 @@
     "Петар II Петровић Његош"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{напомена}}",
-    "уклоњен шаблон {{напомене}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{напомена}}"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Бој на салашу",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Пјесме које се приписују Његошу али вјероватно нису његове",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "== Напомене ==",
+   "stihova": 452,
+   "prvi_stih": "Вино пију три Српске војводе",
    "godine": [],
    "kategorije": [
     "Српске епске народне песме"
    ],
    "upozorenja": [
     "уклоњен шаблон {{напомена}}",
-    "уклоњен шаблон {{напомене}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/1",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 780,
+   "prvi_stih": "О висока неба кћери,",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/2",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 898,
+   "prvi_stih": "У вријеме оно исто",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/3",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 351,
+   "prvi_stih": "Бешчовјечна дјела мрска",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/4",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 309,
+   "prvi_stih": "Тек витешке херцеговске",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/5",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 563,
+   "prvi_stih": "После много побиједах",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/6",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 306,
+   "prvi_stih": "Звук пламена оружија",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/7",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 203,
+   "prvi_stih": "Бој пиперски с Топал-Осман,",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/8",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 1205,
+   "prvi_stih": "Кад безумни, ненасити",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/9",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 827,
+   "prvi_stih": "Змај Стамбола бјеше љути",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Слободијада/10",
+   "vrsta": "песма",
+   "odeljak": "Пјесме",
+   "zbirka": "Слободијада",
+   "stihova": 1228,
+   "prvi_stih": "О богиње пјеснопјења,",
+   "godine": [],
+   "kategorije": [
+    "Слободијада"
+   ],
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Gorski vijenac",
-   "vrsta": "збирка",
-   "odeljak": "",
-   "broj_veza": 5,
-   "godine": []
-  },
-  {
-   "sajt": "hr.wikisource.org",
-   "stranica": "Posveta",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
-   "zbirka": "Gorski vijenac",
-   "stihova": 0,
-   "prvi_stih": "",
+   "zbirka": null,
+   "stihova": 5,
+   "prvi_stih": "Posveta",
    "godine": [],
-   "kategorije": [
-    "Hrvatska poezija"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{imestranice}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "kategorije": [],
+   "upozorenja": []
   }
  ]
 }

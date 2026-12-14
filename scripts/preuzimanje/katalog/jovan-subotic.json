@@ -10,87 +10,42 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Херцег Владислав",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 62,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Херцег Владислав",
-    "Јован Суботић"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 59,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Немања",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 63,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Немања",
-    "Јован Суботић"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 60,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Краљица Јакинта",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 87,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Краљица Јакинта",
-    "Јован Суботић"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 84,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Прехвала",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 73,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Прехвала",
-    "Јован Суботић"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 70,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Звонимир",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 71,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Звонимир",
-    "Јован Суботић"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 68,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -98,65 +53,40 @@
    "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 581,
-   "prvi_stih": "САН НА ЈАВИ",
+   "stihova": 580,
+   "prvi_stih": "СЛИКА ИЗ ПРОШЛОСТИ СРПСКЕ",
    "godine": [],
    "kategorije": [
     "Јован Суботић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Бодин",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 57,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Бодин",
-    "Јован Суботић"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 54,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Милош Обилић (Јован Суботић)",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 54,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Милош Обилић (Јован Суботић)",
-    "Јован Суботић"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 51,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Крст и круна",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 6,
-   "prvi_stih": "Насловна",
+   "broj_veza": 8,
    "godine": [
     1886
-   ],
-   "kategorije": [
-    "Крст и круна",
-    "Јован Суботић"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
@@ -165,31 +95,24 @@
    "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 91,
-   "prvi_stih": "ЕПИЛОГ",
+   "stihova": 90,
+   "prvi_stih": "КОЈИМ СЕ РАВНАТЕЉ ДРУШТВА НАРОДНОГ ЗЕМАЉСКОГ КАЗАЛИШТА У ЗАГРЕБУ",
    "godine": [],
    "kategorije": [
     "Јован Суботић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Домовина у сабору",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "Насловна",
+   "broj_veza": 7,
    "godine": [
     1886
-   ],
-   "kategorije": [
-    "Домовина у сабору",
-    "Јован Суботић"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
@@ -198,13 +121,15 @@
    "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 308,
-   "prvi_stih": "ПРОЛОГ У СЛИКАМА",
+   "stihova": 307,
+   "prvi_stih": "ДАВАН У ЗАГРЕБУ КАД ЈЕ САБОР НАНОВО СКУПЉЕН БИО",
    "godine": [],
    "kategorije": [
     "Јован Суботић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -212,13 +137,15 @@
    "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 610,
-   "prvi_stih": "АПОТЕОЗА ЈЕЛАЧИЋА БАНА",
+   "stihova": 609,
+   "prvi_stih": "НА ДАН КАД МУ ЈЕ ОТКРИВЕН СПОМЕНИК",
    "godine": [],
    "kategorije": [
     "Јован Суботић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -226,13 +153,15 @@
    "vrsta": "песма",
    "odeljak": "Драме",
    "zbirka": null,
-   "stihova": 103,
-   "prvi_stih": "ЕПИЛОГ",
+   "stihova": 102,
+   "prvi_stih": "НА ПОСЛЕДЊУ ПРЕДСТАВУ ДАВАНУ ОД ДРУЖИНЕ СРБСКОГ НАРОДНОГ ПОЗОРИШТА",
    "godine": [],
    "kategorije": [
     "Јован Суботић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1043,6 +972,4548 @@
    "upozorenja": [
     "има текста ван <poem> (наслови делова, напомене?)"
    ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 4,
+   "prvi_stih": "ХЕРЦЕГ ВЛАДИСЛАВ",
+   "godine": [
+    1860,
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/Лица",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 20,
+   "prvi_stih": "ВЛАДИСЛАВ, херцег Св. Саве, господар хумски и приморски, кнез дрински",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 20,
+   "prvi_stih": "ДЕЈСТВО ПРВО",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 5,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 9,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 32,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 20,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 48,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 10,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 55,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 415,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 203,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 181,
+   "prvi_stih": "ДРУГО ДЕЈСТВО",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 21,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 63,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 5,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 57,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 247,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 65,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 16,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 60,
+   "prvi_stih": "ДЕЈСТВО ТРЕЋЕ",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 46,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 242,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 50,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 25,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 47,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 24,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 195,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 98,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 72,
+   "prvi_stih": "ЧЕТВРТО ДЕЈСТВО",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 293,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 11,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 12,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 42,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/34",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 124,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/35",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 27,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/36",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 75,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/37",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 27,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/38",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 30,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/39",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 9,
+   "prvi_stih": "ЈЕДАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/40",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 229,
+   "prvi_stih": "ДВАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/41",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 80,
+   "prvi_stih": "ПЕТО ДЕЈСТВО",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/42",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 53,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/43",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 308,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/44",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 6,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/45",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 13,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/46",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 41,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/47",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 22,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/48",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 115,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/49",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 16,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/50",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 84,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/51",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 17,
+   "prvi_stih": "ЈЕДАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/52",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 45,
+   "prvi_stih": "ДВАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/53",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 39,
+   "prvi_stih": "ТРИНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/54",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 5,
+   "prvi_stih": "ЧЕТРНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/55",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 231,
+   "prvi_stih": "ПЕТНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Херцег Владислав/56",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Херцег Владислав",
+   "stihova": 57,
+   "prvi_stih": "ШЕСТНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Херцег Владислав"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 4,
+   "prvi_stih": "НЕМАЊА",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/Лица",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 18,
+   "prvi_stih": "Радослав краљ србски",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 62,
+   "prvi_stih": "ПРВО ДЕЈСТВО",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 27,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 23,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 240,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 80,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 10,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 20,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 84,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 150,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 117,
+   "prvi_stih": "ДРУГО ДЕЈСТВО",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 13,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 21,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 17,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 248,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 212,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 17,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 22,
+   "prvi_stih": "ДЕЈСТВО ТРЕЋЕ",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 282,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 6,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 236,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 19,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 17,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 68,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 234,
+   "prvi_stih": "ЧЕТВРТО ДЕЈСТВО",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 50,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 12,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 186,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 11,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 131,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 18,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 30,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 94,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 10,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/34",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 23,
+   "prvi_stih": "ПЕТО ДЕЈСТВО",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/35",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 58,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/36",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 15,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/37",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 102,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/38",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 32,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/39",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 41,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/40",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 32,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/41",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 39,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/42",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 8,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/43",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 17,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/44",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 16,
+   "prvi_stih": "ЈЕДАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/45",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 17,
+   "prvi_stih": "ДВАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/46",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 13,
+   "prvi_stih": "ТРИНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/47",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 38,
+   "prvi_stih": "ЧЕТРНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/48",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 17,
+   "prvi_stih": "ПЕТНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/49",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 13,
+   "prvi_stih": "ШЕСТНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/50",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 28,
+   "prvi_stih": "СЕДАМНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/51",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 61,
+   "prvi_stih": "ОСАМНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/52",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 28,
+   "prvi_stih": "ДЕВЕТНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/53",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 62,
+   "prvi_stih": "ДВАДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/54",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 44,
+   "prvi_stih": "ДВАДЕСЕТПРВИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/55",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 28,
+   "prvi_stih": "ДВАДЕСЕТДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Немања/56",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Немања",
+   "stihova": 23,
+   "prvi_stih": "ДВАДЕСЕТТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Немања"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 4,
+   "prvi_stih": "КРАЉИЦА ЈАКИНТА",
+   "godine": [
+    1865,
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/Лица",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 49,
+   "prvi_stih": "ЈАКИНТА, удовица краља Бодина",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 7,
+   "prvi_stih": "ПРВИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 26,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 56,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 13,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 20,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 33,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 18,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 42,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 52,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 91,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 8,
+   "prvi_stih": "ЈЕДАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 42,
+   "prvi_stih": "ДВАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 141,
+   "prvi_stih": "ТРИНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 42,
+   "prvi_stih": "ДРУГИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 77,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 40,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 234,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 162,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 60,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 17,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 53,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 64,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 61,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 10,
+   "prvi_stih": "ЈЕДАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 63,
+   "prvi_stih": "ДВАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 28,
+   "prvi_stih": "ТРИНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 15,
+   "prvi_stih": "ЧЕТРНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 14,
+   "prvi_stih": "ПЕТНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 29,
+   "prvi_stih": "ШЕСТНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 29,
+   "prvi_stih": "СЕДАМНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 13,
+   "prvi_stih": "ОСАМНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 44,
+   "prvi_stih": "ТРЕЋИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 34,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/34",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 91,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/35",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 88,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/36",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 123,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/37",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 167,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/38",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 72,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/39",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 43,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/40",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 59,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/41",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 82,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/42",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 174,
+   "prvi_stih": "ЈЕДАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/43",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 49,
+   "prvi_stih": "ДВАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/44",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 30,
+   "prvi_stih": "ТРИНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/45",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 53,
+   "prvi_stih": "ЧЕТВРТИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/46",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 33,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/47",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 56,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/48",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 16,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/49",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 154,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/50",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 207,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/51",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 58,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/52",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 47,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/53",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 73,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/54",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 109,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/55",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 14,
+   "prvi_stih": "ЈЕДАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/56",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 5,
+   "prvi_stih": "ДВАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/57",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 21,
+   "prvi_stih": "ТРИНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/58",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 11,
+   "prvi_stih": "ЧЕТРНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/59",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 11,
+   "prvi_stih": "ПЕТНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/60",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 211,
+   "prvi_stih": "ШЕСТНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/61",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 71,
+   "prvi_stih": "СЕДАМНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/62",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 140,
+   "prvi_stih": "ОСАМНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/63",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 27,
+   "prvi_stih": "ДЕВЕТНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/64",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 20,
+   "prvi_stih": "ПЕТИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/65",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 70,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/66",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 35,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/67",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 25,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/68",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 24,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/69",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 21,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/70",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 135,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/71",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 37,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/72",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 64,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/73",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 274,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/74",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 48,
+   "prvi_stih": "ЈЕДАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/75",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 8,
+   "prvi_stih": "ДВАНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/76",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 25,
+   "prvi_stih": "ТРИНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/77",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 229,
+   "prvi_stih": "ЧЕТРНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/78",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 11,
+   "prvi_stih": "ПЕТНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/79",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 28,
+   "prvi_stih": "ШЕСТНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљица Јакинта/80",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљица Јакинта",
+   "stihova": 26,
+   "prvi_stih": "СЕДАМНАЈЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Краљица Јакинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 4,
+   "prvi_stih": "ПРЕХВАЛА",
+   "godine": [
+    1863,
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/Лица",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 20,
+   "prvi_stih": "ПРЕЛИМИР, краљ србски",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 36,
+   "prvi_stih": "ПРВИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 46,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 31,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 23,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 43,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 9,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 31,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 23,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 224,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 74,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 10,
+   "prvi_stih": "ЈЕДАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 71,
+   "prvi_stih": "ДВАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 21,
+   "prvi_stih": "ДРУГИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 157,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 13,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 113,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 64,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 114,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 9,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 35,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 146,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 21,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 67,
+   "prvi_stih": "ТРЕЋИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 316,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 36,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 6,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 28,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 16,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 16,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 45,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 24,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 124,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 45,
+   "prvi_stih": "ЈЕДАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/34",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 29,
+   "prvi_stih": "ДВАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/35",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 36,
+   "prvi_stih": "ТРИНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/36",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 75,
+   "prvi_stih": "ЧЕТРНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/37",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 41,
+   "prvi_stih": "ЧЕТВРТИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/38",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 20,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/39",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 14,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/40",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 19,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/41",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 29,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/42",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 20,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/43",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 30,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/44",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 35,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/45",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 66,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/46",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 53,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/47",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 7,
+   "prvi_stih": "ЈЕДАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/48",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 209,
+   "prvi_stih": "ДВАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/49",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 127,
+   "prvi_stih": "ТРИНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/50",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 12,
+   "prvi_stih": "ЧЕТРНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/51",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 122,
+   "prvi_stih": "ПЕТНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/52",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 10,
+   "prvi_stih": "ШЕСТНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/53",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 193,
+   "prvi_stih": "СЕДАМНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/54",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 31,
+   "prvi_stih": "ОСАМНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/55",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 60,
+   "prvi_stih": "ПЕТИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/56",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 15,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/57",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 57,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/58",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 169,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/59",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 44,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/60",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 20,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/61",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 17,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/62",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 170,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/63",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 54,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/64",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 199,
+   "prvi_stih": "ДЕСЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/65",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 14,
+   "prvi_stih": "ЈЕДАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прехвала/66",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прехвала",
+   "stihova": 43,
+   "prvi_stih": "ДВАНАЈСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Прехвала"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 7,
+   "prvi_stih": "ЗВОНИМИР",
+   "godine": [
+    1862,
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/Лица",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 27,
+   "prvi_stih": "Крешимир, краљ хрватски и далматински",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 76,
+   "prvi_stih": "ПРВИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 29,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 174,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 16,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 214,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 20,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 29,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 12,
+   "prvi_stih": "ОСМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 190,
+   "prvi_stih": "ДЕВЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 116,
+   "prvi_stih": "ДРУГИ ЧИН",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 83,
+   "prvi_stih": "ДРУГИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 50,
+   "prvi_stih": "ТРЕЋИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 51,
+   "prvi_stih": "ЧЕТВРТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 12,
+   "prvi_stih": "ПЕТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 103,
+   "prvi_stih": "ШЕСТИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Звонимир/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Звонимир",
+   "stihova": 7,
+   "prvi_stih": "СЕДМИ ПРИЗОР",
+   "godine": [
+    1886
+   ],
+   "kategorije": [
+    "Звонимир"
+   ],
+   "upozorenja": []
   }
  ]
 }

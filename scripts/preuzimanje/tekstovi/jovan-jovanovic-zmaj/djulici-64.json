@@ -1,0 +1,26 @@
+{
+  "pesnik": "jovan-jovanovic-zmaj",
+  "id": "djulici-64",
+  "sajt": "sr.wikisource.org",
+  "stranica": "ЂУЛИЋИ LXIV",
+  "revid": 39468,
+  "url": "https://sr.wikisource.org/wiki/%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_LXIV",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_LXIV&oldid=39468",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 24,
+  "godine": [
+    1904
+  ],
+  "zaglavlje": {
+    "наслов": "LXIV",
+    "аутор": "Јован Јовановић Змај",
+    "претходна": "",
+    "следећа": "",
+    "година": "",
+    "белешке": "Ђулићи"
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

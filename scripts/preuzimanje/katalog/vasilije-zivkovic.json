@@ -10,68 +10,56 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Љубопевац",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "1839.",
+   "stihova": 32,
+   "prvi_stih": "Ти плавиш, зоро златна,",
    "godine": [],
    "kategorije": [
     "Васа Живковић",
     "Поезија"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Младој невести",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "1845.",
+   "stihova": 40,
+   "prvi_stih": "Радуј се, млада нево!",
    "godine": [],
    "kategorije": [
     "Васа Живковић",
     "Поезија"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "У ноћи (Васа Живковић)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "1857.",
+   "stihova": 36,
+   "prvi_stih": "Куд ме вуку чудне сласти",
    "godine": [],
    "kategorije": [
     "Васа Живковић",
     "Поезија"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Цвет (Васа Живковић)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Октобра 1842.",
+   "stihova": 20,
+   "prvi_stih": "Ничи, ничи, крине бели,",
    "godine": [
     1842,
     1964
@@ -80,11 +68,7 @@
     "Васа Живковић",
     "Поезија"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",

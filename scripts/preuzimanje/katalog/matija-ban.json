@@ -10,130 +10,75 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Мејрима",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 54,
-   "prvi_stih": "{{Навигација глава",
-   "godine": [],
-   "kategorije": [
-    "Мејрима"
-   ],
-   "upozorenja": [
-    "остао вики-маркап ([[ ]] или {{ }})",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 44,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Смрт кнеза Доброслава",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 42,
-   "prvi_stih": "{{Навигација глава",
-   "godine": [],
-   "kategorije": [
-    "Смрт кнеза Доброслава"
-   ],
-   "upozorenja": [
-    "остао вики-маркап ([[ ]] или {{ }})",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 32,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Смрт Уроша Петога",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 54,
-   "prvi_stih": "{{Навигација глава",
-   "godine": [],
-   "kategorije": [
-    "Смрт Уроша Петога"
-   ],
-   "upozorenja": [
-    "остао вики-маркап ([[ ]] или {{ }})",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 44,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Краљ Вукашин (Матија Бан)",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 48,
-   "prvi_stih": "{{Навигација глава",
-   "godine": [],
-   "kategorije": [
-    "Краљ Вукашин (Матија Бан)"
-   ],
-   "upozorenja": [
-    "остао вики-маркап ([[ ]] или {{ }})",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 38,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Кобна тајна",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 45,
-   "prvi_stih": "{{Навигација глава",
-   "godine": [],
-   "kategorije": [
-    "Кобна тајна"
-   ],
-   "upozorenja": [
-    "остао вики-маркап ([[ ]] или {{ }})",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 35,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ванда",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 61,
-   "prvi_stih": "{{Навигација глава",
-   "godine": [],
-   "kategorije": [
-    "Ванда"
-   ],
-   "upozorenja": [
-    "остао вики-маркап ([[ ]] или {{ }})",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 51,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Посвета (Матија Бан)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 29,
+   "prvi_stih": "НАЈДОСТОЈНИЈОЈ ДЈЕВОЈЦИ СРПСКОЈ",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Прво виђење",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 40,
+   "prvi_stih": "(1/1 1838.)",
    "godine": [
     1838
    ],
@@ -141,35 +86,33 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Живот за пољубац",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 24,
+   "prvi_stih": "У сну слатком, ил' на јави",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Двије супарнице",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "На прозору цв'јета",
    "godine": [
     1892,
     1903
@@ -178,18 +121,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Појав на прозору",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "На окрајку облака",
    "godine": [
     1892,
     1903
@@ -198,35 +140,33 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "В'јетрицу",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 36,
+   "prvi_stih": "Ој вјетрицу, њежни",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Савјет (Матија Бан)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "Видјела си често,",
    "godine": [
     1892,
     1903
@@ -235,18 +175,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Љуби ме!",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "Зашто, слатка моја.",
    "godine": [
     1892,
     1903
@@ -255,52 +194,47 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Дјевојка и вјетриц",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "Дјевојка пољем Шетала,",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Најљепши јој храм",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 37,
+   "prvi_stih": "НАЈЉЕШПИ ЈОЈ ХРАМ",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Мрежа",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "Њене власи златне",
    "godine": [
     1892,
     1903
@@ -309,35 +243,33 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Сузбијена завист",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 32,
+   "prvi_stih": "О пјесниче, чемин",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Маричин поклон",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 8,
+   "prvi_stih": "Ономадне с прозора ми баци",
    "godine": [
     1892,
     1903
@@ -346,18 +278,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Извињење",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "Не тужи се, душо,",
    "godine": [
     1892,
     1903
@@ -366,18 +297,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "О Новој години 1889.",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 25,
+   "prvi_stih": "С новим љетом хоћеш пјесму нову!",
    "godine": [
     1889
    ],
@@ -385,18 +315,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Немогућност",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 12,
+   "prvi_stih": "Свуда, велиш, зле маћехе",
    "godine": [
     1892,
     1903
@@ -405,18 +334,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Извор мојих пјесама",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "На крилима златним",
    "godine": [
     1892,
     1903
@@ -425,69 +353,63 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Један блажaн час",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 29,
+   "prvi_stih": "ЈЕДАН БЛАЖАН ЧАС",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Моје гусле",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 28,
+   "prvi_stih": "На врх горе, гдјено виле",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Анка болује",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 24,
+   "prvi_stih": "Анка тешко болује,",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Анка умрла",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "Отпадоше бјела крила",
    "godine": [
     1892,
     1903
@@ -496,35 +418,31 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Дјевојка и љубичице",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 33,
+   "prvi_stih": "ДЕВОЈКА И ЉУБИЧИЦЕ",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Кад је најљепша",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "Лијепа си кад ти у очима",
    "godine": [
     1892
    ],
@@ -532,18 +450,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Први немир",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 16,
+   "prvi_stih": "Очи, бајне",
    "godine": [
     1892,
     1903
@@ -552,18 +469,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Матери",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "Мајко, ти ми брижна",
    "godine": [
     1892,
     1903
@@ -572,18 +488,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Забуна",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 13,
+   "prvi_stih": "3АБУНА",
    "godine": [
     1892,
     1903
@@ -591,36 +506,30 @@
    "kategorije": [
     "Матија Бан"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Утјеха (Матија Бан)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 33,
+   "prvi_stih": "УТЈЕXА",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Стрепња",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "Слатка мис'о љубави",
    "godine": [
     1892
    ],
@@ -628,52 +537,49 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Молба потоку",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 36,
+   "prvi_stih": "Поточићу, сребрну",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Залудно тражење",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 36,
+   "prvi_stih": "Тражио сам по чаробним",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Посланик жалости",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "Кад ми Анку удес",
    "godine": [
     1892,
     1903
@@ -682,35 +588,33 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Над повраћеним пјесмама",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 28,
+   "prvi_stih": "Ој песмице моје,",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Бездан",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 22,
+   "prvi_stih": "БЕ3ДАН",
    "godine": [
     1839,
     1892,
@@ -719,19 +623,16 @@
    "kategorije": [
     "Матија Бан"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "На што живот без љубави?",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 24,
+   "prvi_stih": "Дуго сам и тужно",
    "godine": [
     1892
    ],
@@ -739,52 +640,49 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Бол на врхунцу",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 24,
+   "prvi_stih": "Ох, како ме срце боли!",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Смрт била би срећа",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 24,
+   "prvi_stih": "К'о ноћурак кад г' устр'јели",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Једина жеља",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 12,
+   "prvi_stih": "Некад мишљу обузимах небо,",
    "godine": [
     1892,
     1903
@@ -793,18 +691,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Срце, не дух",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "Без милости срце",
    "godine": [
     1892,
     1903
@@ -813,18 +710,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Одлазак из Дубровника",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 46,
+   "prvi_stih": "с брода 10/8 1839",
    "godine": [
     1839
    ],
@@ -832,18 +728,17 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Заклетва (Матија Бан)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 22,
+   "prvi_stih": "Дуже него што су",
    "godine": [
     1839,
     1892
@@ -852,35 +747,33 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Без ње све је ништа",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 21,
+   "prvi_stih": "На што мени младост, висок стас и витак,",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Одговор пријатељу",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 25,
+   "prvi_stih": "О жалости њеној",
    "godine": [
     1840
    ],
@@ -888,35 +781,31 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Пјесников дух у љувави",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 26,
+   "prvi_stih": "ПЈЕСНИКОВ ДУХ У ЉУБАВИ",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Напомињање",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 19,
+   "prvi_stih": "Знаш ли, мила, кад си моја била,",
    "godine": [
     1840
    ],
@@ -924,69 +813,65 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Она се удала?",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 41,
+   "prvi_stih": "Ха ха! то'л је туга",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Некад и сад!",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 20,
+   "prvi_stih": "Желио сам некад свјетлост,",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Незахвална!",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Љубавне пјесме или Дјева",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 36,
+   "prvi_stih": "У зао — час дан ми онај кобни свану",
    "godine": [],
    "kategorije": [
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ријечи моје прије Марте",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Туге и радости домаће",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 14,
+   "prvi_stih": "сложене у пјесму",
    "godine": [
     1885,
     1892,
@@ -996,8 +881,7 @@
     "Матија Бан"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -1021,11 +905,11 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Вилин прстен",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "IV Цвијеће и коприва",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "== Извори ==",
+   "stihova": 17,
+   "prvi_stih": "Златан прстен кује вила,",
    "godine": [
     1889,
     1900
@@ -1034,8 +918,3427 @@
     "Јован Сундечић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Аутор:Матија Бан",
+   "vrsta": "збирка",
+   "odeljak": "Драме",
+   "broj_veza": 167,
+   "godine": [
+    1818,
+    1903
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 22,
+   "prvi_stih": "АЛИПАША, Височки диздар",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 218,
+   "prvi_stih": "ЧИН ПРВИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 206,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 70,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 327,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 24,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 144,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 86,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 136,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 222,
+   "prvi_stih": "ЧИН ДРУГИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 27,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 121,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 155,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 56,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 296,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 318,
+   "prvi_stih": "ЧИН ТРЕЋИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 28,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "уклоњена фуснота (<ref>)",
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 142,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 63,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 28,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 40,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 49,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 40,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 129,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/40",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 82,
+   "prvi_stih": "ПОЈАВА XII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 41,
+   "prvi_stih": "ЧИН ЧЕТВРТИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 328,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 11,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 251,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 38,
+   "prvi_stih": "ЧИН ПЕТИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 54,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 30,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 53,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 58,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/34",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 95,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/35",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 81,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/36",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 69,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/37",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 70,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/38",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 26,
+   "prvi_stih": "ПОЈАВА X",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мејрима/39",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Мејрима",
+   "stihova": 104,
+   "prvi_stih": "ПОЈАВА XI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Мејрима"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 17,
+   "prvi_stih": "Кез Доброслав",
+   "godine": [
+    1851,
+    1889,
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 64,
+   "prvi_stih": "ЧИН ПРВИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 82,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 140,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 213,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 99,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 46,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 110,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 36,
+   "prvi_stih": "ЧИН ДРУГИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 203,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 289,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 53,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 89,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 52,
+   "prvi_stih": "ЧИН ТРЕЋИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 522,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 37,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 229,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 54,
+   "prvi_stih": "ЧИН ЧЕТВРТИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 226,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 61,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 136,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 21,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 34,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 62,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 96,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 217,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/35",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 82,
+   "prvi_stih": "ЧИН ПЕТИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/36",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 67,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт кнеза Доброслава/37",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт кнеза Доброслава",
+   "stihova": 212,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт кнеза Доброслава"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 26,
+   "prvi_stih": "УРОШ V, српски цар",
+   "godine": [
+    1857,
+    1889,
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 79,
+   "prvi_stih": "ЧИН ПРВИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 36,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 41,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 146,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 83,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 164,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 40,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 217,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 138,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 106,
+   "prvi_stih": "ЧИН ДРУГИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 75,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 72,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 80,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 18,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 246,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 51,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 61,
+   "prvi_stih": "ЧИН ТРЕЋИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 231,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 191,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 129,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 143,
+   "prvi_stih": "ЧИН ЧЕТВРТИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 72,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 53,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 149,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 140,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 67,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 121,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 58,
+   "prvi_stih": "ЧИН ПЕТИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 44,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 53,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 70,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 108,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 199,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/34",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 67,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/35",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 131,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/36",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 34,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/37",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 104,
+   "prvi_stih": "ПОЈАВА X",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/38",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 25,
+   "prvi_stih": "ПОЈАВА XI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/39",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 89,
+   "prvi_stih": "ПОЈАВА XII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Смрт Уроша Петога/40",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Смрт Уроша Петога",
+   "stihova": 143,
+   "prvi_stih": "ПОЈАВА XIII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Смрт Уроша Петога"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин (Матија Бан)/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 17,
+   "prvi_stih": "ВУКАШИН, краљ.",
+   "godine": [
+    1857,
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/01",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 178,
+   "prvi_stih": "ЧИН ПРВИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/02",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 161,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/03",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 38,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/04",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 147,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/05",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 158,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/06",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 121,
+   "prvi_stih": "ЧИН ДРУГИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/07",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 83,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/08",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 34,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/09",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 30,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 42,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 50,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 102,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 69,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 118,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 136,
+   "prvi_stih": "ЧИН ТРЕЋИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 145,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 53,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 71,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 134,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 129,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 179,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 60,
+   "prvi_stih": "ЧИН ЧЕТВРТИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 265,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 81,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 77,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 50,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 204,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 39,
+   "prvi_stih": "ЧИН ПЕТИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 155,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 51,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 257,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 69,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 175,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/34",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин (Матија Бан)",
+   "stihova": 67,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Краљ Вукашин (Матија Бан)"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 11,
+   "prvi_stih": "Муцијо, италијанац и на служби дубровачкој као војвода",
+   "godine": [
+    1881
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 57,
+   "prvi_stih": "ЧИН I",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 329,
+   "prvi_stih": "Друга појава",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 16,
+   "prvi_stih": "Трећа појава",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 215,
+   "prvi_stih": "Четврта појава",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 19,
+   "prvi_stih": "ПЕТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 266,
+   "prvi_stih": "ШЕСТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 36,
+   "prvi_stih": "СЕДМА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 183,
+   "prvi_stih": "ЧИН II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 309,
+   "prvi_stih": "ДРУГА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 115,
+   "prvi_stih": "ТРЕЋА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 71,
+   "prvi_stih": "ЧЕТВРТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 22,
+   "prvi_stih": "ПЕТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 104,
+   "prvi_stih": "ШЕСТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 85,
+   "prvi_stih": "ЧИН III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 375,
+   "prvi_stih": "ДРУГА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 2,
+   "prvi_stih": "ТРЕЋА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 161,
+   "prvi_stih": "ЧЕТВРТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 31,
+   "prvi_stih": "ПЕТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 30,
+   "prvi_stih": "ШЕСТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 163,
+   "prvi_stih": "СЕДМА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 212,
+   "prvi_stih": "ОСМА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 122,
+   "prvi_stih": "ЧИН IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 44,
+   "prvi_stih": "ДРУГА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 188,
+   "prvi_stih": "ТРЕЋА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 154,
+   "prvi_stih": "ЧЕТВРТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 224,
+   "prvi_stih": "ПЕТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 73,
+   "prvi_stih": "ШЕСТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 16,
+   "prvi_stih": "ЧИН V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 57,
+   "prvi_stih": "ДРУГА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 138,
+   "prvi_stih": "ТРЕЋА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кобна тајна/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Кобна тајна",
+   "stihova": 411,
+   "prvi_stih": "ЧЕТВРТА ПОЈАВА",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Кобна тајна"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 33,
+   "prvi_stih": "{{Навигација глава",
+   "godine": [
+    1868
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "остао вики-маркап ([[ ]] или {{ }})",
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 30,
+   "prvi_stih": "ЧИН ПРВИ",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 89,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 199,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 83,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 48,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 301,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 165,
+   "prvi_stih": "ПОЈАВА I",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 45,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 182,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 60,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ванда/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Ванда",
+   "stihova": 37,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1903
+   ],
+   "kategorije": [
+    "Ванда"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
    ]
   }
  ]

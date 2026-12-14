@@ -10,11 +10,11 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Пошета мома...",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 36,
+   "prvi_stih": "Пошета мома убава",
    "godine": [
     1858,
     1926
@@ -23,18 +23,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Големо либе",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 25,
+   "prvi_stih": "Жубор ми вода идеше",
    "godine": [
     1858,
     1926
@@ -43,18 +42,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Храм (Драгутин Илић)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 27,
+   "prvi_stih": "Под маховином, тужан и опао",
    "godine": [
     1858,
     1926
@@ -63,18 +61,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Молитва Богу",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 17,
+   "prvi_stih": "О, свевишња сило, у подножју трона,",
    "godine": [
     1858,
     1926
@@ -83,8 +80,7 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -102,17 +98,17 @@
    "kategorije": [],
    "upozorenja": [
     "уклоњен шаблон {{вишезначна одредница}}",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Избраник",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 21,
+   "prvi_stih": "Пред лицем вечне Славе отворих срце своје,",
    "godine": [
     1858,
     1926
@@ -121,18 +117,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "У тајности",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 1,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 24,
+   "prvi_stih": "У тихом шуму звуци лете",
    "godine": [
     1858,
     1926
@@ -141,18 +136,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "У машти",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 24,
+   "prvi_stih": "За гором када умине",
    "godine": [
     1858,
     1926,
@@ -162,18 +156,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Споменак",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 44,
+   "prvi_stih": "У самоћи немој, кад се нојца сведе,",
    "godine": [
     1858,
     1926
@@ -182,18 +175,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Из мелодија",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 40,
+   "prvi_stih": "Кад тихим зраком месеца бледог",
    "godine": [
     1858,
     1926
@@ -202,18 +194,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Доцкан",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 12,
+   "prvi_stih": "Мисо и жеље у мрачни тону свет!",
    "godine": [
     1858,
     1926,
@@ -223,18 +214,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Хавет",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 25,
+   "prvi_stih": "У суморни груди и сада се буди",
    "godine": [
     1858,
     1926
@@ -243,18 +233,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Право зло",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 13,
+   "prvi_stih": "Срећа без милина,",
    "godine": [
     1858,
     1926,
@@ -264,18 +253,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Изгубљеној нади",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 24,
+   "prvi_stih": "К'о последњи листак са увеле гране,",
    "godine": [
     1858,
     1926
@@ -284,18 +272,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "У туђини (Драгутин Илић)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 40,
+   "prvi_stih": "Далеко у магле плаве ја гледам храшће твоје,",
    "godine": [
     1858,
     1926
@@ -304,18 +291,17 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "*** (У данима очајања...)",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 41,
+   "prvi_stih": "***",
    "godine": [
     1858,
     1926
@@ -323,19 +309,16 @@
    "kategorije": [
     "Драгутин Илић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Полажајник",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "=== Извор ===",
+   "stihova": 133,
+   "prvi_stih": "Тамна нојца шири крила,",
    "godine": [
     1858,
     1926
@@ -344,8 +327,7 @@
     "Драгутин Илић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{поезија}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -730,70 +712,34 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Краљ Вукашин",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 9,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Драгутин Илић",
-    "Краљ Вукашин"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 11,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Јаквинта",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 78,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Драгутин Илић",
-    "Јаквинта"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 72,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Прибислав и Божана",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 36,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Драгутин Илић",
-    "Прибислав и Божана"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 33,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Отмица",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 23,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Драгутин Илић",
-    "Отмица"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 23,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -816,53 +762,26 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "За веру и слободу",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 68,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Драгутин Илић",
-    "За веру и слободу"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 64,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Лихварка",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 46,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Драгутин Илић",
-    "Лихварка"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 44,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Женидба Милоша Обилића",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 37,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Драгутин Илић",
-    "Женидба Милоша Обилића"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 36,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -899,47 +818,4429 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Руслан и Људмила",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Преводи",
-   "zbirka": null,
-   "stihova": 15,
-   "prvi_stih": "{{Навигација глава",
+   "broj_veza": 8,
+   "godine": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Аутор:Александар Пушкин",
+   "vrsta": "збирка",
+   "odeljak": "Преводи",
+   "broj_veza": 47,
+   "godine": [
+    1799,
+    1837
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин",
+   "stihova": 22,
+   "prvi_stih": "СТЕВАН УРОШ V Немањић, X цар српски",
    "godine": [
     1926
+   ],
+   "kategorije": [
+    "Краљ Вукашин"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин",
+   "stihova": 635,
+   "prvi_stih": "ЧИН ПРВИ",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Краљ Вукашин"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин",
+   "stihova": 639,
+   "prvi_stih": "ПРОМЕНА",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Краљ Вукашин"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин",
+   "stihova": 544,
+   "prvi_stih": "ЧИН ДРУГИ",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Краљ Вукашин"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин",
+   "stihova": 356,
+   "prvi_stih": "ПРОМЕНА",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Краљ Вукашин"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин",
+   "stihova": 538,
+   "prvi_stih": "ТРЕЋИ ЧИН",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Краљ Вукашин"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин",
+   "stihova": 369,
+   "prvi_stih": "ТРЕЋИ ЧИН",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Краљ Вукашин"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин",
+   "stihova": 828,
+   "prvi_stih": "ЧЕТВРТИ ЧИН",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Краљ Вукашин"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Краљ Вукашин/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Краљ Вукашин",
+   "stihova": 703,
+   "prvi_stih": "ЧИН ПЕТИ",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Краљ Вукашин"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 29,
+   "prvi_stih": "ВЛАДИМИР II ВЛАДИМИРОВИЋ, XLV српски краљ",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 33,
+   "prvi_stih": "ЧИН I",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 138,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 213,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 60,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 20,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 10,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 64,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 64,
+   "prvi_stih": "ЧИН II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 22,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 80,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 159,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 54,
+   "prvi_stih": "ПРОМЕНА",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 207,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 62,
+   "prvi_stih": "ЧИН III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 38,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 59,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 28,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 39,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 13,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 16,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 39,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 9,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 9,
+   "prvi_stih": "ПОЈАВА X",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 38,
+   "prvi_stih": "ПОЈАВА XI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 4,
+   "prvi_stih": "ПОЈАВА XII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 35,
+   "prvi_stih": "ПОЈАВА XIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 25,
+   "prvi_stih": "ПОЈАВА XIV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 37,
+   "prvi_stih": "ПРОМЕНА",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 18,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 31,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 42,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 18,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 32,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/34",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 145,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/35",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 82,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/36",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 47,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/37",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 54,
+   "prvi_stih": "ЧИН IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/38",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 79,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/39",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 4,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/40",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 29,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/41",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 14,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/42",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 18,
+   "prvi_stih": "ПРОМЕНА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/43",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 34,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/44",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 4,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/45",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 63,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/46",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 67,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/47",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 15,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/48",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 108,
+   "prvi_stih": "ПРОМЕНА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/49",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 30,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/50",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 17,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/51",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 13,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/52",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 39,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/53",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 27,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/54",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 14,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/55",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 47,
+   "prvi_stih": "ЧИН V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/56",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 51,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/57",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 16,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/58",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 4,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/59",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 26,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/60",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 9,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/61",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 43,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/62",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 42,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/63",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 18,
+   "prvi_stih": "ПРОМЕНА",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/64",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 150,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/65",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 36,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/66",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 10,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/67",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 44,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/68",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 5,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јаквинта/69",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Јаквинта",
+   "stihova": 65,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Јаквинта"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 24,
+   "prvi_stih": "ПРИБИСЛАВ, кнез Вагорски",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 32,
+   "prvi_stih": "ЧИН ПРВИ",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 89,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 80,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 14,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 87,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 94,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 56,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 19,
+   "prvi_stih": "ЧИН ДРУГИ",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 22,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 7,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 36,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Прибислав и Божана/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Прибислав и Божана",
+   "stihova": 48,
+   "prvi_stih": "ПОЈАВА",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Прибислав и Божана"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 8,
+   "prvi_stih": "РАДОЈЕ, гардист редов",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 36,
+   "prvi_stih": "ПОЈАВА I",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 21,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 37,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 129,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 20,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 22,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 42,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 41,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 33,
+   "prvi_stih": "ПРОМЕНА",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 8,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 2,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 5,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 14,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 4,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 24,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 75,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 49,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 19,
+   "prvi_stih": "ПОЈАВА X",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 16,
+   "prvi_stih": "ПОЈАВА XI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Отмица/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Отмица",
+   "stihova": 54,
+   "prvi_stih": "ПОЈАВА XII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Отмица"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "За веру и слободу/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "За веру и слободу",
+   "stihova": 23,
+   "prvi_stih": "ЕГИДИЈЕ, бан босански                          г. М. Цветић",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "За веру и слободу"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 9,
+   "prvi_stih": "Гђа Јелена Савићка, богата удовица",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 21,
+   "prvi_stih": "ЧИН I",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 30,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 13,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 30,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 3,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 2,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 28,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 4,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 3,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 9,
+   "prvi_stih": "ПОЈАВА X",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 7,
+   "prvi_stih": "ПОЈАВА XI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 57,
+   "prvi_stih": "ПОЈАВА XII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 8,
+   "prvi_stih": "ПОЈАВА XIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 4,
+   "prvi_stih": "ЧИН II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 3,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 2,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 3,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 20,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 3,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 7,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 2,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 48,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 16,
+   "prvi_stih": "ПОЈАВА X",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 17,
+   "prvi_stih": "ПОЈАВА XI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 15,
+   "prvi_stih": "ПОЈАВА XII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 9,
+   "prvi_stih": "ПОЈАВА XIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 41,
+   "prvi_stih": "ПРОМЈЕНА",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 20,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 4,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 22,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 3,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 8,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 75,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/34",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 29,
+   "prvi_stih": "ЧИН III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/35",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 40,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/36",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 14,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/37",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 2,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/38",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 20,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/39",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 35,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/40",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 20,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лихварка/41",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Лихварка",
+   "stihova": 47,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Лихварка"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 12,
+   "prvi_stih": "Милош Обилић",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 51,
+   "prvi_stih": "ЧИН I",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 164,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 11,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 59,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 11,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 83,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 64,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 150,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 59,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 25,
+   "prvi_stih": "ЧИН II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/11",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 90,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/12",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 70,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/13",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 7,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/14",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 127,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/15",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 61,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/16",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 23,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/17",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 18,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/18",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 199,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/19",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 26,
+   "prvi_stih": "ПОЈАВА X",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/20",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 20,
+   "prvi_stih": "ПОЈАВА XI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/21",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 15,
+   "prvi_stih": "ЧИН III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/22",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 78,
+   "prvi_stih": "ПОЈАВА II",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/23",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 8,
+   "prvi_stih": "ПОЈАВА III",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/24",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 4,
+   "prvi_stih": "ПОЈАВА IV",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/25",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 54,
+   "prvi_stih": "ПОЈАВА V",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/26",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 26,
+   "prvi_stih": "ПОЈАВА VI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/27",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 36,
+   "prvi_stih": "ПОЈАВА VII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/28",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 44,
+   "prvi_stih": "ПОЈАВА VIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/29",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 18,
+   "prvi_stih": "ПОЈАВА IX",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/30",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 30,
+   "prvi_stih": "ПОЈАВА X",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/31",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 29,
+   "prvi_stih": "ПОЈАВА XI",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/32",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 25,
+   "prvi_stih": "ПОЈАВА XII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Женидба Милоша Обилића/33",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Женидба Милоша Обилића",
+   "stihova": 209,
+   "prvi_stih": "ПОЈАВА XIII",
+   "godine": [
+    1926
+   ],
+   "kategorije": [
+    "Женидба Милоша Обилића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Руслан и Људмила/Пролог",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Руслан и Људмила",
+   "stihova": 35,
+   "prvi_stih": "Крај морске луке дуб зелени,",
+   "godine": [
+    1904,
+    1926
+   ],
+   "kategorije": [
+    "Руслан и Људмила"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Руслан и Људмила/Песма прва",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Руслан и Људмила",
+   "stihova": 509,
+   "prvi_stih": "Дела давно минулих дана,",
+   "godine": [
+    1904,
+    1926
+   ],
+   "kategorije": [
+    "Руслан и Људмила"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Руслан и Људмила/Песма друга",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Руслан и Људмила",
+   "stihova": 503,
+   "prvi_stih": "Вештине такмаци крваве",
+   "godine": [
+    1904,
+    1926
+   ],
+   "kategorije": [
+    "Руслан и Људмила"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Руслан и Људмила/Песма трећа",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Руслан и Људмила",
+   "stihova": 466,
+   "prvi_stih": "Залуд се у сенци таисте,",
+   "godine": [
+    1904,
+    1926
+   ],
+   "kategorije": [
+    "Руслан и Људмила"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Руслан и Људмила/Песма четврта",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Руслан и Људмила",
+   "stihova": 331,
+   "prvi_stih": "Кад год се пренем иза сна,",
+   "godine": [
+    1904,
+    1926
+   ],
+   "kategorije": [
+    "Руслан и Људмила"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Руслан и Људмила/Песма пета",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Руслан и Људмила",
+   "stihova": 535,
+   "prvi_stih": "Како је мила књегиња!",
+   "godine": [
+    1904,
+    1926
+   ],
+   "kategorije": [
+    "Руслан и Људмила"
+   ],
+   "upozorenja": [
+    "уклоњена фуснота (<ref>)",
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Руслан и Људмила/Песма шеста",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Руслан и Људмила",
+   "stihova": 371,
+   "prvi_stih": "Ти велиш, нежни друже мој,",
+   "godine": [
+    1904,
+    1926
+   ],
+   "kategorije": [
+    "Руслан и Људмила"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Анџело",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 615,
+   "prvi_stih": "У једноме граду Италије срећне,",
+   "godine": [
+    1898,
+    1943,
+    1799,
+    1837
    ],
    "kategorije": [
     "Руска књижевност",
     "Руска поезија",
     "Александар Пушкин",
-    "Драгутин Илић",
-    "Љубавна поезија"
+    "Преводи",
+    "Јован Дучић",
+    "Преводи Јована Дучића"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "остао вики-маркап ([[ ]] или {{ }})",
-    "нема <poem>: узето цело тело странице"
+    "има текста ван <poem> (наслови делова, напомене?)"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
-   "stranica": "Аутор:Александар Пушкин",
+   "stranica": "Бдење (Пушкин)",
    "vrsta": "песма",
    "odeljak": "Преводи",
-   "zbirka": null,
-   "stihova": 71,
-   "prvi_stih": "{{Аутор",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 27,
+   "prvi_stih": "Машто, машто,",
+   "godine": [
+    1816,
+    1895,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Александар Пушкин",
+    "Никола Весин",
+    "Преводи"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Безверје",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 80,
+   "prvi_stih": "О ви, што гледате са прекором јетким",
+   "godine": [
+    1902,
+    1904,
+    1940,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Беси",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 56,
+   "prvi_stih": "Колутају маглуштине,",
+   "godine": [
+    1900,
+    1904,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Бахчисарајски шедрван",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 513,
+   "prvi_stih": "Многи су, као и ја, посјећивали овај",
+   "godine": [
+    1900,
+    1943,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Јован Дучић",
+    "Преводи Јована Дучића"
+   ],
+   "upozorenja": [
+    "уклоњена фуснота (<ref>)",
+    "уклоњен шаблон {{gap}}",
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Голуб",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 332,
+   "prvi_stih": "Не због пира и радости,",
+   "godine": [
+    1900,
+    1943,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Јован Дучић",
+    "Преводи Јована Дучића"
+   ],
+   "upozorenja": [
+    "уклоњена фуснота (<ref>)",
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Два гаврана",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 16,
+   "prvi_stih": "Мртав гладан гавран лети,",
+   "godine": [
+    1849,
+    1882,
+    1912,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Евгеније Оњегин",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 7,
+   "prvi_stih": "== Преводи ==",
+   "godine": [
+    1885,
+    1893,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Елегија (Пушкин)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 16,
+   "prvi_stih": "Благо оном, ко не стрепи,",
+   "godine": [
+    1816,
+    1893,
+    1895,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Александар Пушкин",
+    "Никола Весин",
+    "Преводи"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Елегија (Преживео сам своје бујне жеље...)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 12,
+   "prvi_stih": "Преживео сам своје бујне жеље,",
+   "godine": [
+    1821,
+    1895,
+    1904,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ехо",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 12,
+   "prvi_stih": "Риче ли зв’јер сред шуме глухе,",
+   "godine": [
+    1896,
+    1943,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Јован Дучић",
+    "Преводи Јована Дучића",
+    "1896."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Жудња за славом (Пушкин)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 29,
+   "prvi_stih": "Када сам срећна срца, љубављу опијена,",
+   "godine": [
+    1901,
+    1894,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Војислав Илић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Зимње вече",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 32,
+   "prvi_stih": "Бура небом маглу свија,",
+   "godine": [
+    1825,
+    1899,
+    1894,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Војислав Илић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кавказ",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 24,
+   "prvi_stih": "Кавказ пода мном. Сам сам на висини;",
+   "godine": [
+    1898,
+    1799,
+    1837
+   ],
+   "kategorije": [],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кавкаски роб",
+   "vrsta": "збирка",
+   "odeljak": "Преводи",
+   "broj_veza": 5,
+   "godine": [
+    1822,
+    1863,
+    1870,
+    1905
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Летња ноћ (Пушкин)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 23,
+   "prvi_stih": "Дивна је ноћ,",
+   "godine": [
+    1874,
+    1888,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Мита Поповић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Моцарт и Саљери",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 317,
+   "prvi_stih": "— ПУШКИН —",
    "godine": [
     1799,
     1837
    ],
    "kategorije": [
-    "Руски књижевници",
+    "Руска књижевност",
+    "Руска поезија",
     "Александар Пушкин",
-    "Романтизам"
+    "Преводи",
+    "Драгутин Илић"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{gap}}",
+    "има текста ван <poem> (наслови делова, напомене?)",
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Наслада",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 24,
+   "prvi_stih": "У досадној муци увенуће тако",
+   "godine": [
+    1889,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Александар Пушкин"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Песник (Пушкин)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 20,
+   "prvi_stih": "Док песника не позове",
+   "godine": [
+    1899,
+    1952,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Александар Пушкин"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Песнику (Пушкин)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 14,
+   "prvi_stih": "Песниче, не цени љубав пу̑чког хука!",
+   "godine": [
+    1911,
+    1932,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Александар Пушкин",
+    "Преводи",
+    "Ристо Ј. Одавић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Посланица у Сибир",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 16,
+   "prvi_stih": "По рудницима, где је сад вам ста̑д,",
+   "godine": [
+    1911,
+    1932,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Ристо Ј. Одавић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Романца",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 22,
+   "prvi_stih": "-{Inesilla! I am here}-",
+   "godine": [
+    1896,
+    1943,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Јован Дучић",
+    "Преводи Јована Дучића",
+    "1896."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Село (Пушкин)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 62,
+   "prvi_stih": "Срдачно те здравим, мој кутићу знани,",
+   "godine": [
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Александар Пушкин",
+    "Милорад Митровић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Славуј (Пушкин)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 8,
+   "prvi_stih": "У тихој сањивој дољи под крилом звездане ноћи",
+   "godine": [
+    1895,
+    1943,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Јован Дучић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сужањ (Пушкин)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 12,
+   "prvi_stih": "Седим за решетком сред тамничног мрака.",
+   "godine": [
+    1899,
+    1894,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин",
+    "Војислав Илић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Таљиге живота",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 16,
+   "prvi_stih": "И ако ј’ тешко у њима бреме,",
+   "godine": [
+    1892,
+    1932,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Ристо Ј. Одавић",
+    "Преводи"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Тица",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 16,
+   "prvi_stih": "​Ни работе, нити труда",
+   "godine": [
+    1866,
+    1917,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Александар Пушкин"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Увелак",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 16,
+   "prvi_stih": "Преврћући прашну књигу нађо",
+   "godine": [
+    1865,
+    1904,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Цигани",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 768,
+   "prvi_stih": "По пољима Бесарабским",
+   "godine": [
+    1902,
+    1943,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Јован Дучић",
+    "Преводи Јована Дучића"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Црни вео",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 32,
+   "prvi_stih": "Као махнит зверам у црн вео сад,",
+   "godine": [
+    1849,
+    1882,
+    1912,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин",
+    "Преводи",
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шкотска песма",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 16,
+   "prvi_stih": "Лете врaни врх ата́ра,",
+   "godine": [
+    1899,
+    1894,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска поезија",
+    "Александар Пушкин",
+    "Војислав Илић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Што тако мариш?...",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 16,
+   "prvi_stih": "Што тако мариш ти за име моје?",
+   "godine": [
+    1846,
+    1865,
+    1915,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Александар Пушкин",
+    "Стојан Новаковић",
+    "Преводи"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Камени гост",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 1005,
+   "prvi_stih": "​Seporello:",
+   "godine": [
+    1894,
+    1926,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Александар Пушкин"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{gap}}",
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мећава (Пушкин)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 13,
+   "prvi_stih": "Коњи језде преко брежуљака, док он",
+   "godine": [
+    1811,
+    1799,
+    1837
+   ],
+   "kategorije": [],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пикова дама",
+   "vrsta": "збирка",
+   "odeljak": "Преводи",
+   "broj_veza": 9,
+   "godine": [
+    1935
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Аутор:Јован Дучић",
+   "vrsta": "збирка",
+   "odeljak": "Преводи",
+   "broj_veza": 201,
+   "godine": [
+    1874,
+    1943,
+    1886,
+    1887,
+    1888
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Аутор:Јован Јовановић Змај",
+   "vrsta": "збирка",
+   "odeljak": "Преводи",
+   "broj_veza": 188,
+   "godine": [
+    1833,
+    1904
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Аутор:Војислав Илић",
+   "vrsta": "збирка",
+   "odeljak": "Преводи",
+   "broj_veza": 321,
+   "godine": [
+    1862,
+    1894,
+    1872,
+    1876,
+    1879,
+    1880
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Аутор:Петар Деспотовић",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Александар Пушкин",
+   "stihova": 5,
+   "prvi_stih": "== Дела ==",
+   "godine": [
+    1847,
+    1917,
+    1799,
+    1837
+   ],
+   "kategorije": [
+    "Петар Деспотовић",
+    "Српски књижевници"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{аутор}}",
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кавкаски роб (П. Деспотовић)",
+   "vrsta": "друго",
+   "odeljak": "Преводи",
+   "zbirka": "Кавкаски роб",
+   "stihova": 10,
+   "prvi_stih": "{{Навигација глава",
+   "godine": [
+    1917,
+    1822,
+    1863,
+    1870,
+    1905
+   ],
+   "kategorije": [
+    "Петар Деспотовић",
+    "Преводи"
    ],
    "upozorenja": [
     "остао вики-маркап ([[ ]] или {{ }})",
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Кавкаски сужањ",
+   "vrsta": "друго",
+   "odeljak": "Преводи",
+   "zbirka": "Кавкаски роб",
+   "stihova": 6,
+   "prvi_stih": "Посвета",
+   "godine": [
+    1943,
+    1822,
+    1863,
+    1870,
+    1905
+   ],
+   "kategorije": [
+    "Јован Дучић",
+    "Преводи"
+   ],
+   "upozorenja": [
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Аутор:Стојан Новаковић",
+   "vrsta": "друго",
+   "odeljak": "Преводи",
+   "zbirka": "Кавкаски роб",
+   "stihova": 22,
+   "prvi_stih": "==Дела==",
+   "godine": [
+    1842,
+    1915,
+    1741,
+    1867,
+    1869,
+    1871,
+    1822,
+    1863,
+    1870,
+    1905
+   ],
+   "kategorije": [
+    "Стојан Новаковић",
+    "Српски књижевници"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{аутор}}",
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пикова дама/I",
+   "vrsta": "друго",
+   "odeljak": "Преводи",
+   "zbirka": "Пикова дама",
+   "stihova": 39,
+   "prvi_stih": "{{Навигација глава",
+   "godine": [
+    1935
+   ],
+   "kategorije": [
+    "Пикова дама"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{gap}}",
+    "остао вики-маркап ([[ ]] или {{ }})",
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пикова дама/II",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Пикова дама",
+   "stihova": 5,
+   "prvi_stih": "-{— Il parait que monsieur est",
+   "godine": [
+    1935
+   ],
+   "kategorije": [
+    "Пикова дама"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пикова дама/III",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Пикова дама",
+   "stihova": 4,
+   "prvi_stih": "-{Vous m’ écrivez, mon ange, des",
+   "godine": [
+    1935
+   ],
+   "kategorije": [
+    "Пикова дама"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пикова дама/IV",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Пикова дама",
+   "stihova": 2,
+   "prvi_stih": "-{Homme sans moeurs et sans religion!}-",
+   "godine": [
+    1935
+   ],
+   "kategorije": [
+    "Пикова дама"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пикова дама/V",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Пикова дама",
+   "stihova": 5,
+   "prvi_stih": "Те ноћи приказа ми се покојна",
+   "godine": [
+    1935
+   ],
+   "kategorije": [
+    "Пикова дама"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пикова дама/VI",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Пикова дама",
+   "stihova": 3,
+   "prvi_stih": "„Атанде!” — Како сте ми смјели",
+   "godine": [
+    1935
+   ],
+   "kategorije": [
+    "Пикова дама"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Пикова дама/Закључак",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Пикова дама",
+   "stihova": 13,
+   "prvi_stih": "{{Навигација глава",
+   "godine": [
+    1834,
+    1935
+   ],
+   "kategorije": [
+    "Пикова дама"
+   ],
+   "upozorenja": [
+    "уклоњен шаблон {{gap}}",
+    "остао вики-маркап ([[ ]] или {{ }})",
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Самохрана мајка",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Јован Дучић",
+   "stihova": 37,
+   "prvi_stih": "На брежељку једном",
+   "godine": [
+    1886,
+    1943,
+    1874,
+    1887,
+    1888
+   ],
+   "kategorije": [
+    "Српска поезија",
+    "Јован Дучић",
+    "Песме Јована Дучића"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Зора (Јован Дучић)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Јован Дучић",
+   "stihova": 21,
+   "prvi_stih": "Ноћ је прошла — зора сјајна",
+   "godine": [
+    1887,
+    1943,
+    1874,
+    1886,
+    1888
+   ],
+   "kategorije": [
+    "Српска поезија",
+    "Јован Дучић",
+    "Песме Јована Дучића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Ластама",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Јован Дучић",
+   "stihova": 37,
+   "prvi_stih": "​Кад мину часи пјесме, кад мину данци љета,",
+   "godine": [
+    1890,
+    1943,
+    1874,
+    1886,
+    1887,
+    1888
+   ],
+   "kategorije": [
+    "Јован Дучић",
+    "Песме Јована Дучића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Небу (Јован Дучић)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Јован Дучић",
+   "stihova": 17,
+   "prvi_stih": "Ој небо плаво, ој небо мило,",
+   "godine": [
+    1890,
+    1943,
+    1874,
+    1886,
+    1887,
+    1888
+   ],
+   "kategorije": [
+    "Јован Дучић",
+    "Песме Јована Дучића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Сељеницима",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Јован Дучић",
+   "stihova": 44,
+   "prvi_stih": "Како ти је без крила деснога?…",
+   "godine": [
+    1890,
+    1943,
+    1874,
+    1886,
+    1887,
+    1888
+   ],
+   "kategorije": [
+    "Јован Дучић",
+    "Песме Јована Дучића"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Домовини (Јован Дучић)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Јован Дучић",
+   "stihova": 32,
+   "prvi_stih": "Дивне, меке, груди твоје",
+   "godine": [
+    1891,
+    1943,
+    1874,
+    1886,
+    1887,
+    1888
+   ],
+   "kategorije": [
+    "Српска поезија",
+    "Јован Дучић",
+    "Песме Јована Дучића"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
    ]
   }
  ]

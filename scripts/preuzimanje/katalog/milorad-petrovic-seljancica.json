@@ -32,8 +32,8 @@
    "vrsta": "песма",
    "odeljak": "Дела",
    "zbirka": null,
-   "stihova": 12,
-   "prvi_stih": "Играле се делије",
+   "stihova": 11,
+   "prvi_stih": "Насред земље Србије.",
    "godine": [
     1921
    ],
@@ -41,7 +41,9 @@
     "Српска поезија",
     "Милорад М. Петровић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -49,15 +51,17 @@
    "vrsta": "песма",
    "odeljak": "Дела",
    "zbirka": null,
-   "stihova": 18,
-   "prvi_stih": "Јесен стиже, дуњо моја,",
+   "stihova": 17,
+   "prvi_stih": "јесен рана.",
    "godine": [
     1921
    ],
    "kategorije": [
     "Милорад М. Петровић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",

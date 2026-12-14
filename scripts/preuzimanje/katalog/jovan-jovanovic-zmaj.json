@@ -64,15 +64,17 @@
    "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 25,
-   "prvi_stih": "Зора руди,",
+   "stihova": 24,
+   "prvi_stih": "мајка ћерку буди.",
    "godine": [
     1904
    ],
    "kategorije": [
     "Јован Јовановић Змај"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -132,15 +134,17 @@
    "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 24,
-   "prvi_stih": "Кажи ми, кажи,",
+   "stihova": 23,
+   "prvi_stih": "Како да те зовем;",
    "godine": [
     1904
    ],
    "kategorije": [
     "Јован Јовановић Змај"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -238,8 +242,8 @@
    "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 16,
-   "prvi_stih": "Што је пало у невр’јеме иње",
+   "stihova": 15,
+   "prvi_stih": "По Ајшиној по зеленој башти,",
    "godine": [
     1904
    ],
@@ -247,7 +251,8 @@
     "Јован Јовановић Змај"
    ],
    "upozorenja": [
-    "има текста ван <poem> (наслови делова, напомене?)"
+    "има текста ван <poem> (наслови делова, напомене?)",
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -585,13 +590,15 @@
    "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 20,
-   "prvi_stih": "Како би то стајало",
+   "stihova": 19,
+   "prvi_stih": "кад би човек зрео",
    "godine": [],
    "kategorije": [
     "Јован Јовановић Змај"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -753,13 +760,15 @@
    "vrsta": "песма",
    "odeljak": "Песме",
    "zbirka": null,
-   "stihova": 14,
-   "prvi_stih": "Ала су то грдне муке,",
+   "stihova": 13,
+   "prvi_stih": "тако гледат' у јабуке!",
    "godine": [],
    "kategorije": [
     "Јован Јовановић Змај"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1486,166 +1495,81 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ђулићи",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Збирке песaма",
-   "zbirka": null,
-   "stihova": 74,
-   "prvi_stih": "Разговор са срцем",
+   "broj_veza": 75,
    "godine": [
     1864
-   ],
-   "kategorije": [
-    "Српска поезија",
-    "Збирке песама",
-    "Јован Јовановић Змај"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ђулићи увеоци",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Збирке песaма",
-   "zbirka": null,
-   "stihova": 69,
-   "prvi_stih": "I",
+   "broj_veza": 70,
    "godine": [
     1882
-   ],
-   "kategorije": [
-    "Српска поезија",
-    "Збирке песама",
-    "Јован Јовановић Змај"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{википедија}}",
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Друга певанија",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Збирке песaма",
-   "zbirka": null,
-   "stihova": 43,
-   "prvi_stih": "* Откиде се",
+   "broj_veza": 44,
    "godine": [
     1895
-   ],
-   "kategorije": [
-    "Српска поезија",
-    "Збирке песама",
-    "Јован Јовановић Змај"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Снохватице (1895)",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Збирке песaма",
-   "zbirka": null,
-   "stihova": 50,
-   "prvi_stih": "* Вила Андосила и птица невидица",
+   "broj_veza": 50,
    "godine": [
     1895
-   ],
-   "kategorije": [
-    "Српска поезија",
-    "Збирке песама",
-    "Јован Јовановић Змај"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Шаран",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Драме",
-   "zbirka": null,
-   "stihova": 11,
-   "prvi_stih": "Насловна",
-   "godine": [],
-   "kategorije": [
-    "Јован Јовановић Змај",
-    "Шаран"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 13,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Источни бисер",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Преводи",
-   "zbirka": null,
-   "stihova": 43,
-   "prvi_stih": "Исток",
+   "broj_veza": 40,
    "godine": [
     1861
-   ],
-   "kategorije": [
-    "Збирке песама",
-    "Јован Јовановић Змај",
-    "Преводи",
-    "1861."
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Демон (Љермонтов)",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Преводи",
-   "zbirka": null,
-   "stihova": 10,
-   "prvi_stih": "{{Навигација глава",
+   "broj_veza": 5,
    "godine": [
     1863,
     1904
-   ],
-   "kategorije": [
-    "Руска књижевност",
-    "Руска поезија",
-    "Михаил Љермонтов",
-    "Јован Јовановић Змај",
-    "Преводи"
-   ],
-   "upozorenja": [
-    "остао вики-маркап ([[ ]] или {{ }})",
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Аутор:Михаил Љермонтов",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Преводи",
-   "zbirka": null,
-   "stihova": 31,
-   "prvi_stih": "== Дела ==",
+   "broj_veza": 26,
    "godine": [
     1814,
     1841
-   ],
-   "kategorije": [
-    "Руски књижевници",
-    "Романтизам"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{аутор}}",
-    "нема <poem>: узето цело тело странице"
    ]
   },
   {
@@ -1695,24 +1619,10 @@
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Ифигенија у Тавриди",
-   "vrsta": "песма",
+   "vrsta": "збирка",
    "odeljak": "Преводи",
-   "zbirka": null,
-   "stihova": 11,
-   "prvi_stih": "ЛИЦА:",
-   "godine": [
-    1904
-   ],
-   "kategorije": [
-    "Немачка књижевност",
-    "Немачка поезија",
-    "Јохан Волфганг Гете",
-    "Јован Јовановић Змај",
-    "Преводи"
-   ],
-   "upozorenja": [
-    "нема <poem>: узето цело тело странице"
-   ]
+   "broj_veza": 6,
+   "godine": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1892,6 +1802,3782 @@
     "Српска уметничка поезија",
     "Јован Јовановић Змај",
     "Песме Јована Јовановића Змаја"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Аутор:Јован Јовановић Змај",
+   "vrsta": "збирка",
+   "odeljak": "Збирке песaма",
+   "broj_veza": 188,
+   "godine": [
+    1833,
+    1904
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Разговор са срцем",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 56,
+   "prvi_stih": "Kакви тебе, срце,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ I",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Ао, небо, плаво небо,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ II",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 48,
+   "prvi_stih": "Мрачни, кратки дани,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ III",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 18,
+   "prvi_stih": "Мој је живот тужан пустолина грдна,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ IV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 24,
+   "prvi_stih": "И ти си храбра била",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ V",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 6,
+   "prvi_stih": "Oј девојко, жељо жива,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ VI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 32,
+   "prvi_stih": "Mислећ’ на те — у том вају,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ VII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 4,
+   "prvi_stih": "Mесечина, — ал’ месеца нема;",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ VIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 20,
+   "prvi_stih": "Пола срце, пола камен —",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ IX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 4,
+   "prvi_stih": "Рузмарине, не мириши туди,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ X",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 6,
+   "prvi_stih": "Девојчице, немилице мала,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 24,
+   "prvi_stih": "„Aј, пусти ме да одлетим —",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "O, погледај звезде јасне,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 7,
+   "prvi_stih": "Дико моја,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Љубим ли те... ил’ ме санак вара,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Tеби, цвете, теби певам, —",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 6,
+   "prvi_stih": "Oј, месече, много ми је криво,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 24,
+   "prvi_stih": "Kажи ми, кажи,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 24,
+   "prvi_stih": "И молио сам очи",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 32,
+   "prvi_stih": "Jа ти морам и то рећи,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Jеси л’ ме жељна, драга? —",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 4,
+   "prvi_stih": "„Mоже л’ сунце сјати",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 28,
+   "prvi_stih": "Видиш, сад сам дошô к теби,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 20,
+   "prvi_stih": "Tа не бој се, није тако,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 28,
+   "prvi_stih": "Љуби мене, љубованко,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 6,
+   "prvi_stih": "Oј, ружице, цвете вити,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Да ти ниси српска мома,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 17,
+   "prvi_stih": "Свет ће читат’ песме моје,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 28,
+   "prvi_stih": "Oј, љубави, видовита вило,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Дај ми руку, да је видим...",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 4,
+   "prvi_stih": "Да је мени шевче и голупче,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXXI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 8,
+   "prvi_stih": "Aла су нам срца близу! —",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXXII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Снивô сам те, а ти пуна цвећа,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXXIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Tијо, ноћи,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXXIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 10,
+   "prvi_stih": "Имам песме, ако немам злата,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXXV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 7,
+   "prvi_stih": "\"Mој драгане, где си синоћ био,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXXVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 28,
+   "prvi_stih": "Tамо, тамо у даљини,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXXVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Празан је листак овај,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXXVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Нагиздаћу те душо,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XXXIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 9,
+   "prvi_stih": "Накићени твоји свати,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XL",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Хоће да се и насмеју,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XLI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 8,
+   "prvi_stih": "A нашто моје песме,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XLII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Aла је леп",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XLIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 32,
+   "prvi_stih": "Душо моја, шта сам снио,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XLIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 24,
+   "prvi_stih": "Kад прво сунце",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XLV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 4,
+   "prvi_stih": "Црна ноћи, ласно ти је проћи,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XLVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Срца стрепе кашто",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XLVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Песмо моја, закити се цветом,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XLVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 4,
+   "prvi_stih": "Ноћ је тија, — месечина сија,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ XLIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Славуј пева, прижељкује,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ L",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 24,
+   "prvi_stih": "A молиш ли се, свете?",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 8,
+   "prvi_stih": "Oј, ви дани, нисте дани,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Путујемо. Воз нам лети.",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Ђулићи, Ђулићи,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 8,
+   "prvi_stih": "„Знаш ли, драги, онај санак,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Село је сунце јарко,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 36,
+   "prvi_stih": "Небо гори, звезде горе,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 36,
+   "prvi_stih": "Jесен била жалостива, —",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Kад заруди зора,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Tи ме питаш, што те гледам,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 8,
+   "prvi_stih": "Чујеш, лане, чујеш ли га,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 8,
+   "prvi_stih": "Заспала си. А ја будан, —",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 8,
+   "prvi_stih": "Kад се молиш вишњем Богу,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 25,
+   "prvi_stih": "МАТИ СИНУ КОД КОЛЕВКЕ.",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 24,
+   "prvi_stih": "Божић, Божић, мио данак,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Не види ме, ја је сматрам,",
+   "godine": [
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Са истока поче плавит’,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 16,
+   "prvi_stih": "Oвај лептир златокрили,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 8,
+   "prvi_stih": "Tа желела си сина,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 46,
+   "prvi_stih": "Жалај, луче,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 32,
+   "prvi_stih": "Ход’те, браћо, певидрузи",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXXI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Питаћеш ме, моје чедô,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXXII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "Tија је поноћ света,",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ LXXIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи",
+   "stihova": 12,
+   "prvi_stih": "У одаји свећа гори",
+   "godine": [
+    1904,
+    1864
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ I",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 41,
+   "prvi_stih": "Све што даље време хити,",
+   "godine": [
+    1881,
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "1881."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ II",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 54,
+   "prvi_stih": "Болна лежи, а нас вара нада:",
+   "godine": [
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ III",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 14,
+   "prvi_stih": "Jуче чарах пролеће и цвеће,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ IV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 21,
+   "prvi_stih": "Пођем, клецнем, идем, застајавам,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ V",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Нит хоће воде, нит хоће лека.",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ VI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 18,
+   "prvi_stih": "Mишљасмо да ће дуго да траје.",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ VII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 18,
+   "prvi_stih": "Сунце с’ роди, па завири",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ VIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "Mртво небо, мртва земља,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ IX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 20,
+   "prvi_stih": "Kад сам био на твом гробу",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ X",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 40,
+   "prvi_stih": "Зар ја љубит’ више не смем?",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Бежећ’ некуд — дођох, стигох",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Времену је, тако с’ чини,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 15,
+   "prvi_stih": "Kао свећа воштаница,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 20,
+   "prvi_stih": "Tи си већем бледа била,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "У гроб, у гроб спуштају је.",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 20,
+   "prvi_stih": "Листај, горо, листала",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 24,
+   "prvi_stih": "Што ме људи гледе тако",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 36,
+   "prvi_stih": "Преврћући прашне књиге,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Eво њена марамица,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 48,
+   "prvi_stih": "Шта је туга која дође",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 20,
+   "prvi_stih": "Пробудио с’ оркан љути,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 20,
+   "prvi_stih": "Oх, како је сиво, тамно,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Ноћ је пала страшно мрачна",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 32,
+   "prvi_stih": "Mожда није то баш тако —",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "Сунце с’ рађа, зора блиста,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Судбина се зове, — како л’?",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 40,
+   "prvi_stih": "Tа, дабогме свака рана",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "Благо оном, који уме",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Oвај прамен косе плаве,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "Што је јава тако кивна,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXXI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Oд муке се песме вију;",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXXII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Иза горе сунце ниче,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXXIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 28,
+   "prvi_stih": "И опет ме к вама води",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXXIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Смрти, смрти, црна смрти,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXXV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Mного ли је загонетно",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXXVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "На студени срца мога,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXXVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "Mесечина као негда,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXXVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 24,
+   "prvi_stih": "Oд детињства, од једва-сећања,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XXXIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Вратисмо се спред олтара",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XL",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Свако јутро сунце суши",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XLI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 32,
+   "prvi_stih": "Oна мила, а он врстан; —",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XLII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Сваку нашу срећу",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XLIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Срећа стоји, нешто чека;",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XLIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "Mоје небо, јер је мутно;",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XLV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Kад сам на свет овај пао,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XLVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Док имах срећу пуну,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XLVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "Други на гроб плоче мећу",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XLVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 6,
+   "prvi_stih": "„Разумеш ли шта је свет?“",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ XLIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 24,
+   "prvi_stih": "Лепо ли ми описујеш",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ L",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 20,
+   "prvi_stih": "Mолио сам Бога крепко,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 14,
+   "prvi_stih": "Oд чега си, Боже, срце знао створит’?",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 20,
+   "prvi_stih": "Tетка Мико, уђи и ти",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Ројте, појте, весел’те се,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "Чујем да си блед у лицу,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 40,
+   "prvi_stih": "Да л’ то беше санак",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 16,
+   "prvi_stih": "Имао сам сестру једну,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Kад нам мили на пут пођу,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Већ девет година на ранама леже,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 20,
+   "prvi_stih": "„Видиш ону звезду горе“,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 32,
+   "prvi_stih": "У сну, дабогме у сну,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LXI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 10,
+   "prvi_stih": "Сад разумем вечност шта је,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LXII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 24,
+   "prvi_stih": "Гроб је трулеж, — он не уме",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LXIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 20,
+   "prvi_stih": "Oкер, кармин, ултрамарин,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LXIV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Kо је тужан, нек не тражи",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LXV",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 12,
+   "prvi_stih": "Волео сам негда цвеће,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LXVI",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 24,
+   "prvi_stih": "Mесечина кад прелије боле,",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LXVII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 24,
+   "prvi_stih": "Пале сузе, — не из ока",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LXVIII",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 8,
+   "prvi_stih": "Промисли се, — нису ране",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "ЂУЛИЋИ УВЕОЦИ LXIX",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Ђулићи увеоци",
+   "stihova": 36,
+   "prvi_stih": "Нешто си рећи хтела",
+   "godine": [
+    1904,
+    1882
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Друга певанија/Откиде се",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 16,
+   "prvi_stih": "Једна мисô, као муња,",
+   "godine": [
+    1895,
+    1904
+   ],
+   "kategorije": [],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Друга певанија/Волео бих лежат’ мирно...",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 16,
+   "prvi_stih": "Волео бих лежат’ мирно",
+   "godine": [
+    1895,
+    1882,
+    1904
+   ],
+   "kategorije": [
+    "Преводи"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Друга певанија/Туга материна за првенцем",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 12,
+   "prvi_stih": "Jа не могу суза скрити,",
+   "godine": [
+    1895,
+    1865,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Друга певанија/Ко ће као љубав!",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 17,
+   "prvi_stih": "Гора гору не мож’ грлит’,",
+   "godine": [
+    1895,
+    1878,
+    1904
+   ],
+   "kategorije": [],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Друга певанија/Оркан",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 20,
+   "prvi_stih": "Пробудио с’ оркан љути,",
+   "godine": [
+    1895,
+    1881,
+    1904
+   ],
+   "kategorije": [],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Из космичких песама",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 58,
+   "prvi_stih": "Јана Неруде",
+   "godine": [
+    1904,
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Јан Неруда",
+    "Преводи"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)",
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Друга певанија/Једној девојци",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 16,
+   "prvi_stih": "Воли те отац, воли те мати,",
+   "godine": [
+    1895,
+    1885,
+    1904
+   ],
+   "kategorije": [],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Друга певанија/Одзив",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 32,
+   "prvi_stih": "Кад те прваш видех",
+   "godine": [
+    1895,
+    1892,
+    1904
+   ],
+   "kategorije": [],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "(Хајне)",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 12,
+   "prvi_stih": "Јест, много су ме мучили",
+   "godine": [
+    1895,
+    1904
+   ],
+   "kategorije": [
+    "Хајнрих Хајне",
+    "Преводи",
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Друга певанија/Рузмарин",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 28,
+   "prvi_stih": "Mлада мома неговала",
+   "godine": [
+    1895,
+    1887,
+    1904
+   ],
+   "kategorije": [],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Друга певанија/На извору",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 33,
+   "prvi_stih": "Хај, под липом извор што је!",
+   "godine": [
+    1895,
+    1884,
+    1904
+   ],
+   "kategorije": [],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Хеј, да ми је царевати",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 26,
+   "prvi_stih": "(По немачком)",
+   "godine": [
+    1875,
+    1904,
+    1895
+   ],
+   "kategorije": [
+    "Српска поезија",
+    "Српска уметничка поезија",
+    "Јован Јовановић Змај",
+    "Песме Јована Јовановића Змаја"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Негда",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 33,
+   "prvi_stih": "Негда је друкче било,",
+   "godine": [
+    1904,
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Не жалим",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 28,
+   "prvi_stih": "Имао сам добру мисô",
+   "godine": [
+    1904,
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Лепотица без милоште",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 26,
+   "prvi_stih": "(Од Хамерлинга)",
+   "godine": [
+    1904,
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Роберт Хамерлинг",
+    "Преводи"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "На гробљу (Јован Јовановић Змај)",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 53,
+   "prvi_stih": "Гробар је копô гроб",
+   "godine": [
+    1904,
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Човечје срце",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 16,
+   "prvi_stih": "(Од А. Шелса)",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Што се касно увиђа",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 12,
+   "prvi_stih": "(По Жан Полу)",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Хука... треска...",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 29,
+   "prvi_stih": "Хука... треска... звека... јека...",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "И ако је ноћ вечита...",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 8,
+   "prvi_stih": "У што тоне жића дан;",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Тихе сузе",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 14,
+   "prvi_stih": "(Јуст Кернер)",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Јеси л’ гледô...",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 13,
+   "prvi_stih": "Јеси л’ гледô слепца",
+   "godine": [
+    1904,
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мојој деци",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 10,
+   "prvi_stih": "(Од Бернеа)",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Суза и уздах",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 16,
+   "prvi_stih": "(Сонет)",
+   "godine": [
+    1895
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Опорука",
+   "vrsta": "песма",
+   "odeljak": "Збирке песaма",
+   "zbirka": "Друга певанија",
+   "stihova": 36,
+   "prvi_stih": "Вол’о бих, друже, да смо сад",
+   "godine": [
+    1896,
+    1904,
+    1895
+   ],
+   "kategorije": [
+    "Михаил Љермонтов",
+    "Јован Јовановић Змај"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/насловна",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 13,
+   "prvi_stih": "Јован Јовановић Змај",
+   "godine": [],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/1",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 34,
+   "prvi_stih": "ПРИЗОР ПРВИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/2",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 2,
+   "prvi_stih": "ПРИЗОР ДРУГИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/3",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 40,
+   "prvi_stih": "ПРИЗОР ТРЕЋИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/4",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 13,
+   "prvi_stih": "ПРИЗОР ЧЕТВРТИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/5",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 2,
+   "prvi_stih": "ПРИЗОР ПЕТИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/6",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 16,
+   "prvi_stih": "ПРИЗОР ШЕСТИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/7",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 12,
+   "prvi_stih": "ПРИЗОР СЕДМИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/8",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 20,
+   "prvi_stih": "ПРИЗОР ОСМИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/9",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 5,
+   "prvi_stih": "ПРИЗОР ДЕВЕТИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Шаран/10",
+   "vrsta": "песма",
+   "odeljak": "Драме",
+   "zbirka": "Шаран",
+   "stihova": 45,
+   "prvi_stih": "ПРИЗОР ДЕСЕТИ",
+   "godine": [
+    1904
+   ],
+   "kategorije": [
+    "Шаран"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 1",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 8,
+   "prvi_stih": "Ала нешто да сам море",
+   "godine": [
+    1861,
+    1846,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Георг Фридрих Даумер",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 2",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 16,
+   "prvi_stih": "Шта то значи што ми срце",
+   "godine": [
+    1861,
+    1846,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Георг Фридрих Даумер",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 3",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 10,
+   "prvi_stih": "Љиљан бели, белим грлом,",
+   "godine": [
+    1861,
+    1846,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Георг Фридрих Даумер",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 4",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 4,
+   "prvi_stih": "Кад кроз башту мирис прође",
+   "godine": [
+    1861,
+    1846,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Георг Фридрих Даумер",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 5",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 4,
+   "prvi_stih": "„С пута! с пута! бесан човек!“",
+   "godine": [
+    1861,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 6",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 8,
+   "prvi_stih": "Кад све што је суђено је",
+   "godine": [
+    1861,
+    1846,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Георг Фридрих Даумер",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 7",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 8,
+   "prvi_stih": "На тебе сам помислио у ноћи,",
+   "godine": [
+    1861,
+    1846,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Георг Фридрих Даумер",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 8",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 28,
+   "prvi_stih": "Гледај лале и зумбуле",
+   "godine": [
+    1861,
+    1846,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Георг Фридрих Даумер",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 9",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 4,
+   "prvi_stih": "Разби ми срце на сто комада",
+   "godine": [
+    1861,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мухамед Шемзедин Хафис 10",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Источни бисер",
+   "stihova": 2,
+   "prvi_stih": "Неговори тога да се молим, кајем, —",
+   "godine": [
+    1861,
+    1846,
+    1904
+   ],
+   "kategorije": [
+    "Јован Јовановић Змај",
+    "Георг Фридрих Даумер",
+    "Мухамед Шемсудин Хафиз",
+    "Преводи",
+    "1861."
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Демон (Љермонтов)/Први део",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Демон (Љермонтов)",
+   "stihova": 514,
+   "prvi_stih": "I.",
+   "godine": [
+    1863,
+    1904
+   ],
+   "kategorije": [],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Демон (Љермонтов)/Други део",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Демон (Љермонтов)",
+   "stihova": 876,
+   "prvi_stih": "I.",
+   "godine": [
+    1863,
+    1904
+   ],
+   "kategorije": [],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Мцири",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Михаил Љермонтов",
+   "stihova": 763,
+   "prvi_stih": "Вкушая вкусих мало",
+   "godine": [
+    1897,
+    1898,
+    1814,
+    1841
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Жеља (Љермонтов)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Михаил Љермонтов",
+   "stihova": 20,
+   "prvi_stih": "Самац ступам посред пута тога",
+   "godine": [
+    1898,
+    1841,
+    1926,
+    1814
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Преводи",
+    "Михаил Љермонтов",
+    "Драгутин Илић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Анђео",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Михаил Љермонтов",
+   "stihova": 16,
+   "prvi_stih": "Анђео лети кроз ноћни свет,",
+   "godine": [
+    1899,
+    1907,
+    1814,
+    1841
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Чаша живота",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Михаил Љермонтов",
+   "stihova": 12,
+   "prvi_stih": "Ми пијемо чашу бића,",
+   "godine": [
+    1905,
+    1814,
+    1841
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Молитва (Љермонтов)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Михаил Љермонтов",
+   "stihova": 12,
+   "prvi_stih": "Често пута у животу,",
+   "godine": [
+    1905,
+    1814,
+    1841
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Порука (Љермонтов)",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Михаил Љермонтов",
+   "stihova": 32,
+   "prvi_stih": "Ма само бих, брате, с тобом,",
+   "godine": [
+    1989,
+    1897,
+    1932,
+    1814,
+    1841
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија",
+    "Преводи",
+    "Михаил Љермонтов",
+    "Ристо Ј. Одавић"
+   ],
+   "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Палестинска гранчица",
+   "vrsta": "песма",
+   "odeljak": "Преводи",
+   "zbirka": "Аутор:Михаил Љермонтов",
+   "stihova": 36,
+   "prvi_stih": "Грано мала с Палестине,",
+   "godine": [
+    1989,
+    1896,
+    1898,
+    1814,
+    1841
+   ],
+   "kategorije": [
+    "Руска књижевност",
+    "Руска поезија"
    ],
    "upozorenja": [
     "има текста ван <poem> (наслови делова, напомене?)"

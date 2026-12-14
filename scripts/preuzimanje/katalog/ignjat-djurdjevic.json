@@ -13,17 +13,14 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "Suze Marunkove",
+   "stihova": 337,
+   "prvi_stih": "Gdi u dublju, ke bez ploda",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{tab}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{tab}}"
    ]
   },
   {
@@ -48,13 +45,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan I",
+   "stihova": 1,
+   "prvi_stih": "U njoj David kaže da i vječno i vremenito blaženstvo za samijeh je pravednika od",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -62,13 +61,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan II",
+   "stihova": 3,
+   "prvi_stih": "David, obranjen i dobitnik od svojijeh odmetnika, očituje da tko je pod",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -76,13 +77,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan III",
+   "stihova": 1,
+   "prvi_stih": "Progonjen od svoga sina Absalona, k bogu se nauzdanu utječe i pomoć prosi. Pročt",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -90,13 +93,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan IV",
+   "stihova": 1,
+   "prvi_stih": "Prosi u njoj višnje milosrdje; nuka umrle na dobrotu; kara nevjerne i po sebi sv",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -104,13 +109,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Pjesan V",
+   "stihova": 2,
+   "prvi_stih": "Izvana vapi k privišnjemu, kaže božiju omrazu prema grešnijeimu i",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -118,13 +125,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Pjesan VI",
+   "stihova": 2,
+   "prvi_stih": "David, s neba pedepsan radi priljubovstva od Berzabee i ubojstva od",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -132,13 +141,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "Pjesan VII",
+   "stihova": 4,
+   "prvi_stih": "Iskan na smrt i, razlicijem krivinam potvoren nepravedno od kralja",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -146,13 +157,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan VIII",
+   "stihova": 1,
+   "prvi_stih": "Hvali mogućstvo, mudros i dobrotu božanstvenu, najtiše prema čovjeku.",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -160,14 +173,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan X",
+   "stihova": 1,
+   "prvi_stih": "Da nejma bojat se od progonstva tko se uzda u boga, koji silnike pedepše, a sahr",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "има текста ван <poem> (наслови делова, напомене?)"
+    "има текста ван <poem> (наслови делова, напомене?)",
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -176,13 +190,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan XVI",
+   "stihova": 3,
+   "prvi_stih": "Progonjen nepravedno, kaže bogu pravednos svoju, tuži se na svoje",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -190,13 +206,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XXIV",
+   "stihova": 1,
+   "prvi_stih": "Prosi milosrdje na grijehe svoje i milos za pravedno živjeti unaprijeda, a na sv",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -204,13 +222,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan XXVI",
+   "stihova": 3,
+   "prvi_stih": "Prosvijetljen višnjom milosti i branjen desnicom svemogućom,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -218,13 +238,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan XXXI",
+   "stihova": 3,
+   "prvi_stih": "Pomožen u nevolji, hvali dobrotu privišnjega pomoćnika i svjedoči svojijem",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -232,13 +254,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Pjesan XXXIV",
+   "stihova": 7,
+   "prvi_stih": "David, smrtno progonjen od kralja Saula, pobjegnu pod obranu kralja",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -246,13 +270,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Pjesan LI",
+   "stihova": 7,
+   "prvi_stih": "Priječa se David po božijemu nadahnutju na svoga zlotvora Doega",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -260,13 +286,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan LV",
+   "stihova": 3,
+   "prvi_stih": "Boli se prid bogom na svoje neprijatelje, koji ga odasvud obsijedahu za",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -274,13 +302,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "Pjesan LX",
+   "stihova": 4,
+   "prvi_stih": "Zatjeran nadaleko progonstvom kralja Saula i po granicah rodne svoje države tuku",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -288,13 +318,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 7,
-   "prvi_stih": "Pjesan LXXXIV",
+   "stihova": 6,
+   "prvi_stih": "Zarica milosti koje odprije višnja blagodarnos izraelskomu puku bješe dopustila,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -302,13 +334,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XCII",
+   "stihova": 1,
+   "prvi_stih": "Slavi neumrlo svemogućstvo, erbo je vas saj svijet sazdalo i satvorilo.",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -316,15 +350,17 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XCIII",
+   "stihova": 1,
+   "prvi_stih": "Većekrat grešnici živu za koje vrijeme bez pedepse, кô da privišnja pravda ne ha",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -332,13 +368,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XCIV",
+   "stihova": 1,
+   "prvi_stih": "Zove pravovjerne na proslavjenje njihova stvoritelja, pa tijera i vladaoca, i po",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -346,13 +384,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XCV",
+   "stihova": 1,
+   "prvi_stih": "Umrle na božije hvaljenje i ljubav podžiže i nariče im dobročestno uputjenje gos",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -360,13 +400,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CII",
+   "stihova": 1,
+   "prvi_stih": "Spomenutjem od privišnje dobrote i bezbrojnijeh milosti koje je s nebesa primio ",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -374,13 +416,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CIV",
+   "stihova": 1,
+   "prvi_stih": "Iza duhovnijeh i telesnijeh dobara, kojijem bog inokupno sve ljudi nadariva, i k",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -388,13 +432,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXXI",
+   "stihova": 1,
+   "prvi_stih": "Slavi prilijepi grad od Jeruzalema, u koji se ufaše iz robstva povratiti.",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -402,13 +448,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXXII",
+   "stihova": 1,
+   "prvi_stih": "К bogu se utječe i zarica progonstvo koje podnosi po oholosti od neprijatelja.",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -416,13 +464,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXXIII",
+   "stihova": 1,
+   "prvi_stih": "Veseli se, er svemogućom pomoći bi ugrabjen iz pogubnoga sužanstva svojijeh nevj",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -430,15 +480,17 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXXXIII",
+   "stihova": 1,
+   "prvi_stih": "Zove stražane od kuće božije da s pjesnima i s molbami priko sve noći časte i sl",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -446,13 +498,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXLI",
+   "stihova": 1,
+   "prvi_stih": "Obkružen i zatvoren od Saulove vojske u engadskoj spili, videći svoje gotovo pog",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -460,13 +514,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Pjesan CXLII",
+   "stihova": 2,
+   "prvi_stih": "Prikaživa vječnomu sudcu za platu grijeha svoga nevolje koje od",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -474,13 +530,15 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXLIX",
+   "stihova": 1,
+   "prvi_stih": "Zove pravovjernike na božanstveno proslavjenje i prorokuje dohodnjemu narodu izr",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -488,30 +546,30 @@
    "vrsta": "песма",
    "odeljak": "Saltijer slovinski",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Pjesan CL",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": []
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Razumnom štiocu",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 2,
+   "prvi_stih": "Zaglavljiva blaženi David svekolike svoje sto i peset pjesni pomnjom osobitom vi",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Razumnom štiocu",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 21,
+   "prvi_stih": "PJESAN",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -520,8 +578,24 @@
    "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "Pjesan I",
+   "stihova": 4,
+   "prvi_stih": "Kaže pjesnik da po Ovidiju, latinskomu spijevaocu, naučio se dobar dio ljuveno n",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan II",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 29,
+   "prvi_stih": "Posila sliku svoju gospođi",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
@@ -530,255 +604,185 @@
   },
   {
    "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan II",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
    "stranica": "Pjesan III",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 28,
+   "prvi_stih": "Otkad me je ostavila",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan IV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 88,
+   "prvi_stih": "Gdi sivaju rajom dvori",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan V",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 44,
+   "prvi_stih": "Svak pogled i ljepos hvali svo'e diklice, —",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan VI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 24,
+   "prvi_stih": "O čestita sliko moja,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan VII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 56,
+   "prvi_stih": "Trudnom svijetu noć na lice",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan VIII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 30,
+   "prvi_stih": "Čiem liepa ruka vilinja",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan IX",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 28,
+   "prvi_stih": "Tvomu u licu skupljeno je",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan X",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 40,
+   "prvi_stih": "Netom glase nesmilene",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 34,
+   "prvi_stih": "Gizdava vila Danica",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 28,
+   "prvi_stih": "Sad je vrieme! s neba doli,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XIII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 44,
+   "prvi_stih": "Srce moje izrijet želi",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XIV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 36,
+   "prvi_stih": "Svi ini spahu ljeti u podne,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 56,
+   "prvi_stih": "Usti lijepe i ljuvene,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -786,8 +790,86 @@
    "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Pjesan XVI",
+   "stihova": 2,
+   "prvi_stih": "Majka i dijete, lijepi i poluslijepi",
+   "godine": [
+    1737
+   ],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XVII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "Tako duše strijelja i mori",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XVIII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 40,
+   "prvi_stih": "Trud je ljubit, trud je veći",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XVIX",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 40,
+   "prvi_stih": "Toli tebe me veselje",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XX",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 2,
+   "prvi_stih": "Grda vila",
+   "godine": [
+    1737
+   ],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXI",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Kad što o tebi progovori",
    "godine": [
     1737
    ],
@@ -798,65 +880,333 @@
   },
   {
    "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XVII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XVIII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XVIX",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XX",
+   "stranica": "Pjesan XXII",
    "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 3,
+   "stihova": 16,
+   "prvi_stih": "Cvijet kî slično na me vaje",
+   "godine": [
+    1737
+   ],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXIII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Iz istoči razvedrene",
+   "godine": [
+    1737
+   ],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXIV",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 112,
+   "prvi_stih": "U zelenoj sjeđah sjeni,",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXV",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 48,
+   "prvi_stih": "O Ljubice, s tvoga srama",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXVI",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 116,
+   "prvi_stih": "Kralj Vukašin vojsku kupi",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXVII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 1,
+   "prvi_stih": "Pripovijes izvađena iz Ariosta",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXVIII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 56,
+   "prvi_stih": "Ah još sumnjim je li istina",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXIX",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 48,
+   "prvi_stih": "Znam da vile tko ne slidi",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXX",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 44,
+   "prvi_stih": "Pričica je od pjesnikâ,",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXXI",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 44,
+   "prvi_stih": "Čujte, hridi kamenite,",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXXII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 41,
+   "prvi_stih": "Ljubovnik rasrčeni",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXXIII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 48,
+   "prvi_stih": "Trudan putnik ljeti hode",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXXIV",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 52,
+   "prvi_stih": "Riječ je stara, da na nebi",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXXV",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 90,
+   "prvi_stih": "Zorko lijepa, kâ dostoja",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXXVI",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Odi odluči udes vrli",
+   "godine": [
+    1737
+   ],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXXVII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 68,
+   "prvi_stih": "\"Ah živio nadaleko",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXXVIII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "\"Jeda 'e našo tko po sreći",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XXXIX",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 50,
+   "prvi_stih": "U hvalu knjiga po g. Markantoniju Guigues, mudroznancu",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XL",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 10,
+   "prvi_stih": "Sve vieće pakljeno videći iz plama",
+   "godine": [
+    1737
+   ],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XLI",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 52,
+   "prvi_stih": "Može li se nać ikako",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XLII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Još niesi udana i prišla istom jes",
+   "godine": [
+    1737
+   ],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XLIII",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 12,
+   "prvi_stih": "Što god vidiš, sto god čuješ,",
+   "godine": [
+    1737
+   ],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": []
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Pjesan XLIV",
+   "vrsta": "песма",
+   "odeljak": "I Ljuvene pjesni",
+   "zbirka": null,
+   "stihova": 13,
    "prvi_stih": "Pjesan XX",
    "godine": [
     1737
@@ -868,126 +1218,12 @@
   },
   {
    "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXI",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [
-    1737
-   ],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [
-    1737
-   ],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXIII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [
-    1737
-   ],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXIV",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXV",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXVI",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXVII",
+   "stranica": "Pjesan XLV",
    "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XXVII",
+   "stihova": 104,
+   "prvi_stih": "Mislim, željo slatka moja,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
@@ -996,411 +1232,61 @@
   },
   {
    "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXVIII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXIX",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXX",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXXI",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXXII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXXIII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXXIV",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXXV",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXXVI",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [
-    1737
-   ],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXXVII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXXVIII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XXXIX",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XL",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [
-    1737
-   ],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XLI",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XLII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [
-    1737
-   ],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XLIII",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [
-    1737
-   ],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XLIV",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [
-    1737
-   ],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Pjesan XLV",
-   "vrsta": "друго",
-   "odeljak": "I Ljuvene pjesni",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLVI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 17,
+   "prvi_stih": "Odijeljenje gospođe",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLVII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 45,
+   "prvi_stih": "Ljubovnik ustavljen od zle godine",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLVIII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 19,
+   "prvi_stih": "Krepos vremenu nepodložna",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLIX",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Ljuvene pjesni",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 48,
+   "prvi_stih": "O Ljubice, po sve vrime",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1408,13 +1294,15 @@
    "vrsta": "песма",
    "odeljak": "II Egloge aliti razgovori pastijerski",
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "PIR RUMENKE I MILJENA",
+   "stihova": 2,
+   "prvi_stih": "Egloga I aliti Razgovor pastijerski prvi",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1422,13 +1310,15 @@
    "vrsta": "песма",
    "odeljak": "II Egloge aliti razgovori pastijerski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "LJUBICA",
+   "stihova": 3,
+   "prvi_stih": "Egloga druga",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1436,13 +1326,15 @@
    "vrsta": "песма",
    "odeljak": "II Egloge aliti razgovori pastijerski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "LJUVENA ZABAVA",
+   "stihova": 3,
+   "prvi_stih": "Egloga III",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1450,13 +1342,15 @@
    "vrsta": "песма",
    "odeljak": "II Egloge aliti razgovori pastijerski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "BIJELKA",
+   "stihova": 3,
+   "prvi_stih": "Egloga četvrta",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1464,13 +1358,15 @@
    "vrsta": "песма",
    "odeljak": "II Egloge aliti razgovori pastijerski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "LOVORKA",
+   "stihova": 3,
+   "prvi_stih": "Egloga peta",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1478,9 +1374,75 @@
    "vrsta": "песма",
    "odeljak": "II Egloge aliti razgovori pastijerski",
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "SATIRI",
+   "stihova": 3,
+   "prvi_stih": "Egloga šesta",
    "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Zgoda V",
+   "vrsta": "песма",
+   "odeljak": "III Razlike zgode nesrećne ljubavi",
+   "zbirka": null,
+   "stihova": 108,
+   "prvi_stih": "Bješe Rakle, cvijet od vila,",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Zgoda VI",
+   "vrsta": "песма",
+   "odeljak": "III Razlike zgode nesrećne ljubavi",
+   "zbirka": null,
+   "stihova": 134,
+   "prvi_stih": "Veliki gdi Dunav strjelovit tijek čini",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "Zgoda VIII",
+   "vrsta": "песма",
+   "odeljak": "III Razlike zgode nesrećne ljubavi",
+   "zbirka": null,
+   "stihova": 76,
+   "prvi_stih": "Bješe Zorka svojijeh dana",
+   "godine": [],
+   "kategorije": [
+    "Игњат Ђурђевић"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "sr.wikisource.org",
+   "stranica": "92. Za oca i matere hćeri u večer od udavanja",
+   "vrsta": "песма",
+   "odeljak": "VII Pjesni pirne iliti začinke",
+   "zbirka": null,
+   "stihova": 17,
+   "prvi_stih": "Za oca i matere hćeri u večer od udavanja",
+   "godine": [
+    1737
+   ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
@@ -1488,175 +1450,81 @@
   },
   {
    "sajt": "sr.wikisource.org",
-   "stranica": "Zgoda V",
-   "vrsta": "друго",
-   "odeljak": "III Razlike zgode nesrećne ljubavi",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Zgoda VI",
-   "vrsta": "друго",
-   "odeljak": "III Razlike zgode nesrećne ljubavi",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "Zgoda VIII",
-   "vrsta": "друго",
-   "odeljak": "III Razlike zgode nesrećne ljubavi",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
-   "stranica": "92. Za oca i matere hćeri u večer od udavanja",
-   "vrsta": "друго",
-   "odeljak": "VII Pjesni pirne iliti začinke",
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [
-    1737
-   ],
-   "kategorije": [
-    "Игњат Ђурђевић"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "sr.wikisource.org",
    "stranica": "93. Za brata u isti večer",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 13,
+   "prvi_stih": "Za brata u isti večer",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "94. Za oca i za matere hćeri, kada zet dođe u kuću",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 19,
+   "prvi_stih": "Za oca i za matere hćeri, kada zet dođe u kuću",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "95. Za brata u isti večer",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 17,
+   "prvi_stih": "Za brata u isti večer",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "96. Zetu za bratučede",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 15,
+   "prvi_stih": "Zetu za bratučede",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "97. Bratučedu, kad zet dođe u kuću",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 21,
+   "prvi_stih": "Bratučedu, kad zet dođe u kuću",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
@@ -1673,657 +1541,535 @@
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "99. Za oca i za matere hćeri sjutra-dan po piru",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 19,
+   "prvi_stih": "Za oca i za matere hćeri sjutra-dan po piru",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "100. Za brata",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 13,
+   "prvi_stih": "Za brata",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "101. Za dunda nepuči na piru",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 17,
+   "prvi_stih": "Za dunda nepuči na piru",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "102. Za brata zetu na piru",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 19,
+   "prvi_stih": "Za brata zetu na piru",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "103. Za bratućeda zetu na piru",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 13,
+   "prvi_stih": "Za bratućeda zetu na piru",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "104. Od kamare",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VII Pjesni pirne iliti začinke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 13,
+   "prvi_stih": "Od kamare",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Popijevka I",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VIII Za gutke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 26,
+   "prvi_stih": "Lijepa ti je gorica zelena,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Popijevka II",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VIII Za gutke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 26,
+   "prvi_stih": "Čujte slijepca, gospoje,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Popijevka III",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VIII Za gutke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 26,
+   "prvi_stih": "Gledah vile uz jezer tekući,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Popijevka IV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VIII Za gutke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 27,
+   "prvi_stih": "Dumnam",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Popjevka V",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "VIII Za gutke",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 32,
+   "prvi_stih": "POPIJEVKA V",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "111. Pjesan XV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 9,
+   "prvi_stih": "Pjesan XV",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "112. Pjesan XVI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 7,
+   "prvi_stih": "Pjesan XVI",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "113. Pjesan XVII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 11,
+   "prvi_stih": "Pjesan XVII",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "114. Pjesan XVIII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 15,
+   "prvi_stih": "Pjesan XVIII",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "115. Pjesan XIX",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 9,
+   "prvi_stih": "Pjesan XIX",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "115 B. Pjesan XX",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 13,
+   "prvi_stih": "Pjesan XX",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "116. Pjesan XXI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 6,
+   "prvi_stih": "Pjesan XXI",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "117. Pjesan XXII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 9,
+   "prvi_stih": "Pjesan XXII",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "118. Pjesan XXIII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 7,
+   "prvi_stih": "Pjesan XXIII",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "119. Pjesan XXIV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 9,
+   "prvi_stih": "Pjesan XXIV",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "120. Pjesan XXV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 9,
+   "prvi_stih": "Pjesan XXV",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "121. Pjesan XXVI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "I Iz izdanja U",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 7,
+   "prvi_stih": "Pjesan XXVI",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XL/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 51,
+   "prvi_stih": "Jur je cvitje,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLI/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 96,
+   "prvi_stih": "Vrgoh okom u dubravu,",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLII/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 61,
+   "prvi_stih": "ZAHVALA JEDNE DJEVOJČICE",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLIII/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 11,
+   "prvi_stih": "JEDNOJ MLADICI TKOJA BJEŠE ZASTUPILA OBRAZ",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLIV/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 49,
+   "prvi_stih": "LJUBAV CRNOČICE I VESELKA",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLV/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 29,
+   "prvi_stih": "VJERENIK OD VJERENICE KAD SE DIJELI",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan XLIX/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 61,
+   "prvi_stih": "PJESAN BUGARSKA",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Pjesan LII/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 13,
+   "prvi_stih": "VILI NEHARNOJ",
    "godine": [
     1737
    ],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Začinka I",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 35,
+   "prvi_stih": "U došastje primaljetja",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Začinka IV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 41,
+   "prvi_stih": "RADMIO SVJETUJE LJUBMIRA",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
    "sajt": "sr.wikisource.org",
    "stranica": "Začinka V",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": "II Iz drugih rukopisa",
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 41,
+   "prvi_stih": "GODIŠNICAM",
    "godine": [],
    "kategorije": [
     "Игњат Ђурђевић"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен наслов из првог реда"
    ]
   },
   {
@@ -2332,18 +2078,14 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "Suze Marunkove",
+   "stihova": 337,
+   "prvi_stih": "Gdi u dublju, ke bez ploda",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
    "upozorenja": [
-    "уклоњен шаблон {{tab}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
+    "уклоњен шаблон {{tab}}"
    ]
   },
   {
@@ -2367,7 +2109,7 @@
     "Uzdasi Mandalijene Pokornice"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -2383,7 +2125,7 @@
     "Uzdasi Mandalijene Pokornice"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -2399,7 +2141,7 @@
     "Uzdasi Mandalijene Pokornice"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -2415,7 +2157,7 @@
     "Uzdasi Mandalijene Pokornice"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -2431,7 +2173,7 @@
     "Uzdasi Mandalijene Pokornice"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -2447,7 +2189,7 @@
     "Uzdasi Mandalijene Pokornice"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
@@ -2463,16 +2205,25 @@
     "Uzdasi Mandalijene Pokornice"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Uzdasi Mandalijene Pokornice/Štiocu",
-   "vrsta": "збирка",
-   "odeljak": "",
-   "broj_veza": 3,
-   "godine": []
+   "vrsta": "друго",
+   "odeljak": null,
+   "zbirka": null,
+   "stihova": 10,
+   "prvi_stih": "== Štiocu ==",
+   "godine": [],
+   "kategorije": [
+    "Uzdasi Mandalijene Pokornice"
+   ],
+   "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2480,13 +2231,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan I",
+   "stihova": 1,
+   "prvi_stih": "U njoj David kaže da i vječno i vremenito blaženstvo za samjeh je pravednika odr",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2494,13 +2247,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan II",
+   "stihova": 3,
+   "prvi_stih": "David, obranjen i dobitnik od svojijeh odmetnika, očituje da tko je pod",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2508,13 +2263,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan III",
+   "stihova": 1,
+   "prvi_stih": "Progonjen od svoga sina Absalona, k bogu se nauzdanu utječe i pomoć prosi. Pročt",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2522,13 +2279,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Pjesan VI",
+   "stihova": 2,
+   "prvi_stih": "David, s neba pedepsan radi priljubovstva od Berzabee i ubojstva od",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2536,13 +2295,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan VIII",
+   "stihova": 1,
+   "prvi_stih": "Hvali mogućstvo, mudros i dobrotu božanstvenu, najtiše prema čovjeku.",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2550,13 +2311,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan XVI",
+   "stihova": 3,
+   "prvi_stih": "Progonjen nepravedno, kaže bogu pravednos svoju, tuži se na svoje",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2564,13 +2327,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XXIV",
+   "stihova": 1,
+   "prvi_stih": "Prosi milosrdje na grijehe svoje i milos za pravedno živjeti unaprijeda, a na sv",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2578,13 +2343,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan XXVI",
+   "stihova": 3,
+   "prvi_stih": "Prosvijetljen višnjom milosti i branjen desnicom svemogućom,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2592,13 +2359,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan XXXI",
+   "stihova": 3,
+   "prvi_stih": "Pomožen u nevolji, hvali dobrotu privišnjega pomoćnika i svjedoči svojijem",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2606,13 +2375,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Pjesan XXXIV",
+   "stihova": 7,
+   "prvi_stih": "David, smrtno progonjen od kralja Saula, pobjegnu pod obranu kralja",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2620,13 +2391,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 8,
-   "prvi_stih": "Pjesan LI",
+   "stihova": 7,
+   "prvi_stih": "Priječa se David po božijemu nadahnutju na svoga zlotvora Doega",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2634,13 +2407,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 4,
-   "prvi_stih": "Pjesan LV",
+   "stihova": 3,
+   "prvi_stih": "Boli se prid bogom na svoje neprijatelje, koji ga odasvud obsijedahu za",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2648,13 +2423,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "Pjesan LX",
+   "stihova": 4,
+   "prvi_stih": "Zatjeran nadaleko progonstvom kralja Saula i po granicah rodne svoje države tuku",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2662,13 +2439,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 7,
-   "prvi_stih": "Pjesan LXXXIV",
+   "stihova": 6,
+   "prvi_stih": "Zarica milosti koje odprije višnja blagodarnos izraelskomu puku bješe dopustila,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2676,13 +2455,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XCII",
+   "stihova": 1,
+   "prvi_stih": "Slavi neumrlo svemogućstvo, erbo je vas saj svijet sazdalo i satvorilo.",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2690,13 +2471,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XCIII",
+   "stihova": 1,
+   "prvi_stih": "Većekrat grešnici živu za koje vrijeme bez pedepse, кô da privišnja pravda ne ha",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2704,13 +2487,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXXI",
+   "stihova": 1,
+   "prvi_stih": "Slavi prilijepi grad od Jeruzalema, u koji se ufaše iz robstva povratiti.",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2718,13 +2503,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXXII",
+   "stihova": 1,
+   "prvi_stih": "К bogu se utječe i zarica progonstvo koje podnosi po oholosti od neprijatelja.",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2732,13 +2519,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXXIII",
+   "stihova": 1,
+   "prvi_stih": "Veseli se, er svemogućom pomoći bi ugrabjen iz pogubnoga sužanstva svojijeh nevj",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2746,13 +2535,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXXXIII",
+   "stihova": 1,
+   "prvi_stih": "Zove stražane od kuće božije da s pjesnima i s molbami priko sve noći časte i sl",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2760,13 +2551,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan CXLI",
+   "stihova": 1,
+   "prvi_stih": "Obkružen i zatvoren od Saulove vojske u engadskoj spili, videći svoje gotovo pog",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2774,13 +2567,15 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Pjesan CXLII",
+   "stihova": 2,
+   "prvi_stih": "Prikaživa vječnomu sudcu za platu grijeha svoga nevolje koje od",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": []
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2788,8 +2583,24 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 5,
-   "prvi_stih": "Pjesan I",
+   "stihova": 4,
+   "prvi_stih": "Kaže pjesnik da po Ovidiju, latinskomu spijevaocu, naučio se dobar dio ljuveno n",
+   "godine": [],
+   "kategorije": [
+    "Ignjat Đurđević"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pjesan II",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": null,
+   "stihova": 28,
+   "prvi_stih": "Pokli danas tvu sunčanu",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
@@ -2798,174 +2609,115 @@
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Pjesan II",
-   "vrsta": "друго",
-   "odeljak": null,
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Ignjat Đurđević"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "hr.wikisource.org",
    "stranica": "Pjesan III",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 28,
+   "prvi_stih": "Otkad me je ostavila",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan VI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 24,
+   "prvi_stih": "O čestita sliko moja,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan VII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 56,
+   "prvi_stih": "Trudnom svijetu noć na lice",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan IX",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 28,
+   "prvi_stih": "Tvomu u licu skupljeno je",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 34,
+   "prvi_stih": "Gizdava vila Danica",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XIII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 44,
+   "prvi_stih": "Srce moje izrijet želi",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XIV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 36,
+   "prvi_stih": "Svi ini spahu ljeti u podne,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 56,
+   "prvi_stih": "Usti lijepe i ljuvene,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
@@ -2973,8 +2725,24 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Pjesan XVI",
+   "stihova": 2,
+   "prvi_stih": "Majka i dijete, lijepi i poluslijepi",
+   "godine": [],
+   "kategorije": [
+    "Ignjat Đurđević"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pjesan XVII",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": null,
+   "stihova": 36,
+   "prvi_stih": "Tako duše strijelja i mori",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
@@ -2983,60 +2751,31 @@
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Pjesan XVII",
-   "vrsta": "друго",
-   "odeljak": null,
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Ignjat Đurđević"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XVIII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 40,
+   "prvi_stih": "Trud je ljubit, trud je veći",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XVIX",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 40,
+   "prvi_stih": "Toli tebe me veselje",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3044,8 +2783,24 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 3,
-   "prvi_stih": "Pjesan XX",
+   "stihova": 2,
+   "prvi_stih": "Grda vila",
+   "godine": [],
+   "kategorije": [
+    "Ignjat Đurđević"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pjesan XXI",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": null,
+   "stihova": 16,
+   "prvi_stih": "Kad što o tebi progovori",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
@@ -3054,117 +2809,73 @@
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Pjesan XXI",
-   "vrsta": "друго",
-   "odeljak": null,
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Ignjat Đurđević"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 16,
+   "prvi_stih": "Cvijet kî slično na me vaje",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXIII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 16,
+   "prvi_stih": "Iz istoči razvedrene",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXIV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 112,
+   "prvi_stih": "U zelenoj sjeđah sjeni,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 48,
+   "prvi_stih": "O Ljubice, s tvoga srama",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXVI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 116,
+   "prvi_stih": "Kralj Vukašin vojsku kupi",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3172,8 +2883,24 @@
    "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 2,
-   "prvi_stih": "Pjesan XXVII",
+   "stihova": 1,
+   "prvi_stih": "Pripovijes izvađena iz Ariosta",
+   "godine": [],
+   "kategorije": [
+    "Ignjat Đurđević"
+   ],
+   "upozorenja": [
+    "уклоњен наслов из првог реда"
+   ]
+  },
+  {
+   "sajt": "hr.wikisource.org",
+   "stranica": "Pjesan XXVIII",
+   "vrsta": "песма",
+   "odeljak": null,
+   "zbirka": null,
+   "stihova": 56,
+   "prvi_stih": "Ah još sumnjim je li istina",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
@@ -3182,288 +2909,199 @@
   },
   {
    "sajt": "hr.wikisource.org",
-   "stranica": "Pjesan XXVIII",
-   "vrsta": "друго",
-   "odeljak": null,
-   "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
-   "godine": [],
-   "kategorije": [
-    "Ignjat Đurđević"
-   ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
-  },
-  {
-   "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXIX",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 48,
+   "prvi_stih": "Znam da vile tko ne slidi",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXX",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 44,
+   "prvi_stih": "Pričica je od pjesnikâ,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXXI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 44,
+   "prvi_stih": "Čujte, hridi kamenite,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXXII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 40,
+   "prvi_stih": "Sramovat se meni 'e sila",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXXIV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 52,
+   "prvi_stih": "Riječ je stara, da na nebi",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXXV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 90,
+   "prvi_stih": "Zorko lijepa, kâ dostoja",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXXVI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 12,
+   "prvi_stih": "Odi odluči udes vrli",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXXVII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 68,
+   "prvi_stih": "\"Ah živio nadaleko",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XXXVIII",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 28,
+   "prvi_stih": "\"Jeda 'e našo tko po sreći",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XLI",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 52,
+   "prvi_stih": "Može li se nać ikako",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XLV",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 104,
+   "prvi_stih": "Mislim, željo slatka moja,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XLIX",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 48,
+   "prvi_stih": "O Ljubice, po sve vrime",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XL/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 51,
+   "prvi_stih": "Jur je cvitje,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
    "stranica": "Pjesan XLI/P",
-   "vrsta": "друго",
+   "vrsta": "песма",
    "odeljak": null,
    "zbirka": null,
-   "stihova": 0,
-   "prvi_stih": "",
+   "stihova": 96,
+   "prvi_stih": "Vrgoh okom u dubravu,",
    "godine": [],
    "kategorije": [
     "Ignjat Đurđević"
    ],
-   "upozorenja": [
-    "уклоњен шаблон {{licencija}}",
-    "уклоњен шаблон {{stih}}",
-    "уклоњен шаблон {{poezija}}",
-    "нема <poem>: узето цело тело странице"
-   ]
+   "upozorenja": []
   },
   {
    "sajt": "hr.wikisource.org",
@@ -3478,7 +3116,7 @@
     "Uzdasi Mandalijene Pokornice"
    ],
    "upozorenja": [
-    "нема <poem>: узето цело тело странице"
+    "нема <poem>: узето тело странице"
    ]
   }
  ]

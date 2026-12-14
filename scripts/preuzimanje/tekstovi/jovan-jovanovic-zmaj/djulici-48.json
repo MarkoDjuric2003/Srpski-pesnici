@@ -1,0 +1,26 @@
+{
+  "pesnik": "jovan-jovanovic-zmaj",
+  "id": "djulici-48",
+  "sajt": "sr.wikisource.org",
+  "stranica": "ЂУЛИЋИ XLVIII",
+  "revid": 39450,
+  "url": "https://sr.wikisource.org/wiki/%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_XLVIII",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_XLVIII&oldid=39450",
+  "preuzeto": "2026-12-14",
+  "izvor_teksta": "poem",
+  "stihova": 4,
+  "godine": [
+    1904
+  ],
+  "zaglavlje": {
+    "наслов": "XLVIII",
+    "аутор": "Јован Јовановић Змај",
+    "претходна": "",
+    "следећа": "",
+    "година": "",
+    "белешке": "Ђулићи"
+  },
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}
