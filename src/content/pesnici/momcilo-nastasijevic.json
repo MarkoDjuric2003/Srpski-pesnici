@@ -1,0 +1,23 @@
+{
+  "id": "momcilo-nastasijevic",
+  "ime": "Момчило Настасијевић",
+  "prezime_za_sortiranje": "Настасијевић",
+  "rodjen": {
+    "godina": 1894,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1938,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "gornji-milanovac",
+  "mesto_smrti": "beograd",
+  "epoha": "avangarda",
+  "biografija": "Српски песник који је припадао модерним токовима српског песништва између два рата. Студирао је француски језик и књижевност у Београду и до смрти радио као гимназијски професор.",
+  "portret": null,
+  "wikidata": "Q1253670",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1253670",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BC%D1%87%D0%B8%D0%BB%D0%BE_%D0%9D%D0%B0%D1%81%D1%82%D0%B0%D1%81%D0%B8%D1%98%D0%B5%D0%B2%D0%B8%D1%9B"
+  ]
+}

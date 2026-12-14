@@ -1,0 +1,26 @@
+{
+  "id": "mihailo-vitkovic",
+  "ime": "Михаило Витковић",
+  "prezime_za_sortiranje": "Витковић",
+  "rodjen": {
+    "godina": 1778,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1829,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "eger",
+  "mesto_smrti": "pesta",
+  "epoha": "prosvetiteljstvo",
+  "epoha2": "romantizam",
+  "pravac": "предромантизам",
+  "napomena": "писао и на мађарском",
+  "biografija": "Српско-мађарски песник и угледни пештански адвокат. Рођен је у свештеничкој породици у Јегри (Егеру), а права је завршио 1801. године.",
+  "portret": null,
+  "wikidata": "Q716145",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q716145",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%D0%BE_%D0%92%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

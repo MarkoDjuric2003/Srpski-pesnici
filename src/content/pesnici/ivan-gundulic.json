@@ -1,0 +1,24 @@
+{
+  "id": "ivan-gundulic",
+  "ime": "Иван Гундулић",
+  "prezime_za_sortiranje": "Гундулић",
+  "rodjen": {
+    "godina": 1589,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1638,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "dubrovnik",
+  "mesto_smrti": "dubrovnik",
+  "epoha": "barok",
+  "napomena": "кратке лирске песме: Пјесни покорне краља Давида; главна дела су еп и драма",
+  "biografija": "Песник из Дубровачке републике, познат и као Џиво Гундулић. Најпознатији је по епу „Осман”, најзначајнијем делу дубровачке књижевности, и по пасторалном делу „Дубравка”.",
+  "portret": null,
+  "wikidata": "Q317588",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q317588",
+    "https://sr.wikipedia.org/wiki/%D0%98%D0%B2%D0%B0%D0%BD_%D0%8F%D0%B8%D0%B2%D0%BE_%D0%93%D1%83%D0%BD%D0%B4%D1%83%D0%BB%D0%B8%D1%9B"
+  ]
+}

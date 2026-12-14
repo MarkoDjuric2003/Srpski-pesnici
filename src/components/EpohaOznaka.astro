@@ -1,0 +1,39 @@
+---
+/** Oznaka epohe: boja i naziv uvek zajedno (boja nikad nije jedini nosilac značenja). */
+interface Props {
+  naziv: string;
+  boja: string;
+  druga?: boolean;
+}
+const { naziv, boja, druga = false } = Astro.props;
+---
+
+<span class:list={['epoha', { 'epoha--druga': druga }]} style={`--boja-epohe: ${boja}`}>
+  <span class="epoha__tacka" aria-hidden="true"></span>
+  {naziv}
+</span>
+
+<style>
+  .epoha {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.45rem;
+    min-height: 34px;
+    padding: 0 0.8rem;
+    border-radius: 999px;
+    border: 1px solid color-mix(in srgb, var(--boja-epohe) 45%, var(--linija));
+    background: color-mix(in srgb, var(--boja-epohe) 14%, var(--kartica));
+    color: var(--mastilo);
+    font-size: 0.95rem;
+    white-space: nowrap;
+  }
+  .epoha--druga {
+    background: var(--kartica);
+  }
+  .epoha__tacka {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--boja-epohe);
+  }
+</style>

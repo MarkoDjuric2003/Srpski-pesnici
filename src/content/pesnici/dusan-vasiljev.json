@@ -1,0 +1,24 @@
+{
+  "id": "dusan-vasiljev",
+  "ime": "Душан Васиљев",
+  "prezime_za_sortiranje": "Васиљев",
+  "rodjen": {
+    "godina": 1900,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1924,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "kikinda",
+  "mesto_smrti": "kikinda",
+  "epoha": "avangarda",
+  "pravac": "експресионизам",
+  "biografija": "Српски песник, прозни и драмски писац, један од најзначајнијих српских експресиониста. Највећи део његове заоставштине чува се у Народној библиотеци Србије и у удружењу „Адлигат” у Београду.",
+  "portret": null,
+  "wikidata": "Q5317759",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q5317759",
+    "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%92%D0%B0%D1%81%D0%B8%D1%99%D0%B5%D0%B2"
+  ]
+}

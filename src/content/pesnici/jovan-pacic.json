@@ -1,0 +1,25 @@
+{
+  "id": "jovan-pacic",
+  "ime": "Јован Пачић",
+  "prezime_za_sortiranje": "Пачић",
+  "rodjen": {
+    "godina": 1771,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1849,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "baja",
+  "mesto_smrti": "pesta",
+  "epoha": "prosvetiteljstvo",
+  "epoha2": "romantizam",
+  "pravac": "сентиментализам",
+  "biografija": "Српски песник и сликар. Као аустријски коњаник ратовао је у француским ратовима, напредовао од простог војника до коњичког капетана и био рањен код Ваграма.",
+  "portret": null,
+  "wikidata": "Q264381",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q264381",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%9F%D0%B0%D1%87%D0%B8%D1%9B"
+  ]
+}

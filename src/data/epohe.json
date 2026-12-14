@@ -1,0 +1,9 @@
+[
+  { "id": "barok", "naziv": "Барок", "boja": "#2C6CB0", "od": 1600, "do": 1780 },
+  { "id": "prosvetiteljstvo", "naziv": "Просветитељство", "boja": "#C96A2E", "od": 1780, "do": 1830 },
+  { "id": "klasicizam", "naziv": "Класицизам", "boja": "#1E8A6A", "od": 1800, "do": 1848 },
+  { "id": "romantizam", "naziv": "Романтизам", "boja": "#B38A1E", "od": 1840, "do": 1880 },
+  { "id": "realizam", "naziv": "Реализам", "boja": "#BC5F7E", "od": 1870, "do": 1900 },
+  { "id": "moderna", "naziv": "Модерна", "boja": "#5E8030", "od": 1900, "do": 1918 },
+  { "id": "avangarda", "naziv": "Авангарда", "boja": "#6C4FA0", "od": 1918, "do": 1941 }
+]

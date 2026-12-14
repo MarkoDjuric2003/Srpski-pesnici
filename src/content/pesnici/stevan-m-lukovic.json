@@ -1,0 +1,23 @@
+{
+  "id": "stevan-m-lukovic",
+  "ime": "Стеван М. Луковић",
+  "prezime_za_sortiranje": "Луковић",
+  "rodjen": {
+    "godina": 1877,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1902,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "beograd",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "biografija": "Српски новинар и књижевник. Завршио је Правни факултет у Београду, а радове је објављивао у „Српском књижевном гласнику” и другим часописима.",
+  "portret": null,
+  "wikidata": "Q25460899",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q25460899",
+    "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%9B%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

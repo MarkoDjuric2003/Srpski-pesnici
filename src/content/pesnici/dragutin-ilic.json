@@ -1,0 +1,24 @@
+{
+  "id": "dragutin-ilic",
+  "ime": "Драгутин Илић",
+  "prezime_za_sortiranje": "Илић",
+  "rodjen": {
+    "godina": 1858,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1926,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "beograd",
+  "mesto_smrti": "beograd",
+  "epoha": "realizam",
+  "epoha2": "moderna",
+  "biografija": "Српски књижевник, драматург, новинар, правник и политичар, син Јована и брат Војислава Илића. Народно позориште у Београду извело је десетак његових драма, а написао је и научнофантастичну драму „После милијон година” (1889).",
+  "portret": null,
+  "wikidata": "Q16088422",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q16088422",
+    "https://sr.wikipedia.org/wiki/%D0%94%D1%80%D0%B0%D0%B3%D1%83%D1%82%D0%B8%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B"
+  ]
+}

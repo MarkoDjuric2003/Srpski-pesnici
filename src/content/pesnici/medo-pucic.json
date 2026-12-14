@@ -1,0 +1,24 @@
+{
+  "id": "medo-pucic",
+  "ime": "Медо Пуцић",
+  "prezime_za_sortiranje": "Пуцић",
+  "rodjen": {
+    "godina": 1821,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1882,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "dubrovnik",
+  "mesto_smrti": "dubrovnik",
+  "epoha": "romantizam",
+  "napomena": "Србин католик",
+  "biografija": "Српски књижевник, научник и политичар из Дубровника, познат и као Орсат Пуцић. Потицао је из племићког рода Пуцић и био један од најпознатијих дубровачких Срба католика 19. века.",
+  "portret": null,
+  "wikidata": "Q924557",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q924557",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%BE_%D0%9F%D1%83%D1%86%D0%B8%D1%9B"
+  ]
+}

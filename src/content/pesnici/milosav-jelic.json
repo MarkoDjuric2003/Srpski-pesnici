@@ -1,0 +1,24 @@
+{
+  "id": "milosav-jelic",
+  "ime": "Милосав Јелић",
+  "prezime_za_sortiranje": "Јелић",
+  "rodjen": {
+    "godina": 1883,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1947,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "skobalj",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "pravac": "ратна лирика",
+  "biografija": "Српски књижевник, ратни песник и новинар „Политике”. Учествовао је у четничким борбама за Македонију и Стару Србију, а са Милојем Поповићем Кавајом написао је текст за „Марш на Дрину” Станислава Биничког.",
+  "portret": null,
+  "wikidata": "Q64810336",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q64810336",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%81%D0%B0%D0%B2_%D0%88%D0%B5%D0%BB%D0%B8%D1%9B"
+  ]
+}

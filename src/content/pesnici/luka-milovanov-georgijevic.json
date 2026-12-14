@@ -1,0 +1,24 @@
+{
+  "id": "luka-milovanov-georgijevic",
+  "ime": "Лука Милованов Георгијевић",
+  "prezime_za_sortiranje": "Милованов",
+  "rodjen": {
+    "godina": 1784,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1828,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "osat",
+  "mesto_smrti": null,
+  "epoha": "prosvetiteljstvo",
+  "epoha2": "klasicizam",
+  "biografija": "Српски књижевник и филолог, по образовању правник и филозоф. Родом је из Осата, краја источно од Сребренице, а сматра се првим српским дечјим писцем. Био је учитељ српске школе у Пешти.",
+  "portret": null,
+  "wikidata": "Q12754671",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12754671",
+    "https://sr.wikipedia.org/wiki/%D0%9B%D1%83%D0%BA%D0%B0_%D0%9C%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2_%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D1%98%D0%B5%D0%B2%D0%B8%D1%9B"
+  ]
+}

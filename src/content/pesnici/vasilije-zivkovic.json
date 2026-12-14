@@ -1,0 +1,23 @@
+{
+  "id": "vasilije-zivkovic",
+  "ime": "Василије Живковић",
+  "prezime_za_sortiranje": "Живковић",
+  "rodjen": {
+    "godina": 1819,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1891,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "pancevo",
+  "mesto_smrti": "pancevo",
+  "epoha": "romantizam",
+  "biografija": "Српски песник и свештеник, познат као Васа Живковић, који је цео живот провео у Панчеву. Аутор је текстова песама „Радо иде Србин у војнике” и „Ор'о кликће са висине”, а у панчевачкој реалци ученици су му били Урош Предић и Михајло Пупин.",
+  "portret": null,
+  "wikidata": "Q7916301",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q7916301",
+    "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B0_%D0%96%D0%B8%D0%B2%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

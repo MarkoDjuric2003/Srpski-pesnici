@@ -98,6 +98,14 @@ export function normalizuj(tekst: string): string {
     .trim();
 }
 
+/**
+ * ID (slug): latinica bez dijakritika, mala slova, crtice.
+ * „Милан Ракић“ → „milan-rakic“, „Искрена песма“ → „iskrena-pesma“, „Ђура“ → „djura“.
+ */
+export function slug(tekst: string): string {
+  return normalizuj(tekst).replace(/\s+/g, '-');
+}
+
 /** Inicijali za okvir portreta: „Милан Ракић“ → „МР“, „Петар II Петровић Његош“ → „ПП“. */
 export function inicijali(ime: string): string {
   const reci = ime

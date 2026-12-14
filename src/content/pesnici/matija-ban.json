@@ -1,0 +1,24 @@
+{
+  "id": "matija-ban",
+  "ime": "Матија Бан",
+  "prezime_za_sortiranje": "Бан",
+  "rodjen": {
+    "godina": 1818,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1903,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "petrovo-selo",
+  "mesto_smrti": "beograd",
+  "epoha": "romantizam",
+  "napomena": "Србин католик",
+  "biografija": "Српски професор, политичар, књижевник, дипломата и академик, један од најпознатијих представника националног покрета Срба у Дубровнику. Неколико година живео је на Истоку, а 1844. дошао је у Београд.",
+  "portret": null,
+  "wikidata": "Q2605633",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q2605633",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B8%D1%98%D0%B0_%D0%91%D0%B0%D0%BD"
+  ]
+}

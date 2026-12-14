@@ -1,0 +1,23 @@
+{
+  "id": "milorad-petrovic-seljancica",
+  "ime": "Милорад Петровић Сељанчица",
+  "prezime_za_sortiranje": "Петровић",
+  "rodjen": {
+    "godina": 1875,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1921,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "velika-ivanca",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "biografija": "Српски песник, преводилац, учитељ и ратник. Радио је у сеоским школама, а учествовао је у Балканским ратовима и у Колубарској бици.",
+  "portret": null,
+  "wikidata": "Q11129273",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q11129273",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A1%D0%B5%D1%99%D0%B0%D0%BD%D1%87%D0%B8%D1%86%D0%B0"
+  ]
+}

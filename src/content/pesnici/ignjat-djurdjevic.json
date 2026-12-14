@@ -1,0 +1,23 @@
+{
+  "id": "ignjat-djurdjevic",
+  "ime": "Игњат Ђурђевић",
+  "prezime_za_sortiranje": "Ђурђевић",
+  "rodjen": {
+    "godina": 1675,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1737,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "dubrovnik",
+  "mesto_smrti": "dubrovnik",
+  "epoha": "barok",
+  "biografija": "Барокни песник и преводилац из Дубровачке републике, рођен као Никола Ђорђић. У Риму је 1697. ступио у језуитски ред и добио име Игнације, а касније се заредио у бенедиктински ред.",
+  "portret": null,
+  "wikidata": "Q1394267",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1394267",
+    "https://sr.wikipedia.org/wiki/%D0%98%D0%B3%D1%9A%D0%B0%D1%82_%D0%82%D1%83%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B"
+  ]
+}

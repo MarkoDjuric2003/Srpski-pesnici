@@ -1,0 +1,25 @@
+{
+  "id": "borisav-stankovic",
+  "ime": "Борисав Станковић",
+  "prezime_za_sortiranje": "Станковић",
+  "rodjen": {
+    "godina": 1876,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1927,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "vranje",
+  "mesto_smrti": "beograd",
+  "epoha": "realizam",
+  "epoha2": "moderna",
+  "napomena": "пре свега прозаиста",
+  "biografija": "Српски књижевник, пре свега приповедач, романсијер и драматичар. Његови романи и приповетке приказују живот људи са југа Србије, а новија критика га убраја међу зачетнике модерне српске књижевности. Правни факултет у Београду завршио је 1902. године.",
+  "portret": null,
+  "wikidata": "Q370392",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q370392",
+    "https://sr.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%B0%D0%B2_%D0%A1%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

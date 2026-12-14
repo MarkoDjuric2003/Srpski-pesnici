@@ -1,0 +1,23 @@
+{
+  "id": "djura-jaksic",
+  "ime": "Ђура Јакшић",
+  "prezime_za_sortiranje": "Јакшић",
+  "rodjen": {
+    "godina": 1832,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1878,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "srpska-crnja",
+  "mesto_smrti": "beograd",
+  "epoha": "romantizam",
+  "biografija": "Српски сликар, књижевник и учитељ; право име му је Георгије. Уз Новака Радонића и Стеву Тодоровића убраја се међу водеће сликаре српског романтизма, а његов сликарски опус броји око 200 слика.",
+  "portret": null,
+  "wikidata": "Q342124",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q342124",
+    "https://sr.wikipedia.org/wiki/%D0%82%D1%83%D1%80%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,184 @@
+---
+import Osnova from '../../layouts/Osnova.astro';
+import Portret from '../../components/Portret.astro';
+import EpohaOznaka from '../../components/EpohaOznaka.astro';
+import MiniLinija from '../../components/MiniLinija.astro';
+import Uskoro from '../../components/Uskoro.astro';
+import { ucitajOsnovu, type Pesnik } from '../../lib/podaci';
+import { godinaTekst, mestoTekst } from '../../lib/pesnici';
+import { u } from '../../lib/url';
+
+export async function getStaticPaths() {
+  const { pesnici } = await ucitajOsnovu();
+  return pesnici.map((p) => ({ params: { id: p.id }, props: { p, sviPesnici: pesnici } }));
+}
+
+interface Props {
+  p: Pesnik;
+  sviPesnici: Pesnik[];
+}
+const { p, sviPesnici } = Astro.props;
+
+const trake = sviPesnici.map((x) => ({
+  id: x.id,
+  ime: x.ime,
+  od: x.rodjen.godina,
+  do: x.umro.godina,
+  boja: x.epohaPodaci.boja,
+}));
+const nazivIzvora = (url: string) =>
+  url.includes('wikidata.org') ? 'Википодаци' : url.includes('wikipedia.org') ? 'Википедија (српска)' : url;
+---
+
+<Osnova
+  naslov={p.ime}
+  opis={`${p.ime} (${godinaTekst(p.rodjen)}–${godinaTekst(p.umro)}): ${p.biografija}`}
+  nazad={{ href: u('/pesnici/'), tekst: 'Песници' }}
+  sopstveniNaslov
+>
+  <article class="pesnik">
+    <header class="pesnik__glava">
+      <Portret ime={p.ime} boja={p.epohaPodaci.boja} portret={p.portret} />
+      <div class="pesnik__naslov">
+        <h1>{p.ime}</h1>
+        <dl class="pesnik__zivot">
+          <div>
+            <dt>Рођен</dt>
+            <dd>
+              {godinaTekst(p.rodjen)}, {mestoTekst(p.mestoRodjenja, p.mesto_rodjenja_nesigurno)}
+            </dd>
+          </div>
+          <div>
+            <dt>Умро</dt>
+            <dd>
+              {godinaTekst(p.umro)}, {mestoTekst(p.mestoSmrti, p.mesto_smrti_nesigurno)}
+            </dd>
+          </div>
+        </dl>
+        <p class="pesnik__oznake">
+          <EpohaOznaka naziv={p.epohaPodaci.naziv} boja={p.epohaPodaci.boja} />
+          {p.epoha2Podaci && <EpohaOznaka naziv={p.epoha2Podaci.naziv} boja={p.epoha2Podaci.boja} druga />}
+          {p.pravac && p.pravac.split(/,\s*/).map((x) => <span class="oznaka">{x}</span>)}
+        </p>
+      </div>
+    </header>
+
+    <p class="pesnik__bio">{p.biografija}</p>
+
+    <section aria-labelledby="u-svom-vremenu">
+      <h2 id="u-svom-vremenu" class="nadnaslov">У свом времену</h2>
+      <MiniLinija trake={trake} izabran={p.id} />
+    </section>
+
+    <section aria-labelledby="pesme">
+      <h2 id="pesme" class="nadnaslov">Песме</h2>
+      <Uskoro faza={3} opis="Песме овог песника (3–5, са текстом, класификацијом и извором) уносе се у фази 3." />
+    </section>
+
+    <section aria-labelledby="mapa">
+      <h2 id="mapa" class="nadnaslov">На мапи</h2>
+      <Uskoro faza={4} opis="Мала мапа са местом рођења и смрти, и местима из песама." />
+    </section>
+
+    <footer class="pesnik__izvori">
+      <h2 class="nadnaslov">Извори</h2>
+      <ul>
+        {
+          p.izvori.map((url) => (
+            <li>
+              <a href={url} rel="noopener" target="_blank">
+                {nazivIzvora(url)}
+              </a>
+            </li>
+          ))
+        }
+        <li>Табела песника (аутор пројекта)</li>
+      </ul>
+    </footer>
+  </article>
+</Osnova>
+
+<style>
+  .pesnik {
+    max-width: 52rem;
+  }
+  .pesnik__glava {
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    margin-bottom: 1.5rem;
+  }
+  .pesnik__naslov {
+    min-width: 0;
+  }
+  .pesnik__naslov h1 {
+    margin-bottom: 0.6rem;
+  }
+  .pesnik__zivot {
+    margin: 0 0 0.85rem;
+    color: var(--priguseno);
+    font-size: 1.05rem;
+  }
+  .pesnik__zivot div {
+    display: flex;
+    gap: 0.4rem;
+  }
+  .pesnik__zivot dt::after {
+    content: ':';
+  }
+  .pesnik__zivot dd {
+    margin: 0;
+    color: var(--mastilo);
+  }
+  .pesnik__oznake {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0;
+  }
+  .pesnik__bio {
+    font-size: 1.1rem;
+    line-height: 1.65;
+    max-width: 40rem;
+  }
+  section {
+    margin: 2rem 0;
+  }
+  section h2,
+  .pesnik__izvori h2 {
+    font-family: var(--font-ui);
+    margin-bottom: 0.75rem;
+  }
+  .pesnik__izvori {
+    border-top: 1px solid var(--linija);
+    padding-top: 1rem;
+    color: var(--priguseno);
+    font-size: 0.95rem;
+  }
+  .pesnik__izvori ul {
+    margin: 0;
+    padding-left: 1.1rem;
+  }
+  .pesnik__izvori a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+  }
+
+  @media (max-width: 767px) {
+    .pesnik__glava {
+      gap: 1rem;
+    }
+    .pesnik__naslov h1 {
+      font-size: 1.75rem;
+    }
+    .pesnik__zivot {
+      font-size: 0.95rem;
+    }
+    .pesnik__zivot div {
+      flex-direction: column;
+      gap: 0;
+      margin-bottom: 0.3rem;
+    }
+  }
+</style>

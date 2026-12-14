@@ -1,0 +1,24 @@
+{
+  "id": "djordje-rajkovic",
+  "ime": "Ђорђе Рајковић",
+  "prezime_za_sortiranje": "Рајковић",
+  "rodjen": {
+    "godina": 1824,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1886,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "novi-sad",
+  "mesto_smrti": "novi-sad",
+  "epoha": "romantizam",
+  "napomena": "и дечја поезија",
+  "biografija": "Српски књижевник, учитељ, преводилац и уредник бројних листова. Писао је и поезију за децу.",
+  "portret": null,
+  "wikidata": "Q61132165",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q61132165",
+    "https://sr.wikipedia.org/wiki/%D0%82%D0%BE%D1%80%D1%92%D0%B5_%D0%A0%D0%B0%D1%98%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

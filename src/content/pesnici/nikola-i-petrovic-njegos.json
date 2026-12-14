@@ -1,0 +1,23 @@
+{
+  "id": "nikola-i-petrovic-njegos",
+  "ime": "Никола I Петровић Његош",
+  "prezime_za_sortiranje": "Петровић",
+  "rodjen": {
+    "godina": 1841,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1921,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "njegusi",
+  "mesto_smrti": "antib",
+  "epoha": "romantizam",
+  "biografija": "Књаз Црне Горе од 1860. до 1910. и краљ од 1910. до 1918, из династије Петровић Његош. За његове владавине Црна Гора је Берлинским споразумом 1878. добила међународно признање и проширила територију.",
+  "portret": null,
+  "wikidata": "Q283255",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q283255",
+    "https://sr.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_I_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_%D0%8A%D0%B5%D0%B3%D0%BE%D1%88"
+  ]
+}

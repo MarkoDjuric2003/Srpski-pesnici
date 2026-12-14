@@ -1,0 +1,23 @@
+{
+  "id": "ljubomir-nenadovic",
+  "ime": "Љубомир Ненадовић",
+  "prezime_za_sortiranje": "Ненадовић",
+  "rodjen": {
+    "godina": 1826,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1895,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "brankovina",
+  "mesto_smrti": "valjevo",
+  "epoha": "romantizam",
+  "biografija": "Српски књижевник, дипломата и политичар, из породице Ненадовића. Студирао је у Београду, Прагу, Берлину и Хајделбергу, а 1860. године био је министар просвете. Неколико година провео је у Црној Гори као гост кнеза Николе.",
+  "portret": null,
+  "wikidata": "Q162015",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q162015",
+    "https://sr.wikipedia.org/wiki/%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9D%D0%B5%D0%BD%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

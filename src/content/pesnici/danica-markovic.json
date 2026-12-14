@@ -1,0 +1,23 @@
+{
+  "id": "danica-markovic",
+  "ime": "Даница Марковић",
+  "prezime_za_sortiranje": "Марковић",
+  "rodjen": {
+    "godina": 1879,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1932,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "cacak",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "biografija": "Српска књижевница. Била је прва жена књижевница коју је наградила Српска краљевска академија, за књигу објављену 1928. године. Током Топличког устанка бугарске власти су је ухапсиле и осудиле на смрт, а ослобођена је на заузимање Црвеног крста, холандске краљице Вилхелмине и Ивана Вазова.",
+  "portret": null,
+  "wikidata": "Q12750669",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12750669",
+    "https://sr.wikipedia.org/wiki/%D0%94%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

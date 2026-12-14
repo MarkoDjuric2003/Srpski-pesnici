@@ -1,0 +1,24 @@
+{
+  "id": "laza-kostic",
+  "ime": "Лаза Костић",
+  "prezime_za_sortiranje": "Костић",
+  "rodjen": {
+    "godina": 1841,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1910,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "kovilj",
+  "mesto_smrti": "bec",
+  "epoha": "romantizam",
+  "epoha2": "moderna",
+  "biografija": "Српски ерудита и академик, доктор правних наука. Бавио се поезијом и прозом, правним наукама, новинарством и естетиком, а од средине живота искључиво књижевношћу, новинарством, политиком и националним радом.",
+  "portret": null,
+  "wikidata": "Q938402",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q938402",
+    "https://sr.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B0_%D0%9A%D0%BE%D1%81%D1%82%D0%B8%D1%9B"
+  ]
+}

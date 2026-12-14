@@ -1,0 +1,23 @@
+{
+  "id": "jovan-sundecic",
+  "ime": "Јован Сундечић",
+  "prezime_za_sortiranje": "Сундечић",
+  "rodjen": {
+    "godina": 1825,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1900,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "golinjevo",
+  "mesto_smrti": "kotor",
+  "epoha": "romantizam",
+  "biografija": "Српски песник, свештеник Српске православне цркве и дипломата. Био је секретар књаза Николе I Петровића, а написао је песму „Убавој нам Црној Гори”, која је 1870. постала химна Књажевине Црне Горе.",
+  "portret": null,
+  "wikidata": "Q3436091",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q3436091",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A1%D1%83%D0%BD%D0%B4%D0%B5%D1%87%D0%B8%D1%9B"
+  ]
+}

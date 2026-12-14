@@ -1,0 +1,23 @@
+{
+  "id": "stevan-vladislav-kacanski",
+  "ime": "Стеван Владислав Каћански",
+  "prezime_za_sortiranje": "Каћански",
+  "rodjen": {
+    "godina": 1829,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1890,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "srbobran",
+  "mesto_smrti": "beograd",
+  "epoha": "romantizam",
+  "biografija": "Српски национално-политички радник, професор гимназије и, у другој половини 19. века, најпопуларнији српски родољубиви песник, познат као „Стари Бард”. Већина његових песама надахнута је сном о ослобођењу и уједињењу Срба.",
+  "portret": null,
+  "wikidata": "Q3498826",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q3498826",
+    "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9A%D0%B0%D1%9B%D0%B0%D0%BD%D1%81%D0%BA%D0%B8"
+  ]
+}

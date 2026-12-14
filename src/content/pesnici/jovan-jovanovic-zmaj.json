@@ -1,0 +1,25 @@
+{
+  "id": "jovan-jovanovic-zmaj",
+  "ime": "Јован Јовановић Змај",
+  "prezime_za_sortiranje": "Јовановић",
+  "rodjen": {
+    "godina": 1833,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1904,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "novi-sad",
+  "mesto_smrti": "sremska-kamenica",
+  "epoha": "romantizam",
+  "epoha2": "realizam",
+  "napomena": "и дечја поезија",
+  "biografija": "Српски песник, драмски писац, преводилац, уредник и лекар, један од највећих лиричара српског романтизма. Најзначајније су му збирке „Ђулићи”, о срећном породичном животу, и „Ђулићи увеоци”, о болу за најмилијима. Писао је и сатиричне и политичке песме, а први је српски писац који је писао поезију за децу.",
+  "portret": null,
+  "wikidata": "Q362089",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q362089",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%97%D0%BC%D0%B0%D1%98"
+  ]
+}

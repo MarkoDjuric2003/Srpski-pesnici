@@ -1,0 +1,23 @@
+{
+  "id": "proka-jovkic",
+  "ime": "Прока Јовкић",
+  "prezime_za_sortiranje": "Јовкић",
+  "rodjen": {
+    "godina": 1886,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1915,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "lalic",
+  "mesto_smrti": "nis",
+  "epoha": "moderna",
+  "biografija": "Српски песник, новинар и војник, познат и под надимком Нестор Жучни. Од 1903. до 1911. живео је и писао у Сједињеним Америчким Државама, а умро је од пегавог тифуса у војној болници у Нишу.",
+  "portret": null,
+  "wikidata": "Q25050796",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q25050796",
+    "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BA%D0%B0_%D0%88%D0%BE%D0%B2%D0%BA%D0%B8%D1%9B"
+  ]
+}

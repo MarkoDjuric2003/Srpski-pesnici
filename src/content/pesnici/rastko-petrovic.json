@@ -1,0 +1,24 @@
+{
+  "id": "rastko-petrovic",
+  "ime": "Растко Петровић",
+  "prezime_za_sortiranje": "Петровић",
+  "rodjen": {
+    "godina": 1898,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1949,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "beograd",
+  "mesto_smrti": "vasington",
+  "epoha": "avangarda",
+  "pravac": "експресионизам",
+  "biografija": "Српски књижевник, критичар, сликар и дипломата. Бавио се ликовном и књижевном критиком и оставио путописе са бројних путовања. Брат је сликарке Надежде Петровић.",
+  "portret": null,
+  "wikidata": "Q9286452",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q9286452",
+    "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%82%D0%BA%D0%BE_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

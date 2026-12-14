@@ -1,0 +1,25 @@
+{
+  "id": "vojislav-ilic",
+  "ime": "Војислав Илић",
+  "prezime_za_sortiranje": "Илић",
+  "rodjen": {
+    "godina": 1860,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1894,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "beograd",
+  "mesto_smrti": "beograd",
+  "epoha": "realizam",
+  "epoha2": "moderna",
+  "napomena": "претеча модерне",
+  "biografija": "Српски песник, син Јована и брат Драгутина Илића. Школу је напустио после трећег разреда гимназије, али је активно учествовао у књижевном и политичком животу студентске омладине.",
+  "portret": null,
+  "wikidata": "Q1287695",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1287695",
+    "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B"
+  ]
+}

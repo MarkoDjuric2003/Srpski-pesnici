@@ -1,0 +1,26 @@
+{
+  "id": "mita-popovic",
+  "ime": "Мита Поповић",
+  "prezime_za_sortiranje": "Поповић",
+  "rodjen": {
+    "godina": 1841,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1888,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "novi-sad",
+  "mesto_rodjenja_nesigurno": true,
+  "mesto_smrti": "beograd",
+  "mesto_smrti_nesigurno": true,
+  "epoha": "romantizam",
+  "napomena": "податке проверити",
+  "biografija": "Адвокат и српски песник из Угарске, крштено име Димитрије. Гимназију је завршио у Баји 1861. године.",
+  "portret": null,
+  "wikidata": "Q1177980",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1177980",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%B0_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

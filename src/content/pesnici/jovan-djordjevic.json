@@ -1,0 +1,24 @@
+{
+  "id": "jovan-djordjevic",
+  "ime": "Јован Ђорђевић",
+  "prezime_za_sortiranje": "Ђорђевић",
+  "rodjen": {
+    "godina": 1826,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1900,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "senta",
+  "mesto_smrti": "beograd",
+  "epoha": "romantizam",
+  "napomena": "аутор текста химне „Боже правде”",
+  "biografija": "Српски књижевник и културни делатник. Оснивач је Српског народног позоришта и аутор текста химне „Боже правде”. Школовао се у Сенти, Сегедину, Новом Саду, Темишвару и Пешти, где је студирао медицину.",
+  "portret": null,
+  "wikidata": "Q1286597",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1286597",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%82%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "vladislav-petkovic-dis",
+  "ime": "Владислав Петковић Дис",
+  "prezime_za_sortiranje": "Петковић",
+  "rodjen": {
+    "godina": 1880,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1917,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "zablace",
+  "mesto_smrti": "jonsko-more",
+  "epoha": "moderna",
+  "pravac": "симболизам",
+  "biografija": "Српски песник, учитељ и царински службеник, један од најзнаменитијих песника с краја 19. и почетка 20. века. Током Првог светског рата повлачио се преко Албаније, а погинуо је када је немачка подморница потопила брод на коме је пловио у близини Крфа.",
+  "portret": null,
+  "wikidata": "Q1256936",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1256936",
+    "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_%D0%94%D0%B8%D1%81"
+  ]
+}

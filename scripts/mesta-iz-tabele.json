@@ -1,0 +1,899 @@
+[
+  {
+    "id": "dubrovnik",
+    "naziv": "Дубровник",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "ivan-gundulic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "ivan-gundulic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "ivan-bunic-vucic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "ivan-bunic-vucic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "junije-palmotic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "junije-palmotic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "ignjat-djurdjevic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "ignjat-djurdjevic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "medo-pucic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "medo-pucic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "vrsac",
+    "naziv": "Вршац",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-sterija-popovic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "jovan-sterija-popovic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "cakovo",
+    "naziv": "Чаково",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "dositej-obradovic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "beograd",
+    "naziv": "Београд",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "dositej-obradovic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "sima-milutinovic-sarajlija",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "matija-ban",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "jovan-ilic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "jovan-ilic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "jovan-djordjevic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "milica-stojadinovic-srpkinja",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "stevan-vladislav-kacanski",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "djura-jaksic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "milorad-popovic-sapcanin",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "mita-popovic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "milan-kujundzic-aberdar",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "milan-kujundzic-aberdar",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "dragutin-ilic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "dragutin-ilic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "vojislav-ilic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "vojislav-ilic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "milorad-mitrovic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "milorad-mitrovic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "borisav-stankovic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "jelena-dimitrijevic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "mileta-jaksic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "milorad-petrovic-seljancica",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "milan-rakic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "svetislav-stefanovic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "stevan-m-lukovic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "stevan-m-lukovic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "vojislav-ilic-mladji",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "danica-markovic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "milosav-jelic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "milutin-bojic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "momcilo-nastasijevic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "rastko-petrovic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "rade-drainac",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "baja",
+    "naziv": "Баја",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-pacic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "pesta",
+    "naziv": "Пешта",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-pacic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "mihailo-vitkovic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "eger",
+    "naziv": "Егер",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "mihailo-vitkovic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "osat",
+    "naziv": "Осат",
+    "odrednica": "код Сребренице",
+    "pesnici": [
+      {
+        "pesnik": "luka-milovanov-georgijevic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "sarajevo",
+    "naziv": "Сарајево",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "sima-milutinovic-sarajlija",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "lipova",
+    "naziv": "Липова",
+    "odrednica": "Барања",
+    "pesnici": [
+      {
+        "pesnik": "nikanor-grujic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "pakrac",
+    "naziv": "Пакрац",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "nikanor-grujic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "njegusi",
+    "naziv": "Његуши",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "petar-ii-petrovic-njegos",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "nikola-i-petrovic-njegos",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "cetinje",
+    "naziv": "Цетиње",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "petar-ii-petrovic-njegos",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "dobrinci",
+    "naziv": "Добринци",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-subotic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "zemun",
+    "naziv": "Земун",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-subotic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "petrovo-selo",
+    "naziv": "Петрово Село",
+    "odrednica": "код Дубровника",
+    "pesnici": [
+      {
+        "pesnik": "matija-ban",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "pancevo",
+    "naziv": "Панчево",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "vasilije-zivkovic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "vasilije-zivkovic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "slavonski-brod",
+    "naziv": "Славонски Брод",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "branko-radicevic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "bec",
+    "naziv": "Беч",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "branko-radicevic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "laza-kostic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "novi-sad",
+    "naziv": "Нови Сад",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "djordje-rajkovic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "djordje-rajkovic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "jovan-jovanovic-zmaj",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "mita-popovic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "svetislav-stefanovic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "golinjevo",
+    "naziv": "Голињево",
+    "odrednica": "код Ливна",
+    "pesnici": [
+      {
+        "pesnik": "jovan-sundecic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "kotor",
+    "naziv": "Котор",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-sundecic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "brankovina",
+    "naziv": "Бранковина",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "ljubomir-nenadovic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "valjevo",
+    "naziv": "Ваљево",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "ljubomir-nenadovic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "senta",
+    "naziv": "Сента",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-djordjevic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "bukovac",
+    "naziv": "Буковац",
+    "odrednica": "код Петроварадина",
+    "pesnici": [
+      {
+        "pesnik": "milica-stojadinovic-srpkinja",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "srbobran",
+    "naziv": "Србобран",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "stevan-vladislav-kacanski",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "srpska-crnja",
+    "naziv": "Српска Црња",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "djura-jaksic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "mileta-jaksic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "sremska-kamenica",
+    "naziv": "Сремска Каменица",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-jovanovic-zmaj",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "pozarevac",
+    "naziv": "Пожаревац",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-dragasevic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "nis",
+    "naziv": "Ниш",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-dragasevic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "proka-jovkic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "kovilj",
+    "naziv": "Ковиљ",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "laza-kostic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "antib",
+    "naziv": "Антиб",
+    "odrednica": "Француска",
+    "pesnici": [
+      {
+        "pesnik": "nikola-i-petrovic-njegos",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "sabac",
+    "naziv": "Шабац",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "milorad-popovic-sapcanin",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "kosta-abrasevic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "stanislav-vinaver",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "cerevic",
+    "naziv": "Черевић",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-grcic-milenko",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "beocin",
+    "naziv": "Беочин",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-grcic-milenko",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "vranje",
+    "naziv": "Врање",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "borisav-stankovic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "modrica",
+    "naziv": "Модрича",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "avdo-karabegovic-hasanbegov",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "avdo-karabegovic-hasanbegov",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "avdo-karabegovic-halidbegov",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "ohrid",
+    "naziv": "Охрид",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "kosta-abrasevic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "krusevac",
+    "naziv": "Крушевац",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jelena-dimitrijevic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "mostar",
+    "naziv": "Мостар",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "aleksa-santic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "aleksa-santic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "osman-djikic",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "osman-djikic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "trebinje",
+    "naziv": "Требиње",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "jovan-ducic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "geri",
+    "naziv": "Гери",
+    "odrednica": "САД",
+    "pesnici": [
+      {
+        "pesnik": "jovan-ducic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "velika-ivanca",
+    "naziv": "Велика Иванча",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "milorad-petrovic-seljancica",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "zagreb",
+    "naziv": "Загреб",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "milan-rakic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "oreovica",
+    "naziv": "Ореовица",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "vojislav-ilic-mladji",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "loznica",
+    "naziv": "Лозница",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "avdo-karabegovic-halidbegov",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "cacak",
+    "naziv": "Чачак",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "danica-markovic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "aleksinac",
+    "naziv": "Алексинац",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "velimir-rajic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "gornji-milanovac",
+    "naziv": "Горњи Милановац",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "velimir-rajic",
+        "uloga": "smrt"
+      },
+      {
+        "pesnik": "momcilo-nastasijevic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "zablace",
+    "naziv": "Заблаће",
+    "odrednica": "код Чачка",
+    "pesnici": [
+      {
+        "pesnik": "vladislav-petkovic-dis",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "jonsko-more",
+    "naziv": "Јонско море",
+    "odrednica": "код Крфа",
+    "pesnici": [
+      {
+        "pesnik": "vladislav-petkovic-dis",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "skobalj",
+    "naziv": "Скобаљ",
+    "odrednica": "код Смедерева",
+    "pesnici": [
+      {
+        "pesnik": "milosav-jelic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "lalic",
+    "naziv": "Лалић",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "proka-jovkic",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "solun",
+    "naziv": "Солун",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "milutin-bojic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "niska-banja",
+    "naziv": "Нишка Бања",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "stanislav-vinaver",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "vasington",
+    "naziv": "Вашингтон",
+    "odrednica": "САД",
+    "pesnici": [
+      {
+        "pesnik": "rastko-petrovic",
+        "uloga": "smrt"
+      }
+    ]
+  },
+  {
+    "id": "trbunje",
+    "naziv": "Трбуње",
+    "odrednica": "код Блаца",
+    "pesnici": [
+      {
+        "pesnik": "rade-drainac",
+        "uloga": "rodjenje"
+      }
+    ]
+  },
+  {
+    "id": "kikinda",
+    "naziv": "Кикинда",
+    "odrednica": null,
+    "pesnici": [
+      {
+        "pesnik": "dusan-vasiljev",
+        "uloga": "rodjenje"
+      },
+      {
+        "pesnik": "dusan-vasiljev",
+        "uloga": "smrt"
+      }
+    ]
+  }
+]

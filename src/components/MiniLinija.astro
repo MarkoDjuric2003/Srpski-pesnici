@@ -1,0 +1,141 @@
+---
+/**
+ * „У свом времену“: svi pesnici kao tanke trake (statički SVG), izabrani pesnik istaknut,
+ * savremenici (životi se preklapaju) jače obojeni. Ispod je spisak savremenika kao veze.
+ */
+import { rasporediURedove } from '../lib/pesnici';
+import { u } from '../lib/url';
+
+interface Traka {
+  id: string;
+  ime: string;
+  od: number;
+  do: number;
+  boja: string;
+}
+interface Props {
+  trake: Traka[];
+  izabran: string;
+}
+const { trake, izabran } = Astro.props;
+
+const OD = 1580;
+const DO = 1960;
+const SIRINA = 600;
+const VISINA_REDA = 7;
+const x = (g: number) => ((g - OD) / (DO - OD)) * SIRINA;
+
+const redovi = rasporediURedove(trake, 1);
+const brojRedova = Math.max(...redovi) + 1;
+const visina = brojRedova * VISINA_REDA + 26;
+const ja = trake.find((t) => t.id === izabran)!;
+const jeSavremenik = (t: Traka) => t.id !== ja.id && t.od <= ja.do && t.do >= ja.od;
+const savremenici = trake.filter(jeSavremenik).sort((a, b) => a.od - b.od);
+const iRed = redovi[trake.indexOf(ja)]!;
+const vekovi = [1600, 1700, 1800, 1900];
+---
+
+<figure class="mini-linija">
+  <svg
+    viewBox={`0 0 ${SIRINA} ${visina}`}
+    role="img"
+    aria-label={`${ja.ime} (${ja.od}–${ja.do}) међу ${trake.length} песника; савременика: ${savremenici.length}.`}
+  >
+    {
+      vekovi.map((g) => (
+        <g>
+          <line x1={x(g)} x2={x(g)} y1="0" y2={visina - 18} class="vek" />
+          <text x={x(g)} y={visina - 4} class="vek-natpis" text-anchor="middle">
+            {g}
+          </text>
+        </g>
+      ))
+    }
+    {
+      trake.map((t, i) => (
+        <rect
+          x={x(t.od)}
+          y={redovi[i]! * VISINA_REDA + 2}
+          width={Math.max(2, x(t.do) - x(t.od))}
+          height="4"
+          rx="2"
+          fill={t.boja}
+          opacity={t.id === ja.id ? 1 : jeSavremenik(t) ? 0.55 : 0.18}
+        />
+      ))
+    }
+    <rect
+      x={x(ja.od) - 4}
+      y={iRed * VISINA_REDA - 2}
+      width={x(ja.do) - x(ja.od) + 8}
+      height="12"
+      rx="4"
+      class="okvir"
+    />
+  </svg>
+  {
+    savremenici.length > 0 && (
+      <figcaption>
+        <details>
+          <summary>Савременици ({savremenici.length})</summary>
+          <ul>
+            {savremenici.map((s) => (
+              <li>
+                <a href={u(`/pesnici/${s.id}/`)}>{s.ime}</a> <span class="godine">{s.od}–{s.do}</span>
+              </li>
+            ))}
+          </ul>
+        </details>
+      </figcaption>
+    )
+  }
+</figure>
+
+<style>
+  .mini-linija {
+    margin: 0;
+  }
+  svg {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+  .vek {
+    stroke: var(--linija);
+    stroke-width: 1;
+  }
+  .vek-natpis {
+    font: 400 11px var(--font-ui);
+    fill: var(--priguseno);
+  }
+  .okvir {
+    fill: none;
+    stroke: var(--mastilo);
+    stroke-width: 1.6;
+  }
+  details {
+    margin-top: 0.5rem;
+  }
+  summary {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--meta-dodir);
+    cursor: pointer;
+    color: var(--bordo);
+    font-weight: 500;
+  }
+  ul {
+    columns: 2 14rem;
+    margin: 0.25rem 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  li {
+    padding: 0.15rem 0;
+    break-inside: avoid;
+  }
+  .godine {
+    color: var(--priguseno);
+    font-size: 0.85rem;
+  }
+</style>

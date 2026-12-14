@@ -1,0 +1,24 @@
+{
+  "id": "kosta-abrasevic",
+  "ime": "Коста Абрашевић",
+  "prezime_za_sortiranje": "Абрашевић",
+  "rodjen": {
+    "godina": 1879,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1898,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "ohrid",
+  "mesto_smrti": "sabac",
+  "epoha": "realizam",
+  "pravac": "социјална поезија",
+  "biografija": "Српски песник из трговачке породице из Охрида, који је као дечак са породицом прешао у Шабац. Још као гимназијалац основао је у Шапцу политичко-књижевни кружок, а у његовој поезији преовлађују социјалистичке и социјалне идеје.",
+  "portret": null,
+  "wikidata": "Q663824",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q663824",
+    "https://sr.wikipedia.org/wiki/Kosta_Abra%C5%A1evi%C4%87"
+  ]
+}

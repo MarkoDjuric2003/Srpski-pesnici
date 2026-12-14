@@ -1,0 +1,25 @@
+{
+  "id": "jovan-sterija-popovic",
+  "ime": "Јован Стерија Поповић",
+  "prezime_za_sortiranje": "Поповић",
+  "rodjen": {
+    "godina": 1806,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1856,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "vrsac",
+  "mesto_smrti": "vrsac",
+  "epoha": "klasicizam",
+  "epoha2": "romantizam",
+  "napomena": "пре свега драмски писац",
+  "biografija": "Српски драматичар, професор, правник, филозоф и педагог, који се сматра оснивачем српске драме и првим српским комедиографом. Као министар просвете основао је 1844. године „Музеум сербски” у Београду.",
+  "portret": null,
+  "wikidata": "Q1287180",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1287180",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D1%80%D0%B8%D1%98%D0%B0_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "dositej-obradovic",
+  "ime": "Доситеј Обрадовић",
+  "prezime_za_sortiranje": "Обрадовић",
+  "rodjen": {
+    "godina": 1739,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1811,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "cakovo",
+  "mesto_smrti": "beograd",
+  "epoha": "prosvetiteljstvo",
+  "napomena": "година рођења негде 1742",
+  "biografija": "Српски књижевник, преводилац и просветитељ, крштено име Димитрије. Школовао се за калуђера, али је напустио тај позив и путовао по Европи, где је прихватио идеје просветитељства и рационализма. Био је оснивач и професор Велике школе, први попечитељ просвете у Совјету и аутор песме „Востани Сербије”. Година рођења није сигурна: 1739. или 1742.",
+  "portret": null,
+  "wikidata": "Q347659",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q347659",
+    "https://sr.wikipedia.org/wiki/%D0%94%D0%BE%D1%81%D0%B8%D1%82%D0%B5%D1%98_%D0%9E%D0%B1%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

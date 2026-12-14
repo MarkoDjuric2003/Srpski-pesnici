@@ -1,0 +1,24 @@
+{
+  "id": "milutin-bojic",
+  "ime": "Милутин Бојић",
+  "prezime_za_sortiranje": "Бојић",
+  "rodjen": {
+    "godina": 1892,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1917,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "beograd",
+  "mesto_smrti": "solun",
+  "epoha": "moderna",
+  "pravac": "парнасизам, ратна лирика",
+  "biografija": "Српски песник, драмски писац, књижевни критичар и војник. Писао је о искуствима из Балканских ратова, а Први светски рат прекинуо му је студије на Универзитету у Београду.",
+  "portret": null,
+  "wikidata": "Q744695",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q744695",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD_%D0%91%D0%BE%D1%98%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "mileta-jaksic",
+  "ime": "Милета Јакшић",
+  "prezime_za_sortiranje": "Јакшић",
+  "rodjen": {
+    "godina": 1863,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1935,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "srpska-crnja",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "epoha2": "realizam",
+  "biografija": "Православни свештеник и српски песник, синовац Ђуре Јакшића. Завршио је богословију у Карловцима, а потом кратко студирао на Филозофском факултету у Бечу.",
+  "portret": null,
+  "wikidata": "Q12755363",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12755363",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "milan-rakic",
+  "ime": "Милан Ракић",
+  "prezime_za_sortiranje": "Ракић",
+  "rodjen": {
+    "godina": 1876,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1938,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "beograd",
+  "mesto_smrti": "zagreb",
+  "epoha": "moderna",
+  "pravac": "парнасизам",
+  "biografija": "Српски песник и дипломата. Право је завршио у Паризу, а као дипломата службовао је у Приштини, Скопљу, Солуну и Скадру.",
+  "portret": null,
+  "wikidata": "Q1288093",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1288093",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%A0%D0%B0%D0%BA%D0%B8%D1%9B"
+  ]
+}

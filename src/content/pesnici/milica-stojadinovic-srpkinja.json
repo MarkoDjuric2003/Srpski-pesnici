@@ -1,0 +1,23 @@
+{
+  "id": "milica-stojadinovic-srpkinja",
+  "ime": "Милица Стојадиновић Српкиња",
+  "prezime_za_sortiranje": "Стојадиновић",
+  "rodjen": {
+    "godina": 1828,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1878,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "bukovac",
+  "mesto_smrti": "beograd",
+  "epoha": "romantizam",
+  "biografija": "Српска књижевница, позната по уметничком имену Српкиња. Била је самоука, а њена поезија заснивала се на родољубљу. Остала је упамћена по песничком дневнику „У Фрушкој гори” и убраја се међу прве песникиње које су писале на српском језику.",
+  "portret": null,
+  "wikidata": "Q1254483",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1254483",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B8%D1%86%D0%B0_%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%B4%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A1%D1%80%D0%BF%D0%BA%D0%B8%D1%9A%D0%B0"
+  ]
+}

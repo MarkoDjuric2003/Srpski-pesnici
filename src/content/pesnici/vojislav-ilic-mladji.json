@@ -1,0 +1,23 @@
+{
+  "id": "vojislav-ilic-mladji",
+  "ime": "Војислав Илић Млађи",
+  "prezime_za_sortiranje": "Илић",
+  "rodjen": {
+    "godina": 1877,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1944,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "oreovica",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "biografija": "Српски песник, критичар и преводилац са руског, француског и немачког језика. Објавио је преко четрдесет књига, а његови стихови уклесани су на капели српског војничког гробља на Зејтинлику у Солуну.",
+  "portret": null,
+  "wikidata": "Q12749960",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12749960",
+    "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B_%D0%9C%D0%BB%D0%B0%D1%92%D0%B8"
+  ]
+}

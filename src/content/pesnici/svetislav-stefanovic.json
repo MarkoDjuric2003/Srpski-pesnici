@@ -1,0 +1,23 @@
+{
+  "id": "svetislav-stefanovic",
+  "ime": "Светислав Стефановић",
+  "prezime_za_sortiranje": "Стефановић",
+  "rodjen": {
+    "godina": 1877,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1944,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "novi-sad",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "biografija": "Српски песник, критичар, преводилац, есејиста и драмски писац, по професији лекар. Био је оснивач Катедре за патологију, председник Југословенског лекарског друштва и председник Српске књижевне задруге. Између два светска рата заступао је фашистичке и расистичке идеје.",
+  "portret": null,
+  "wikidata": "Q12758662",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12758662",
+    "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_(%D0%BB%D0%B5%D0%BA%D0%B0%D1%80)"
+  ]
+}

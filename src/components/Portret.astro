@@ -1,0 +1,70 @@
+---
+/**
+ * Okvir za portret. Dok slike nisu dodate (portret: null), prikazuju se inicijali u boji epohe.
+ */
+import { inicijali } from '../lib/pismo';
+
+interface Props {
+  ime: string;
+  boja: string;
+  portret?: string | null;
+  velicina?: 'mala' | 'velika';
+}
+const { ime, boja, portret = null, velicina = 'velika' } = Astro.props;
+---
+
+<div class:list={['portret', `portret--${velicina}`]} style={`--boja-epohe: ${boja}`}>
+  {
+    portret ? (
+      <img src={portret} alt={`Портрет: ${ime}`} loading="lazy" />
+    ) : (
+      <span class="portret__inicijali" aria-hidden="true">
+        {inicijali(ime)}
+      </span>
+    )
+  }
+</div>
+
+<style>
+  .portret {
+    display: grid;
+    place-items: center;
+    flex: none;
+    border: 2px dashed color-mix(in srgb, var(--boja-epohe) 55%, var(--linija));
+    border-radius: var(--r-srednje);
+    background: color-mix(in srgb, var(--boja-epohe) 9%, var(--kartica));
+    overflow: hidden;
+  }
+  .portret--velika {
+    width: 132px;
+    height: 164px;
+  }
+  .portret--mala {
+    width: 48px;
+    height: 56px;
+    border-width: 1.5px;
+    border-radius: var(--r-malo);
+  }
+  .portret__inicijali {
+    font: 600 2.6rem/1 var(--font-tekst);
+    color: var(--boja-epohe);
+    letter-spacing: 0.02em;
+  }
+  .portret--mala .portret__inicijali {
+    font-size: 1.05rem;
+  }
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  @media (max-width: 767px) {
+    .portret--velika {
+      width: 104px;
+      height: 130px;
+    }
+    .portret--velika .portret__inicijali {
+      font-size: 2.1rem;
+    }
+  }
+</style>

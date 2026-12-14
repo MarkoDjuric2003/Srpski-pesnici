@@ -1,0 +1,22 @@
+{
+  "id": "ivan-bunic-vucic",
+  "ime": "Иван Бунић Вучић",
+  "prezime_za_sortiranje": "Бунић",
+  "rodjen": {
+    "godina": 1592,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1658,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "dubrovnik",
+  "mesto_smrti": "dubrovnik",
+  "epoha": "barok",
+  "biografija": "Песник из Дубровачке републике.",
+  "portret": null,
+  "wikidata": "Q1637923",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1637923"
+  ]
+}

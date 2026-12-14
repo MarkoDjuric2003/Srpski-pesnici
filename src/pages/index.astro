@@ -79,6 +79,9 @@ const epohe = [
           </a>
         </li>
       </ul>
+      <p class="svi-pesnici">
+        <a href={u('/pesnici/')}>Сви песници (62) →</a>
+      </p>
     </section>
 
     <p class="o-projektu-link samo-telefon">
@@ -189,6 +192,15 @@ const epohe = [
   .istrazi__kviz .tacno {
     background: #e6ecd9;
     border-color: var(--epoha-moderna);
+  }
+  .svi-pesnici {
+    margin: 0.75rem 0 0;
+  }
+  .svi-pesnici a {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--meta-dodir);
+    font-weight: 500;
   }
   .o-projektu-link {
     grid-area: link;

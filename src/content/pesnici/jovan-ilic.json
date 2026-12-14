@@ -1,0 +1,24 @@
+{
+  "id": "jovan-ilic",
+  "ime": "Јован Илић",
+  "prezime_za_sortiranje": "Илић",
+  "rodjen": {
+    "godina": 1824,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1901,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "beograd",
+  "mesto_smrti": "beograd",
+  "epoha": "romantizam",
+  "epoha2": "realizam",
+  "biografija": "Српски књижевник, министар правде и државни саветник, отац песника Драгутина и Војислава Илића. Још као ђак истицао се у слободоумним омладинским круговима, познавао је Вука у Бечу и био побратим Бранка Радичевића.",
+  "portret": null,
+  "wikidata": "Q12026934",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12026934",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B"
+  ]
+}

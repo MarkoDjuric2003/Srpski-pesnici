@@ -30,6 +30,8 @@ interface Props {
   opis?: string;
   /** Strana bez h1 zaglavlja (npr. mapa preko celog ekrana na telefonu). */
   bezZaglavljaStrane?: boolean;
+  /** Strana sama ispisuje h1 (npr. pesnik pored portreta); zaglavlje ima samo vezu nazad i prekidač. */
+  sopstveniNaslov?: boolean;
   /** Ne prikazuj u pretraživačima (npr. /provera). */
   noindex?: boolean;
   /** Šira površina sadržaja (vremenska linija, mapa). */
@@ -43,6 +45,7 @@ const {
   nazad,
   opis = 'Српска поезија од барока до авангарде: песници, песме, временска линија, мапа и квиз.',
   bezZaglavljaStrane = false,
+  sopstveniNaslov = false,
   noindex = false,
   siroko = false,
 } = Astro.props;
@@ -83,7 +86,7 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     <main id="sadrzaj" class:list={['sadrzaj', { 'sadrzaj--siroko': siroko }]} tabindex="-1">
       {
         !bezZaglavljaStrane && (
-          <header class="glava-strane">
+          <header class:list={['glava-strane', { 'glava-strane--sopstveni': sopstveniNaslov }]}>
             <div class="glava-strane__red">
               <div class="glava-strane__levo">
                 {nazad && (
@@ -93,7 +96,7 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
                   </a>
                 )}
                 {nadnaslov && <p class="nadnaslov">{nadnaslov}</p>}
-                <h1>{naslovStrane}</h1>
+                {!sopstveniNaslov && <h1>{naslovStrane}</h1>}
               </div>
               <PrekidacPisma klasa="samo-telefon" />
             </div>
@@ -151,6 +154,9 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
   }
   .glava-strane h1 {
     margin: 0;
+  }
+  .glava-strane--sopstveni {
+    margin-bottom: 0.75rem;
   }
   .glava-strane .nadnaslov {
     margin: 0 0 0.35rem;

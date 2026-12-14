@@ -1,0 +1,25 @@
+{
+  "id": "jovan-ducic",
+  "ime": "Јован Дучић",
+  "prezime_za_sortiranje": "Дучић",
+  "rodjen": {
+    "godina": 1871,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1943,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "trebinje",
+  "mesto_smrti": "geri",
+  "epoha": "moderna",
+  "pravac": "парнасизам, симболизам",
+  "napomena": "година рођења негде 1872 или 1874",
+  "biografija": "Српски песник, есејиста и дипломата, један од најзначајнијих песника српске модерне. У дипломатији је радио више од три деценије и био први српски и југословенски дипломата са титулом амбасадора. Прву збирку песама објавио је у Мостару 1901, а другу у Београду 1908. године.",
+  "portret": null,
+  "wikidata": "Q302819",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q302819",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%94%D1%83%D1%87%D0%B8%D1%9B"
+  ]
+}

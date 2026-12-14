@@ -1,0 +1,23 @@
+{
+  "id": "velimir-rajic",
+  "ime": "Велимир Рајић",
+  "prezime_za_sortiranje": "Рајић",
+  "rodjen": {
+    "godina": 1879,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1915,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "aleksinac",
+  "mesto_smrti": "gornji-milanovac",
+  "epoha": "moderna",
+  "biografija": "Српски песник, најпознатији по песмама „Завет” и „На дан њеног венчања”. Од детињства је боловао од епилепсије, која је обележила његов живот и дело, а објавио је само једну књигу, „Песме и проза”.",
+  "portret": null,
+  "wikidata": "Q16099174",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q16099174",
+    "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BC%D0%B8%D1%80_%D0%A0%D0%B0%D1%98%D0%B8%D1%9B"
+  ]
+}

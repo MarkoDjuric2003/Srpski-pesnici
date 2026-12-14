@@ -1,0 +1,23 @@
+{
+  "id": "petar-ii-petrovic-njegos",
+  "ime": "Петар II Петровић Његош",
+  "prezime_za_sortiranje": "Петровић",
+  "rodjen": {
+    "godina": 1813,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1851,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "njegusi",
+  "mesto_smrti": "cetinje",
+  "epoha": "romantizam",
+  "biografija": "Владика црногорски и брдски и поглавар Црне Горе од 1830. до 1851, књижевник и филозоф, један од највећих српских песника. Рођен је као Радоје „Раде” Томов Петровић и школовао се у неколико манастира у Црној Гори.",
+  "portret": null,
+  "wikidata": "Q362081",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q362081",
+    "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_II_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_%D0%8A%D0%B5%D0%B3%D0%BE%D1%88"
+  ]
+}

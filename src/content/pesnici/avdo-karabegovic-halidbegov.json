@@ -1,0 +1,24 @@
+{
+  "id": "avdo-karabegovic-halidbegov",
+  "ime": "Авдо Карабеговић Халидбегов",
+  "prezime_za_sortiranje": "Карабеговић",
+  "rodjen": {
+    "godina": 1878,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1908,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "modrica",
+  "mesto_smrti": "loznica",
+  "epoha": "moderna",
+  "napomena": "Србин муслиман",
+  "biografija": "Српски песник и национални радник из Босне и Херцеговине, познат и као С. Авдо Карабеговић. Не треба га мешати са рођаком Авдом Карабеговићем Хасанбеговим, такође песником.",
+  "portret": null,
+  "wikidata": "Q111433606",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q111433606",
+    "https://sr.wikipedia.org/wiki/%D0%90%D0%B2%D0%B4%D0%BE_%D0%9A%D0%B0%D1%80%D0%B0%D0%B1%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A5%D0%B0%D0%BB%D0%B8%D0%B4%D0%B1%D0%B5%D0%B3%D0%BE%D0%B2"
+  ]
+}
