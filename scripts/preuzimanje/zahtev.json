@@ -1956,6 +1956,36 @@
    "id": "testament",
    "stranica": "Тестамент",
    "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mileta-jaksic",
+   "id": "jesen",
+   "stranica": "Јесен (Милета Јакшић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mileta-jaksic",
+   "id": "ptica",
+   "stranica": "Птица",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "mileta-jaksic",
+   "id": "tiho-je",
+   "stranica": "Тихо је... (Милета Јакшић)",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "svetislav-stefanovic",
+   "id": "muzicke-vizije",
+   "stranica": "Музичке визије",
+   "sajt": "sr.wikisource.org"
+  },
+  {
+   "pesnik": "svetislav-stefanovic",
+   "id": "trijumf-venere",
+   "stranica": "Тријумф Венере",
+   "sajt": "sr.wikisource.org"
   }
  ],
  "ponovo": "2026-12-14 наслов као први стих"

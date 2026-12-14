@@ -109,6 +109,11 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
         beleske.push(`Изостављен ${z.pocetak_je || 'наслов'} на почетку текста у извору („${r2.slice(0, z.ukloni_pocetak).filter(Boolean).join(' ')}“).`);
         tekst = r2.slice(z.ukloni_pocetak).join('\n').replace(/^\n+/, '');
       }
+      const nevidljivi = (tekst.match(/[\u200B\uFEFF\u00AD]/g) || []).length;
+      if (nevidljivi) {
+        tekst = tekst.replace(/[\u200B\uFEFF\u00AD]/g, '');
+        beleske.push(`Уклоњени невидљиви технички знакови из извора (${nevidljivi}).`);
+      }
       const h = ispraviHomoglife(tekst);
       tekst = h.tekst;
       if (h.broj) beleske.push(`Технички исправљена латинична слова у ћириличним речима (${h.broj}) (иста слика слова, нпр. латинично O у „Oј“).`);
