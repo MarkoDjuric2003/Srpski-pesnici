@@ -1,0 +1,158 @@
+[
+  {
+    "pesnik": "ivan-gundulic", "id": "himna-slobodi", "naslov": "Химна слободи", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "rodoljubiva", "sporedne_vrste": [],
+    "teme": ["otadzbina-i-istorija", "bog-i-vera"], "raspolozenja": ["svecano"], "mesta_u_pesmi": ["dubrovnik"],
+    "obrazlozenje": "Химнички хвалоспев слободи као највишем благу Дубровника („уресу једини од ове Дубраве”), коју је „вишњи нам Бог” дао: родољубива песма свечаног тона.",
+    "napomena": "Завршни хор из пасторалне драме „Дубравка”."
+  },
+  {
+    "pesnik": "ivan-gundulic", "id": "pjesan-prva", "tekst_iz": "pjesni-pokorne-kralja-davida-pjesan-prva", "naslov": "Pjesan prva (Psalm 6)", "godina": 1621, "zbirka": "Pjesni pokorne kralja Davida",
+    "rod": "lirska", "glavna_vrsta": "religiozna", "sporedne_vrste": [],
+    "teme": ["bog-i-vera", "smrt-i-prolaznost"], "raspolozenja": ["svecano", "tuzno"],
+    "obrazlozenje": "Покајничка молитва („Gospodine, ne udaraj u tvom gnjivu”) препевана по 6. псалму, са сликама смрти („među mrtvijem”); после уверења да је молитва услишена завршава се доксологијом („Slava Ocu”).",
+    "napomena": "Година збирке према Викизворнику."
+  },
+  {
+    "pesnik": "ivan-gundulic", "id": "pjesan-sesta", "tekst_iz": "pjesni-pokorne-kralja-davida-pjesan-sesta", "naslov": "Pjesan šesta (De profundis)", "godina": 1621, "zbirka": "Pjesni pokorne kralja Davida",
+    "rod": "lirska", "glavna_vrsta": "religiozna", "sporedne_vrste": [],
+    "teme": ["bog-i-vera"], "raspolozenja": ["svecano", "tuzno"],
+    "obrazlozenje": "Вапај „iz dubinâ srca” и нада у Божје милосрђе (препев 129. псалма) чине религиозну песму; почиње плачем, а завршава се свечаном доксологијом.",
+    "napomena": "Година збирке према Викизворнику."
+  },
+  {
+    "pesnik": "ivan-bunic-vucic", "id": "cim-ljepir-doleti", "tekst_iz": "cim-ljepir-doleti-na-plamen-od-svijece", "naslov": "Čim ljepir doleti na plamen od svijeće", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": [],
+    "teme": ["ljubav", "smrt-i-prolaznost"], "raspolozenja": ["setno"],
+    "obrazlozenje": "Барокна слика лептира који гине у пламену („dvije oči, dvije dzore ljuvene”) поређена је са заљубљеним песником („Kô li si gineći priličan, vaj, meni”): љубавна песма о смрти из љубави."
+  },
+  {
+    "pesnik": "ivan-bunic-vucic", "id": "pjesnik-pjesnima", "naslov": "Pjesnik pjesnima", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": [],
+    "teme": ["umetnost-i-lepota", "smrt-i-prolaznost"], "raspolozenja": ["pesimisticno", "ironicno"],
+    "obrazlozenje": "Песник се обраћа својим „ispraznim” љубавним песмама и каје се за изгубљену младост; поента је ваниталска („ljepos … nije neg zemlja i gnjila”), па је песма мисаона. Почиње подсмехом самом себи, а завршава се мрачно."
+  },
+  {
+    "pesnik": "ivan-bunic-vucic", "id": "usred-poludna", "naslov": "Usred poludna", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": [],
+    "teme": ["ljubav", "priroda-i-godisnja-doba"], "raspolozenja": ["nezno"],
+    "obrazlozenje": "Пастирски призор у подне („k bistrom kladencu … u sjencu”) у коме Ракле дозива драгог Љубмира („Hod' na razblude”): љубавна песма нежног тона."
+  },
+  {
+    "pesnik": "junije-palmotic", "id": "o-rijeko-ka-tvorec", "naslov": "O rijeko, ka tvoreć", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": [],
+    "teme": ["ljubav"], "raspolozenja": ["tuzno"],
+    "obrazlozenje": "Тужба „žestokoj Ljubavi” што је драгу дала па одузела; поента („dobro sve vidit u rukah u tuđih”) је љубавни бол, па је тон тужан.",
+    "napomena": "Наслов странице на Викизворнику се не поклапа са првим стихом („O vrla, nemila, žestoka Ljubavi”)."
+  },
+  {
+    "pesnik": "junije-palmotic", "id": "kraljici-kristini", "naslov": "Kraljici Kristini", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "religiozna", "sporedne_vrste": [],
+    "teme": ["bog-i-vera", "umetnost-i-lepota", "drustvo-i-vlast"], "raspolozenja": ["svecano"],
+    "obrazlozenje": "Посвета шведској краљици Кристини која је „bez kraljevstva bit kraljica” изабрала веру; песник јој поклања песме о Христовом животу. Хвала вери изнад власти даје религиозну поенту и свечан тон."
+  },
+  {
+    "pesnik": "ignjat-djurdjevic", "id": "pjesan-xxi", "naslov": "Pjesan XXI", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": [],
+    "teme": ["smisao-zivota-i-sudbina", "drustvo-i-vlast"], "raspolozenja": ["ironicno"],
+    "obrazlozenje": "Поука како поднети „gradsku zlobu” и клевету: највећа хвала је „bit mrzeć zloj čeljadi”. Мисаона песма са подсмехом злобницима („smijej se ostale”)."
+  },
+  {
+    "pesnik": "ignjat-djurdjevic", "id": "pjesan-xxii", "naslov": "Pjesan XXII", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": [],
+    "teme": ["ljubav", "priroda-i-godisnja-doba"], "raspolozenja": ["nezno"],
+    "obrazlozenje": "Цвет који је госпа послала поређен је с њеном лепотом („kô tvojemu slična uresu, o gospoje”); песник јој узвраћа жељом за вечним пролећем на њеном лицу: нежна љубавна песма."
+  },
+  {
+    "pesnik": "ignjat-djurdjevic", "id": "pjesan-xxiii", "naslov": "Pjesan XXIII", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": [],
+    "teme": ["ljubav", "priroda-i-godisnja-doba"], "raspolozenja": ["setno", "vedro"],
+    "obrazlozenje": "У ведро јутро песник мисли да види драгу, а то је сунце „slično tebi”: љубавна песма о привиду. Почетак је ведар, а крај сетан јер се „ne ispuni … požuda”."
+  },
+  {
+    "pesnik": "gavril-stefanovic-venclovic", "id": "crni-bivo-u-srcu", "naslov": "Црни биво у срцу", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "religiozna", "sporedne_vrste": ["misaona"],
+    "teme": ["bog-i-vera", "smisao-zivota-i-sudbina"], "raspolozenja": ["pesimisticno"],
+    "obrazlozenje": "„Велики ђаво … као црни биво у срдцу” и људска „зла ћуд” јача од „божија закона” чине религиозну поенту о греху, са мрачним завршетком („ни саме вечне муке”)."
+  },
+  {
+    "pesnik": "gavril-stefanovic-venclovic", "id": "hvatanje-senke", "naslov": "Хватање сенке", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": [],
+    "teme": ["smisao-zivota-i-sudbina", "smrt-i-prolaznost"], "raspolozenja": ["pesimisticno"],
+    "obrazlozenje": "Земаљско благо је „прах и дим у маглу”, као сенка коју човек хвата руком; поента „Нити је што тврдо ни стојеће!” је мисао о пролазности."
+  },
+  {
+    "pesnik": "gavril-stefanovic-venclovic", "id": "rosa", "naslov": "Роса", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": ["religiozna"],
+    "teme": ["smrt-i-prolaznost", "bog-i-vera"], "raspolozenja": ["misticno"],
+    "obrazlozenje": "Роса коју сунце исуши слика је младости која „брзо гине”; поента је опомена да се не зна час када ће „доћи ангел”, што даје слутњу и религиозну споредну врсту."
+  },
+  {
+    "pesnik": "dositej-obradovic", "id": "vostani-serbije", "naslov": "Востани, Сербије", "godina": 1804,
+    "rod": "lirska", "glavna_vrsta": "rodoljubiva", "sporedne_vrste": [],
+    "teme": ["otadzbina-i-istorija", "rat-i-stradanje", "bog-i-vera"], "raspolozenja": ["svecano"],
+    "obrazlozenje": "Позив Србији да се пробуди („Востани, Сербије! … Давно си заспала”) и да отера „дивјег јаничара” у време устанка: родољубива песма химничког, свечаног тона.",
+    "napomena": "Изворни наслов: „Пјесна на инсурекцију Сербијанов”."
+  },
+  {
+    "pesnik": "dositej-obradovic", "id": "sve-sto-mene-okruzava", "naslov": "Све што мене окружава…", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": ["pejzazna"],
+    "teme": ["priroda-i-godisnja-doba"], "raspolozenja": ["tuzno"],
+    "obrazlozenje": "Природа тугује са песником (птице, „горица”, Зефир, потоци), а поента је његов плач („Проливајте, очи моје, горких суза кишу”): осећање, не опис, па је пејзаж споредна врста."
+  },
+  {
+    "pesnik": "jovan-pacic", "id": "pri-koncu-leta-1825", "naslov": "При концу лета 1825", "godina": 1825,
+    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": [],
+    "teme": ["smisao-zivota-i-sudbina", "ljubav", "smrt-i-prolaznost"], "raspolozenja": ["pesimisticno"],
+    "obrazlozenje": "На крају године песник сабира несрећу: „Срећа ми се, худом, ах! не смеје”, а „Мог живота солнце буд запало”. Мисао о судбини, мрачног тона.",
+    "napomena": "Година према наслову песме."
+  },
+  {
+    "pesnik": "jovan-pacic", "id": "tuga-za-ljubicom", "naslov": "Туга за Љубицом", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": [],
+    "teme": ["ljubav", "priroda-i-godisnja-doba", "noc-san-i-secanje"], "raspolozenja": ["tuzno"],
+    "obrazlozenje": "Месец, поток, луг и Зефир сведоци су туге „За Љубицом” (рефрен), а поента је „Да ћу јадан ја умрети за Љубицом”: тужна љубавна песма."
+  },
+  {
+    "pesnik": "jovan-pacic", "id": "ispoved", "naslov": "Исповед", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": ["religiozna"],
+    "teme": ["smisao-zivota-i-sudbina", "bog-i-vera", "drustvo-i-vlast"], "raspolozenja": ["setno"],
+    "obrazlozenje": "Исповест о сиромаштву и несрећи („убоштво највеће”) завршава се предајом будућности „Вечном бога промишљен’ју”: мисаона песма са религиозном поентом и сетним тоном."
+  },
+  {
+    "pesnik": "mihailo-vitkovic", "id": "ljubovi", "naslov": "Љубови", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": [],
+    "teme": ["ljubav"], "raspolozenja": ["tuzno", "setno"],
+    "obrazlozenje": "Немир неузвраћене љубави („ја љубим без надежде, драгу моју други сојуз веже”) завршава се горчином („Мени с’ тавни пелен”): тужна љубавна песма."
+  },
+  {
+    "pesnik": "luka-milovanov-georgijevic", "id": "na-knjizicu-za-novoljetni-dar", "naslov": "На књижицу за новољетни дар", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "pesma-za-decu", "sporedne_vrste": [],
+    "teme": ["mladost-i-drustvo", "umetnost-i-lepota"], "raspolozenja": ["vedro"],
+    "obrazlozenje": "Једноставни стихови са деминутивима („лутчицу”, „игрицу”, „рибицу”) и шаљивом поентом („Писати хоћу … књижицу”) намењени су деци: песма за децу ведрог тона."
+  },
+  {
+    "pesnik": "jovan-sterija-popovic", "id": "groblje", "naslov": "Гробље", "godina": 1852,
+    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": [],
+    "teme": ["smrt-i-prolaznost", "smisao-zivota-i-sudbina", "drustvo-i-vlast"], "raspolozenja": ["pesimisticno"],
+    "obrazlozenje": "Живот је „бурно море” неправде, а слобода, једнакост и братство постоје само у гробу; поента „прави покој тек у земљи, беда на земљи” је мрачна мисао о свету."
+  },
+  {
+    "pesnik": "jovan-sterija-popovic", "id": "sakrij-blede-tvoje-zrake", "naslov": "Сакриј бледе твоје зраке…", "godina": 1828,
+    "rod": "lirska", "glavna_vrsta": "ljubavna", "sporedne_vrste": [],
+    "teme": ["ljubav", "noc-san-i-secanje"], "raspolozenja": ["setno"],
+    "obrazlozenje": "Песник моли месец и ноћ да сакрију његову тајну тугу за драгом („Без ње нема живота”); крај („Волим видит моју драгу и у себи тужити”) је сетан."
+  },
+  {
+    "pesnik": "jovan-sterija-popovic", "id": "mojim-pesmama", "naslov": "Мојим песмама", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "rodoljubiva", "sporedne_vrste": ["misaona"],
+    "teme": ["umetnost-i-lepota", "otadzbina-i-istorija", "smrt-i-prolaznost"], "raspolozenja": ["setno"],
+    "obrazlozenje": "Песник шаље своје песме у свет и тражи само „Нека Српство буде славно”, макар оне биле заборављене; поента о пролазности славе („брза смрт”, „нагла река”) даје мисаону споредну врсту и сетан тон."
+  },
+  {
+    "pesnik": "jovan-sterija-popovic", "id": "cestoljupcu", "naslov": "Честољупцу", "godina": null,
+    "rod": "lirska", "glavna_vrsta": "misaona", "sporedne_vrste": [],
+    "teme": ["smisao-zivota-i-sudbina", "smrt-i-prolaznost", "drustvo-i-vlast"], "raspolozenja": ["svecano"],
+    "obrazlozenje": "Поука частољупцу у духу Хорацијевих ода: богатство и „сујетна слава” не доносе мир, „мукла ти седи за леђима смрт”, а име потомству оставља само врлина. Узвишен, поучан тон."
+  }
+]

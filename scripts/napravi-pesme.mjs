@@ -54,7 +54,8 @@ function ispraviHomoglife(tekst) {
 function izdvojDatum(tekst) {
   const redovi = tekst.split('\n');
   const posl = redovi[redovi.length - 1]?.trim() ?? '';
-  if (/^\(?\s*(\d{1,2}\.\s*[\p{L}]+\.?\s*)?\d{4}\.?(,\s*[\p{L}.\s]+)?\s*\)?\.?$/u.test(posl) && /\d{4}/.test(posl)) {
+  const kratakSaGodinom = /\b1[5-9]\d\d\b/.test(posl) && posl.length <= 45 && posl.split(/\s+/).length <= 7 && !/[,;:!?]$/.test(posl);
+  if (kratakSaGodinom || (/^\(?\s*(\d{1,2}\.\s*[\p{L}]+\.?\s*)?\d{4}\.?(,\s*[\p{L}.\s]+)?\s*\)?\.?$/u.test(posl) && /\d{4}/.test(posl))) {
     return { tekst: redovi.slice(0, -1).join('\n').trimEnd(), datum: posl };
   }
   return { tekst, datum: null };
@@ -84,6 +85,38 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
     }
     const meta = JSON.parse(readFileSync(putMeta, 'utf8'));
     let tekst = z.bez_teksta ? '' : readFileSync(join(KOREN, 'scripts/preuzimanje/tekstovi', z.pesnik, `${izvorId}.txt`), 'utf8').trim();
+    const beleske = [];
+    if (tekst) {
+      // Naslov ponovljen kao prvi red, a posle njega prazan red: to je naslov, ne stih.
+      const r = tekst.split('\n');
+      const cist = (x) => x.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+      if (r.length > 2 && r[1].trim() === '' && (cist(r[0]) === cist(z.naslov) || cist(r[0]) === cist(meta.stranica.replace(/\s*\(.*\)\s*$/, '')))) {
+        tekst = r.slice(2).join('\n');
+      }
+      if (z.odseci_od) {
+        const i = tekst.indexOf(z.odseci_od);
+        if (i < 0) throw new Error(`${z.pesnik}/${z.id}: odseci_od „${z.odseci_od}“ nije pronađen`);
+        beleske.push(`Изостављено испод песме у извору: „${tekst.slice(i).replace(/\s+/g, ' ').trim().slice(0, 120)}“.`);
+        tekst = tekst.slice(0, i).trimEnd();
+      }
+      if (z.ukloni_fusnote) {
+        const pre = tekst;
+        tekst = tekst.replace(/([!.,;:?»“”\p{L}])\d$/gmu, '$1');
+        if (pre !== tekst) beleske.push('Изостављени бројеви фуснота на крају стихова.');
+      }
+      if (z.ukloni_pocetak) {
+        const r2 = tekst.split('\n');
+        beleske.push(`Изостављен ${z.pocetak_je || 'наслов'} на почетку текста у извору („${r2.slice(0, z.ukloni_pocetak).filter(Boolean).join(' ')}“).`);
+        tekst = r2.slice(z.ukloni_pocetak).join('\n').replace(/^\n+/, '');
+      }
+      const h = ispraviHomoglife(tekst);
+      tekst = h.tekst;
+      if (h.broj) beleske.push(`Технички исправљена латинична слова у ћириличним речима (${h.broj}) (иста слика слова, нпр. латинично O у „Oј“).`);
+      const d = izdvojDatum(tekst);
+      tekst = d.tekst;
+      if (d.datum) beleske.push(`Испод песме у извору: „${d.datum}“.`);
+    }
+    if (z.napomena) beleske.unshift(z.napomena);
     const imaCirilice = /[Ѐ-ӿ]/.test(tekst);
     const podaci = {
       id: z.id,

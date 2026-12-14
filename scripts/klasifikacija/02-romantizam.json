@@ -1,0 +1,1161 @@
+[
+ {
+  "pesnik": "branko-radicevic",
+  "id": "pevam-danju-pevam-nocu",
+  "naslov": "Певам дању, певам ноћу",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [],
+  "teme": [
+   "porodica-i-dom",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "vedro"
+  ],
+  "obrazlozenje": "Песник „пева што год оће”, а једино не може да песмом подигне сестру („селе моја”) међу звезде; поента је нежна жеља за сестром, па је песма породична."
+ },
+ {
+  "pesnik": "branko-radicevic",
+  "id": "molitva",
+  "naslov": "Молитва",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [],
+  "teme": [
+   "bog-i-vera",
+   "priroda-i-godisnja-doba",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Набрајање створеног света (месец, звезде, море, славуј) води ка захвалности Богу за дар песме („Фала, Боже, на дар ови”) и молби да душа не залута: религиозна песма свечаног тона."
+ },
+ {
+  "pesnik": "branko-radicevic",
+  "id": "zelja",
+  "naslov": "Жеља",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "mladost-i-drustvo",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Дечја жеља за крилима претвара се у младићку: да полети девојкама („Наљубим усница”). Поента је љубавна, а тон ведар и шаљив."
+ },
+ {
+  "pesnik": "djura-jaksic",
+  "id": "na-liparu",
+  "naslov": "На Липару",
+  "godina": 1866,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "drustvo-i-vlast",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "setno"
+  ],
+  "obrazlozenje": "У разговору са птицама песник открива срце које су „леденом злобом разбијали људи”; поента о прошлим лепим данима и „тешкој рани” је мисао о сопственој судбини.",
+  "napomena": "Година према белешци на страници у извору („песма је написана … године”, по: Ј. Живановић, Хронолошке белешке, 1931)."
+ },
+ {
+  "pesnik": "djura-jaksic",
+  "id": "ponoc",
+  "naslov": "Поноћ",
+  "godina": 1866,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "noc-san-i-secanje",
+   "porodica-i-dom",
+   "smisao-zivota-i-sudbina",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "pesimisticno",
+   "misticno"
+  ],
+  "obrazlozenje": "Тајанствена поноћ доводи сен мајке, а песник јој исповеда да је „свет пакостан” (злоба, завист, лаж, подлост); поента „Живот је, мајко, врло жалостан” је мрачна мисао о свету.",
+  "napomena": "Година према белешци на страници у извору („песма је написана … године”, по: Ј. Живановић, Хронолошке белешке, 1931)."
+ },
+ {
+  "pesnik": "djura-jaksic",
+  "id": "vece",
+  "naslov": "Вече",
+  "godina": 1857,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "tuzno"
+  ],
+  "obrazlozenje": "Залазак сунца („Као златне токе, крвљу покапане”) приказан је као пад витеза, а излазак месеца као његово посвећење: слика вечери је циљ песме. Тужан почетак води ка свечаном крају.",
+  "napomena": "Година према белешци на страници у извору („песма је написана … године”, по: Ј. Живановић, Хронолошке белешке, 1931)."
+ },
+ {
+  "pesnik": "jovan-jovanovic-zmaj",
+  "id": "pacija-skola",
+  "naslov": "Пачија школа",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pesma-za-decu",
+  "sporedne_vrste": [
+   "satiricna"
+  ],
+  "teme": [
+   "mladost-i-drustvo"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Шаљива прича о школи за пачиће, са рефреном „Верујте, без шале” и поентом „Га, га, га” намењена је деци; благо исмевање учења „књигом и прутом” даје сатиричну споредну врсту."
+ },
+ {
+  "pesnik": "jovan-jovanovic-zmaj",
+  "id": "bojna-pesma",
+  "naslov": "Бојна песма",
+  "godina": 1876,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "rat-i-stradanje",
+   "otadzbina-i-istorija",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "svecano"
+  ],
+  "obrazlozenje": "Рефрен „У бој! За народ свој!” и позив да се збаци „патња петстолетна” чине родољубиву бојну песму; поента „Волимо поштен гроб нег’ бити турски роб” је пркосна."
+ },
+ {
+  "pesnik": "laza-kostic",
+  "id": "medju-javom-i-med-snom",
+  "naslov": "Међу јавом и мед сном",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "noc-san-i-secanje",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Срце као плетиља која „дан што плете, ноћ опара” живи „међу јавом и мед сном”; уџбеници је убрајају у љубавну лирику (правило 10), а тон је сањарски и тајанствен."
+ },
+ {
+  "pesnik": "laza-kostic",
+  "id": "u-noci",
+  "naslov": "У ноћи",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Обраћање месецу, ноћи и звездама („Ој љубавниче, месече!”) води ка поенти да је и песникова љубав „ко ноћни сан, из жарких никла дни”: нежна љубавна песма."
+ },
+ {
+  "pesnik": "laza-kostic",
+  "id": "sinoc",
+  "naslov": "Синоћ",
+  "godina": 1862,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "setno",
+   "nezno"
+  ],
+  "obrazlozenje": "Чекање драге у вечерњој башти и ноћи („Синоћ, дико, жељо жива”) са рефреном „Али тебе нема!” даје сетну љубавну песму.",
+  "napomena": "Година према наслову странице на Викизворнику („Синоћ (Костић, 1862)”)."
+ },
+ {
+  "pesnik": "petar-ii-petrovic-njegos",
+  "id": "noc-skuplja-vijeka",
+  "naslov": "Ноћ скупља вијека",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "noc-san-i-secanje",
+   "priroda-i-godisnja-doba",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "misticno"
+  ],
+  "obrazlozenje": "Опис месечине и пролећне ноћи прераста у занос пред појавом виле („завид’те ми, сви бесмртни, на тренутак овај свети”); поента је љубавни занос, а пејзаж споредна врста."
+ },
+ {
+  "pesnik": "petar-ii-petrovic-njegos",
+  "id": "nevo-rjeko",
+  "tekst_iz": "nevo-r-jeko-ogledalo-ljudstva",
+  "naslov": "Нево р’јеко, огледало људства",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Ода реци Неви као „срцу славенског племена” и „извору вјере православне”: свесловенска родољубива песма химничког тона."
+ },
+ {
+  "pesnik": "petar-ii-petrovic-njegos",
+  "id": "na-topu-sa-spuza",
+  "naslov": "На топу са Спужа",
+  "godina": 1833,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "rat-i-stradanje",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Кратак натпис на топу отетом са Спужа слави „јунаштво … Вида и Мирчете” и Црну Гору: родољубива песма свечаног тона."
+ },
+ {
+  "pesnik": "sima-milutinovic-sarajlija",
+  "id": "moto",
+  "naslov": "Мото",
+  "godina": 1814,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "mladost-i-drustvo"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Српска мома пева драгом, а он јој одговара свирањем и игром; поента је узајамна љубав („Љубве чин’ма за себе обаје”), ведрог тона."
+ },
+ {
+  "pesnik": "sima-milutinovic-sarajlija",
+  "id": "nepoznatoj",
+  "naslov": "Непознатој",
+  "godina": 1817,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Жал за непознатом Влахињом чије очи није видео („И жалићу до гроба”) завршава се молбом да му да лек; сетна љубавна песма."
+ },
+ {
+  "pesnik": "sima-milutinovic-sarajlija",
+  "id": "razvrat",
+  "naslov": "Разврат",
+  "godina": 1817,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "smisao-zivota-i-sudbina",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "pesimisticno"
+  ],
+  "obrazlozenje": "Низ питања („Шта је слава и јунаштво…”) води ка закључку да све нестаје са телом („Кости у прах, прах у ништо”): мисаона песма мрачног тона."
+ },
+ {
+  "pesnik": "nikanor-grujic",
+  "id": "idealu",
+  "naslov": "Идеалу",
+  "godina": 1842,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno",
+   "svecano"
+  ],
+  "obrazlozenje": "Идеал увек бежи од руке и ума, а поента је да га ни Поезија не досеже („Зраке ти нађу, — не тебе самог”): мисаона песма, свечаног почетка и сетног краја."
+ },
+ {
+  "pesnik": "nikanor-grujic",
+  "id": "moj-grob",
+  "naslov": "Мој гроб",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "zavicaj-i-tudjina",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "setno"
+  ],
+  "obrazlozenje": "Песник замишља путника крај свог гроба, а поента је да је он сам тај путник „што носи јад” и пева „песму немилог свршетка”: мисао о смрти и судбини."
+ },
+ {
+  "pesnik": "nikanor-grujic",
+  "id": "siva-maglo",
+  "naslov": "Сива магло…",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Обраћање магли да се не спушта на развалине и да пусти сунце служи души која „жуди мира”: пејзаж одсликава осећање, па је мисаона са пејзажном споредном."
+ },
+ {
+  "pesnik": "jovan-subotic",
+  "id": "kolo",
+  "naslov": "Коло",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "satiricna",
+  "sporedne_vrste": [],
+  "teme": [
+   "mladost-i-drustvo"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Шаљиво набрајање шта коло тражи од девојке („Цупнут’, скокнут’, плетнут’”) жели да насмеје, па је по правилу 4 хумористична; тема је игра и весеље."
+ },
+ {
+  "pesnik": "jovan-subotic",
+  "id": "malom-zarku-kad-spava",
+  "naslov": "Малом Жарку кад спава",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [
+   "pesma-za-decu"
+  ],
+  "teme": [
+   "porodica-i-dom",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Успаванка детету („Паи, буи, Жарко, моје сунце јарко”) до јутра „док те мајка не пољуби”: нежна породична песма намењена детету."
+ },
+ {
+  "pesnik": "jovan-subotic",
+  "id": "zetelacka",
+  "naslov": "Жетелачка",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [],
+  "teme": [
+   "bog-i-vera",
+   "drustvo-i-vlast",
+   "mladost-i-drustvo"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Обредна песма жетве почиње молитвом („Помоз’ Боже”) и захвалношћу Богу за родну годину, а венац од класја је за икону; крај о свадбама после жетве је ведар."
+ },
+ {
+  "pesnik": "matija-ban",
+  "id": "ljubi-me",
+  "naslov": "Љуби ме!",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "vedro",
+   "nezno"
+  ],
+  "obrazlozenje": "Песник по руменилу и осмеху драге закључује да и она „гори од мог жара”: љубавна песма радосног краја."
+ },
+ {
+  "pesnik": "matija-ban",
+  "id": "mreza",
+  "naslov": "Мрежа",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Власи драге које је носио на грудима срасле су са срцем у „слатку мрежу”: или живети као сужањ, или погинути; сетна љубавна песма."
+ },
+ {
+  "pesnik": "matija-ban",
+  "id": "prvo-vidjenje",
+  "naslov": "Прво виђење",
+  "godina": 1838,
+  "ukloni_pocetak": 2,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "umetnost-i-lepota",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Опис лепоте девојке виђене једном („А навјек упамтих”) завршава се заносом: „Клањам ти се као анђелку живота ког ми је Бог дао”."
+ },
+ {
+  "pesnik": "vasilije-zivkovic",
+  "id": "cvet",
+  "naslov": "Цвет",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Бели крин на гробу драге („Где почива драге моје освећени прах”) залог је љубави: тужна љубавна песма."
+ },
+ {
+  "pesnik": "vasilije-zivkovic",
+  "id": "ljubopevac",
+  "naslov": "Љубопевац",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "umetnost-i-lepota",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "vedro",
+   "tuzno"
+  ],
+  "obrazlozenje": "Песник који „љуби гроба мрак” и пева ноћу завршава поентом да ће певати жени („Ребра Адамова”) и да ће му то бити „радост сва”."
+ },
+ {
+  "pesnik": "vasilije-zivkovic",
+  "id": "u-noci",
+  "naslov": "У ноћи",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Ноћно лутање под прозором драге („Ваљда мила јошт не спава!”) завршава се тиме да она мирно спава, а он блуди: сетна љубавна песма."
+ },
+ {
+  "pesnik": "medo-pucic",
+  "id": "brodar",
+  "naslov": "Бродар",
+  "godina": 1848,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "ljubavna"
+  ],
+  "teme": [
+   "zavicaj-i-tudjina",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Као што бродар чује звоно и сети се „далеког племена”, тако песма лепе госпе враћа душу „до рођеног краја”: поента је чежња за завичајем.",
+  "napomena": "Година према запису на почетку песме у извору.",
+  "ukloni_pocetak": 1,
+  "pocetak_je": "запис места и године"
+ },
+ {
+  "pesnik": "medo-pucic",
+  "id": "zivot",
+  "naslov": "Живот",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Сонет низом питања „Шта је живот?” долази до поенте да је живот „одушак” којим природа „враћа Богу створитељни уздах”: мисаона песма."
+ },
+ {
+  "pesnik": "jovan-ilic",
+  "id": "jedinom",
+  "naslov": "Јединому",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [],
+  "teme": [
+   "bog-i-vera",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Сонет-молитва („Оче небесни!”) слави Бога коме „поју земља и море” и моли да у бури не клоне духом: религиозна песма свечаног тона."
+ },
+ {
+  "pesnik": "jovan-ilic",
+  "id": "sonet-srpstvu",
+  "naslov": "Сонет Српству",
+  "godina": 1844,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Нада да ће се вратити „Душанова влада” и молитва да „огране … сунце пуносјајно” над Србима: родољубив сонет свечаног тона."
+ },
+ {
+  "pesnik": "jovan-ilic",
+  "id": "zima",
+  "naslov": "Зима",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "satiricna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "drustvo-i-vlast",
+   "porodica-i-dom"
+  ],
+  "raspolozenja": [
+   "ironicno",
+   "vedro"
+  ],
+  "obrazlozenje": "Зимска слика вредног домаћина у топлој кући супротставља се „л’јенштини” која се гура кроз мећаву; песма исмева лењост, па је по правилу 4 сатирична."
+ },
+ {
+  "pesnik": "djordje-rajkovic",
+  "id": "losem-pevcu",
+  "naslov": "Лошем певцу",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "satiricna",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Епиграм поредећи Симу и Бранка исмева лошег песника кога „нити чита, нити фали ко”: сатирична песма."
+ },
+ {
+  "pesnik": "djordje-rajkovic",
+  "id": "ludo-pitanje",
+  "naslov": "Лудо питање",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "satiricna",
+  "sporedne_vrste": [],
+  "teme": [
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Четворостих у коме лудак пита банкрота одакле му толике новчанице исмева новац и пропаст: сатирични епиграм."
+ },
+ {
+  "pesnik": "jovan-sundecic",
+  "id": "mornar-na-povratku",
+  "naslov": "Морнар на повратку",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "vedro"
+  ],
+  "obrazlozenje": "Морнар весело плови кући и пева о прстену за заручницу; поента („умр’јећемо, а растат се ми не ћемо”) је нежна љубавна верност."
+ },
+ {
+  "pesnik": "jovan-sundecic",
+  "id": "djevojka-i-more",
+  "naslov": "Дјевојка и море",
+  "godina": null,
+  "rod": "lirsko-epska",
+  "glavna_vrsta": "romansa",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno",
+   "tuzno"
+  ],
+  "obrazlozenje": "Кратак љубавни догађај у разговору девојке и мора: море јој открива неверу драгога, а она одговара поносном жалбом; препричавањем би се изгубило осећање, па је лирско-епска романса."
+ },
+ {
+  "pesnik": "jovan-sundecic",
+  "id": "sin-putnik",
+  "naslov": "Син путник",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [],
+  "teme": [
+   "porodica-i-dom",
+   "zavicaj-i-tudjina",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Јунак на путу кроз гору пева да ће мајци донети венац од цвећа „да мајчицу помладим”: нежна породична песма о повратку кући."
+ },
+ {
+  "pesnik": "ljubomir-nenadovic",
+  "id": "vetru-s-kosova",
+  "naslov": "Ветру с Косова",
+  "godina": 1845,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "rat-i-stradanje"
+  ],
+  "raspolozenja": [
+   "setno",
+   "tuzno"
+  ],
+  "mesta_u_pesmi": [],
+  "obrazlozenje": "Ветар са Косова, „Где се сруши српска слава”, подсећа на страдање под Турцима, а поента је „дрвце више гроба Милошева” које тек расте у ново доба: родољубива песма сетне наде."
+ },
+ {
+  "pesnik": "ljubomir-nenadovic",
+  "id": "dve-ruze",
+  "naslov": "Две руже",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "vedro"
+  ],
+  "obrazlozenje": "Бела ружа, „царица пролећа”, губи пред ружом „медених усана”: шаљив и нежан љубавни комплимент."
+ },
+ {
+  "pesnik": "ljubomir-nenadovic",
+  "id": "ostavljena",
+  "naslov": "Остављена",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Пролећни гај и снуждена птица воде ка поенти „Остављеној треба умрети”: пејзаж одсликава бол напуштене љубави."
+ },
+ {
+  "pesnik": "jovan-djordjevic",
+  "id": "boze-pravde",
+  "naslov": "Боже правде",
+  "godina": null,
+  "odseci_od": "1Српског Краља",
+  "ukloni_fusnote": true,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "religiozna"
+  ],
+  "teme": [
+   "otadzbina-i-istorija",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Химна-молитва („Боже спаси, Боже храни српске земље, српски род”) за слогу и одбрану отаџбине: родољубива песма са религиозном споредном врстом, химничког тона.",
+  "napomena": "Текст химне; у извору су испод песме наведене измењене варијанте стихова (за краљевину)."
+ },
+ {
+  "pesnik": "milica-stojadinovic-srpkinja",
+  "id": "pevam-pesmu",
+  "naslov": "Певам песму",
+  "godina": 1854,
+  "ukloni_pocetak": 2,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "noc-san-i-secanje",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Облаци који гасе звезде и једна звезда наде за „мајку тужећу” коју „сви знамо” (отаџбина): родољубива песма сетног тона."
+ },
+ {
+  "pesnik": "milica-stojadinovic-srpkinja",
+  "id": "karadjordju",
+  "naslov": "Карађорђу",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "rat-i-stradanje",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Песма Карађорђу, „над Србијом звезди” и мученику, са вером да ће га „рука Спаситеља осветити”: родољубива, свечаног тона."
+ },
+ {
+  "pesnik": "milica-stojadinovic-srpkinja",
+  "id": "molitva",
+  "naslov": "Молитва",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [],
+  "teme": [
+   "bog-i-vera",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Молитва Творцу који „тешиш небом” оне које свет уцвели, са жељом да песникиња живи „Теби само угодно”: религиозна песма тихог, сетног краја."
+ },
+ {
+  "pesnik": "stevan-vladislav-kacanski",
+  "id": "oj-oblaci-mutna-oka",
+  "naslov": "Ој облаци мутна ока",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "zavicaj-i-tudjina",
+   "otadzbina-i-istorija",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Песник шаље облаке на исток, где је „дом мој”, да умију „упрљано — крвљу” лице роду; поента „Здраво да си роде мој!” је родољубива."
+ },
+ {
+  "pesnik": "stevan-vladislav-kacanski",
+  "id": "moje-srce",
+  "naslov": "Моје срце",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Срце не бије за славом ни златом, већ „за усном од кармина и за чашом рујна вина”: ведра, шаљива љубавна песма."
+ },
+ {
+  "pesnik": "stevan-vladislav-kacanski",
+  "id": "haj",
+  "naslov": "Хај",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "setno"
+  ],
+  "obrazlozenje": "Питања „Де је србска Војводина?” воде ка пркосном крају „Ево главе! не дам Војводине!”: родољубива песма."
+ },
+ {
+  "pesnik": "nikola-i-petrovic-njegos",
+  "id": "onamo-namo",
+  "naslov": "Онамо, ’намо",
+  "godina": 1867,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "rat-i-stradanje",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Рефрен „Онамо, ’намо… за брда она” позива на поход ка Призрену и „Дечанима светим”: родољубива песма свечаног, позивног тона.",
+  "napomena": "Година према заглављу странице у извору."
+ },
+ {
+  "pesnik": "nikola-i-petrovic-njegos",
+  "id": "pijmo-vino",
+  "naslov": "Пијмо вино!",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "mladost-i-drustvo"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "vedro"
+  ],
+  "obrazlozenje": "Здравица („Пијмо вино … ми смо млади”) прелази у заклетву („Призрен мора бити наш!”), па је поента родољубива."
+ },
+ {
+  "pesnik": "milorad-popovic-sapcanin",
+  "id": "kakve-li-su-pesme-moje",
+  "naslov": "Какве ли су песме моје?",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "umetnost-i-lepota",
+   "mladost-i-drustvo"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Песме су „од срца” и у њима „раздрагана љубав стоји”; поента „Ох! љубави моја, смеј се” је ведра."
+ },
+ {
+  "pesnik": "milorad-popovic-sapcanin",
+  "id": "na-kosovu-spotaknem-se",
+  "naslov": "На Косову спотакнем се",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "rat-i-stradanje"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "tuzno"
+  ],
+  "obrazlozenje": "Јуначка кост на Косову „поче тужно да говори”, а поента је позив да се „кости на Косову крвљу прелију”: родољубива, пркосна песма."
+ },
+ {
+  "pesnik": "milorad-popovic-sapcanin",
+  "id": "gde-je-bog",
+  "naslov": "Где је Бог?",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "priroda-i-godisnja-doba",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Песник у природи тражи Бога („Има л’ каква паметара да нам каже где је Бог?”), а одговара му „Бога глас”; религиозна песма са мисаоним питањима и тајанственим крајем."
+ },
+ {
+  "pesnik": "mita-popovic",
+  "id": "nebo",
+  "naslov": "Небо",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "ironicno",
+   "vedro"
+  ],
+  "obrazlozenje": "Хвала плавом небу завршава се поуком да ономе ко седи „подвитих руку” ни небо не даје оброк: мисаона песма са ироничном поентом."
+ },
+ {
+  "pesnik": "mita-popovic",
+  "id": "pod-lipom",
+  "naslov": "Под липом",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Под липом где је седела драга ни сунце није могло да јој пољуби лице, као ни песник, јер увек наиђе на „чуваре пакосне”: сетна љубавна песма."
+ },
+ {
+  "pesnik": "milan-kujundzic-aberdar",
+  "id": "prvoj-zeni",
+  "naslov": "Првој жени",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "bog-i-vera",
+   "smisao-zivota-i-sudbina",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Песма првој жени, мајци света, тврди да је њен „дрски окушај” донео знање добра и зла, а с њим смрт и небо: мисаона песма свечаног тона."
+ },
+ {
+  "pesnik": "milan-kujundzic-aberdar",
+  "id": "bog-milosti",
+  "naslov": "Бог милости",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Очи, осмејак и уста драге спасавају песника од смрти и мржње према свету, а рефрен их назива „бог милости”: нежна љубавна песма."
+ },
+ {
+  "pesnik": "milan-kujundzic-aberdar",
+  "id": "sabljo-nasa",
+  "naslov": "Сабљо наша!",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "rat-i-stradanje"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Захрђала сабља „уздише за десницом витешком” и прекорно гледа браћу у неслози: родољубива песма сетног тона."
+ },
+ {
+  "pesnik": "jovan-grcic-milenko",
+  "id": "tuzno-secanje",
+  "naslov": "Тужно сећање",
+  "godina": null,
+  "odseci_od": "У Пожуну.",
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "У зору, дању и у поноћ срце је „пуно рана” јер „нема мога миља”: тужна љубавна песма са рефреном."
+ },
+ {
+  "pesnik": "jovan-grcic-milenko",
+  "id": "mili-sanci",
+  "naslov": "Мили санци",
+  "godina": null,
+  "odseci_od": "( Из »Слободе",
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Снови о звездама и башти на јави постају очи и образи драге, а поента је тежак уздах „девојчице, туго моја”: сетна љубавна песма."
+ },
+ {
+  "pesnik": "jovan-grcic-milenko",
+  "id": "slozi",
+  "naslov": "Слози",
+  "godina": null,
+  "ukloni_pocetak": 1,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "mladost-i-drustvo"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "vedro"
+  ],
+  "obrazlozenje": "Коло „косовских младих тића” у братском загрљају позив је на слогу („у слози наћи ћемо лека многом нашем болу”): родољубива песма."
+ },
+ {
+  "pesnik": "djordje-rajkovic",
+  "id": "kamen-i-crv",
+  "naslov": "Камен и црв",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "satiricna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "drustvo-i-vlast",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Басна у стиху: камен који се „двеста лета” не миче руга се киши, а црв му показује да је киша нахранила њиву; наравоученије о онима што се хвале службом „а од асне није роду” исмева лењост, па је сатирична.",
+  "napomena": "Басна; врста „басна” не постоји у речнику, па је сврстана као сатирична (предлог)."
+ },
+ {
+  "pesnik": "jovan-dragasevic",
+  "id": "caric",
+  "naslov": "Царић",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "satiricna",
+  "sporedne_vrste": [],
+  "teme": [
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Басна у стиху о птицама које бирају цара: славић се лукавством сакрије под орлово крило, а поента „Е што сваки жели, да се владом слади!” исмева властољубље.",
+  "napomena": "Басна; врста „басна” не постоји у речнику, па је сврстана као сатирична (предлог)."
+ }
+]
