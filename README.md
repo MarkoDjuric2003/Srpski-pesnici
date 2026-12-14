@@ -1,6 +1,6 @@
 # Српска поезија од барока до авангарде
 
-Edukativni sajt (PWA) o srpskoj poeziji: 63 pesnika, 177 pesama (3–5 po pesniku gde postoji slobodan izvor), vremenska linija, mapa, pretraga i kviz.
+Edukativni sajt (PWA) o srpskoj poeziji: 63 pesnika, 179 pesama (3–5 po pesniku gde postoji slobodan izvor), vremenska linija, mapa, pretraga i kviz.
 Projekat iz predmeta **Interdisciplinarna naučna vizuelizacija** (master, FTN Novi Sad). Autor: Marko Đurić, F2 17/2026.
 
 **Sajt:** https://markodjuric2003.github.io/Srpski-pesnici/
