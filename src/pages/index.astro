@@ -3,21 +3,12 @@ import { getCollection } from 'astro:content';
 import Osnova from '../layouts/Osnova.astro';
 import Ikonica from '../components/Ikonica.astro';
 import Crtez from '../components/Crtez.astro';
+import NeboPesnika from '../components/NeboPesnika.astro';
 import { u } from '../lib/url';
 import { ucitajOsnovu } from '../lib/podaci';
 import { kljucPesme } from '../lib/klijent-podaci';
 import { danasISO, indeksDana } from '../lib/pesma-dana';
 import { jsonZaSkriptu } from '../lib/klijent-podaci';
-
-const epohe = [
-  { boja: 'var(--epoha-barok)', x: 4, w: 30 },
-  { boja: 'var(--epoha-prosvetiteljstvo)', x: 18, w: 34 },
-  { boja: 'var(--epoha-klasicizam)', x: 30, w: 36 },
-  { boja: 'var(--epoha-romantizam)', x: 40, w: 30 },
-  { boja: 'var(--epoha-realizam)', x: 50, w: 32 },
-  { boja: 'var(--epoha-moderna)', x: 58, w: 36 },
-  { boja: 'var(--epoha-avangarda)', x: 66, w: 28 },
-];
 
 // Pesme za „песму дана“: samo one sa tekstom; redosled po ključu je stalan, da izbor zavisi samo od datuma.
 const [{ pesnici, epohe: epoheMapa }, svePesme, vrste, teme, raspolozenja] = await Promise.all([
@@ -54,9 +45,11 @@ const kandidati = svePesme
 const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
 ---
 
-<Osnova naslov="Српска поезија" naslovStrane="Песма дана" nadnaslov=" " crtez={{ motiv: 'manastir', boja: 'var(--akvarel-zelena)', boja2: 'var(--akvarel-oker)', jacina: 0.42 }} opis="Српска поезија од барока до авангарде: песма дана, песници, песме, временска линија, мапа и квиз.">
+<Osnova naslov="Српска поезија" bezZaglavljaStrane opis="Српска поезија од барока до авангарде: песма дана, песници, песме, временска линија, мапа и квиз.">
+  <NeboPesnika />
   <div class="pocetna">
     <section class="pesma-dana kartica" aria-labelledby="pd-naslov" id="pesma-dana" style={`--boja-epohe: ${pd.b}`}>
+      <p class="nadnaslov pesma-dana__datum">Песма дана</p>
       <h2 id="pd-naslov"><a href={u(`/pesme/${pd.k}/`)} data-pd="veza-naslov">{pd.n}</a></h2>
       <p class="pesma-dana__pesnik" data-pd="opis">{pd.p} · {pd.g} · {pd.e}</p>
       <p class="pesma-dana__stihovi" data-pd="stihovi">{pd.s.map((x, i) => <>{i > 0 && <br />}{x}</>)}</p>
@@ -111,6 +104,7 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
 <script type="application/json" id="pesme-dana" set:html={jsonZaSkriptu(kandidati)} />
 
 <script>
+  import '../scripts/nebo.ts';
   import { danasISO, indeksDana } from '../lib/pesma-dana';
   import { uKlijent } from '../scripts/podaci';
 
@@ -118,8 +112,8 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
   const meseci = ['јануар', 'фебруар', 'март', 'април', 'мај', 'јун', 'јул', 'август', 'септембар', 'октобар', 'новембар', 'децембар'];
   const iso = danasISO();
   const [, m, d] = iso.split('-').map(Number);
-  const el = document.querySelector('.glava-strane .nadnaslov');
-  if (el) el.textContent = `${d}. ${meseci[m - 1]}`;
+  const el = document.querySelector('.pesma-dana__datum');
+  if (el) el.textContent = `Песма дана · ${d}. ${meseci[m - 1]}`;
 
   interface Kandidat {
     k: string;
@@ -179,8 +173,12 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
     padding: 1.5rem 1.75rem;
     /* Akvarel u boji epohe pesme, razliven iz gornjeg levog ugla. */
     background:
+      var(--slika-okvir) 0 0 / 100% 100% no-repeat,
       radial-gradient(ellipse 75% 60% at 0% 0%, color-mix(in srgb, var(--boja-epohe, var(--epoha-moderna)) 20%, transparent), transparent 70%),
       color-mix(in srgb, var(--kartica) 88%, transparent);
+  }
+  .pesma-dana__datum {
+    margin: 0 0 0.2rem;
   }
   .pesma-dana h2 {
     font-size: clamp(1.7rem, 1.35rem + 1.2vw, 2.2rem);

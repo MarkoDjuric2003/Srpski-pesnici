@@ -1,0 +1,446 @@
+---
+/**
+ * Nebo pesnika (početna): svaki pesnik je zvezda, svaka epoha sazvežđe.
+ * Zvezde idu sleva nadesno po godini rođenja; linije sazvežđa vežu pesnika sa najbližim
+ * starijim pesnikom iste epohe. Mišem se osvetljava deo neba, klik na zvezdu otvara
+ * karticu sa stihom. Bez JavaScript-a zvezde su obične veze ka stranicama pesnika.
+ */
+import { getCollection } from 'astro:content';
+import { klijentPodaci, kljucPesme } from '../lib/klijent-podaci';
+import { u } from '../lib/url';
+
+const kp = await klijentPodaci();
+const svePesme = (await getCollection('pesme')).filter((e) => !e.data.bez_teksta).sort((a, b) => kljucPesme(a).localeCompare(kljucPesme(b)));
+
+const SIRINA = 1200;
+const VISINA = 560;
+// Redosled po godini rođenja: zvezde su ravnomerno raspoređene sleva nadesno.
+const redosled = new Map([...kp.pesnici].sort((a, b) => a.od - b.od || a.id.localeCompare(b.id)).map((p, i) => [p.id, i]));
+const N = kp.pesnici.length;
+// Visina „pojasa“ svake epohe na nebu (0 = vrh), da se sazvežđa ne stope.
+const POJAS: Record<string, number> = {
+  barok: 0.42,
+  prosvetiteljstvo: 0.62,
+  klasicizam: 0.34,
+  romantizam: 0.56,
+  realizam: 0.36,
+  moderna: 0.64,
+  avangarda: 0.4,
+};
+function hes(t: string): number {
+  let h = 2166136261;
+  for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619) >>> 0;
+  return h;
+}
+const brojPesama = new Map<string, number>();
+for (const s of kp.pesme) brojPesama.set(s.p, (brojPesama.get(s.p) ?? 0) + 1);
+const epohaPo = new Map(kp.epohe.map((e) => [e.id, e]));
+
+const zvezde = kp.pesnici.map((p) => {
+  const h = hes(p.id);
+  const x = 50 + (redosled.get(p.id)! / (N - 1)) * (SIRINA - 100) + ((h % 17) - 8);
+  const y = (POJAS[p.e] ?? 0.5) * VISINA + (((h >> 5) % 181) - 90) * 1.2;
+  const pesma = svePesme.find((e) => e.data.pesnik.id === p.id);
+  const stihovi = (pesma?.body ?? '').split('\n').map((r) => r.trim()).filter(Boolean).slice(0, 2);
+  const n = brojPesama.get(p.id) ?? 0;
+  return {
+    p,
+    x: Math.round(x),
+    y: Math.round(Math.max(40, Math.min(VISINA - 40, y))),
+    r: 4 + Math.min(n, 6) * 0.9,
+    boja: epohaPo.get(p.e)?.boja ?? '#c4a04e',
+    epoha: epohaPo.get(p.e)?.naziv ?? '',
+    n,
+    pesma: pesma ? { href: u(`/pesme/${kljucPesme(pesma)}/`), naslov: pesma.data.naslov, stihovi } : null,
+    treptaj: ((h >> 9) % 40) / 10,
+  };
+});
+
+// Sazvežđa: svaka zvezda se veže za najbližu stariju zvezdu iste epohe.
+const linije: { epoha: string; d: string; i: number }[] = [];
+const sazvezdja = kp.epohe.map((e, ei) => {
+  const z = zvezde.filter((s) => s.p.e === e.id).sort((a, b) => a.p.od - b.p.od);
+  z.forEach((s, i) => {
+    if (i === 0) return;
+    let najbliza = z[0];
+    let min = Infinity;
+    for (const t of z.slice(0, i)) {
+      const dd = (t.x - s.x) ** 2 + (t.y - s.y) ** 2;
+      if (dd < min) {
+        min = dd;
+        najbliza = t;
+      }
+    }
+    linije.push({ epoha: e.id, d: `M${najbliza.x} ${najbliza.y} L${s.x} ${s.y}`, i: linije.length });
+  });
+  const cx = z.reduce((a, s) => a + s.x, 0) / Math.max(z.length, 1);
+  const cy = z.reduce((a, s) => a + s.y, 0) / Math.max(z.length, 1);
+  const minY = Math.min(...z.map((s) => s.y));
+  const maxY = Math.max(...z.map((s) => s.y));
+  // Naziv sazvežđa naizmenično iznad i ispod, da se susedni ne preklope.
+  const natpisY = ei % 2 ? Math.min(VISINA - 6, maxY + 40) : Math.max(24, minY - 28);
+  return { e, cx: Math.round(cx), cy: Math.round(cy), natpisY, sirina: Math.max(...z.map((s) => s.x)) - Math.min(...z.map((s) => s.x)) };
+});
+// Zvezda sa četiri kraka (ne krug), poluprečnika r.
+const krak = (r: number) => `M0 ${-r * 1.9} C ${r * 0.25} ${-r * 0.35}, ${r * 0.35} ${-r * 0.25}, ${r * 1.9} 0 C ${r * 0.35} ${r * 0.25}, ${r * 0.25} ${r * 0.35}, 0 ${r * 1.9} C ${-r * 0.25} ${r * 0.35}, ${-r * 0.35} ${r * 0.25}, ${-r * 1.9} 0 C ${-r * 0.35} ${-r * 0.25}, ${-r * 0.25} ${-r * 0.35}, 0 ${-r * 1.9} Z`;
+// Sitne pozadinske zvezde, uvek iste.
+const prasina = Array.from({ length: 90 }, (_, i) => {
+  const h = hes('z' + i);
+  return { x: h % SIRINA, y: (h >> 11) % VISINA, r: 0.6 + ((h >> 3) % 10) / 10, o: 0.25 + ((h >> 7) % 50) / 100 };
+});
+---
+
+<section class="nebo" aria-labelledby="nebo-naslov" data-nebo>
+  <div class="nebo__boje" aria-hidden="true">
+    <svg viewBox={`0 0 ${SIRINA} ${VISINA}`} preserveAspectRatio="xMidYMid slice" focusable="false">
+      <g filter="url(#akvarel)">
+        {sazvezdja.map((s) => <ellipse cx={s.cx} cy={s.cy} rx={Math.max(90, s.sirina / 2 + 60)} ry="120" style={`fill: ${s.e.boja}`} class="nebo__oblak" />)}
+      </g>
+    </svg>
+  </div>
+  <div class="nebo__svetlo" aria-hidden="true"></div>
+
+  <div class="nebo__uvod">
+    <p class="nebo__nadnaslov">Српска поезија од барока до авангарде</p>
+    <h1 id="nebo-naslov">Небо песника</h1>
+    <p class="nebo__pomoc">
+      {kp.pesnici.length} песника, {kp.epohe.length} сазвежђа. <span class="samo-racunar">Пређите мишем преко неба и кликните на звезду.</span><span class="samo-telefon">Додирните звезду.</span>
+    </p>
+  </div>
+
+  <div class="nebo__skrol">
+  <svg class="nebo__platno" viewBox={`0 0 ${SIRINA} ${VISINA}`} preserveAspectRatio="xMidYMid meet" role="group" aria-label="Песници као звезде, по епохама">
+    <g class="nebo__prasina" aria-hidden="true">
+      {prasina.map((z) => <circle cx={z.x} cy={z.y} r={z.r} style={`opacity: ${z.o}`} />)}
+    </g>
+    <g class="nebo__linije" aria-hidden="true">
+      {linije.map((l) => <path d={l.d} pathLength="1" data-epoha={l.epoha} style={`--i: ${l.i}`} />)}
+    </g>
+    <g class="nebo__natpisi" aria-hidden="true">
+      {sazvezdja.map((s) => <text x={s.cx} y={s.natpisY} data-epoha={s.e.id} text-anchor="middle">{s.e.naziv}</text>)}
+    </g>
+    <g class="nebo__zvezde">
+      {
+        zvezde.map((z) => (
+          <a
+            href={u(`/pesnici/${z.p.id}/`)}
+            class="zvezda"
+            transform={`translate(${z.x} ${z.y})`}
+            data-epoha={z.p.e}
+            data-id={z.p.id}
+            aria-label={`${z.p.ime}, ${z.p.odT}–${z.p.doT}, ${z.epoha}`}
+            style={`--boja-epohe: ${z.boja}; --treptaj: ${z.treptaj}s; --kasnjenje: ${(((z.x - 50) / (SIRINA - 100)) * 2.2).toFixed(2)}s`}
+          >
+            <circle r="18" class="zvezda__meta" />
+            <circle r={z.r * 2.6} class="zvezda__sjaj" />
+            <path d={krak(z.r)} class="zvezda__oblik" />
+            <text y={-z.r * 2.4 - 6} text-anchor="middle" class="zvezda__ime">{z.p.kratko}</text>
+          </a>
+        ))
+      }
+    </g>
+  </svg>
+  </div>
+
+  <div class="nebo__kartica kartica" id="nebo-kartica" hidden aria-live="polite"></div>
+
+  <svg class="nebo__ivica" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path d="M0 40 L0 22 C 80 10, 160 30, 260 18 S 420 6, 520 20 S 700 34, 800 18 S 980 6, 1060 20 S 1160 28, 1200 16 L1200 40 Z" />
+  </svg>
+
+  <script type="application/json" id="nebo-podaci" set:html={JSON.stringify(Object.fromEntries(zvezde.map((z) => [z.p.id, { i: z.p.ime, g: `${z.p.odT}–${z.p.doT}`, e: z.epoha, n: z.n, h: u(`/pesnici/${z.p.id}/`), p: z.pesma }]))).replace(/</g, '\\u003c')} />
+</section>
+
+<style>
+  .nebo {
+    position: relative;
+    isolation: isolate;
+    /* Preko cele širine prozora, i kad je sadržaj uži. */
+    width: 100vw;
+    margin: -2rem calc(50% - 50vw) 2.5rem;
+    min-height: min(82vh, 760px);
+    display: grid;
+    overflow: hidden;
+    color: #f4ead2;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% 110%, #4a3d4f 0, transparent 70%),
+      linear-gradient(175deg, #18202f 0%, #222b3d 45%, #2e2f42 80%, #3a3343 100%);
+  }
+  .nebo__boje,
+  .nebo__svetlo {
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+  }
+  .nebo__boje svg {
+    width: 100%;
+    height: 100%;
+  }
+  .nebo__oblak {
+    opacity: 0.17;
+    transition: opacity 0.8s ease;
+  }
+  /* Fenjer koji prati miš. */
+  .nebo__svetlo {
+    z-index: 1;
+    background: radial-gradient(circle 220px at var(--mx, -400px) var(--my, -400px), rgb(255 236 190 / 16%), rgb(255 236 190 / 5%) 55%, transparent 100%);
+    mix-blend-mode: screen;
+  }
+  .nebo__uvod {
+    position: relative;
+    z-index: 3;
+    align-self: start;
+    max-width: var(--sirina-sadrzaja);
+    width: 100%;
+    margin: 0 auto;
+    padding: 2.2rem 1.5rem 0;
+    pointer-events: none;
+  }
+  .nebo__nadnaslov {
+    margin: 0;
+    font: italic 500 1.05rem var(--font-tekst);
+    color: #d9c9a6;
+  }
+  .nebo h1 {
+    margin: 0.1rem 0 0.3rem;
+    font: 700 clamp(3rem, 7vw, 5.2rem)/1 var(--font-rukopis);
+    color: #f6ecd4;
+    text-shadow: 0 2px 18px rgb(0 0 0 / 35%);
+  }
+  .nebo h1::after {
+    display: none;
+  }
+  .nebo__pomoc {
+    margin: 0;
+    color: #cdbf9f;
+    font-style: italic;
+  }
+  .nebo__skrol {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+  }
+  .nebo__platno {
+    display: block;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    padding: 12.5rem 2rem 3rem;
+  }
+  .nebo__prasina circle {
+    fill: #f4e6c4;
+  }
+  .nebo__linije path {
+    fill: none;
+    stroke: #eadbb6;
+    stroke-width: 1;
+    stroke-linecap: round;
+    opacity: 0.28;
+    stroke-dasharray: 1 1;
+    stroke-dashoffset: 0;
+    transition:
+      opacity 0.6s ease,
+      stroke-width 0.6s ease;
+  }
+  .nebo__linije path.svetli {
+    opacity: 0.85;
+    stroke-width: 1.4;
+  }
+  .nebo__natpisi text {
+    font: 600 22px var(--font-rukopis);
+    fill: #e9d9b2;
+    opacity: 0.45;
+    transition: opacity 0.6s ease;
+  }
+  .nebo__natpisi text.svetli {
+    opacity: 0.95;
+  }
+  .zvezda {
+    cursor: pointer;
+    outline: none;
+  }
+  .zvezda__meta {
+    fill: transparent;
+  }
+  .zvezda__sjaj {
+    pointer-events: none;
+    fill: color-mix(in srgb, var(--boja-epohe) 60%, #fff3d6);
+    opacity: 0.18;
+    transition:
+      opacity 0.4s ease,
+      transform 0.4s ease;
+  }
+  .zvezda__oblik {
+    fill: #fbf1d8;
+    stroke: color-mix(in srgb, var(--boja-epohe) 70%, #fff);
+    stroke-width: 0.8;
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: treptaj 4s ease-in-out var(--treptaj, 0s) infinite;
+    transition: transform 0.35s ease;
+  }
+  .zvezda__ime {
+    font: italic 500 15px var(--font-tekst);
+    fill: #f6ecd4;
+    opacity: 0;
+    transition: opacity 0.35s ease;
+    pointer-events: none;
+    paint-order: stroke;
+    stroke: rgb(24 32 47 / 70%);
+    stroke-width: 3px;
+  }
+  .zvezda.blizu .zvezda__ime,
+  .zvezda:focus-visible .zvezda__ime,
+  .zvezda.izabrana .zvezda__ime {
+    opacity: 1;
+  }
+  .zvezda.blizu .zvezda__sjaj,
+  .zvezda:hover .zvezda__sjaj,
+  .zvezda:focus-visible .zvezda__sjaj,
+  .zvezda.izabrana .zvezda__sjaj {
+    opacity: 0.55;
+  }
+  .zvezda:hover .zvezda__oblik,
+  .zvezda:focus-visible .zvezda__oblik,
+  .zvezda.izabrana .zvezda__oblik {
+    transform: scale(1.5) rotate(20deg);
+  }
+  .zvezda:focus-visible .zvezda__meta {
+    stroke: #f6ecd4;
+    stroke-width: 1.5;
+    stroke-dasharray: 3 3;
+  }
+  @keyframes treptaj {
+    0%,
+    100% {
+      opacity: 1;
+    }
+    50% {
+      opacity: 0.55;
+    }
+  }
+
+  /* Ulazak: zvezde se pale redom kroz vreme, pa se iscrtaju sazvežđa. */
+  .nebo.pali .zvezda {
+    animation: upali 0.9s ease both;
+    animation-delay: var(--kasnjenje);
+  }
+  .nebo.pali .nebo__linije path {
+    animation: iscrtaj-nebo 1.4s ease-in-out both;
+    animation-delay: calc(2.2s + var(--i) * 18ms);
+  }
+  @keyframes upali {
+    from {
+      opacity: 0;
+    }
+  }
+  @keyframes iscrtaj-nebo {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+
+  .nebo__kartica {
+    position: absolute;
+    z-index: 4;
+    left: max(1.5rem, calc(50% - var(--sirina-sadrzaja) / 2 + 1.5rem));
+    bottom: 3.2rem;
+    width: min(380px, calc(100% - 3rem));
+    padding: 1.1rem 1.3rem 1rem;
+    color: var(--mastilo);
+    box-shadow: 0 10px 40px rgb(0 0 0 / 35%);
+    background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #f8f0dd;
+  }
+  .nebo__kartica :global(h2) {
+    margin: 0;
+    font-size: 1.5rem;
+  }
+  .nebo__kartica :global(h2::after) {
+    display: none;
+  }
+  .nebo__kartica :global(.nk-opis) {
+    margin: 0.1rem 0 0.6rem;
+    color: var(--priguseno);
+    font-size: 0.95rem;
+  }
+  .nebo__kartica :global(.nk-stih) {
+    margin: 0 0 0.7rem;
+    font-style: italic;
+    font-size: 1.1rem;
+    line-height: 1.5;
+  }
+  .nebo__kartica :global(.nk-veze) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.2rem;
+    margin: 0;
+  }
+  .nebo__kartica :global(.nk-zatvori) {
+    position: absolute;
+    top: 0.3rem;
+    right: 0.3rem;
+    width: 40px;
+    height: 40px;
+    border: 0;
+    background: none;
+    font-size: 1.4rem;
+    color: var(--priguseno);
+    cursor: pointer;
+  }
+  .nebo__ivica {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -1px;
+    z-index: 3;
+    width: 100%;
+    height: 40px;
+    max-width: none;
+    fill: var(--papir);
+  }
+
+  @media (max-width: 767px) {
+    .nebo {
+      margin-top: -1.25rem;
+      min-height: 0;
+      grid-template-rows: auto auto;
+    }
+    .nebo__uvod {
+      padding: 1.4rem 7.5rem 0 1rem;
+    }
+    /* Na telefonu nebo je šire od ekrana i prevlači se vodoravno. */
+    .nebo__skrol {
+      position: relative;
+      inset: auto;
+      overflow-x: auto;
+      overscroll-behavior-x: contain;
+      scrollbar-width: none;
+    }
+    .nebo__platno {
+      width: 980px;
+      height: auto;
+      padding: 0 0 2.5rem;
+    }
+    .nebo__natpisi text {
+      font-size: 28px;
+    }
+    .nebo__kartica {
+      position: fixed;
+      left: 0.75rem;
+      right: 0.75rem;
+      bottom: calc(var(--visina-trake) + 0.75rem + env(safe-area-inset-bottom));
+      width: auto;
+      z-index: 900;
+    }
+    .nebo__svetlo {
+      display: none;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .zvezda__oblik,
+    .nebo.pali .zvezda,
+    .nebo.pali .nebo__linije path {
+      animation: none;
+    }
+  }
+</style>
