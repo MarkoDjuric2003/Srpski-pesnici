@@ -3,6 +3,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Osnova from '../../../layouts/Osnova.astro';
 import Stihovi from '../../../components/Stihovi.astro';
+import { motivPesme } from '../../../lib/crtez';
 import EpohaOznaka from '../../../components/EpohaOznaka.astro';
 import { ucitajOsnovu } from '../../../lib/podaci';
 import { klijentPodaci, kljucPesme } from '../../../lib/klijent-podaci';
@@ -61,6 +62,7 @@ const upit = (f: Parameters<typeof uParametre>[0]) => u('/pesme/') + uParametre(
   opis={opis}
   boja={(epohaPesme ?? p.epohaPodaci).boja}
   jacina={0.5}
+  crtez={{ motiv: motivPesme(d.teme[0]?.id), boja: (epohaPesme ?? p.epohaPodaci).boja, boja2: 'var(--akvarel-oker)', jacina: 0.5 }}
 >
   <div class="pesma">
     <div class="pesma__glavno">

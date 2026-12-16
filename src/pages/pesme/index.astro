@@ -34,7 +34,7 @@ const pesniciPoEpohi = kp.epohe
   .filter((x) => x.pesnici.length);
 ---
 
-<Osnova naslov="Песме" naslovStrane="Претрага" opis="Претрага песама по наслову, песнику или стиху, са филтерима по епохи, теми, расположењу и врсти.">
+<Osnova naslov="Песме" naslovStrane="Претрага" crtez={{ motiv: 'knjiga', boja: 'var(--akvarel-crvena)', boja2: 'var(--akvarel-oker)', jacina: 0.32 }} opis="Претрага песама по наслову, песнику или стиху, са филтерима по епохи, теми, расположењу и врсти.">
   <PodaciZaKlijent />
   <div class="pretraga" data-stihovi={u('/podaci/stihovi.json')}>
     <form class="polje" role="search" action={u('/pesme/')} method="get">
@@ -371,16 +371,17 @@ const pesniciPoEpohi = kp.epohe
   .rezultat a {
     display: block;
     padding: 0.8rem 1.1rem 0.85rem;
-    background: var(--kartica);
-    border: 1px solid var(--linija);
-    border-left: 5px solid var(--boja-epohe);
+    /* Potez akvarela u boji epohe sa leve strane, umesto pune trake. */
+    background:
+      linear-gradient(90deg, color-mix(in srgb, var(--boja-epohe) 22%, transparent) 0, color-mix(in srgb, var(--boja-epohe) 8%, transparent) 14%, transparent 34%),
+      color-mix(in srgb, var(--kartica) 88%, transparent);
+    border: var(--ivica-rucno);
     border-radius: var(--r-srednje);
     color: var(--mastilo);
     text-decoration: none;
   }
   .rezultat a:hover {
-    border-color: var(--priguseno);
-    border-left-color: var(--boja-epohe);
+    border-color: var(--sepija);
     box-shadow: var(--senka);
   }
   .rezultat__naslov {

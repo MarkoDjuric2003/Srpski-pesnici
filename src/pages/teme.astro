@@ -45,7 +45,7 @@ const grupe = [
 ];
 ---
 
-<Osnova naslov="Теме, расположења и врсте" naslovStrane="Теме и расположења" opis="Теме, расположења и врсте српске поезије: шта значе, по чему се препознају и примери песама.">
+<Osnova naslov="Теме, расположења и врсте" crtez={{ motiv: 'grana', boja: 'var(--akvarel-zelena)', boja2: 'var(--akvarel-oker)' }} naslovStrane="Теме и расположења" opis="Теме, расположења и врсте српске поезије: шта значе, по чему се препознају и примери песама.">
   <nav class="skok" aria-label="На овој страни">
     {grupe.map((g) => <a href={`#${g.id}`}>{g.naslov}</a>)}
   </nav>

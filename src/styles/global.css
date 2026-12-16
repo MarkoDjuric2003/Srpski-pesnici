@@ -289,12 +289,20 @@ main h2.ceka {
   opacity: 1;
   transform: none;
 }
-.crtez.ceka [pathLength] {
-  stroke-dasharray: 1;
-  transition: stroke-dashoffset 2s ease-in-out;
-}
-.crtez.ceka:not(.vidljivo) [pathLength] {
+.crtez.ceka :is(path, circle) {
+  stroke-dasharray: 1 1;
   stroke-dashoffset: 1;
+}
+.crtez.ceka.vidljivo :is(path, circle) {
+  animation: iscrtaj 2s ease-in-out forwards;
+}
+@keyframes iscrtaj {
+  from {
+    stroke-dashoffset: 1;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
 }
 
 /* ---------- Prelaz između strana ----------
@@ -337,4 +345,13 @@ main h2.ceka {
     transform: none;
     filter: none;
   }
+}
+
+/* Mapa kao stara karta: pločice u sepiji, prigušene. */
+.leaflet-tile-pane {
+  filter: sepia(0.55) saturate(0.7) brightness(1.03) contrast(0.92);
+}
+.leaflet-container {
+  font-family: var(--font-grafikon);
+  background: var(--povrsina-2);
 }

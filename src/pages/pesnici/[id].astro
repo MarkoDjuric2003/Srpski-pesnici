@@ -1,6 +1,7 @@
 ---
 import Osnova from '../../layouts/Osnova.astro';
 import Portret from '../../components/Portret.astro';
+import Crtez from '../../components/Crtez.astro';
 import EpohaOznaka from '../../components/EpohaOznaka.astro';
 import MiniLinija from '../../components/MiniLinija.astro';
 import { ucitajOsnovu, type Pesnik } from '../../lib/podaci';
@@ -92,6 +93,7 @@ const nazivIzvora = (url: string) =>
           {p.pravac && p.pravac.split(/,\s*/).map((x) => <span class="oznaka">{x}</span>)}
         </p>
       </div>
+      <Crtez motiv="pejzaz" boja={p.epohaPodaci.boja} boja2="var(--akvarel-oker)" jacina={0.4} klasa="pesnik__crtez" />
     </header>
 
     <p class="pesnik__bio">{p.biografija}</p>
@@ -227,6 +229,12 @@ const nazivIzvora = (url: string) =>
     align-items: flex-start;
     margin-bottom: 1.5rem;
   }
+  .pesnik__glava :global(.pesnik__crtez) {
+    width: 200px;
+    height: auto;
+    margin-left: auto;
+    flex: none;
+  }
   .pesnik__naslov {
     min-width: 0;
   }
@@ -335,6 +343,9 @@ const nazivIzvora = (url: string) =>
   @media (max-width: 767px) {
     .pesnik__glava {
       gap: 1rem;
+    }
+    .pesnik__glava :global(.pesnik__crtez) {
+      display: none;
     }
     .pesnik__naslov h1 {
       font-size: 1.75rem;

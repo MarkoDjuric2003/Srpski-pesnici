@@ -4,6 +4,7 @@
  * Telefon (i bez JavaScript-a): spisak po epohama sa malim trakama na zajedničkoj skali.
  */
 import Osnova from '../layouts/Osnova.astro';
+import Crtez from '../components/Crtez.astro';
 import PodaciZaKlijent from '../components/PodaciZaKlijent.astro';
 import { klijentPodaci } from '../lib/klijent-podaci';
 import { u } from '../lib/url';
@@ -74,6 +75,7 @@ const temeUPesmama = kp.teme.filter((t) => kp.pesme.some((s) => s.t.includes(t.i
         <a class="dugme" id="veza-mapa" href={u('/mapa/')}>Прикажи на мапи</a>
         <a class="dugme" id="veza-pesme" href={u('/pesme/')}>Прикажи песме</a>
       </div>
+      <Crtez motiv="sat" boja="var(--akvarel-plava)" boja2="var(--akvarel-oker)" jacina={0.32} klasa="linija__crtez samo-racunar-tablet" />
     </aside>
 
     <section class="linija__platno" aria-label="Песници на временској линији">
@@ -587,5 +589,10 @@ const temeUPesmama = kp.teme.filter((t) => kp.pesme.some((s) => s.t.includes(t.i
       padding: 0 0.5rem;
       font-size: 0.92rem;
     }
+  }
+  .linija__filteri :global(.linija__crtez) {
+    width: 120px;
+    height: auto;
+    margin: 1.5rem auto 0;
   }
 </style>

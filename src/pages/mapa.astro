@@ -4,6 +4,7 @@
  * Veličina kruga je broj pesnika (ili pesama); klik otvara spisak. Stanje je u URL-u.
  */
 import Osnova from '../layouts/Osnova.astro';
+import Crtez from '../components/Crtez.astro';
 import PodaciZaKlijent from '../components/PodaciZaKlijent.astro';
 import { klijentPodaci } from '../lib/klijent-podaci';
 import { u } from '../lib/url';
@@ -56,6 +57,7 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     <section class="mapa__glavno" aria-label="Мапа">
       <div class="mapa__okvir">
         <div id="mapa" class="mapa" role="application" aria-label="Мапа места; за списак места користите списак поред мапе."></div>
+        <Crtez motiv="kompas" boja="var(--akvarel-crvena)" boja2="var(--akvarel-oker)" jacina={0.35} klasa="mapa__kompas" />
         <div class="van-okvira" id="van-okvira" aria-label="Места ван приказа"></div>
         <div class="mesto-kartica kartica" id="mesto-kartica" hidden role="region" aria-live="polite"></div>
         <noscript><p class="bez-js">За мапу је потребан JavaScript. Сва места су на списку.</p></noscript>
@@ -193,12 +195,21 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
   .mapa__glavno {
     min-width: 0;
   }
+  .mapa__okvir :global(.mapa__kompas) {
+    position: absolute;
+    left: 14px;
+    bottom: 14px;
+    width: 96px;
+    height: auto;
+    z-index: 450;
+    pointer-events: none;
+  }
   .mapa__okvir {
     position: relative;
     height: clamp(460px, calc(100vh - var(--visina-zaglavlja) - 8rem), 900px);
     border-radius: var(--r-srednje);
     overflow: hidden;
-    border: 1px solid var(--linija);
+    border: var(--ivica-rucno);
     background: var(--povrsina-2);
   }
   .mapa {

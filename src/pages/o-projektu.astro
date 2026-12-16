@@ -22,7 +22,7 @@ const grupeIzb = [...new Set(izbaceni.map((p) => razlog(p.razlog)))]
   .sort((a, b) => b.pesnici.length - a.pesnici.length);
 ---
 
-<Osnova naslov="О пројекту" opis="Циљ пројекта, избор песника и песама, класификација, извори и лиценце.">
+<Osnova naslov="О пројекту" crtez={{ motiv: 'pero', boja: 'var(--akvarel-plava)', boja2: 'var(--akvarel-oker)' }} opis="Циљ пројекта, избор песника и песама, класификација, извори и лиценце.">
   <article class="o-projektu">
     <section>
       <h2>Циљ</h2>

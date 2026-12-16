@@ -15,7 +15,7 @@ const pesniciPoEpohi = kp.epohe
   .filter((x) => x.pesnici.length);
 ---
 
-<Osnova naslov="Квиз" opis="Квиз о српској поезији: ко је написао песму, којој епохи припада песник, допуни стих, где је песник рођен, тема и расположење.">
+<Osnova naslov="Квиз" crtez={{ motiv: 'lira', boja: 'var(--akvarel-crvena)', boja2: 'var(--akvarel-oker)' }} opis="Квиз о српској поезији: ко је написао песму, којој епохи припада песник, допуни стих, где је песник рођен, тема и расположење.">
   <div class="kviz" data-pitanja={u('/podaci/kviz.json')} data-baza-veza={u('/')}>
     <section class="kviz__pocetak kartica" id="pocetak" aria-labelledby="izbor-naslov">
       <h2 id="izbor-naslov">Круг од 10 питања</h2>

@@ -30,9 +30,13 @@ const { ime, boja, portret = null, velicina = 'velika' } = Astro.props;
     display: grid;
     place-items: center;
     flex: none;
-    border: 2px dashed color-mix(in srgb, var(--boja-epohe) 55%, var(--linija));
+    /* Ručno crtan okvir sa akvarelom u boji epohe. */
+    border: 1.5px solid color-mix(in srgb, var(--sepija) 70%, transparent);
     border-radius: var(--r-srednje);
-    background: color-mix(in srgb, var(--boja-epohe) 9%, var(--kartica));
+    background:
+      radial-gradient(ellipse 70% 60% at 40% 40%, color-mix(in srgb, var(--boja-epohe) 28%, transparent), color-mix(in srgb, var(--boja-epohe) 8%, transparent) 70%, transparent),
+      var(--kartica);
+    box-shadow: 3px 3px 0 -1px var(--papir), 3px 3px 0 0 color-mix(in srgb, var(--sepija) 35%, transparent);
     overflow: hidden;
   }
   .portret--velika {
@@ -46,8 +50,8 @@ const { ime, boja, portret = null, velicina = 'velika' } = Astro.props;
     border-radius: var(--r-malo);
   }
   .portret__inicijali {
-    font: 600 2.6rem/1 var(--font-tekst);
-    color: var(--boja-epohe);
+    font: italic 500 2.7rem/1 var(--font-tekst);
+    color: color-mix(in srgb, var(--boja-epohe) 75%, var(--mastilo));
     letter-spacing: 0.02em;
   }
   .portret--mala .portret__inicijali {

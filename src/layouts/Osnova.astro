@@ -17,6 +17,7 @@ import Zaglavlje from '../components/Zaglavlje.astro';
 import DonjaTraka from '../components/DonjaTraka.astro';
 import PrekidacPisma from '../components/PrekidacPisma.astro';
 import Ikonica from '../components/Ikonica.astro';
+import Crtez, { type Motiv } from '../components/Crtez.astro';
 import { u } from '../lib/url';
 import garamondTekst from '@fontsource/eb-garamond/files/eb-garamond-cyrillic-400-normal.woff2?url';
 import garamondNaslov from '@fontsource/eb-garamond/files/eb-garamond-cyrillic-500-normal.woff2?url';
@@ -45,6 +46,8 @@ interface Props {
   boja?: string;
   /** Jačina mrlje: 0 = bez mrlje, ~0.3 prigušeno, ~0.55 jako. */
   jacina?: number;
+  /** Crtež perom i akvarelom desno od naslova. */
+  crtez?: { motiv: Motiv; boja?: string; boja2?: string; jacina?: number };
 }
 
 const {
@@ -60,6 +63,7 @@ const {
   mapa = false,
   boja = 'var(--akvarel-oker)',
   jacina = 0.32,
+  crtez,
 } = Astro.props;
 
 const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov} · Српска поезија`;
@@ -121,7 +125,8 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     <main id="sadrzaj" class:list={['sadrzaj', { 'sadrzaj--siroko': siroko }]} tabindex="-1">
       {
         !bezZaglavljaStrane && (
-          <header class:list={['glava-strane', { 'glava-strane--sopstveni': sopstveniNaslov }]}>
+          <header class:list={['glava-strane', { 'glava-strane--sopstveni': sopstveniNaslov, 'glava-strane--crtez': crtez }]}>
+            {crtez && <Crtez {...crtez} klasa="glava-strane__crtez" />}
             {!sopstveniNaslov && jacina > 0 && (
               <svg class="mrlja glava-strane__mrlja" viewBox="0 0 480 220" aria-hidden="true" focusable="false" style={`--boja-mrlje: ${boja}; --jacina: ${jacina}`}>
                 <g filter="url(#akvarel)">
@@ -202,6 +207,19 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     width: min(34rem, 120%);
     height: auto;
   }
+  .glava-strane :global(.glava-strane__crtez) {
+    position: absolute;
+    right: 0;
+    top: -0.5rem;
+    width: 190px;
+    height: auto;
+  }
+  .glava-strane--crtez {
+    min-height: 150px;
+  }
+  .glava-strane--crtez h1 {
+    padding-right: 13rem;
+  }
   .glava-strane__red {
     display: flex;
     align-items: flex-start;
@@ -259,6 +277,16 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
   }
 
   @media (max-width: 767px) {
+    .glava-strane :global(.glava-strane__crtez) {
+      top: 3.4rem;
+      width: 92px;
+    }
+    .glava-strane--crtez {
+      min-height: 0;
+    }
+    .glava-strane--crtez h1 {
+      padding-right: 6rem;
+    }
     .sadrzaj {
       padding: 1.25rem 1rem 2rem;
     }

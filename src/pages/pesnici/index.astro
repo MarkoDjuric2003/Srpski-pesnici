@@ -12,9 +12,9 @@ const grupe = redEpoha
   .filter((g) => g.lista.length > 0);
 ---
 
-<Osnova naslov="Песници" naslovStrane={`Песници (${pesnici.length})`}>
+<Osnova naslov="Песници" naslovStrane={`Песници (${pesnici.length})`} crtez={{ motiv: 'pero', boja: 'var(--akvarel-zelena)', boja2: 'var(--akvarel-oker)' }}>
   <p class="uvod">
-    Песници од барока до авангарде, по епохама и по години рођења. Временска линија са свим песницима стиже у фази 4.
+    Песници од барока до авангарде, по епохама и по години рођења.
   </p>
 
   <nav class="skok" aria-label="Епохе">
@@ -72,17 +72,12 @@ const grupe = redEpoha
     margin-bottom: 2rem;
     scroll-margin-top: calc(var(--visina-zaglavlja) + 1rem);
   }
+  /* Naziv epohe na potezu akvarela u njenoj boji. */
   .grupa h2 {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-  }
-  .grupa h2::before {
-    content: '';
-    width: 14px;
-    height: 14px;
-    border-radius: 50%;
-    background: var(--boja-epohe);
+    display: inline-block;
+    padding: 0.1em 0.9em 0.15em 0.5em;
+    margin-left: -0.5em;
+    background: radial-gradient(ellipse 58% 55% at 42% 55%, color-mix(in srgb, var(--boja-epohe) 30%, transparent) 0 50%, color-mix(in srgb, var(--boja-epohe) 10%, transparent) 72%, transparent 100%);
   }
   .lista {
     display: grid;

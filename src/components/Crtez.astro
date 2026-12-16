@@ -1,0 +1,242 @@
+---
+/**
+ * Crtež perom sa akvarelom (stil E). Linije se iscrtaju, a boja se razlije kad crtež dođe na ekran
+ * (klase .crtez i .mrlja, vidi scripts/otkrivanje.ts). Filteri #akvarel i #ruka su u Osnova.astro.
+ * Boja je obično boja epohe ili mirna akvarel boja; jačina određuje koliko je boja izražena.
+ */
+export type Motiv = 'manastir' | 'pejzaz' | 'grana' | 'pero' | 'knjiga' | 'kompas' | 'sat' | 'lira';
+
+interface Props {
+  motiv: Motiv;
+  /** Glavna boja mrlje. */
+  boja?: string;
+  /** Druga boja (nebo, pozadina). */
+  boja2?: string;
+  /** 0,2 = jedva, 0,35 = prigušeno, 0,55 = jako. */
+  jacina?: number;
+  klasa?: string;
+}
+const {
+  motiv,
+  boja = 'var(--akvarel-zelena)',
+  boja2 = 'var(--akvarel-oker)',
+  jacina = 0.38,
+  klasa,
+} = Astro.props;
+const stil = `--c1: ${boja}; --c2: ${boja2}; --j: ${jacina}`;
+---
+
+<svg class:list={['crtez-e', 'mrlja', 'crtez', klasa]} viewBox="0 0 240 200" aria-hidden="true" focusable="false" style={stil}>
+  <g filter="url(#akvarel)">
+    <g class="mrlja__boja">
+      {
+        motiv === 'manastir' && (
+          <>
+            <ellipse cx="128" cy="62" rx="100" ry="52" class="b2" />
+            <ellipse cx="120" cy="170" rx="118" ry="18" class="b1" />
+            <ellipse cx="120" cy="58" rx="22" ry="18" class="b3" />
+            <rect x="52" y="112" width="128" height="58" class="b2 slabo" />
+          </>
+        )
+      }
+      {
+        motiv === 'pejzaz' && (
+          <>
+            <ellipse cx="150" cy="52" rx="34" ry="30" class="b2" />
+            <ellipse cx="120" cy="140" rx="118" ry="40" class="b1" />
+            <ellipse cx="62" cy="96" rx="30" ry="40" class="b1 slabo" />
+          </>
+        )
+      }
+      {
+        motiv === 'grana' && (
+          <>
+            <path d="M74 66 C 34 40, 44 4, 76 14 C 106 4, 118 40, 74 66 Z" class="b1" />
+            <path d="M160 108 C 118 84, 124 44, 158 52 C 190 42, 206 84, 160 108 Z" class="b1" />
+            <path d="M104 164 C 64 136, 72 96, 106 104 C 138 94, 152 134, 104 164 Z" class="b1 slabo" />
+            <ellipse cx="184" cy="160" rx="30" ry="16" class="b2" />
+          </>
+        )
+      }
+      {
+        motiv === 'pero' && (
+          <>
+            <path d="M150 20 C 190 30, 196 70, 150 120 C 140 90, 136 50, 150 20 Z" class="b1" />
+            <ellipse cx="88" cy="160" rx="46" ry="24" class="b2" />
+          </>
+        )
+      }
+      {
+        motiv === 'knjiga' && (
+          <>
+            <ellipse cx="120" cy="104" rx="108" ry="56" class="b2" />
+            <ellipse cx="170" cy="70" rx="40" ry="26" class="b1" />
+          </>
+        )
+      }
+      {
+        motiv === 'kompas' && (
+          <>
+            <circle cx="120" cy="100" r="78" class="b2" />
+            <path d="M120 30 L 134 100 L 120 170 L 106 100 Z" class="b1" />
+          </>
+        )
+      }
+      {
+        motiv === 'sat' && (
+          <>
+            <ellipse cx="120" cy="100" rx="70" ry="86" class="b2" />
+            <path d="M96 150 L 144 150 L 120 118 Z" class="b1" />
+          </>
+        )
+      }
+      {
+        motiv === 'lira' && (
+          <>
+            <ellipse cx="120" cy="96" rx="72" ry="80" class="b2" />
+            <ellipse cx="120" cy="170" rx="40" ry="14" class="b1" />
+          </>
+        )
+      }
+    </g>
+  </g>
+  <g filter="url(#ruka)" class="crtez-e__linije">
+    {
+      motiv === 'manastir' && (
+        <>
+          <path pathLength="1" d="M40 178 L 200 178" />
+          <path pathLength="1" d="M52 178 L 52 120 L 188 120 L 188 178" />
+          <path pathLength="1" d="M70 120 L 70 96 L 170 96 L 170 120" />
+          <path pathLength="1" d="M92 96 L 92 74 L 148 74 L 148 96" />
+          <path pathLength="1" d="M92 74 Q 120 30 148 74" />
+          <path pathLength="1" d="M120 40 L 120 26 M114 31 L 126 31" />
+          <path pathLength="1" d="M70 96 Q 82 78 94 96 M146 96 Q 158 78 170 96" />
+          <path pathLength="1" d="M52 120 Q 64 106 76 120 M164 120 Q 176 106 188 120" />
+          <path pathLength="1" d="M110 178 L 110 148 Q 120 136 130 148 L 130 178" />
+          <path pathLength="1" d="M64 134 L 64 154 M176 134 L 176 154 M86 134 L 86 154 M154 134 L 154 154" class="tanko" />
+          <path pathLength="1" d="M14 188 C 60 182, 110 192, 150 186 S 210 190, 230 184" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'pejzaz' && (
+        <>
+          <path pathLength="1" d="M8 150 C 50 110, 90 104, 130 132 C 160 112, 196 96, 232 128" />
+          <path pathLength="1" d="M8 176 C 70 162, 150 184, 232 168" class="tanko" />
+          <path pathLength="1" d="M62 140 L 62 96 M62 112 L 48 98 M62 104 L 76 90 M62 124 L 74 114" />
+          <path pathLength="1" d="M62 70 C 40 74, 38 104, 62 110 C 86 104, 84 74, 62 70 Z" />
+          <path pathLength="1" d="M150 30 C 168 30, 176 46, 172 58 C 166 74, 140 76, 132 62 C 124 46, 134 30, 150 30 Z" class="tanko" />
+          <path pathLength="1" d="M180 74 l 10 -4 M194 66 l 10 -4" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'grana' && (
+        <>
+          <path pathLength="1" d="M20 190 C 80 130, 120 90, 220 16" />
+          <path pathLength="1" d="M78 64 C 38 38, 48 2, 80 12 C 110 2, 122 38, 78 64 Z M78 64 L 86 88" />
+          <path pathLength="1" d="M164 106 C 122 82, 128 42, 162 50 C 194 40, 210 82, 164 106 Z M164 106 L 150 118" />
+          <path pathLength="1" d="M108 162 C 68 134, 76 94, 110 102 C 142 92, 156 132, 108 162 Z M108 162 L 100 176" />
+          <path pathLength="1" d="M78 64 L 78 20 M164 106 L 162 58 M108 162 L 110 110" class="tanko" />
+          <path pathLength="1" d="M150 140 C 164 150, 172 156, 178 160" class="tanko" />
+          <circle pathLength="1" cx="176" cy="162" r="6" />
+          <circle pathLength="1" cx="192" cy="156" r="6" />
+          <circle pathLength="1" cx="186" cy="170" r="6" />
+        </>
+      )
+    }
+    {
+      motiv === 'pero' && (
+        <>
+          <path pathLength="1" d="M60 190 L 168 18" />
+          <path pathLength="1" d="M168 18 C 196 40, 188 84, 132 118 M168 18 C 140 30, 118 64, 116 100" />
+          <path pathLength="1" d="M150 50 l -14 4 M144 66 l -16 6 M136 84 l -14 6 M162 46 l 10 10 M156 64 l 12 8" class="tanko" />
+          <path pathLength="1" d="M54 186 C 50 160, 56 148, 64 144 L 112 144 C 120 148, 126 160, 122 186 Z" />
+          <path pathLength="1" d="M70 144 L 70 134 L 106 134 L 106 144" />
+          <path pathLength="1" d="M20 192 C 80 186, 150 196, 220 188" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'knjiga' && (
+        <>
+          <path pathLength="1" d="M120 60 C 96 46, 56 44, 24 54 L 24 160 C 56 150, 96 152, 120 166 C 144 152, 184 150, 216 160 L 216 54 C 184 44, 144 46, 120 60 Z" />
+          <path pathLength="1" d="M120 60 L 120 166" />
+          <path pathLength="1" d="M40 74 C 64 68, 88 70, 106 76 M40 94 C 64 88, 88 90, 106 96 M40 114 C 64 108, 88 110, 106 116 M40 134 C 60 128, 80 130, 96 134" class="tanko" />
+          <path pathLength="1" d="M134 76 C 152 70, 176 68, 200 74 M134 96 C 152 90, 176 88, 200 94 M134 116 C 152 110, 176 108, 200 114" class="tanko" />
+          <path pathLength="1" d="M150 46 C 150 20, 170 10, 186 24" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'kompas' && (
+        <>
+          <circle pathLength="1" cx="120" cy="100" r="70" />
+          <circle pathLength="1" cx="120" cy="100" r="62" class="tanko" />
+          <path pathLength="1" d="M120 24 L 132 100 L 120 176 L 108 100 Z" />
+          <path pathLength="1" d="M44 100 L 120 90 L 196 100 L 120 110 Z" class="tanko" />
+          <path pathLength="1" d="M114 14 L 114 2 L 126 14 L 126 2" />
+        </>
+      )
+    }
+    {
+      motiv === 'sat' && (
+        <>
+          <path pathLength="1" d="M76 22 L 164 22 M76 178 L 164 178" />
+          <path pathLength="1" d="M88 22 C 88 70, 116 82, 116 100 C 116 118, 88 130, 88 178" />
+          <path pathLength="1" d="M152 22 C 152 70, 124 82, 124 100 C 124 118, 152 130, 152 178" />
+          <path pathLength="1" d="M96 172 C 106 150, 134 150, 144 172 M120 104 L 120 150" class="tanko" />
+          <path pathLength="1" d="M80 22 L 80 178 M160 22 L 160 178" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'lira' && (
+        <>
+          <path pathLength="1" d="M84 168 C 62 150, 56 112, 72 84 C 82 66, 74 46, 60 38" />
+          <path pathLength="1" d="M156 168 C 178 150, 184 112, 168 84 C 158 66, 166 46, 180 38" />
+          <path pathLength="1" d="M64 58 L 176 58" />
+          <path pathLength="1" d="M84 168 Q 120 182 156 168" />
+          <path pathLength="1" d="M104 58 L 110 172 M120 58 L 120 174 M136 58 L 130 172" class="tanko" />
+          <circle pathLength="1" cx="60" cy="36" r="4" />
+          <circle pathLength="1" cx="180" cy="36" r="4" />
+        </>
+      )
+    }
+  </g>
+</svg>
+
+<style>
+  .crtez-e {
+    display: block;
+    position: relative;
+    z-index: auto;
+    overflow: visible;
+  }
+  .crtez-e :global(.b1) {
+    fill: var(--c1);
+    opacity: var(--j);
+  }
+  .crtez-e :global(.b2) {
+    fill: var(--c2);
+    opacity: calc(var(--j) * 0.8);
+  }
+  .crtez-e :global(.b3) {
+    fill: var(--akvarel-crvena);
+    opacity: calc(var(--j) * 0.9);
+  }
+  .crtez-e :global(.slabo) {
+    opacity: calc(var(--j) * 0.5);
+  }
+  .crtez-e__linije {
+    fill: none;
+    stroke: var(--sepija);
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .crtez-e__linije :global(.tanko) {
+    stroke-width: 1;
+    opacity: 0.7;
+  }
+</style>

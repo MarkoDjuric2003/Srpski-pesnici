@@ -2,6 +2,7 @@
 import { getCollection } from 'astro:content';
 import Osnova from '../layouts/Osnova.astro';
 import Ikonica from '../components/Ikonica.astro';
+import Crtez from '../components/Crtez.astro';
 import { u } from '../lib/url';
 import { ucitajOsnovu } from '../lib/podaci';
 import { kljucPesme } from '../lib/klijent-podaci';
@@ -53,7 +54,7 @@ const kandidati = svePesme
 const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
 ---
 
-<Osnova naslov="Српска поезија" naslovStrane="Песма дана" nadnaslov=" " opis="Српска поезија од барока до авангарде: песма дана, песници, песме, временска линија, мапа и квиз.">
+<Osnova naslov="Српска поезија" naslovStrane="Песма дана" nadnaslov=" " crtez={{ motiv: 'manastir', boja: 'var(--akvarel-zelena)', boja2: 'var(--akvarel-oker)', jacina: 0.42 }} opis="Српска поезија од барока до авангарде: песма дана, песници, песме, временска линија, мапа и квиз.">
   <div class="pocetna">
     <section class="pesma-dana kartica" aria-labelledby="pd-naslov" id="pesma-dana" style={`--boja-epohe: ${pd.b}`}>
       <h2 id="pd-naslov"><a href={u(`/pesme/${pd.k}/`)} data-pd="veza-naslov">{pd.n}</a></h2>
@@ -73,43 +74,25 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
       <ul class="istrazi__mreza">
         <li>
           <a class="istrazi__kartica kartica" href={u('/linija/')}>
-            <svg viewBox="0 0 100 52" aria-hidden="true" class="istrazi__slika">
-              {epohe.map((e, i) => <rect x={e.x} y={i * 7 + 2} width={e.w} height="4" rx="2" fill={e.boja} />)}
-            </svg>
+            <Crtez motiv="sat" boja="var(--akvarel-plava)" jacina={0.35} klasa="istrazi__slika" />
             <span>Временска линија</span>
           </a>
         </li>
         <li>
           <a class="istrazi__kartica kartica" href={u('/mapa/')}>
-            <svg viewBox="0 0 100 52" aria-hidden="true" class="istrazi__slika">
-              <circle cx="50" cy="16" r="8" fill="#c9877f" />
-              <circle cx="38" cy="10" r="3.5" fill="#c9877f" />
-              <circle cx="22" cy="34" r="6" fill="#c9877f" />
-              <circle cx="36" cy="26" r="2.5" fill="#c9877f" />
-              <circle cx="58" cy="34" r="4" fill="#c9877f" />
-              <circle cx="70" cy="22" r="2.5" fill="#c9877f" />
-            </svg>
+            <Crtez motiv="kompas" boja="var(--akvarel-crvena)" jacina={0.35} klasa="istrazi__slika" />
             <span>Мапа</span>
           </a>
         </li>
         <li>
           <a class="istrazi__kartica kartica" href={u('/teme/')}>
-            <span class="istrazi__oznake" aria-hidden="true">
-              <span class="oznaka">љубав</span>
-              <span class="oznaka">сетно</span>
-              <span class="oznaka">природа</span>
-              <span class="oznaka">отаџбина</span>
-            </span>
+            <Crtez motiv="grana" boja="var(--akvarel-zelena)" jacina={0.4} klasa="istrazi__slika" />
             <span>Теме</span>
           </a>
         </li>
         <li>
           <a class="istrazi__kartica kartica" href={u('/kviz/')}>
-            <span class="istrazi__kviz" aria-hidden="true">
-              <span></span>
-              <span class="tacno"></span>
-              <span></span>
-            </span>
+            <Crtez motiv="lira" boja="var(--akvarel-oker)" boja2="var(--akvarel-crvena)" jacina={0.35} klasa="istrazi__slika" />
             <span>Квиз</span>
           </a>
         </li>
@@ -194,7 +177,10 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
   .pesma-dana {
     grid-area: dana;
     padding: 1.5rem 1.75rem;
-    border-left: 6px solid var(--boja-epohe, var(--epoha-moderna));
+    /* Akvarel u boji epohe pesme, razliven iz gornjeg levog ugla. */
+    background:
+      radial-gradient(ellipse 75% 60% at 0% 0%, color-mix(in srgb, var(--boja-epohe, var(--epoha-moderna)) 20%, transparent), transparent 70%),
+      color-mix(in srgb, var(--kartica) 88%, transparent);
   }
   .pesma-dana h2 {
     font-size: clamp(1.7rem, 1.35rem + 1.2vw, 2.2rem);
@@ -265,9 +251,10 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
     border-color: var(--priguseno);
     transform: translateY(-2px);
   }
-  .istrazi__slika {
-    width: 100%;
+  .istrazi__kartica :global(.istrazi__slika) {
+    width: min(120px, 70%);
     height: auto;
+    margin: 0 auto;
   }
   .istrazi__oznake {
     display: flex;
