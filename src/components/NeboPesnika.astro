@@ -39,7 +39,7 @@ const epohaPo = new Map(kp.epohe.map((e) => [e.id, e]));
 const zvezde = kp.pesnici.map((p) => {
   const h = hes(p.id);
   const x = 50 + (redosled.get(p.id)! / (N - 1)) * (SIRINA - 100) + ((h % 17) - 8);
-  const y = (POJAS[p.e] ?? 0.5) * VISINA + (((h >> 5) % 181) - 90) * 1.2;
+  const y = (POJAS[p.e] ?? 0.5) * VISINA + (((h >>> 5) % 181) - 90) * 1.2;
   const pesma = svePesme.find((e) => e.data.pesnik.id === p.id);
   const stihovi = (pesma?.body ?? '').split('\n').map((r) => r.trim()).filter(Boolean).slice(0, 2);
   const n = brojPesama.get(p.id) ?? 0;
@@ -52,7 +52,7 @@ const zvezde = kp.pesnici.map((p) => {
     epoha: epohaPo.get(p.e)?.naziv ?? '',
     n,
     pesma: pesma ? { href: u(`/pesme/${kljucPesme(pesma)}/`), naslov: pesma.data.naslov, stihovi } : null,
-    treptaj: ((h >> 9) % 40) / 10,
+    treptaj: ((h >>> 9) % 40) / 10,
   };
 });
 
@@ -86,7 +86,7 @@ const krak = (r: number) => `M0 ${-r * 1.9} C ${r * 0.25} ${-r * 0.35}, ${r * 0.
 // Sitne pozadinske zvezde, uvek iste.
 const prasina = Array.from({ length: 90 }, (_, i) => {
   const h = hes('z' + i);
-  return { x: h % SIRINA, y: (h >> 11) % VISINA, r: 0.6 + ((h >> 3) % 10) / 10, o: 0.25 + ((h >> 7) % 50) / 100 };
+  return { x: h % SIRINA, y: (h >>> 11) % VISINA, r: 0.6 + ((h >>> 3) % 10) / 10, o: 0.25 + ((h >>> 7) % 50) / 100 };
 });
 ---
 

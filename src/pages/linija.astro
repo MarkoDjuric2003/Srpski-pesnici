@@ -327,7 +327,7 @@ const prvaGodina = poEpohi[0].pesnici[0]?.od ?? poEpohi[0].e.od;
     }
     /* Na telefonu godina je uska traka koja stoji ispod zaglavlja. */
     .hronika__godina {
-      top: var(--visina-zaglavlja);
+      top: 0;
       z-index: 5;
       grid-auto-flow: column;
       justify-content: start;
@@ -348,7 +348,7 @@ const prvaGodina = poEpohi[0].pesnici[0]?.od ?? poEpohi[0].e.od;
       background-position: 6px 0;
     }
     .poglavlje {
-      scroll-margin-top: calc(var(--visina-zaglavlja) + 4.5rem);
+      scroll-margin-top: 4.5rem;
     }
     .poglavlje__glava {
       margin-left: -2.2rem;

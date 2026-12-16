@@ -33,32 +33,41 @@ function pokreni(koren: HTMLElement) {
     animacija = requestAnimationFrame(korak);
   }
 
-  // Zapis koji prolazi kroz uski pojas na sredini ekrana određuje godinu.
-  const zapisi = new IntersectionObserver(
-    (unosi) => {
-      for (const u of unosi) {
-        if (!u.isIntersecting) continue;
-        const g = Number((u.target as HTMLElement).dataset.god);
-        if (g) postaviGodinu(g);
+  // Godina je godina poslednjeg zapisa čiji je vrh iznad sredine ekrana
+  // (radi i kad se skroluje skokom, npr. tasterom End ili vezom na epohu).
+  const zapisi = [...koren.querySelectorAll<HTMLElement>('.zapis')];
+  const poglavljaSva = [...koren.querySelectorAll<HTMLElement>('.poglavlje')];
+  let ceka = false;
+  function proveri() {
+    ceka = false;
+    const sredina = innerHeight * 0.5;
+    let god = 0;
+    for (const z of zapisi) {
+      if (z.getBoundingClientRect().top > sredina) break;
+      god = Number(z.dataset.god) || god;
+    }
+    if (god && god !== trenutna) postaviGodinu(god);
+    let pog: HTMLElement | null = null;
+    for (const p of poglavljaSva) {
+      if (p.getBoundingClientRect().top > sredina) break;
+      pog = p;
+    }
+    if (pog && nazivEpohe.textContent !== pog.dataset.naziv) {
+      koren.style.setProperty('--boja-hronike', pog.dataset.boja!);
+      nazivEpohe.textContent = pog.dataset.naziv!;
+    }
+  }
+  addEventListener(
+    'scroll',
+    () => {
+      if (!ceka) {
+        ceka = true;
+        requestAnimationFrame(proveri);
       }
     },
-    { rootMargin: '-45% 0px -50% 0px' },
+    { passive: true },
   );
-  koren.querySelectorAll<HTMLElement>('.zapis').forEach((z) => zapisi.observe(z));
-
-  // Poglavlje koje zauzima sredinu ekrana određuje boju i naziv epohe.
-  const poglavlja = new IntersectionObserver(
-    (unosi) => {
-      for (const u of unosi) {
-        if (!u.isIntersecting) continue;
-        const p = u.target as HTMLElement;
-        koren.style.setProperty('--boja-hronike', p.dataset.boja!);
-        nazivEpohe.textContent = p.dataset.naziv!;
-      }
-    },
-    { rootMargin: '-40% 0px -55% 0px' },
-  );
-  koren.querySelectorAll<HTMLElement>('.poglavlje').forEach((p) => poglavlja.observe(p));
+  proveri();
 
   // Veze sa mape i drugih strana.
   const parametri = new URLSearchParams(location.search);

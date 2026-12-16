@@ -5,7 +5,7 @@ import L from 'leaflet';
 export function oblikMrlje(id: string): string {
   let h = 0;
   for (let i = 0; i < id.length; i++) h = (h * 31 + id.charCodeAt(i)) >>> 0;
-  const p = (k: number) => 38 + ((h >> (k * 3)) % 25);
+  const p = (k: number) => 38 + ((h >>> (k * 3)) % 25);
   return `${p(0)}% ${100 - p(0)}% ${p(1)}% ${100 - p(1)}% / ${p(2)}% ${p(3)}% ${100 - p(3)}% ${100 - p(2)}%`;
 }
 
