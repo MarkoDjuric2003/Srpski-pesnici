@@ -20,9 +20,11 @@ html.pismo-ceka body {
 body {
   margin: 0;
   min-height: 100vh;
-  background: var(--papir);
+  /* Zrno hartije: sitan šum preko boje papira. */
+  background: var(--papir) url('../assets/hartija.svg') repeat;
+  background-size: 260px 260px;
   color: var(--mastilo);
-  font: 400 1rem/1.55 var(--font-ui);
+  font: 400 1.0625rem/1.6 var(--font-ui);
   text-rendering: optimizeLegibility;
 }
 
@@ -30,20 +32,33 @@ h1,
 h2,
 h3 {
   font-family: var(--font-tekst);
-  font-weight: 600;
+  font-weight: 500;
   line-height: 1.2;
   margin: 0 0 0.5em;
   color: var(--mastilo);
 }
 
 h1 {
-  font-size: clamp(2rem, 1.6rem + 1.6vw, 2.6rem);
+  font-size: clamp(2.3rem, 1.8rem + 2vw, 3.4rem);
+  line-height: 1.05;
 }
 h2 {
-  font-size: clamp(1.35rem, 1.2rem + 0.6vw, 1.6rem);
+  font-size: clamp(1.5rem, 1.3rem + 0.8vw, 1.9rem);
 }
 h3 {
-  font-size: 1.2rem;
+  font-size: 1.3rem;
+}
+
+/* Naslov sekcije dobija liniju „perom“ ispod (iscrta se kad dođe na ekran, vidi otkrivanje.ts). */
+main h2:not(.bez-crte)::after {
+  content: '';
+  display: block;
+  width: min(100%, 9em);
+  height: 0.4em;
+  margin-top: 0.12em;
+  background: url('../assets/crta.svg') no-repeat left center / 100% 100%;
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 1.1s ease 0.25s;
 }
 
 p {
@@ -110,16 +125,14 @@ select {
 }
 
 .nadnaslov {
-  font: 600 0.8rem/1.3 var(--font-ui);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font: 600 1.45rem/1.2 var(--font-rukopis);
   color: var(--priguseno);
 }
 
 .kartica {
-  background: var(--kartica);
-  border: 1px solid var(--linija);
-  border-radius: var(--r-srednje);
+  background: color-mix(in srgb, var(--kartica) 88%, transparent);
+  border: var(--ivica-rucno);
+  border-radius: var(--r-rucno);
   box-shadow: var(--senka);
 }
 
@@ -130,27 +143,27 @@ select {
   gap: 0.5rem;
   min-height: var(--meta-dodir);
   padding: 0 1.25rem;
-  border-radius: var(--r-srednje);
-  border: 1px solid var(--linija);
+  border-radius: 22px 8px 20px 7px / 8px 20px 7px 22px;
+  border: 1.5px solid var(--sepija);
   background: var(--kartica);
   color: var(--mastilo);
-  font: 600 1rem/1 var(--font-ui);
+  font: 500 1.08rem/1 var(--font-ui);
   text-decoration: none;
   cursor: pointer;
 }
 .dugme:hover {
-  border-color: var(--priguseno);
+  background: var(--povrsina-2);
   color: var(--mastilo);
 }
 .dugme--glavno {
-  background: var(--bordo);
-  border-color: var(--bordo);
-  color: #fff;
+  background: var(--sepija);
+  border-color: var(--sepija);
+  color: #fffaf0;
 }
 .dugme--glavno:hover {
-  background: var(--bordo-tamna);
-  border-color: var(--bordo-tamna);
-  color: #fff;
+  background: var(--mastilo);
+  border-color: var(--mastilo);
+  color: #fffaf0;
 }
 .dugme[disabled],
 .dugme[aria-disabled='true'] {
@@ -164,10 +177,10 @@ select {
   min-height: 32px;
   padding: 0 0.75rem;
   border: 1px solid var(--linija);
-  border-radius: 999px;
-  background: var(--kartica);
+  border-radius: 999px 600px 999px 700px / 700px 999px 600px 999px;
+  background: color-mix(in srgb, var(--kartica) 80%, transparent);
   color: var(--mastilo);
-  font-size: 0.9rem;
+  font-size: 0.98rem;
   white-space: nowrap;
 }
 
@@ -211,5 +224,117 @@ select {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+}
+
+/* ---------- Akvarel mrlja (iza naslova strane i drugde) ---------- */
+.mrlja {
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  overflow: visible;
+}
+.mrlja__boja {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+/* ---------- Otkrivanje pri skrolovanju (otkrivanje.ts) ----------
+   Skriva se samo ono što je skripta zatekla pri učitavanju (.ceka), pa sadržaj
+   koji se doda kasnije (rezultati pretrage, kviz) nikad ne ostaje sakriven. */
+.ceka:not(.vidljivo) {
+  opacity: 0;
+  transform: translateY(12px);
+}
+.ceka {
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s ease;
+}
+main h2.ceka:not(.vidljivo)::after {
+  clip-path: inset(0 100% 0 0);
+}
+main h2.ceka {
+  opacity: 1;
+  transform: none;
+}
+/* Pesma: stih po stih, kao mastilo koje se upija. */
+.strofa.ceka:not(.vidljivo) {
+  transform: none;
+}
+.strofa.ceka:not(.vidljivo) .stih {
+  opacity: 0;
+  filter: blur(5px);
+}
+.strofa.ceka {
+  opacity: 1;
+}
+.strofa .stih {
+  transition:
+    opacity 0.9s ease calc(var(--i, 0) * 110ms + 0.1s),
+    filter 0.9s ease calc(var(--i, 0) * 110ms + 0.1s);
+}
+/* Mrlja se razlije, a crtež se iscrta perom. */
+.mrlja.ceka {
+  opacity: 1;
+  transform: none;
+}
+.mrlja.ceka .mrlja__boja {
+  transition: transform 1.5s cubic-bezier(0.3, 0.1, 0.2, 1) 0.5s;
+}
+.mrlja.ceka:not(.vidljivo) .mrlja__boja {
+  transform: scale(0);
+}
+.crtez.ceka {
+  opacity: 1;
+  transform: none;
+}
+.crtez.ceka [pathLength] {
+  stroke-dasharray: 1;
+  transition: stroke-dashoffset 2s ease-in-out;
+}
+.crtez.ceka:not(.vidljivo) [pathLength] {
+  stroke-dashoffset: 1;
+}
+
+/* ---------- Prelaz između strana ----------
+   Pregledači koji to podržavaju (Chrome, Edge, Safari 18.2+) prelaze glatko:
+   stara strana izbledi, a nova se „razlije“ kao mrlja boje. Ostali samo učitaju stranu. */
+@view-transition {
+  navigation: auto;
+}
+::view-transition-old(root) {
+  animation: 0.45s ease both bledi-stranu;
+}
+::view-transition-new(root) {
+  animation: 1s cubic-bezier(0.3, 0.1, 0.2, 1) both razlij-stranu;
+  -webkit-mask: url('../assets/mrlja-prelaz.svg') center / 0% no-repeat;
+  mask: url('../assets/mrlja-prelaz.svg') center / 0% no-repeat;
+}
+@keyframes bledi-stranu {
+  to {
+    opacity: 0;
+    filter: blur(3px);
+  }
+}
+@keyframes razlij-stranu {
+  from {
+    -webkit-mask-size: 0%;
+    mask-size: 0%;
+  }
+  to {
+    -webkit-mask-size: 420%;
+    mask-size: 420%;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  @view-transition {
+    navigation: none;
+  }
+  .ceka:not(.vidljivo),
+  .strofa.ceka:not(.vidljivo) .stih {
+    opacity: 1;
+    transform: none;
+    filter: none;
   }
 }

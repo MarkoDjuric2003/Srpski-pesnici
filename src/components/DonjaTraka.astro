@@ -29,8 +29,8 @@ const putanja = bezOsnove(Astro.url.pathname);
     right: 0;
     bottom: 0;
     z-index: 60;
-    background: var(--kartica);
-    border-top: 1px solid var(--linija);
+    background: var(--papir) url('../assets/crta.svg') no-repeat center top / 96% 8px;
+    view-transition-name: donja-traka;
     padding-bottom: env(safe-area-inset-bottom);
   }
   ul {
@@ -54,7 +54,7 @@ const putanja = bezOsnove(Astro.url.pathname);
     text-decoration: none;
   }
   a[aria-current='page'] {
-    color: var(--bordo);
+    color: var(--mastilo);
     font-weight: 600;
   }
 </style>

@@ -20,15 +20,16 @@ const { naziv, boja, druga = false } = Astro.props;
     gap: 0.45rem;
     min-height: 34px;
     padding: 0 0.8rem;
-    border-radius: 999px;
-    border: 1px solid color-mix(in srgb, var(--boja-epohe) 45%, var(--linija));
-    background: color-mix(in srgb, var(--boja-epohe) 14%, var(--kartica));
+    border-radius: 999px 600px 999px 700px / 700px 999px 600px 999px;
+    border: 0;
+    /* Potez četkicom u boji epohe, sa nazivom rukopisom. */
+    background: radial-gradient(ellipse 60% 55% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 32%, transparent) 0 55%, color-mix(in srgb, var(--boja-epohe) 10%, transparent) 75%, transparent 100%);
     color: var(--mastilo);
-    font-size: 0.95rem;
+    font: 600 1.3rem/1 var(--font-rukopis);
     white-space: nowrap;
   }
   .epoha--druga {
-    background: var(--kartica);
+    background: radial-gradient(ellipse 60% 55% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 14%, transparent) 0 55%, transparent 100%);
   }
   .epoha__tacka {
     width: 10px;

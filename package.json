@@ -15,8 +15,9 @@
     "proveri": "astro sync && node scripts/proveri.mjs && node --test \"tests/**/*.test.ts\""
   },
   "dependencies": {
+    "@fontsource/caveat": "^5.3.1",
+    "@fontsource/eb-garamond": "^5.3.1",
     "@fontsource/fira-sans": "^5.3.1",
-    "@fontsource/lora": "^5.3.1",
     "astro": "~5.18.2",
     "d3-scale": "^4.0.2",
     "d3-selection": "^3.0.0",

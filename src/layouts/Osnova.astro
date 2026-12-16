@@ -3,13 +3,14 @@
  * Osnovni raspored svih stranica.
  * Računar/tablet: gornji meni. Telefon: naslov strane sa prekidačem ЋИР/LAT i donja traka.
  */
-import '@fontsource/lora/400.css';
-import '@fontsource/lora/400-italic.css';
-import '@fontsource/lora/600.css';
-import '@fontsource/lora/700.css';
+import '@fontsource/eb-garamond/400.css';
+import '@fontsource/eb-garamond/400-italic.css';
+import '@fontsource/eb-garamond/500.css';
+import '@fontsource/eb-garamond/600.css';
+import '@fontsource/caveat/500.css';
+import '@fontsource/caveat/600.css';
 import '@fontsource/fira-sans/400.css';
 import '@fontsource/fira-sans/500.css';
-import '@fontsource/fira-sans/600.css';
 import '../styles/global.css';
 
 import Zaglavlje from '../components/Zaglavlje.astro';
@@ -17,8 +18,8 @@ import DonjaTraka from '../components/DonjaTraka.astro';
 import PrekidacPisma from '../components/PrekidacPisma.astro';
 import Ikonica from '../components/Ikonica.astro';
 import { u } from '../lib/url';
-import firaRegular from '@fontsource/fira-sans/files/fira-sans-cyrillic-400-normal.woff2?url';
-import loraNaslov from '@fontsource/lora/files/lora-cyrillic-600-normal.woff2?url';
+import garamondTekst from '@fontsource/eb-garamond/files/eb-garamond-cyrillic-400-normal.woff2?url';
+import garamondNaslov from '@fontsource/eb-garamond/files/eb-garamond-cyrillic-500-normal.woff2?url';
 
 interface Props {
   /** Naslov u kartici pregledača (dodaje se „ · Српска поезија“). */
@@ -40,6 +41,10 @@ interface Props {
   siroko?: boolean;
   /** Strana prikazuje mapu (rana veza ka serveru pločica). */
   mapa?: boolean;
+  /** Boja akvarel mrlje iza naslova (npr. boja epohe). */
+  boja?: string;
+  /** Jačina mrlje: 0 = bez mrlje, ~0.3 prigušeno, ~0.55 jako. */
+  jacina?: number;
 }
 
 const {
@@ -53,6 +58,8 @@ const {
   noindex = false,
   siroko = false,
   mapa = false,
+  boja = 'var(--akvarel-oker)',
+  jacina = 0.32,
 } = Astro.props;
 
 const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov} · Српска поезија`;
@@ -65,15 +72,15 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>{punNaslov}</title>
     <meta name="description" content={opis} />
-    <meta name="theme-color" content="#fbf7ee" />
+    <meta name="theme-color" content="#f9f4e8" />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={u('/apple-touch-icon.png')} />
     {mapa && <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin="anonymous" />}
     <link rel="manifest" href={u('/manifest.webmanifest')} />
     <!-- Glavni fontovi (ćirilica) se učitavaju odmah, da se tekst ne pomera kad stignu. -->
-    <link rel="preload" as="font" type="font/woff2" href={firaRegular} crossorigin="anonymous" />
-    <link rel="preload" as="font" type="font/woff2" href={loraNaslov} crossorigin="anonymous" />
+    <link rel="preload" as="font" type="font/woff2" href={garamondTekst} crossorigin="anonymous" />
+    <link rel="preload" as="font" type="font/woff2" href={garamondNaslov} crossorigin="anonymous" />
     <!-- Ako je izabrana latinica, sakrij stranicu dok se ne preslovi (najduže 1,5 s). -->
     <script is:inline>
       (function () {
@@ -91,6 +98,23 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     </script>
   </head>
   <body>
+    <!-- Zajednički filteri za akvarel mrlje i ručne linije (koriste ih .mrlja i .crtez). -->
+    <svg class="sr-only" aria-hidden="true" focusable="false">
+      <defs>
+        <filter id="akvarel" x="-30%" y="-30%" width="160%" height="160%">
+          <feTurbulence type="fractalNoise" baseFrequency="0.014" numOctaves="3" seed="12" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="34" xChannelSelector="R" yChannelSelector="G" result="d" />
+          <feGaussianBlur in="d" stdDeviation="3" result="b" />
+          <feTurbulence type="fractalNoise" baseFrequency="0.5" numOctaves="2" seed="4" result="g" />
+          <feColorMatrix in="g" type="saturate" values="0" result="g2" />
+          <feComposite in="b" in2="g2" operator="arithmetic" k1="0.75" k2="0.65" k3="0" k4="0" />
+        </filter>
+        <filter id="ruka">
+          <feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="5" result="n" />
+          <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" />
+        </filter>
+      </defs>
+    </svg>
     <a class="preskoci-link" href="#sadrzaj">Пређи на садржај</a>
     <Zaglavlje />
 
@@ -98,6 +122,16 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
       {
         !bezZaglavljaStrane && (
           <header class:list={['glava-strane', { 'glava-strane--sopstveni': sopstveniNaslov }]}>
+            {!sopstveniNaslov && jacina > 0 && (
+              <svg class="mrlja glava-strane__mrlja" viewBox="0 0 480 220" aria-hidden="true" focusable="false" style={`--boja-mrlje: ${boja}; --jacina: ${jacina}`}>
+                <g filter="url(#akvarel)">
+                  <g class="mrlja__boja">
+                    <ellipse cx="220" cy="118" rx="150" ry="50" style="fill: var(--boja-mrlje); opacity: var(--jacina)" />
+                    <ellipse cx="300" cy="96" rx="80" ry="38" style="fill: var(--boja-mrlje); opacity: calc(var(--jacina) * 0.7)" />
+                  </g>
+                </g>
+              </svg>
+            )}
             <div class="glava-strane__red">
               <div class="glava-strane__levo">
                 {nazad && (
@@ -141,6 +175,7 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     <script>
       import '../scripts/pismo-klijent.ts';
       import '../scripts/pwa.ts';
+      import '../scripts/otkrivanje.ts';
     </script>
   </body>
 </html>
@@ -157,7 +192,15 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     max-width: none;
   }
   .glava-strane {
-    margin-bottom: 1.5rem;
+    position: relative;
+    isolation: isolate;
+    margin-bottom: 1.75rem;
+  }
+  .glava-strane__mrlja {
+    left: -4rem;
+    top: -2.8rem;
+    width: min(34rem, 120%);
+    height: auto;
   }
   .glava-strane__red {
     display: flex;
@@ -194,7 +237,8 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     z-index: 55;
   }
   .podnozje {
-    border-top: 1px solid var(--linija);
+    border-top: 0;
+    background: url('../assets/crta.svg') no-repeat center top / min(var(--sirina-sadrzaja), 96%) 10px;
     color: var(--priguseno);
     font-size: 0.9rem;
   }

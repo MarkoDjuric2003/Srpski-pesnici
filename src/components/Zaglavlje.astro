@@ -37,6 +37,10 @@ const putanja = bezOsnove(Astro.url.pathname);
 
     <PrekidacPisma />
   </div>
+  <svg class="zaglavlje__crta" viewBox="0 0 1200 10" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+    <path pathLength="1" d="M2 5 C 200 2, 420 8, 640 5 S 1000 3, 1198 6" />
+    <path pathLength="1" d="M30 8.5 C 300 7, 700 9.5, 1170 8" class="tanka" />
+  </svg>
 </header>
 
 <style>
@@ -44,9 +48,29 @@ const putanja = bezOsnove(Astro.url.pathname);
     position: sticky;
     top: 0;
     z-index: 50;
-    background: color-mix(in srgb, var(--kartica) 92%, transparent);
+    background: color-mix(in srgb, var(--papir) 94%, transparent);
     backdrop-filter: blur(6px);
-    border-bottom: 1px solid var(--linija);
+    view-transition-name: zaglavlje;
+  }
+  .zaglavlje__crta {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: -5px;
+    width: 100%;
+    height: 10px;
+    fill: none;
+    stroke: var(--sepija);
+    stroke-linecap: round;
+    stroke-width: 1.5px;
+    vector-effect: non-scaling-stroke;
+  }
+  .zaglavlje__crta path {
+    vector-effect: non-scaling-stroke;
+  }
+  .zaglavlje__crta .tanka {
+    stroke-width: 0.8px;
+    opacity: 0.45;
   }
   .zaglavlje__unutra {
     display: flex;
@@ -66,7 +90,7 @@ const putanja = bezOsnove(Astro.url.pathname);
     flex: none;
   }
   .logo span {
-    font: 600 1.6rem/1 var(--font-tekst);
+    font: 600 2.1rem/1 var(--font-rukopis);
     color: var(--mastilo);
   }
   .meni {
@@ -83,18 +107,17 @@ const putanja = bezOsnove(Astro.url.pathname);
     padding: 0 0.9rem;
     border-radius: var(--r-malo);
     color: var(--priguseno);
-    font-size: 1.05rem;
+    font-size: 1.15rem;
     text-decoration: none;
     white-space: nowrap;
   }
   .meni a:hover {
     color: var(--mastilo);
-    background: var(--povrsina-2);
   }
   .meni a[aria-current='page'] {
-    background: var(--bordo-svetla);
-    color: var(--bordo);
-    font-weight: 600;
+    color: var(--mastilo);
+    font-weight: 500;
+    background: url('../assets/crta.svg') no-repeat center calc(100% - 6px) / calc(100% - 1.2rem) 8px;
   }
   .pretraga-polje {
     display: flex;
@@ -105,9 +128,9 @@ const putanja = bezOsnove(Astro.url.pathname);
     width: clamp(240px, 27vw, 360px);
     min-height: var(--meta-dodir);
     padding: 0 0.9rem;
-    border: 1px solid var(--linija);
-    border-radius: var(--r-srednje);
-    background: var(--kartica);
+    border: var(--ivica-rucno);
+    border-radius: var(--r-rucno);
+    background: color-mix(in srgb, var(--kartica) 85%, transparent);
     color: var(--priguseno);
   }
   .pretraga-polje:focus-within {

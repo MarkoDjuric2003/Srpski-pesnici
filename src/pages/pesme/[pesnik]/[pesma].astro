@@ -54,7 +54,14 @@ const opis = `„${d.naslov}“, ${p.ime}. ${nVrsta.get(d.glavna_vrsta.id)?.nazi
 const upit = (f: Parameters<typeof uParametre>[0]) => u('/pesme/') + uParametre(f);
 ---
 
-<Osnova naslov={`${d.naslov} — ${p.ime}`} naslovStrane={d.naslov} nazad={{ href: u(`/pesnici/${p.id}/`), tekst: p.ime }} opis={opis}>
+<Osnova
+  naslov={`${d.naslov} — ${p.ime}`}
+  naslovStrane={d.naslov}
+  nazad={{ href: u(`/pesnici/${p.id}/`), tekst: p.ime }}
+  opis={opis}
+  boja={(epohaPesme ?? p.epohaPodaci).boja}
+  jacina={0.5}
+>
   <div class="pesma">
     <div class="pesma__glavno">
       <p class="pesma__podnaslov">

@@ -1,20 +1,27 @@
-/* Dizajn tokeni: „stara knjiga“ (prema mokapima iz prezentacije, slajdovi 11–14). */
+/* Dizajn tokeni: „pero, mastilo i akvarel“ (pravac E sa table stilova, decembar 2026). */
 :root {
   /* Površine */
-  --papir: #fbf7ee;
-  --povrsina-2: #f4ede0;
-  --kartica: #fffdf8;
+  --papir: #f9f4e8;
+  --povrsina-2: #f1e9d8;
+  --kartica: #fffcf4;
 
   /* Tekst */
-  --mastilo: #2a2420;
-  --priguseno: #6b5e52;
-  --linija: #e6dccb;
+  --mastilo: #2b2119;
+  --sepija: #3b2a1e;
+  --priguseno: #5e4c3a;
+  --linija: #d8ccb4;
 
   /* Akcenti */
-  --bordo: #8c2f2b;
-  --bordo-tamna: #73241f;
-  --bordo-svetla: #f3e3df;
+  --bordo: #8a3b2e;
+  --bordo-tamna: #6b2b20;
+  --bordo-svetla: #f1dfd6;
   --zlatna: #b38a1e;
+
+  /* Akvarel (mrlje boje ispod crteža; jačina se bira po mestu i pesmi) */
+  --akvarel-oker: #c9a24a;
+  --akvarel-plava: #6f8fae;
+  --akvarel-zelena: #7f9e68;
+  --akvarel-crvena: #a8574a;
 
   /* Epohe (uz boju uvek ide i naziv) */
   --epoha-barok: #2c6cb0;
@@ -26,16 +33,22 @@
   --epoha-avangarda: #6c4fa0;
 
   /* Tipografija */
-  --font-tekst: 'Lora', Georgia, 'Times New Roman', serif;
-  --font-ui: 'Fira Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --vel-pesma: clamp(1.125rem, 1.05rem + 0.35vw, 1.25rem); /* 18–20 px */
+  --font-tekst: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-ui: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-rukopis: 'Caveat', 'Segoe Print', cursive;
+  /* Sitni natpisi u grafikonima (linija, mapa) ostaju u jasnom sans fontu. */
+  --font-grafikon: 'Fira Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --vel-pesma: clamp(1.2rem, 1.12rem + 0.4vw, 1.35rem); /* 19–22 px (Garamond je sitniji) */
   --sirina-pesme: 38em;
 
   /* Razmaci i oblici */
   --r-malo: 8px;
   --r-srednje: 14px;
   --r-veliko: 20px;
-  --senka: 0 1px 2px rgb(42 36 32 / 6%), 0 6px 20px rgb(42 36 32 / 6%);
+  --senka: 0 1px 0 rgb(59 42 30 / 6%), 0 4px 14px rgb(59 42 30 / 5%);
+  /* Ručno crtan okvir: blago nepravilni uglovi. */
+  --r-rucno: 18px 6px 16px 5px / 6px 16px 5px 18px;
+  --ivica-rucno: 1.5px solid rgb(59 42 30 / 38%);
   --senka-jaka: 0 2px 6px rgb(42 36 32 / 10%), 0 16px 40px rgb(42 36 32 / 12%);
   --meta-dodir: 44px;
   --sirina-sadrzaja: 1200px;
