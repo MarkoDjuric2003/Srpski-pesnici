@@ -1,6 +1,7 @@
 /** Mala mapa na stranici pesnika: mesto rođenja, smrti i mesta iz pesama. */
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+import { oblikMrlje, mrezaStareKarte } from './stara-karta';
 
 interface Tacka {
   naziv: string;
@@ -18,11 +19,12 @@ document.querySelectorAll<HTMLElement>('.mini-mapa[data-tacke]').forEach((el) =>
     maxZoom: 11,
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(mapa);
+  mrezaStareKarte(mapa);
   for (const t of tacke) {
     const glavno = t.vrste.includes('рођење') || t.vrste.includes('смрт');
-    const r = glavno ? 18 : 13;
+    const r = glavno ? 24 : 18;
     L.marker([t.lat, t.lon], {
-      icon: L.divIcon({ className: 'mesto-ikona', html: `<span class="krug${glavno ? '' : ' krug--pesma'}"></span>`, iconSize: [r, r], iconAnchor: [r / 2, r / 2] }),
+      icon: L.divIcon({ className: 'mesto-ikona', html: `<span class="krug${glavno ? '' : ' krug--pesma'}" style="--oblik:${oblikMrlje(t.naziv)}"></span>`, iconSize: [r, r], iconAnchor: [r / 2, r / 2] }),
       title: `${t.naziv} (${t.vrste.join(', ')})`,
       alt: t.naziv,
       keyboard: false,

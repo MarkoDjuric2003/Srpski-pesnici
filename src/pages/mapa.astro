@@ -50,7 +50,7 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
             ))
           }
         </ul>
-        <p class="legenda" id="legenda">Величина круга је број песника. Клик на место отвара списак песника и њихових песама.</p>
+        <p class="legenda" id="legenda">Величина мрље је број песника. Клик на место отвара списак песника и њихових песама.</p>
       </section>
     </aside>
 
@@ -58,6 +58,7 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
       <div class="mapa__okvir">
         <div id="mapa" class="mapa" role="application" aria-label="Мапа места; за списак места користите списак поред мапе."></div>
         <Crtez motiv="kompas" boja="var(--akvarel-crvena)" boja2="var(--akvarel-oker)" jacina={0.35} klasa="mapa__kompas" />
+        <p class="mapa__kartus" aria-hidden="true"><span>Карта</span> српске поезије</p>
         <div class="van-okvira" id="van-okvira" aria-label="Места ван приказа"></div>
         <div class="mesto-kartica kartica" id="mesto-kartica" hidden role="region" aria-live="polite"></div>
         <noscript><p class="bez-js">За мапу је потребан JavaScript. Сва места су на списку.</p></noscript>
@@ -117,16 +118,15 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
   .prikaz__dugme {
     min-height: 40px;
     padding: 0 0.9rem;
-    border: 1px solid var(--linija);
-    border-radius: 999px;
-    background: var(--kartica);
+    border: 0;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
     font-size: 0.98rem;
     cursor: pointer;
   }
   .prikaz__dugme[aria-checked='true'] {
-    background: var(--bordo);
-    border-color: var(--bordo);
-    color: #fff;
+    background: var(--pozadina-izabrano);
+    color: #fffaf0;
   }
   .filter-pesnik {
     display: flex;
@@ -204,61 +204,37 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     z-index: 450;
     pointer-events: none;
   }
+  .mapa__kartus {
+    position: absolute;
+    z-index: 460;
+    right: 22px;
+    bottom: 26px;
+    margin: 0;
+    padding: 0.45rem 1rem 0.55rem;
+    pointer-events: none;
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, rgb(246 236 214 / 88%);
+    font: italic 500 0.95rem/1.1 var(--font-tekst);
+    color: var(--sepija);
+    text-align: center;
+  }
+  .mapa__kartus span {
+    display: block;
+    font: 600 1.6rem/1 var(--font-rukopis);
+  }
   .mapa__okvir {
     position: relative;
     height: clamp(460px, calc(100vh - var(--visina-zaglavlja) - 8rem), 900px);
     border-radius: var(--r-srednje);
     overflow: hidden;
-    border: var(--ivica-rucno);
-    background: var(--povrsina-2);
+    border: 0;
+    /* Okvir karte: ručna linija spolja, tanka linija uz samu kartu. */
+    background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #ecdfc4;
   }
   .mapa {
     position: absolute;
-    inset: 0;
-    background: #efe6d6;
-  }
-  .mapa :global(.leaflet-tile-pane) {
-    filter: sepia(0.45) saturate(0.75) brightness(1.04) contrast(0.92);
-  }
-  .mapa :global(.leaflet-container) {
-    font-family: var(--font-ui);
-  }
-  .mapa :global(.mesto-ikona) {
-    background: none;
-    border: 0;
-  }
-  .mapa :global(.mesto-ikona) {
-    display: grid;
-    place-items: center;
-  }
-  .mapa :global(.krug) {
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: color-mix(in srgb, var(--bordo) var(--jacina, 55%), #e9c9bf);
-    border: 2px solid #fffdf8;
-    color: #fff;
-    font: 600 12px var(--font-grafikon);
-    box-shadow: 0 1px 3px rgb(42 36 32 / 25%);
-  }
-  .mapa :global(.krug.izabran) {
-    background: var(--bordo);
-    outline: 3px solid var(--mastilo);
-  }
-  .mapa :global(.leaflet-marker-icon:focus-visible .krug) {
-    outline: 3px solid var(--mastilo);
-  }
-  .mapa :global(.mesto-oznaka) {
-    background: transparent;
-    border: 0;
-    box-shadow: none;
-    padding: 0 0 0 2px;
-    font: 500 13px var(--font-grafikon);
-    color: var(--mastilo);
-    text-shadow: 0 0 3px #fbf7ee, 0 0 3px #fbf7ee, 0 0 2px #fbf7ee;
-  }
-  .mapa :global(.mesto-oznaka::before) {
-    display: none;
+    inset: 9px;
+    background: #eadcbf;
+    box-shadow: 0 0 0 1px rgb(59 42 30 / 45%);
   }
   .van-okvira {
     position: absolute;
@@ -272,17 +248,17 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     pointer-events: auto;
     min-height: 32px;
     padding: 0 0.55rem;
-    border: 1px solid var(--linija);
-    border-radius: 999px;
-    background: color-mix(in srgb, var(--kartica) 92%, transparent);
+    border: 0;
+    border-radius: 6px;
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--kartica) 88%, transparent);
     color: var(--priguseno);
+    font-style: italic;
     font-size: 0.85rem;
     white-space: nowrap;
     cursor: pointer;
   }
   .van-okvira :global(button:hover) {
     color: var(--bordo);
-    border-color: var(--bordo);
   }
   .mesto-kartica {
     position: absolute;
@@ -328,11 +304,11 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     color: var(--bordo);
   }
   .mesto-kartica :global(.tacka) {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
+    width: 14px;
+    height: 11px;
+    border-radius: 55% 45% 60% 40% / 50% 62% 38% 50%;
+    background: radial-gradient(ellipse at 42% 45%, color-mix(in srgb, var(--boja-epohe) 90%, transparent) 0 35%, color-mix(in srgb, var(--boja-epohe) 45%, transparent) 75%, transparent 100%);
     flex: none;
-    background: var(--boja-epohe);
   }
   .mesto-kartica :global(.mk-epoha) {
     color: var(--priguseno);
@@ -375,22 +351,21 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
   .epoha-cip {
     min-height: 38px;
     padding: 0 0.85rem;
-    border-radius: 999px;
-    border: 1px solid color-mix(in srgb, var(--boja-epohe) 40%, var(--linija));
-    background: color-mix(in srgb, var(--boja-epohe) 12%, var(--kartica));
-    font-size: 0.95rem;
+    border-radius: 6px;
+    border: 0;
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, radial-gradient(ellipse 60% 60% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 30%, transparent) 0 50%, color-mix(in srgb, var(--boja-epohe) 8%, transparent) 80%, transparent 100%);
+    font: 600 1.25rem/1 var(--font-rukopis);
     cursor: pointer;
   }
   .epoha-cip[aria-pressed='true'] {
-    /* Tamnija nijansa boje epohe, da beli tekst ima kontrast bar 4,5:1 */
-    background: color-mix(in srgb, var(--boja-epohe) 70%, var(--mastilo));
-    border-color: color-mix(in srgb, var(--boja-epohe) 70%, var(--mastilo));
-    color: #fff;
+    /* Jači, tamniji akvarel u boji epohe, da svetao tekst ima kontrast */
+    background: radial-gradient(ellipse 62% 62% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 70%, var(--mastilo)) 0 55%, color-mix(in srgb, var(--boja-epohe) 45%, var(--mastilo)) 80%, color-mix(in srgb, var(--boja-epohe) 20%, transparent) 100%);
+    color: #fffaf0;
   }
   .raspon {
     padding: 0.3rem 0.7rem;
-    border-radius: 999px;
-    background: var(--bordo-svetla);
+    border-radius: 6px;
+    background: radial-gradient(ellipse 60% 60% at 50% 55%, color-mix(in srgb, var(--akvarel-crvena) 26%, transparent) 0 55%, transparent 100%);
     color: var(--bordo-tamna);
     font-size: 0.9rem;
   }
@@ -417,6 +392,9 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     }
   }
   @media (max-width: 767px) {
+    .mapa__kartus {
+      display: none;
+    }
     .mapa-strana {
       grid-template-columns: minmax(0, 1fr);
     }
@@ -439,7 +417,8 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
       display: grid;
       grid-template-columns: repeat(3, 1fr);
       gap: 0;
-      border: 1px solid var(--linija);
+      border: 0;
+      background: var(--pozadina-okvir-malo);
       border-radius: var(--r-srednje);
       overflow: hidden;
       margin-bottom: 0.75rem;
@@ -452,8 +431,8 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
       color: var(--priguseno);
     }
     .prikaz__dugme[aria-checked='true'] {
-      background: var(--mastilo);
-      color: #fff;
+      background: var(--pozadina-izabrano);
+      color: #fffaf0;
     }
     .mapa__glavno {
       display: flex;

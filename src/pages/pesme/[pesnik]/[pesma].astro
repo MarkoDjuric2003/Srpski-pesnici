@@ -3,7 +3,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Osnova from '../../../layouts/Osnova.astro';
 import Stihovi from '../../../components/Stihovi.astro';
-import { motivPesme } from '../../../lib/crtez';
+import { motivPesme, izgledPoRaspolozenju, ukrasPoVrsti } from '../../../lib/crtez';
 import EpohaOznaka from '../../../components/EpohaOznaka.astro';
 import { ucitajOsnovu } from '../../../lib/podaci';
 import { klijentPodaci, kljucPesme } from '../../../lib/klijent-podaci';
@@ -53,6 +53,15 @@ const opis = `„${d.naslov}“, ${p.ime}. ${nVrsta.get(d.glavna_vrsta.id)?.nazi
   .map((t) => nTema.get(t.id)?.naziv)
   .join(', ')}.`;
 const upit = (f: Parameters<typeof uParametre>[0]) => u('/pesme/') + uParametre(f);
+const bojaEpohe = (epohaPesme ?? p.epohaPodaci).boja;
+const raspolozenje = izgledPoRaspolozenju(d.raspolozenja[0]?.id);
+const crtez = {
+  motiv: motivPesme(d.teme[0]?.id, e.body ?? '', d.naslov),
+  boja: raspolozenje.boja,
+  boja2: bojaEpohe,
+  jacina: raspolozenje.jacina,
+  drhtaj: raspolozenje.drhtaj,
+};
 ---
 
 <Osnova
@@ -62,7 +71,7 @@ const upit = (f: Parameters<typeof uParametre>[0]) => u('/pesme/') + uParametre(
   opis={opis}
   boja={(epohaPesme ?? p.epohaPodaci).boja}
   jacina={0.5}
-  crtez={{ motiv: motivPesme(d.teme[0]?.id), boja: (epohaPesme ?? p.epohaPodaci).boja, boja2: 'var(--akvarel-oker)', jacina: 0.5 }}
+  crtez={crtez}
 >
   <div class="pesma">
     <div class="pesma__glavno">
@@ -97,7 +106,7 @@ const upit = (f: Parameters<typeof uParametre>[0]) => u('/pesme/') + uParametre(
             </a>
           </div>
         ) : (
-          <Stihovi tekst={e.body ?? ''} pismo={d.pismo} />
+          <Stihovi tekst={e.body ?? ''} pismo={d.pismo} ukras={ukrasPoVrsti(d.glavna_vrsta.id)} />
         )
       }
 

@@ -8,6 +8,7 @@ import 'leaflet/dist/leaflet.css';
 import { podaci, uKlijent, esc } from './podaci';
 import { izParametara, uParametre, pesnikUEpohama, uRasponu } from '../lib/filteri';
 import type { KMesto } from '../lib/tipovi';
+import { oblikMrlje, mrezaStareKarte } from './stara-karta';
 
 type Prikaz = 'rodjenje' | 'smrt' | 'pesme';
 const PRIKAZI: Prikaz[] = ['rodjenje', 'smrt', 'pesme'];
@@ -27,6 +28,13 @@ interface Stavka {
 interface MestoNaMapi {
   m: KMesto;
   stavke: Stavka[];
+}
+
+/** Epoha koja se najčešće javlja među stavkama mesta. */
+function glavnaEpoha(stavke: Stavka[]): string {
+  const broj = new Map<string, number>();
+  for (const s of stavke) broj.set(s.epoha, (broj.get(s.epoha) ?? 0) + 1);
+  return [...broj].sort((a, b) => b[1] - a[1])[0][0];
 }
 
 function pokreni(koren: HTMLElement) {
@@ -64,6 +72,7 @@ function pokreni(koren: HTMLElement) {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(mapa);
   mapa.fitBounds(JEZGRO);
+  mrezaStareKarte(mapa);
 
   const sloj = L.layerGroup().addTo(mapa);
   let mesta: MestoNaMapi[] = [];
@@ -109,14 +118,14 @@ function pokreni(koren: HTMLElement) {
     const max = Math.max(1, ...mesta.map((x) => x.stavke.length));
     for (const x of [...mesta].reverse()) {
       const n = x.stavke.length;
-      const r = Math.round(10 + 22 * Math.sqrt(n / max));
-      // Krug sa brojem je bar 70 % bordo, da beli broj ima kontrast bar 4,5:1.
-      const jacina = Math.max(Math.round(35 + 65 * Math.sqrt(n / max)), n > 1 ? 70 : 0);
-      // Površina za klik je bar 28 px (pristupačnost), a vidljivi krug je prečnika r.
+      const r = Math.round(16 + 30 * Math.sqrt(n / max));
+      // Akvarel mrlja u boji epohe kojoj pripada najviše pesnika (pesama) iz tog mesta.
+      const boja = d.epohaPo.get(glavnaEpoha(x.stavke))?.boja ?? '#c4a04e';
+      // Površina za klik je bar 28 px (pristupačnost), a vidljiva mrlja je prečnika r.
       const v = Math.max(r, 28);
       const ikona = L.divIcon({
         className: 'mesto-ikona',
-        html: `<span class="krug${x.m.id === izabrano ? ' izabran' : ''}" style="--jacina:${jacina}%;width:${r}px;height:${r}px">${n > 1 ? n : ''}</span>`,
+        html: `<span class="krug${x.m.id === izabrano ? ' izabran' : ''}" style="--boja-epohe:${boja};--oblik:${oblikMrlje(x.m.id)};width:${r}px;height:${Math.round(r * 0.86)}px">${n > 1 ? n : ''}</span>`,
         iconSize: [v, v],
         iconAnchor: [v / 2, v / 2],
       });
@@ -168,8 +177,8 @@ function pokreni(koren: HTMLElement) {
     spisakNaslov.textContent = { rodjenje: 'Места рођења', smrt: 'Места смрти', pesme: 'Места из песама' }[prikaz];
     legenda.textContent =
       prikaz === 'pesme'
-        ? 'Величина круга је број песама које помињу место. Клик на место отвара списак песама.'
-        : 'Величина круга је број песника. Клик на место отвара списак песника.';
+        ? 'Величина мрље је број песама које помињу место. Клик на место отвара списак песама.'
+        : 'Величина мрље је број песника. Клик на место отвара списак песника.';
     spisak.innerHTML = mesta.length
       ? mesta
           .map(

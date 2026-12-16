@@ -167,14 +167,13 @@ const pesniciPoEpohi = kp.epohe
     gap: 0.6rem;
     min-height: 52px;
     padding: 0 1rem;
-    background: var(--kartica);
-    border: 1px solid var(--linija);
+    background: var(--pozadina-okvir);
+    border: 0;
     border-radius: var(--r-srednje);
     color: var(--priguseno);
   }
   .polje:focus-within {
-    border-color: var(--bordo);
-    box-shadow: 0 0 0 3px var(--bordo-svetla);
+    background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 14%, var(--kartica));
   }
   .polje input {
     flex: 1;
@@ -220,19 +219,18 @@ const pesniciPoEpohi = kp.epohe
     gap: 0.4rem;
     min-height: 40px;
     padding: 0 0.85rem;
-    border: 1px solid var(--linija);
-    border-radius: 999px;
-    background: var(--kartica);
-    font-size: 0.95rem;
+    border: 0;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
+    font-size: 0.98rem;
     cursor: pointer;
   }
   .cip:hover:not([disabled]) {
-    border-color: var(--priguseno);
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 20%, transparent);
   }
   .cip[aria-pressed='true'] {
-    background: var(--bordo);
-    border-color: var(--bordo);
-    color: #fff;
+    background: var(--pozadina-izabrano);
+    color: #fffaf0;
   }
   .cip[disabled] {
     opacity: 0.45;
@@ -246,17 +244,20 @@ const pesniciPoEpohi = kp.epohe
     display: inline-flex;
   }
   .cip--jos {
-    border-style: dashed;
+    background: var(--pozadina-podvuceno);
+    font-style: italic;
     color: var(--priguseno);
   }
-  .cip__tacka {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: var(--boja-epohe);
+  /* Epoha: potez akvarela u njenoj boji umesto kružića. */
+  .cip:has(.cip__tacka) {
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, radial-gradient(ellipse 60% 60% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 30%, transparent) 0 50%, color-mix(in srgb, var(--boja-epohe) 8%, transparent) 80%, transparent 100%);
   }
-  .cip[aria-pressed='true'] .cip__tacka {
-    box-shadow: 0 0 0 2px #fff;
+  .cip:has(.cip__tacka)[aria-pressed='true'] {
+    background: radial-gradient(ellipse 62% 62% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 70%, var(--mastilo)) 0 55%, color-mix(in srgb, var(--boja-epohe) 45%, var(--mastilo)) 80%, color-mix(in srgb, var(--boja-epohe) 20%, transparent) 100%);
+    color: #fffaf0;
+  }
+  .cip__tacka {
+    display: none;
   }
   .jos-filtera summary {
     min-height: var(--meta-dodir);
@@ -270,9 +271,9 @@ const pesniciPoEpohi = kp.epohe
   select,
   .godine input {
     min-height: 40px;
-    border: 1px solid var(--linija);
-    border-radius: var(--r-malo);
-    background: var(--kartica);
+    border: 0;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
     padding: 0 0.5rem;
   }
   select {
@@ -316,15 +317,14 @@ const pesniciPoEpohi = kp.epohe
     gap: 0.35rem;
     min-height: 32px;
     padding: 0 0.6rem;
-    border-radius: 999px;
-    border: 1px solid var(--bordo);
-    background: var(--bordo-svetla);
+    border-radius: 6px;
+    border: 0;
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, radial-gradient(ellipse 60% 60% at 50% 55%, color-mix(in srgb, var(--akvarel-crvena) 22%, transparent) 0 55%, transparent 100%);
     color: var(--bordo-tamna);
     font-size: 0.85rem;
     cursor: pointer;
   }
   .aktivni :global(.obrisi-sve) {
-    border-color: transparent;
     background: transparent;
     text-decoration: underline;
   }
@@ -342,20 +342,20 @@ const pesniciPoEpohi = kp.epohe
     gap: 0.4rem;
     min-height: 40px;
     padding: 0 0.85rem;
-    border: 1px solid var(--linija);
-    border-radius: 999px;
-    background: var(--kartica);
+    border: 0;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
     color: var(--mastilo);
     text-decoration: none;
   }
   .pesnici-pogoci :global(a:hover) {
-    border-color: var(--bordo);
+    color: var(--bordo);
   }
   .pesnici-pogoci :global(.tacka) {
-    width: 9px;
-    height: 9px;
-    border-radius: 50%;
-    background: var(--boja-epohe);
+    width: 14px;
+    height: 11px;
+    border-radius: 55% 45% 60% 40% / 50% 62% 38% 50%;
+    background: radial-gradient(ellipse at 42% 45%, color-mix(in srgb, var(--boja-epohe) 90%, transparent) 0 35%, color-mix(in srgb, var(--boja-epohe) 45%, transparent) 75%, transparent 100%);
   }
   .slicni {
     color: var(--priguseno);
@@ -373,9 +373,10 @@ const pesniciPoEpohi = kp.epohe
     padding: 0.8rem 1.1rem 0.85rem;
     /* Potez akvarela u boji epohe sa leve strane, umesto pune trake. */
     background:
+      var(--slika-okvir) 0 0 / 100% 100% no-repeat,
       linear-gradient(90deg, color-mix(in srgb, var(--boja-epohe) 22%, transparent) 0, color-mix(in srgb, var(--boja-epohe) 8%, transparent) 14%, transparent 34%),
       color-mix(in srgb, var(--kartica) 88%, transparent);
-    border: var(--ivica-rucno);
+    border: 0;
     border-radius: var(--r-srednje);
     color: var(--mastilo);
     text-decoration: none;

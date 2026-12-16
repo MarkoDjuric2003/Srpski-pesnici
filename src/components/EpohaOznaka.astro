@@ -9,7 +9,6 @@ const { naziv, boja, druga = false } = Astro.props;
 ---
 
 <span class:list={['epoha', { 'epoha--druga': druga }]} style={`--boja-epohe: ${boja}`}>
-  <span class="epoha__tacka" aria-hidden="true"></span>
   {naziv}
 </span>
 
@@ -30,11 +29,5 @@ const { naziv, boja, druga = false } = Astro.props;
   }
   .epoha--druga {
     background: radial-gradient(ellipse 60% 55% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 14%, transparent) 0 55%, transparent 100%);
-  }
-  .epoha__tacka {
-    width: 10px;
-    height: 10px;
-    border-radius: 50%;
-    background: var(--boja-epohe);
   }
 </style>

@@ -15,7 +15,7 @@
   --bordo: #8a3b2e;
   --bordo-tamna: #6b2b20;
   --bordo-svetla: #f1dfd6;
-  --zlatna: #b38a1e;
+  --zlatna: #c4a04e;
 
   /* Akvarel (mrlje boje ispod crteža; jačina se bira po mestu i pesmi) */
   --akvarel-oker: #c9a24a;
@@ -24,13 +24,13 @@
   --akvarel-crvena: #a8574a;
 
   /* Epohe (uz boju uvek ide i naziv) */
-  --epoha-barok: #2c6cb0;
-  --epoha-prosvetiteljstvo: #c96a2e;
-  --epoha-klasicizam: #1e8a6a;
-  --epoha-romantizam: #b38a1e;
-  --epoha-realizam: #bc5f7e;
-  --epoha-moderna: #5e8030;
-  --epoha-avangarda: #6c4fa0;
+  --epoha-barok: #5f86b3;
+  --epoha-prosvetiteljstvo: #c4835a;
+  --epoha-klasicizam: #5e9a84;
+  --epoha-romantizam: #c4a04e;
+  --epoha-realizam: #b8768c;
+  --epoha-moderna: #7f9e68;
+  --epoha-avangarda: #8a74ad;
 
   /* Tipografija */
   --font-tekst: 'EB Garamond', Georgia, 'Times New Roman', serif;

@@ -132,9 +132,9 @@ const pesniciPoEpohi = kp.epohe
     min-height: 40px;
     min-width: 12rem;
     max-width: 100%;
-    border: 1px solid var(--linija);
-    border-radius: var(--r-malo);
-    background: var(--kartica);
+    border: 0;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
     padding: 0 0.5rem;
   }
   .pocni {
@@ -207,15 +207,15 @@ const pesniciPoEpohi = kp.epohe
     width: 100%;
     min-height: 56px;
     padding: 0.6rem 1.1rem;
-    border: 1px solid var(--linija);
+    border: 0;
     border-radius: var(--r-srednje);
-    background: var(--kartica);
+    background: var(--pozadina-okvir);
     font-size: 1.1rem;
     text-align: left;
     cursor: pointer;
   }
   .odgovori :global(button:hover:not([disabled])) {
-    border-color: var(--priguseno);
+    background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 16%, var(--kartica));
   }
   .odgovori :global(button[disabled]) {
     cursor: default;

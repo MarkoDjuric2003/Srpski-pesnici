@@ -128,9 +128,9 @@ const putanja = bezOsnove(Astro.url.pathname);
     width: clamp(240px, 27vw, 360px);
     min-height: var(--meta-dodir);
     padding: 0 0.9rem;
-    border: var(--ivica-rucno);
+    border: 0;
     border-radius: var(--r-rucno);
-    background: color-mix(in srgb, var(--kartica) 85%, transparent);
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--kartica) 85%, transparent);
     color: var(--priguseno);
   }
   .pretraga-polje:focus-within {

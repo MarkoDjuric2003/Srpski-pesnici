@@ -18,17 +18,17 @@ const { klasa = '' } = Astro.props;
   .prekidac-pisma {
     display: inline-flex;
     flex: none;
-    border: 1px solid var(--linija);
-    border-radius: 999px;
-    background: var(--kartica);
-    padding: 2px;
+    border: 0;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
+    padding: 3px;
   }
   button {
     min-width: var(--meta-dodir);
     min-height: 36px;
     padding: 0 0.8rem;
     border: 0;
-    border-radius: 999px;
+    border-radius: 5px;
     background: transparent;
     color: var(--priguseno);
     font: 600 0.875rem/1 var(--font-ui);
@@ -36,8 +36,8 @@ const { klasa = '' } = Astro.props;
     cursor: pointer;
   }
   button[aria-pressed='true'] {
-    background: var(--mastilo);
-    color: var(--kartica);
+    background: var(--pozadina-izabrano);
+    color: #fffaf0;
   }
   button:hover:not([aria-pressed='true']) {
     color: var(--mastilo);

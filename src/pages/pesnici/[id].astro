@@ -178,40 +178,18 @@ const nazivIzvora = (url: string) =>
     height: 280px;
     max-width: 44rem;
     border-radius: var(--r-srednje);
-    border: 1px solid var(--linija);
-    overflow: hidden;
-    background: #efe6d6;
-  }
-  .mini-mapa :global(.leaflet-tile-pane) {
-    filter: sepia(0.45) saturate(0.75) brightness(1.04) contrast(0.92);
-  }
-  .mini-mapa :global(.mesto-ikona) {
-    background: none;
     border: 0;
+    overflow: hidden;
+    background: #eadcbf;
+    box-shadow: 0 0 0 1px rgb(59 42 30 / 40%), 0 0 0 5px #efe3c8, 0 0 0 6.5px rgb(59 42 30 / 35%);
   }
   .mini-mapa :global(.krug) {
-    display: block;
+    --boja-epohe: var(--akvarel-crvena);
     width: 100%;
     height: 100%;
-    border-radius: 50%;
-    background: var(--bordo);
-    border: 2px solid #fffdf8;
-    box-shadow: 0 1px 3px rgb(42 36 32 / 25%);
   }
   .mini-mapa :global(.krug--pesma) {
-    background: var(--zlatna);
-  }
-  .mini-mapa :global(.mesto-oznaka) {
-    background: transparent;
-    border: 0;
-    box-shadow: none;
-    padding: 0 0 0 2px;
-    font: 500 13px var(--font-grafikon);
-    color: var(--mastilo);
-    text-shadow: 0 0 3px #fbf7ee, 0 0 3px #fbf7ee, 0 0 2px #fbf7ee;
-  }
-  .mini-mapa :global(.mesto-oznaka::before) {
-    display: none;
+    --boja-epohe: var(--akvarel-oker);
   }
   .mini-mapa :global(.vrsta) {
     color: var(--priguseno);
