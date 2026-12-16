@@ -100,6 +100,21 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
         } catch (e) {}
       })();
     </script>
+    <script is:inline>
+      // Prelaz između strana: odakle je kliknuto i kakav prelaz (vidi scripts/prelaz.ts).
+      (function () {
+        try {
+          var h = document.documentElement;
+          var p = JSON.parse(sessionStorage.getItem('prelaz') || 'null');
+          sessionStorage.removeItem('prelaz');
+          if (p && Date.now() - p.t < 8000) {
+            h.dataset.prelaz = p.v;
+            h.style.setProperty('--px', p.x + '%');
+            h.style.setProperty('--py', p.y + '%');
+          }
+        } catch (e) {}
+      })();
+    </script>
   </head>
   <body>
     <!-- Zajednički filteri za akvarel mrlje i ručne linije (koriste ih .mrlja i .crtez). -->
@@ -189,6 +204,7 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
       import '../scripts/pismo-klijent.ts';
       import '../scripts/pwa.ts';
       import '../scripts/otkrivanje.ts';
+      import '../scripts/prelaz.ts';
     </script>
   </body>
 </html>

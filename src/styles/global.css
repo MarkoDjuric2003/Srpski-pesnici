@@ -177,7 +177,6 @@ select {
   color: var(--mastilo);
   font: 500 1.08rem/1 var(--font-ui);
   text-decoration: none;
-  cursor: pointer;
 }
 .dugme:hover {
   background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 22%, transparent);
@@ -333,23 +332,26 @@ main h2.ceka {
 }
 
 /* ---------- Prelaz između strana ----------
-   Pregledači koji to podržavaju (Chrome, Edge, Safari 18.2+) prelaze glatko:
-   stara strana izbledi, a nova se „razlije“ kao mrlja boje. Ostali samo učitaju stranu. */
+   Pregledači koji to podržavaju (Chrome, Edge, Safari 18.2+) prelaze glatko, oko 1 s;
+   zaglavlje i donja traka stoje. Vrstu prelaza i mesto klika upisuje skripta u <head>:
+   - kap mastila (podrazumevano, i ka mapi): nova strana se razlije iz mesta klika,
+   - ka pesmi: stara strana se okrene kao list knjige,
+   - ka vremenskoj liniji: nova strana se prevuče potezom četkice. */
 @view-transition {
   navigation: auto;
 }
 ::view-transition-old(root) {
-  animation: 0.45s ease both bledi-stranu;
+  animation: 0.55s ease both bledi-stranu;
 }
 ::view-transition-new(root) {
   animation: 1s cubic-bezier(0.3, 0.1, 0.2, 1) both razlij-stranu;
-  -webkit-mask: url('../assets/mrlja-prelaz.svg') center / 0% no-repeat;
-  mask: url('../assets/mrlja-prelaz.svg') center / 0% no-repeat;
+  -webkit-mask: url('../assets/mrlja-prelaz.svg') var(--px, 50%) var(--py, 50%) / 0% no-repeat;
+  mask: url('../assets/mrlja-prelaz.svg') var(--px, 50%) var(--py, 50%) / 0% no-repeat;
 }
 @keyframes bledi-stranu {
   to {
     opacity: 0;
-    filter: blur(3px);
+    filter: blur(3px) sepia(0.6);
   }
 }
 @keyframes razlij-stranu {
@@ -358,8 +360,105 @@ main h2.ceka {
     mask-size: 0%;
   }
   to {
-    -webkit-mask-size: 420%;
-    mask-size: 420%;
+    -webkit-mask-size: 520%;
+    mask-size: 520%;
+  }
+}
+/* Okretanje lista: stara strana se savije oko leve ivice i otkrije novu ispod. */
+:root[data-prelaz='list']::view-transition-old(root) {
+  z-index: 2;
+  transform-origin: 0 50%;
+  animation: 1s cubic-bezier(0.45, 0.05, 0.3, 1) both okreni-list;
+}
+:root[data-prelaz='list']::view-transition-new(root) {
+  z-index: 1;
+  -webkit-mask: none;
+  mask: none;
+  animation: 1s ease both osvetli-list;
+}
+@keyframes okreni-list {
+  0% {
+    transform: perspective(1600px) rotateY(0deg);
+    filter: brightness(1);
+  }
+  60% {
+    filter: brightness(0.82) sepia(0.3);
+  }
+  100% {
+    transform: perspective(1600px) rotateY(-96deg);
+    filter: brightness(0.65) sepia(0.5);
+  }
+}
+@keyframes osvetli-list {
+  from {
+    filter: brightness(0.86) sepia(0.25);
+  }
+}
+/* Potez četkice sleva nadesno, sa neravnom ivicom. */
+:root[data-prelaz='cetkica']::view-transition-new(root) {
+  -webkit-mask: url('../assets/cetkica-prelaz.svg') 100% 0 / 300% 100% no-repeat;
+  mask: url('../assets/cetkica-prelaz.svg') 100% 0 / 300% 100% no-repeat;
+  animation: 1s cubic-bezier(0.5, 0, 0.25, 1) both potez-cetkice;
+}
+:root[data-prelaz='cetkica']::view-transition-old(root) {
+  animation: 1s ease both bledi-stranu;
+}
+@keyframes potez-cetkice {
+  from {
+    -webkit-mask-position: 100% 0;
+    mask-position: 100% 0;
+  }
+  to {
+    -webkit-mask-position: 0% 0;
+    mask-position: 0% 0;
+  }
+}
+
+/* Mala kap mastila na mestu klika. */
+.kap-mastila {
+  position: fixed;
+  z-index: 2000;
+  width: 26px;
+  height: 22px;
+  margin: -11px 0 0 -13px;
+  pointer-events: none;
+  border-radius: 58% 42% 55% 45% / 45% 60% 40% 55%;
+  background: radial-gradient(ellipse at 45% 45%, rgb(43 33 25 / 75%) 0 35%, rgb(43 33 25 / 35%) 70%, transparent 100%);
+  animation: kap 0.8s ease-out forwards;
+}
+@keyframes kap {
+  from {
+    transform: scale(0.2);
+    opacity: 1;
+  }
+  to {
+    transform: scale(2.2) rotate(18deg);
+    opacity: 0;
+  }
+}
+
+/* Kursor: pero, a na vezama pero sa kapljicom mastila. Samo za miš. */
+@media (pointer: fine) {
+  html {
+    cursor: url('../assets/pero-kursor.svg') 3 29, auto;
+  }
+  a,
+  button,
+  [role='button'],
+  summary,
+  label,
+  select,
+  .zvezda,
+  .leaflet-interactive,
+  .leaflet-marker-icon {
+    cursor: url('../assets/kap-kursor.svg') 3 29, pointer;
+  }
+  input,
+  textarea {
+    cursor: text;
+  }
+  .leaflet-grab {
+    cursor: grab;
   }
 }
 @media (prefers-reduced-motion: reduce) {
