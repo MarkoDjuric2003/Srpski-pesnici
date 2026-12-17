@@ -120,8 +120,7 @@ function pokreni(koren: HTMLElement) {
   }
 
   /**
-   * Mrlja mesta. Kad je u mestu više epoha, nacrtana su tri načina (bira se jedan, data-v):
-   * 1 boje se razlivaju jedna u drugu, 2 latice (mrlja za svaku epohu), 3 glavna boja sa potezima ostalih na rubu.
+   * Mrlja mesta. Kad je u mestu više epoha, boje se razlivaju jedna u drugu, prema udelu pesnika.
    */
   function mrljaHtml(stavke: Stavka[], r: number, oblik: string, izabran: boolean, natpis: string): string {
     const delovi = udeliEpoha(stavke);
@@ -130,7 +129,7 @@ function pokreni(koren: HTMLElement) {
     const broj = n > 1 ? `<b>${natpis}</b>` : '';
     const stil = `--boja-epohe:${glavna};--oblik:${oblik};width:${r}px;height:${Math.round(r * 0.86)}px`;
     if (delovi.length === 1) return `<span class="krug${izabran ? ' izabran' : ''}" style="${stil}">${broj}</span>`;
-    // 1: razliveni slojevi (konusni prelaz sa mekim granicama)
+    // Konusni prelaz sa mekim granicama između boja.
     let ugao = -90;
     const stope: string[] = [];
     for (const x of delovi) {
@@ -139,29 +138,7 @@ function pokreni(koren: HTMLElement) {
       ugao = kraj;
     }
     const v1 = `<span class="kv kv1" style="background:conic-gradient(from 0deg, ${stope.join(',')}, ${delovi[0].boja} 270deg)"></span>`;
-    // 2: latice
-    const v2 =
-      '<span class="kv kv2">' +
-      delovi
-        .map((x, i) => {
-          const u = (i / delovi.length) * Math.PI * 2 - Math.PI / 2;
-          const vel = Math.round(r * (0.45 + 0.5 * Math.sqrt(x.udeo)));
-          const dx = Math.cos(u) * r * 0.2;
-          const dy = Math.sin(u) * r * 0.2;
-          return `<i style="--boja-epohe:${x.boja};width:${vel}px;height:${Math.round(vel * 0.88)}px;left:calc(50% + ${dx.toFixed(1)}px);top:calc(50% + ${dy.toFixed(1)}px)"></i>`;
-        })
-        .join('') +
-      '</span>';
-    // 3: glavna boja i potezi ostalih na rubu
-    let u3 = 20;
-    const luk: string[] = [];
-    for (const x of delovi.slice(1)) {
-      const kraj = u3 + Math.max(28, x.udeo * 300);
-      luk.push(`transparent ${u3 - 1}deg, ${x.boja} ${u3}deg ${kraj}deg, transparent ${kraj + 1}deg`);
-      u3 = kraj + 18;
-    }
-    const v3 = `<span class="kv kv3"><span class="kv3-rub" style="background:conic-gradient(${luk.join(',')}, transparent 360deg)"></span></span>`;
-    return `<span class="krug vise${izabran ? ' izabran' : ''}" style="${stil}">${v1}${v2}${v3}${broj}</span>`;
+    return `<span class="krug vise${izabran ? ' izabran' : ''}" style="${stil}">${v1}${broj}</span>`;
   }
 
   /**
@@ -250,13 +227,13 @@ function pokreni(koren: HTMLElement) {
       [t.vrste.has('rodjenje') ? `рођ${p.z ? 'ена' : 'ен'} ${p.odT}` : '', t.vrste.has('smrt') ? `умр${p.z ? 'ла' : 'о'} ${p.doT}` : '', t.pesme.length ? `у ${t.pesme.length === 1 ? 'песми' : t.pesme.length + ' песме'}` : '']
         .filter(Boolean)
         .join(', ');
-    lista.forEach((t, i) => {
+    lista.forEach((t) => {
       const glavno = t.vrste.has('rodjenje') || t.vrste.has('smrt');
       const r = glavno ? 34 : 24;
       const znaci = [...t.vrste].map((v) => `<span class="pz pz-${v}">${ZNAK[v]}</span>`).join('');
       const ikona = L.divIcon({
         className: 'mesto-ikona',
-        html: `<span class="krug pesnik-tacka${glavno ? ' glavno' : ''}" style="--boja-epohe:${boja};--oblik:${oblikMrlje(t.m.id)};width:${r}px;height:${Math.round(r * 0.86)}px"><span class="pt-znaci">${znaci}</span><b class="pt-broj">${i + 1}</b></span>`,
+        html: `<span class="krug pesnik-tacka${glavno ? ' glavno' : ''}" style="--boja-epohe:${boja};--oblik:${oblikMrlje(t.m.id)};width:${r}px;height:${Math.round(r * 0.86)}px"><span class="pt-znaci">${znaci}</span></span>`,
         iconSize: [Math.max(r, 30), Math.max(r, 30)],
         iconAnchor: [Math.max(r, 30) / 2, Math.max(r, 30) / 2],
       });
@@ -267,11 +244,8 @@ function pokreni(koren: HTMLElement) {
     });
     const rod = p.mr ? tacke.get(p.mr) : undefined;
     const sm = p.ms ? tacke.get(p.ms) : undefined;
-    // 1: put života od rođenja do smrti
-    if (rod && sm && rod !== sm) L.polyline([[rod.m.lat, rod.m.lon], [sm.m.lat, sm.m.lon]], { className: 'put pv1', interactive: false }).addTo(putevi);
-    // 3: put kroz sva mesta redom (rođenje, mesta iz pesama po godini, smrt)
-    if (lista.length > 1) L.polyline(lista.map((t) => [t.m.lat, t.m.lon] as [number, number]), { className: 'put pv3', interactive: false }).addTo(putevi);
-
+    // Put života: isprekidana linija od mesta rođenja do mesta smrti.
+    if (rod && sm && rod !== sm) L.polyline([[rod.m.lat, rod.m.lon], [sm.m.lat, sm.m.lon]], { className: 'put', interactive: false }).addTo(putevi);
     // Kartica sa hronikom pesnika
     kartica.innerHTML = `
       <button type="button" class="mk-zatvori" data-ukloni-pesnika aria-label="Затвори">×</button>
@@ -279,8 +253,8 @@ function pokreni(koren: HTMLElement) {
       <p class="mk-pod">${esc(p.odT)}–${esc(p.doT)} · ${esc((d.epohaPo.get(p.e)?.naziv ?? '').toLowerCase())}</p>
       <ol class="pk-lista">${lista
         .map(
-          (t, i) =>
-            `<li><span class="pt-broj-l">${i + 1}</span><span class="pt-znaci">${[...t.vrste].map((v) => `<span class="pz pz-${v}">${ZNAK[v]}</span>`).join('')}</span><span><strong>${esc(t.m.naziv)}</strong> — ${esc(opis(t))}${
+          (t) =>
+            `<li><span class="pt-znaci">${[...t.vrste].map((v) => `<span class="pz pz-${v}">${ZNAK[v]}</span>`).join('')}</span><span><strong>${esc(t.m.naziv)}</strong> — ${esc(opis(t))}${
               t.pesme.length ? `<br>${t.pesme.map((s) => `<a href="${s.href}">„${esc(s.n)}“</a>`).join(', ')}` : ''
             }</span></li>`,
         )

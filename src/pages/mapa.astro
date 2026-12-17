@@ -19,7 +19,7 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
 
 <Osnova naslov="Мапа" bezZaglavljaStrane siroko mapa opis="Места рођења и смрти српских песника и места која се помињу у песмама.">
   <PodaciZaKlijent />
-  <div class="mapa-strana" data-linija={u('/linija/')} data-v="1" data-pv="1">
+  <div class="mapa-strana" data-linija={u('/linija/')}>
     <h1 class="mapa__naslov">Мапа</h1>
 
     <aside class="mapa__strana" aria-label="Приказ и списак места">
@@ -196,15 +196,6 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     gap: 0.5rem;
     align-items: flex-start;
     line-height: 1.35;
-  }
-  .mesto-kartica :global(.pt-broj-l) {
-    font: 600 1.2rem/1 var(--font-rukopis);
-    color: var(--bordo);
-    min-width: 1rem;
-    display: none;
-  }
-  .mapa-strana[data-pv='3'] .mesto-kartica :global(.pt-broj-l) {
-    display: inline;
   }
   .prikaz__dugme[aria-checked='true'] {
     background: var(--pozadina-izabrano);
