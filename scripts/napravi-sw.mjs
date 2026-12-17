@@ -27,7 +27,7 @@ const { count, size, warnings } = await generateSW({
   mode: 'production',
   runtimeCaching: [
     {
-      urlPattern: /^https:\/\/server\.arcgisonline\.com\/ArcGIS\/rest\/services\/World_Terrain_Base\//,
+      urlPattern: /^https:\/\/tile\.openstreetmap\.org\//,
       handler: 'CacheFirst',
       options: {
         cacheName: 'mapa-plocice',

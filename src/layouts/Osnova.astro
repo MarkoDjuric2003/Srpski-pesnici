@@ -80,7 +80,7 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="icon" href={u('/favicon.svg')} type="image/svg+xml" />
     <link rel="apple-touch-icon" href={u('/apple-touch-icon.png')} />
-    {mapa && <link rel="preconnect" href="https://server.arcgisonline.com" crossorigin="anonymous" />}
+    {mapa && <link rel="preconnect" href="https://tile.openstreetmap.org" crossorigin="anonymous" />}
     <link rel="manifest" href={u('/manifest.webmanifest')} />
     <!-- Glavni fontovi (ćirilica) se učitavaju odmah, da se tekst ne pomera kad stignu. -->
     <link rel="preload" as="font" type="font/woff2" href={garamondTekst} crossorigin="anonymous" />

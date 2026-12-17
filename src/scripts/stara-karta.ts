@@ -1,6 +1,5 @@
 /** Zajednički delovi izgleda stare karte (velika mapa i mala mapa na stranici pesnika). */
 import L from 'leaflet';
-import karta from '../data/karta.json';
 
 /** Nepravilan oblik mrlje, uvek isti za isto mesto. */
 export function oblikMrlje(id: string): string {
@@ -20,26 +19,12 @@ export function mrezaStareKarte(mapa: L.Map) {
   for (let lon = -10; lon <= 50; lon += 2) L.polyline([[28, lon], [62, lon]], stil).addTo(mapa);
 }
 
-/**
- * Podloga stare karte: reljef bez granica i bez natpisa (Esri World Terrain Base), a granice i reke
- * crtamo sami iz Natural Earth podataka. Granica prema Kosovu i Metohiji je isprekidana
- * administrativna linija (Ustav Republike Srbije), a sva imena mesta su iz naših podataka, na srpskom.
- */
-export function podlogaStareKarte(mapa: L.Map) {
-  L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Terrain_Base/MapServer/tile/{z}/{y}/{x}', {
-    maxNativeZoom: 13,
-    maxZoom: 13,
-    attribution: 'Подлога: Esri, USGS, NPS · границе и реке: Natural Earth',
+/** Podloga stare karte: OpenStreetMap, u sepiji preko CSS filtera. */
+export function podlogaStareKarte(mapa: L.Map, maxZoom = 12) {
+  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom,
+    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
   }).addTo(mapa);
-  const okno = mapa.createPane('granice');
-  okno.style.zIndex = '260';
-  okno.style.pointerEvents = 'none';
-  const k = karta as { granice: number[][][]; administrativne: number[][][]; reke: number[][][] };
-  const uLatLng = (l: number[][]) => l.map(([x, y]) => [y, x] as [number, number]);
-  const sloj = (linije: number[][][], klasa: string) => L.polyline(linije.map(uLatLng), { pane: 'granice', className: klasa, interactive: false }).addTo(mapa);
-  sloj(k.reke, 'karta-reka');
-  sloj(k.granice, 'karta-granica');
-  sloj(k.administrativne, 'karta-admin');
 }
 
 /** Znaci perom: rođenje (izdanak), smrt (krst), mesto iz pesme (pero). */
