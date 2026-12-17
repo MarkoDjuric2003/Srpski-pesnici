@@ -1,5 +1,6 @@
 /** Zajednički delovi izgleda stare karte (velika mapa i mala mapa na stranici pesnika). */
 import L from 'leaflet';
+import gradovi from '../data/gradovi-karte.json';
 
 /** Nepravilan oblik mrlje, uvek isti za isto mesto. */
 export function oblikMrlje(id: string): string {
@@ -54,6 +55,59 @@ export function podlogaStareKarte(mapa: L.Map) {
       L.polyline(k.granice.map(ll), { ...o, className: 'nk-granica' }).addTo(mapa);
       L.polyline(k.admin.map(ll), { ...o, className: 'nk-admin' }).addTo(mapa);
     });
+  nacrtajGradove(mapa);
+}
+
+/**
+ * Gradovi kao na staroj karti: tačka mastilom i ime na srpskom. Veći gradovi se vide ranije,
+ * manji tek pri zumiranju. Ime se sklanja kad je na tom mestu naša oznaka (mrlja sa natpisom).
+ */
+function nacrtajGradove(mapa: L.Map) {
+  const okno = mapa.createPane('gradovi');
+  okno.style.zIndex = '390';
+  okno.style.pointerEvents = 'none';
+  const oznake = (gradovi as [string, number, number, number][]).sort((a, b) => a[3] - b[3]).map(([ime, lat, lon, red]) => ({
+    red,
+    mk: L.marker([lat, lon], {
+      pane: 'gradovi',
+      interactive: false,
+      keyboard: false,
+      icon: L.divIcon({ className: `nk-grad nk-grad--${red}`, html: `<i></i><span>${ime}</span>`, iconSize: [8, 8], iconAnchor: [4, 4] }),
+    }),
+  }));
+  const prag = (red: number) => (red === 1 ? 4 : red === 2 ? 6 : 7);
+  const uskladi = () => {
+    const z = mapa.getZoom();
+    const nase = [
+      ...mapa.getContainer().querySelectorAll<HTMLElement>('.leaflet-marker-pane .mesto-ikona, .leaflet-tooltip-pane .mesto-oznaka, .leaflet-control'),
+      ...document.querySelectorAll<HTMLElement>('#van-okvira > *'),
+    ].map((e) => e.getBoundingClientRect());
+    for (const g of oznake) {
+      if (z < prag(g.red)) {
+        g.mk.remove();
+        continue;
+      }
+      if (!mapa.hasLayer(g.mk)) g.mk.addTo(mapa);
+      const el = g.mk.getElement()!;
+      const t = el.querySelector('i')!.getBoundingClientRect();
+      const sudar = (a: DOMRect) => nase.some((b) => a.left < b.right && b.left < a.right && a.top < b.bottom && b.top < a.bottom);
+      // Ime desno od tačke; ako je tu zauzeto, probaj levo.
+      el.classList.remove('nk-grad--levo');
+      let r = el.querySelector('span')!.getBoundingClientRect();
+      if (sudar(r)) {
+        el.classList.add('nk-grad--levo');
+        r = el.querySelector('span')!.getBoundingClientRect();
+      }
+      const skriven = sudar(r) || sudar(t);
+      el.classList.toggle('nk-grad--skriven', skriven);
+      // Vidljiv grad zauzima mesto, pa manji grad preko njega ostaje skriven.
+      if (!skriven) nase.push(new DOMRect(Math.min(t.left, r.left) - 2, r.top - 2, Math.max(t.right, r.right) - Math.min(t.left, r.left) + 4, r.height + 4));
+    }
+  };
+  // Posle naših oznaka (one se crtaju na isti događaj), zato u sledećem okviru.
+  mapa.on('zoomend moveend', () => requestAnimationFrame(uskladi));
+  mapa.whenReady(() => setTimeout(uskladi, 300));
+  new MutationObserver(() => requestAnimationFrame(uskladi)).observe(mapa.getPane('markerPane')!, { childList: true });
 }
 
 /** Znaci perom: rođenje (izdanak), smrt (krst), mesto iz pesme (pero). */

@@ -654,3 +654,47 @@ main h2.ceka {
   stroke-dasharray: 1 4;
   stroke-linecap: round;
 }
+
+/* Gradovi na nacrtanoj karti: tačka mastilom i ime kurzivom, kao na staroj karti. */
+.nk-grad {
+  pointer-events: none;
+}
+.nk-grad i {
+  position: absolute;
+  inset: 1px;
+  border-radius: 50%;
+  background: #4a3627;
+  box-shadow: 0 0 0 1.5px #efe3c6;
+}
+.nk-grad--1 i {
+  inset: 0;
+  background: radial-gradient(circle, #4a3627 0 35%, #efe3c6 36% 55%, #4a3627 56%);
+}
+.nk-grad span {
+  position: absolute;
+  left: 11px;
+  top: 50%;
+  transform: translateY(-52%);
+  white-space: nowrap;
+  font: 400 0.82rem/1 var(--font-tekst);
+  color: #4a3627;
+  letter-spacing: 0.02em;
+  text-shadow: 0 0 2px #efe3c6, 0 0 3px #efe3c6;
+}
+.nk-grad--1 span {
+  font-size: 0.95rem;
+  font-variant: small-caps;
+  letter-spacing: 0.05em;
+}
+.nk-grad--3 span {
+  font-size: 0.75rem;
+  font-style: italic;
+  opacity: 0.85;
+}
+.nk-grad--levo span {
+  left: auto;
+  right: 11px;
+}
+.nk-grad--skriven {
+  opacity: 0;
+}
