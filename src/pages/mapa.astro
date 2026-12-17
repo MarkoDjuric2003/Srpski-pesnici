@@ -25,7 +25,8 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     <aside class="mapa__strana" aria-label="Приказ и списак места">
       <div class="trazi">
         <label class="nadnaslov" for="trazi-pesnika">Пронађи песника</label>
-        <input id="trazi-pesnika" type="search" autocomplete="off" placeholder="нпр. Душан Васиљев" aria-controls="predlozi-pesnika" />
+        <input id="trazi-pesnika" type="search" autocomplete="off" placeholder="изабери или упиши име" aria-controls="predlozi-pesnika" />
+        <button type="button" class="trazi__strelica" aria-label="Сви песници" tabindex="-1"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8c2 2.2 3.4 3.6 5 5.2 1.7-1.8 3.2-3.4 5-5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg></button>
         <ul class="predlozi" id="predlozi-pesnika" hidden></ul>
       </div>
       <div class="prikaz" role="radiogroup" aria-labelledby="prikaz-naslov">
@@ -184,15 +185,13 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
   .predlozi :global(.nema) {
     padding: 0.5rem;
   }
-  /* PRIVREMENO: varijante izbora pesnika */
-  .predlozi.svi,
-  .predlozi.ispod {
+  /* Spisak svih pesnika po epohama */
+  .predlozi.svi {
     max-height: min(26rem, 60vh);
     overflow: auto;
     padding-bottom: 0.7rem;
   }
-  .predlozi.svi :global(button),
-  .predlozi.ispod :global(button) {
+  .predlozi.svi :global(button) {
     padding: 0.3rem 0.6rem;
   }
   .predlozi :global(.grupa) {
@@ -204,10 +203,7 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
   .predlozi :global(.grupa:first-child) {
     margin-top: 0.1rem;
   }
-  .predlozi.ispod {
-    margin-top: 0.4rem;
-  }
-  .trazi :global(.trazi__strelica) {
+  .trazi__strelica {
     position: absolute;
     right: 0.35rem;
     top: 2.15rem;
@@ -217,41 +213,6 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     border: 0;
     background: none;
     color: var(--sepija);
-  }
-  .trazi :global(.izbor-red) {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.3rem;
-    margin-top: 0.5rem;
-  }
-  .trazi :global(.izbor-epoha) {
-    padding: 0.2rem 0.55rem;
-    border: 0;
-    border-radius: 5px;
-    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, radial-gradient(ellipse 60% 60% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 30%, transparent) 0 50%, transparent 100%);
-    font: 600 1.05rem/1.2 var(--font-rukopis);
-  }
-  .trazi :global(.izbor-epoha small) {
-    font: italic 400 0.75rem var(--font-tekst);
-    color: var(--priguseno);
-  }
-  .trazi :global(.izbor-slovo) {
-    min-width: 1.9rem;
-    height: 1.9rem;
-    border: 0;
-    background: none;
-    font: 1.05rem/1 var(--font-tekst);
-    color: var(--sepija);
-    border-radius: 50%;
-  }
-  .trazi :global(.izbor-slovo:hover),
-  .trazi :global(.izbor-slovo[aria-pressed='true']) {
-    background: radial-gradient(circle, color-mix(in srgb, var(--akvarel-oker) 45%, transparent) 0 50%, transparent 72%);
-    color: var(--mastilo);
-  }
-  .trazi :global(.izbor-epoha[aria-pressed='true']) {
-    background: radial-gradient(ellipse 62% 62% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 70%, var(--mastilo)) 0 55%, color-mix(in srgb, var(--boja-epohe) 30%, transparent) 100%);
-    color: #fffaf0;
   }
   .mesto-kartica :global(.pk-lista) {
     list-style: none;

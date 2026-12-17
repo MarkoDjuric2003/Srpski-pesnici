@@ -516,60 +516,25 @@ function pokreni(koren: HTMLElement) {
       : '<li class="nema">Нема песника са тим именом.</li>';
     predlozi.hidden = false;
   });
-  /* ---------- Izbor pesnika bez kucanja (PRIVREMENO tri varijante: ?izbor=a|b|c) ---------- */
+  /* ---------- Izbor pesnika bez kucanja: klik u polje otvara sve pesnike po epohama ---------- */
   const trazi = koren.querySelector<HTMLElement>('.trazi')!;
-  const izbor = new URLSearchParams(location.search).get('izbor') ?? 'a';
-  trazi.dataset.izbor = izbor;
   const dugmeP = (p: (typeof d.pesnici)[number]) => `<li><button type="button" data-pesnik="${p.id}">${esc(p.ime)} <span>${esc(p.odT)}–${esc(p.doT)}</span></button></li>`;
-  const poEpohama = d.epohe
+  const sviPesnici = d.epohe
     .map((e) => ({ e, ps: d.pesnici.filter((p) => p.e === e.id).sort((a, b) => (a.od ?? 0) - (b.od ?? 0)) }))
-    .filter((x) => x.ps.length);
-  const prezime = (ime: string) => ime.trim().split(/\s+/).pop()!;
-  const pokazi = (html: string, klasa: string) => {
-    predlozi.innerHTML = html;
-    predlozi.className = `predlozi ${klasa}`;
+    .filter((x) => x.ps.length)
+    .map((x) => `<li class="grupa" style="--boja-epohe:${x.e.boja}">${esc(x.e.naziv)}</li>${x.ps.map(dugmeP).join('')}`)
+    .join('');
+  const otvoriSve = () => {
+    if (polje.value.trim()) return;
+    predlozi.innerHTML = sviPesnici;
+    predlozi.className = 'predlozi svi';
     predlozi.hidden = false;
   };
-  if (izbor === 'a') {
-    polje.placeholder = 'изабери или упиши име';
-    const svi = () =>
-      poEpohama.map((x) => `<li class="grupa" style="--boja-epohe:${x.e.boja}">${esc(x.e.naziv)}</li>${x.ps.map(dugmeP).join('')}`).join('');
-    const otvori = () => {
-      if (!polje.value.trim()) pokazi(svi(), 'svi');
-    };
-    polje.addEventListener('focus', otvori);
-    polje.addEventListener('click', otvori);
-    trazi.insertAdjacentHTML('beforeend', '<button type="button" class="trazi__strelica" aria-label="Сви песници" tabindex="-1"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8c2 2.2 3.4 3.6 5 5.2 1.7-1.8 3.2-3.4 5-5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></button>');
-    trazi.querySelector('.trazi__strelica')!.addEventListener('click', () => (predlozi.hidden ? (polje.focus(), otvori()) : (predlozi.hidden = true)));
-  } else if (izbor === 'b') {
-    predlozi.insertAdjacentHTML(
-      'beforebegin',
-      `<div class="izbor-red" role="group" aria-label="Песници по епохама">${poEpohama
-        .map((x) => `<button type="button" class="izbor-epoha" data-izbor-epoha="${x.e.id}" style="--boja-epohe:${x.e.boja}">${esc(x.e.naziv)} <small>${x.ps.length}</small></button>`)
-        .join('')}</div>`,
-    );
-  } else {
-    const slova = [...new Set(d.pesnici.map((p) => prezime(p.ime)[0].toUpperCase()))].sort((a, b) => a.localeCompare(b, 'sr'));
-    predlozi.insertAdjacentHTML(
-      'beforebegin',
-      `<div class="izbor-red abeceda" role="group" aria-label="Песници по почетном слову презимена">${slova.map((sl) => `<button type="button" class="izbor-slovo" data-izbor-slovo="${sl}">${sl}</button>`).join('')}</div>`,
-    );
-  }
-  trazi.addEventListener('click', (e) => {
-    const t = e.target as HTMLElement;
-    const ep = t.closest<HTMLButtonElement>('[data-izbor-epoha]');
-    const sl = t.closest<HTMLButtonElement>('[data-izbor-slovo]');
-    trazi.querySelectorAll('[aria-pressed]').forEach((b) => b.setAttribute('aria-pressed', 'false'));
-    if (ep) {
-      const x = poEpohama.find((y) => y.e.id === ep.dataset.izborEpoha)!;
-      ep.setAttribute('aria-pressed', 'true');
-      pokazi(x.ps.map(dugmeP).join(''), 'ispod');
-    } else if (sl) {
-      const ps = d.pesnici.filter((p) => prezime(p.ime)[0].toUpperCase() === sl.dataset.izborSlovo).sort((a, b) => prezime(a.ime).localeCompare(prezime(b.ime), 'sr'));
-      sl.setAttribute('aria-pressed', 'true');
-      pokazi(ps.map(dugmeP).join(''), 'ispod');
-    }
-  });
+  polje.addEventListener('focus', otvoriSve);
+  polje.addEventListener('click', otvoriSve);
+  trazi
+    .querySelector('.trazi__strelica')!
+    .addEventListener('click', () => (predlozi.hidden ? (polje.focus(), otvoriSve()) : (predlozi.hidden = true)));
   document.addEventListener('click', (e) => {
     if (!trazi.contains(e.target as Node)) predlozi.hidden = true;
   });
