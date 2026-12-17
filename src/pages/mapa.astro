@@ -184,6 +184,75 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
   .predlozi :global(.nema) {
     padding: 0.5rem;
   }
+  /* PRIVREMENO: varijante izbora pesnika */
+  .predlozi.svi,
+  .predlozi.ispod {
+    max-height: min(26rem, 60vh);
+    overflow: auto;
+    padding-bottom: 0.7rem;
+  }
+  .predlozi.svi :global(button),
+  .predlozi.ispod :global(button) {
+    padding: 0.3rem 0.6rem;
+  }
+  .predlozi :global(.grupa) {
+    margin: 0.5rem 0.4rem 0.1rem;
+    padding: 0.1rem 0.5rem;
+    font: 600 1.2rem/1.2 var(--font-rukopis);
+    background: radial-gradient(ellipse 55% 70% at 30% 55%, color-mix(in srgb, var(--boja-epohe) 32%, transparent) 0 55%, transparent 100%);
+  }
+  .predlozi :global(.grupa:first-child) {
+    margin-top: 0.1rem;
+  }
+  .predlozi.ispod {
+    margin-top: 0.4rem;
+  }
+  .trazi :global(.trazi__strelica) {
+    position: absolute;
+    right: 0.35rem;
+    top: 2.15rem;
+    width: 2rem;
+    height: 2rem;
+    padding: 0.3rem;
+    border: 0;
+    background: none;
+    color: var(--sepija);
+  }
+  .trazi :global(.izbor-red) {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.3rem;
+    margin-top: 0.5rem;
+  }
+  .trazi :global(.izbor-epoha) {
+    padding: 0.2rem 0.55rem;
+    border: 0;
+    border-radius: 5px;
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, radial-gradient(ellipse 60% 60% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 30%, transparent) 0 50%, transparent 100%);
+    font: 600 1.05rem/1.2 var(--font-rukopis);
+  }
+  .trazi :global(.izbor-epoha small) {
+    font: italic 400 0.75rem var(--font-tekst);
+    color: var(--priguseno);
+  }
+  .trazi :global(.izbor-slovo) {
+    min-width: 1.9rem;
+    height: 1.9rem;
+    border: 0;
+    background: none;
+    font: 1.05rem/1 var(--font-tekst);
+    color: var(--sepija);
+    border-radius: 50%;
+  }
+  .trazi :global(.izbor-slovo:hover),
+  .trazi :global(.izbor-slovo[aria-pressed='true']) {
+    background: radial-gradient(circle, color-mix(in srgb, var(--akvarel-oker) 45%, transparent) 0 50%, transparent 72%);
+    color: var(--mastilo);
+  }
+  .trazi :global(.izbor-epoha[aria-pressed='true']) {
+    background: radial-gradient(ellipse 62% 62% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 70%, var(--mastilo)) 0 55%, color-mix(in srgb, var(--boja-epohe) 30%, transparent) 100%);
+    color: #fffaf0;
+  }
   .mesto-kartica :global(.pk-lista) {
     list-style: none;
     margin: 0.4rem 0 0.6rem;
@@ -396,6 +465,20 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     background: none;
     font-size: 1.4rem;
     color: var(--priguseno);
+  }
+  /* Veza ka stranici pesnika u istom pismu kao kartica, sa potezom pera ispod. */
+  .mesto-kartica :global(.mk-veza) {
+    margin: 0.4rem 0 0;
+  }
+  .mesto-kartica :global(.mk-veza a) {
+    font: italic 500 1.05rem var(--font-tekst);
+    color: var(--sepija);
+    text-decoration: none;
+    padding-bottom: 4px;
+    background: var(--pozadina-podvuceno);
+  }
+  .mesto-kartica :global(.mk-veza a:hover) {
+    color: var(--bordo);
   }
   .mesto-kartica :global(.mk-napomena) {
     color: var(--priguseno);

@@ -1,38 +1,52 @@
-/** Mala mapa na stranici pesnika: mesto rođenja, smrti i mesta iz pesama. */
+/** Mala mapa na stranici pesnika: rođenje, smrt i mesta iz pesama, znacima perom, sa putem života. */
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { oblikMrlje, mrezaStareKarte } from './stara-karta';
+import { oblikMrlje, mrezaStareKarte, podlogaStareKarte, rasporediOznake, ZNAK } from './stara-karta';
 
+type Vrsta = keyof typeof ZNAK;
 interface Tacka {
   naziv: string;
   lat: number;
   lon: number;
-  vrste: string[];
+  vrste: Vrsta[];
+  opis: string[];
 }
+
+const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
 document.querySelectorAll<HTMLElement>('.mini-mapa[data-tacke]').forEach((el) => {
   const tacke = JSON.parse(el.dataset.tacke!) as Tacka[];
   if (!tacke.length) return;
   const mapa = L.map(el, { scrollWheelZoom: false, zoomControl: true, minZoom: 3, maxZoom: 11 });
   mapa.attributionControl.setPrefix(false);
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom: 11,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-  }).addTo(mapa);
+  podlogaStareKarte(mapa);
   mrezaStareKarte(mapa);
+  const svi: L.Marker[] = [];
   for (const t of tacke) {
-    const glavno = t.vrste.includes('рођење') || t.vrste.includes('смрт');
-    const r = glavno ? 24 : 18;
-    L.marker([t.lat, t.lon], {
-      icon: L.divIcon({ className: 'mesto-ikona', html: `<span class="krug${glavno ? '' : ' krug--pesma'}" style="--oblik:${oblikMrlje(t.naziv)}"></span>`, iconSize: [r, r], iconAnchor: [r / 2, r / 2] }),
-      title: `${t.naziv} (${t.vrste.join(', ')})`,
-      alt: t.naziv,
+    const glavno = t.vrste.includes('rodjenje') || t.vrste.includes('smrt');
+    const r = glavno ? 32 : 24;
+    const v = Math.max(r, 30);
+    const znaci = t.vrste.map((x) => `<span class="pz">${ZNAK[x]}</span>`).join('');
+    const mk = L.marker([t.lat, t.lon], {
+      icon: L.divIcon({
+        className: 'mesto-ikona',
+        html: `<span class="krug pesnik-tacka" style="--oblik:${oblikMrlje(t.naziv)};width:${r}px;height:${Math.round(r * 0.86)}px"><span class="pt-znaci">${znaci}</span></span>`,
+        iconSize: [v, v],
+        iconAnchor: [v / 2, v / 2],
+      }),
       keyboard: false,
     })
-      .bindTooltip(`${t.naziv} <span class="vrsta">· ${t.vrste.join(', ')}</span>`, { permanent: glavno, direction: 'right', offset: [r / 2, 0], className: 'mesto-oznaka' })
+      .bindTooltip(`${esc(t.naziv)} <span class="vrsta">· ${esc(t.opis.join(', '))}</span>`, { permanent: true, direction: 'right', offset: [r / 2, 0], className: 'mesto-oznaka' })
       .addTo(mapa);
+    mk.getElement()?.setAttribute('aria-label', `${t.naziv}: ${t.opis.join(', ')}`);
+    svi.push(mk);
   }
+  // Put života: isprekidana linija od mesta rođenja do mesta smrti.
+  const rod = tacke.find((t) => t.vrste.includes('rodjenje'));
+  const sm = tacke.find((t) => t.vrste.includes('smrt'));
+  if (rod && sm && rod !== sm) L.polyline([[rod.lat, rod.lon], [sm.lat, sm.lon]], { className: 'put', interactive: false }).addTo(mapa);
   const granice = L.latLngBounds(tacke.map((t) => [t.lat, t.lon] as [number, number]));
   if (tacke.length === 1) mapa.setView(granice.getCenter(), 7);
   else mapa.fitBounds(granice.pad(0.35), { maxZoom: 8 });
+  rasporediOznake(mapa, svi);
 });
