@@ -23,7 +23,7 @@ function pokreni(nebo: HTMLElement) {
   const zvezde = [...nebo.querySelectorAll<SVGAElement>('.zvezda')];
   const linije = [...nebo.querySelectorAll<SVGPathElement>('.nebo__linije path')];
   const natpisi = [...nebo.querySelectorAll<SVGTextElement>('.nebo__natpisi text')];
-  const oblaci = [...nebo.querySelectorAll<SVGEllipseElement>('.nebo__oblak')];
+  const oblaci = [...nebo.querySelectorAll<SVGGElement>('.nebo__oblak')];
   const svetlo = nebo.querySelector<HTMLElement>('.nebo__svetlo')!;
   const kartica = nebo.querySelector<HTMLElement>('#nebo-kartica')!;
   const skrol = nebo.querySelector<HTMLElement>('.nebo__skrol')!;
@@ -37,7 +37,7 @@ function pokreni(nebo: HTMLElement) {
   function osvetliEpohu(epoha: string | null) {
     for (const l of linije) l.classList.toggle('svetli', l.dataset.epoha === epoha);
     for (const t of natpisi) t.classList.toggle('svetli', t.dataset.epoha === epoha);
-    oblaci.forEach((o, i) => (o.style.opacity = epoha && natpisi[i]?.dataset.epoha === epoha ? '0.4' : ''));
+    oblaci.forEach((o) => (o.style.opacity = epoha && o.dataset.epoha === epoha ? '0.38' : ''));
   }
 
   // Fenjer: samo za miš (na dodir nema lebdenja).

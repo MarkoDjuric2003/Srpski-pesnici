@@ -14,19 +14,6 @@ const svePesme = (await getCollection('pesme')).filter((e) => !e.data.bez_teksta
 
 const SIRINA = 1200;
 const VISINA = 560;
-// Redosled po godini rođenja: zvezde su ravnomerno raspoređene sleva nadesno.
-const redosled = new Map([...kp.pesnici].sort((a, b) => a.od - b.od || a.id.localeCompare(b.id)).map((p, i) => [p.id, i]));
-const N = kp.pesnici.length;
-// Visina „pojasa“ svake epohe na nebu (0 = vrh), da se sazvežđa ne stope.
-const POJAS: Record<string, number> = {
-  barok: 0.42,
-  prosvetiteljstvo: 0.62,
-  klasicizam: 0.34,
-  romantizam: 0.56,
-  realizam: 0.36,
-  moderna: 0.64,
-  avangarda: 0.4,
-};
 function hes(t: string): number {
   let h = 2166136261;
   for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619) >>> 0;
@@ -36,17 +23,68 @@ const brojPesama = new Map<string, number>();
 for (const s of kp.pesme) brojPesama.set(s.p, (brojPesama.get(s.p) ?? 0) + 1);
 const epohaPo = new Map(kp.epohe.map((e) => [e.id, e]));
 
+// Raspored: svaka epoha dobija svoj deo neba (sleva nadesno kroz vreme), širok prema broju pesnika,
+// sa razmakom između epoha. Unutar dela zvezde se raziđu da ne budu zbijene.
+const MARGINA = 40;
+const RAZMAK = 34;
+const VRH = 46;
+const DNO = VISINA - 36;
+const deloviEpoha = new Map<string, { od: number; do: number }>();
+{
+  const tezine = kp.epohe.map((e) => Math.max(2.2, Math.sqrt(kp.pesnici.filter((p) => p.e === e.id).length) * 2));
+  const ukupno = tezine.reduce((a, b) => a + b, 0);
+  const slobodno = SIRINA - 2 * MARGINA - RAZMAK * (kp.epohe.length - 1);
+  let x = MARGINA;
+  kp.epohe.forEach((e, i) => {
+    const w = (tezine[i] / ukupno) * slobodno;
+    deloviEpoha.set(e.id, { od: x, do: x + w });
+    x += w + RAZMAK;
+  });
+}
+const polozaj = new Map<string, { x: number; y: number }>();
+for (const e of kp.epohe) {
+  const deo = deloviEpoha.get(e.id)!;
+  const ps = kp.pesnici.filter((p) => p.e === e.id).sort((a, b) => a.od - b.od || a.id.localeCompare(b.id));
+  const t = ps.map((p, i) => {
+    const h = hes(p.id);
+    return {
+      id: p.id,
+      x: deo.od + ((i + 0.5) / ps.length) * (deo.do - deo.od),
+      y: VRH + 20 + ((h >>> 4) % 1000) / 1000 * (DNO - VRH - 40),
+    };
+  });
+  // Blago razmicanje: zvezde koje su bliže od 46 se odguruju, ali ostaju u delu svoje epohe.
+  for (let k = 0; k < 80; k++) {
+    for (const a of t)
+      for (const b of t) {
+        if (a === b) continue;
+        const dx = a.x - b.x;
+        const dy = a.y - b.y;
+        const d = Math.hypot(dx, dy) || 1;
+        if (d < 46) {
+          const f = (46 - d) / 2 / d;
+          a.x += dx * f * 0.5;
+          a.y += dy * f;
+        }
+      }
+    for (const a of t) {
+      a.x = Math.max(deo.od + 10, Math.min(deo.do - 10, a.x));
+      a.y = Math.max(VRH, Math.min(DNO, a.y));
+    }
+  }
+  for (const a of t) polozaj.set(a.id, { x: a.x, y: a.y });
+}
+
 const zvezde = kp.pesnici.map((p) => {
   const h = hes(p.id);
-  const x = 50 + (redosled.get(p.id)! / (N - 1)) * (SIRINA - 100) + ((h % 17) - 8);
-  const y = (POJAS[p.e] ?? 0.5) * VISINA + (((h >>> 5) % 181) - 90) * 1.2;
+  const { x, y } = polozaj.get(p.id)!;
   const pesma = svePesme.find((e) => e.data.pesnik.id === p.id);
   const stihovi = (pesma?.body ?? '').split('\n').map((r) => r.trim()).filter(Boolean).slice(0, 2);
   const n = brojPesama.get(p.id) ?? 0;
   return {
     p,
     x: Math.round(x),
-    y: Math.round(Math.max(40, Math.min(VISINA - 40, y))),
+    y: Math.round(y),
     r: 4 + Math.min(n, 6) * 0.9,
     boja: epohaPo.get(p.e)?.boja ?? '#c4a04e',
     epoha: epohaPo.get(p.e)?.naziv ?? '',
@@ -60,27 +98,88 @@ const zvezde = kp.pesnici.map((p) => {
 const linije: { epoha: string; d: string; i: number }[] = [];
 const sazvezdja = kp.epohe.map((e, ei) => {
   const z = zvezde.filter((s) => s.p.e === e.id).sort((a, b) => a.p.od - b.p.od);
-  z.forEach((s, i) => {
-    if (i === 0) return;
-    let najbliza = z[0];
+  // Najkraće stablo (Prim): svaka nova zvezda se veže za najbližu već povezanu, pa su linije kratke.
+  const u = [z[0]];
+  const van = z.slice(1);
+  while (van.length) {
+    let best: [number, (typeof z)[number]] = [0, u[0]];
     let min = Infinity;
-    for (const t of z.slice(0, i)) {
-      const dd = (t.x - s.x) ** 2 + (t.y - s.y) ** 2;
-      if (dd < min) {
-        min = dd;
-        najbliza = t;
+    van.forEach((s, i) => {
+      for (const t of u) {
+        const dd = (t.x - s.x) ** 2 + (t.y - s.y) ** 2;
+        if (dd < min) {
+          min = dd;
+          best = [i, t];
+        }
       }
-    }
-    linije.push({ epoha: e.id, d: `M${najbliza.x} ${najbliza.y} L${s.x} ${s.y}`, i: linije.length });
-  });
+    });
+    const [s] = van.splice(best[0], 1);
+    linije.push({ epoha: e.id, d: `M${best[1].x} ${best[1].y} L${s.x} ${s.y}`, i: linije.length });
+    u.push(s);
+  }
   const cx = z.reduce((a, s) => a + s.x, 0) / Math.max(z.length, 1);
   const cy = z.reduce((a, s) => a + s.y, 0) / Math.max(z.length, 1);
   const minY = Math.min(...z.map((s) => s.y));
   const maxY = Math.max(...z.map((s) => s.y));
   // Naziv sazvežđa naizmenično iznad i ispod, da se susedni ne preklope.
   const natpisY = ei % 2 ? Math.min(VISINA - 6, maxY + 40) : Math.max(24, minY - 28);
-  return { e, cx: Math.round(cx), cy: Math.round(cy), natpisY, sirina: Math.max(...z.map((s) => s.x)) - Math.min(...z.map((s) => s.x)) };
+  return { e, z, cx: Math.round(cx), cy: Math.round(cy), natpisY, sirina: Math.max(...z.map((s) => s.x)) - Math.min(...z.map((s) => s.x)) };
 });
+// Obris sazvežđa (varijanta B): konveksni omotač tačaka oko svake zvezde, zaobljen.
+function obris(tacke: { x: number; y: number }[], pad: number): string {
+  const sve: [number, number][] = [];
+  for (const t of tacke) for (let k = 0; k < 12; k++) sve.push([t.x + Math.cos((k * Math.PI) / 6) * pad, t.y + Math.sin((k * Math.PI) / 6) * pad]);
+  sve.sort((a, b) => a[0] - b[0] || a[1] - b[1]);
+  const vek = (o: number[], a: number[], b: number[]) => (a[0] - o[0]) * (b[1] - o[1]) - (a[1] - o[1]) * (b[0] - o[0]);
+  const dole: [number, number][] = [];
+  for (const p of sve) {
+    while (dole.length >= 2 && vek(dole[dole.length - 2], dole[dole.length - 1], p) <= 0) dole.pop();
+    dole.push(p);
+  }
+  const gore: [number, number][] = [];
+  for (const p of [...sve].reverse()) {
+    while (gore.length >= 2 && vek(gore[gore.length - 2], gore[gore.length - 1], p) <= 0) gore.pop();
+    gore.push(p);
+  }
+  const h = [...dole.slice(0, -1), ...gore.slice(0, -1)];
+  const sr = (a: number[], b: number[]) => [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2].map((v) => v.toFixed(1)).join(' ');
+  let d = `M${sr(h[h.length - 1], h[0])}`;
+  h.forEach((p, i) => (d += ` Q${p[0].toFixed(1)} ${p[1].toFixed(1)} ${sr(p, h[(i + 1) % h.length])}`));
+  return d + ' Z';
+}
+// Linije sazvežđa po epohi (varijanta C, potez četkice).
+const poteziEpohe = new Map<string, string>();
+for (const l of linije) poteziEpohe.set(l.epoha, (poteziEpohe.get(l.epoha) ?? '') + ' ' + l.d);
+// Zvezda 1: kapljica mastila nepravilnog ruba sa zracima perom.
+function kapljica(r: number, h: number): string {
+  let d = '';
+  for (let k = 0; k < 8; k++) {
+    const u = (k * Math.PI) / 4;
+    const rr = r * (0.85 + ((h >>> (k * 3)) % 7) / 20);
+    d += `${k ? ' L' : 'M'}${(Math.cos(u) * rr).toFixed(1)} ${(Math.sin(u) * rr).toFixed(1)}`;
+  }
+  return d + ' Z';
+}
+function zraci(r: number, h: number): string {
+  let d = '';
+  for (let k = 0; k < 6; k++) {
+    const u = (k * Math.PI) / 3 + ((h % 10) / 30);
+    const d1 = r * 1.5;
+    const d2 = r * (2.3 + ((h >>> (k * 2)) % 5) / 5);
+    d += ` M${(Math.cos(u) * d1).toFixed(1)} ${(Math.sin(u) * d1).toFixed(1)} L${(Math.cos(u) * d2).toFixed(1)} ${(Math.sin(u) * d2).toFixed(1)}`;
+  }
+  return d;
+}
+// Zvezda 2: zvezda petokraka kao na staroj nebeskoj karti, malo neravna.
+function petokraka(r: number, h: number): string {
+  let d = '';
+  for (let k = 0; k < 10; k++) {
+    const u = -Math.PI / 2 + (k * Math.PI) / 5;
+    const rr = (k % 2 ? r * 0.95 : r * 2.2) * (0.92 + ((h >>> k) % 5) / 30);
+    d += `${k ? ' L' : 'M'}${(Math.cos(u) * rr).toFixed(1)} ${(Math.sin(u) * rr).toFixed(1)}`;
+  }
+  return d + ' Z';
+}
 // Zvezda sa četiri kraka (ne krug), poluprečnika r.
 const krak = (r: number) => `M0 ${-r * 1.9} C ${r * 0.25} ${-r * 0.35}, ${r * 0.35} ${-r * 0.25}, ${r * 1.9} 0 C ${r * 0.35} ${r * 0.25}, ${r * 0.25} ${r * 0.35}, 0 ${r * 1.9} C ${-r * 0.25} ${r * 0.35}, ${-r * 0.35} ${r * 0.25}, ${-r * 1.9} 0 C ${-r * 0.35} ${-r * 0.25}, ${-r * 0.25} ${-r * 0.35}, 0 ${-r * 1.9} Z`;
 // Sitne pozadinske zvezde, uvek iste.
@@ -90,14 +189,7 @@ const prasina = Array.from({ length: 90 }, (_, i) => {
 });
 ---
 
-<section class="nebo" aria-labelledby="nebo-naslov" data-nebo>
-  <div class="nebo__boje" aria-hidden="true">
-    <svg viewBox={`0 0 ${SIRINA} ${VISINA}`} preserveAspectRatio="xMidYMid slice" focusable="false">
-      <g filter="url(#akvarel)">
-        {sazvezdja.map((s) => <ellipse cx={s.cx} cy={s.cy} rx={Math.max(90, s.sirina / 2 + 60)} ry="120" style={`fill: ${s.e.boja}`} class="nebo__oblak" />)}
-      </g>
-    </svg>
-  </div>
+<section class="nebo" aria-labelledby="nebo-naslov" data-nebo data-v="a">
   <div class="nebo__svetlo" aria-hidden="true"></div>
 
   <div class="nebo__uvod">
@@ -110,8 +202,42 @@ const prasina = Array.from({ length: 90 }, (_, i) => {
 
   <div class="nebo__skrol">
   <svg class="nebo__platno" viewBox={`0 0 ${SIRINA} ${VISINA}`} preserveAspectRatio="xMidYMid meet" role="group" aria-label="Песници као звезде, по епохама">
+    <defs>
+      <filter id="akvarel-sitno" x="-50%" y="-50%" width="200%" height="200%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.12" numOctaves="2" seed="3" result="n" />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="4" />
+        <feGaussianBlur stdDeviation="0.6" />
+      </filter>
+    </defs>
     <g class="nebo__prasina" aria-hidden="true">
       {prasina.map((z) => <circle cx={z.x} cy={z.y} r={z.r} style={`opacity: ${z.o}`} />)}
+    </g>
+    <g class="nebo__boje" aria-hidden="true">
+      <g class="samo-v-a">
+        {sazvezdja.map((s) => (
+          <g class="nebo__oblak" data-epoha={s.e.id} filter="url(#akvarel)" style={`fill: ${s.e.boja}`}>
+            {s.z.map((t) => <circle cx={t.x} cy={t.y} r="52" />)}
+          </g>
+        ))}
+      </g>
+      <g class="samo-v-b">
+        {sazvezdja.map((s) => (
+          <g class="nebo__oblak" data-epoha={s.e.id} filter="url(#akvarel)" style={`fill: ${s.e.boja}`}>
+            <path d={obris(s.z, 40)} />
+          </g>
+        ))}
+        <g class="nebo__obrisi" filter="url(#ruka-drhtavo)">
+          {sazvezdja.map((s) => <path d={obris(s.z, 46)} />)}
+        </g>
+      </g>
+      <g class="samo-v-c">
+        {sazvezdja.map((s) => (
+          <g class="nebo__oblak" data-epoha={s.e.id} filter="url(#akvarel)" style={`stroke: ${s.e.boja}`}>
+            <rect width={SIRINA} height={VISINA} fill="none" stroke="none" />
+            <path d={(poteziEpohe.get(s.e.id) ?? '') + s.z.map((t) => ` M${t.x} ${t.y} l0.5 0.5`).join('')} class="nebo__potez" />
+          </g>
+        ))}
+      </g>
     </g>
     <g class="nebo__linije" aria-hidden="true">
       {linije.map((l) => <path d={l.d} pathLength="1" data-epoha={l.epoha} style={`--i: ${l.i}`} />)}
@@ -133,7 +259,17 @@ const prasina = Array.from({ length: 90 }, (_, i) => {
           >
             <circle r="18" class="zvezda__meta" />
             <circle r={z.r * 2.6} class="zvezda__sjaj" />
-            <path d={krak(z.r)} class="zvezda__oblik" />
+            <g class="zvezda__oblik">
+              <g class="samo-v-a">
+                <path d={zraci(z.r, hes(z.p.id))} class="z-zraci" />
+                <path d={kapljica(z.r * 1.15, hes(z.p.id))} class="z-kap" />
+              </g>
+              <path d={petokraka(z.r, hes(z.p.id))} class="z-petokraka samo-v-b" />
+              <g class="samo-v-c">
+                <circle r={z.r * 1.9} class="z-akvarel" />
+                <circle r={z.r * 0.75} class="z-srce" />
+              </g>
+            </g>
             <text y={-z.r * 2.4 - 6} text-anchor="middle" class="zvezda__ime">{z.p.kratko}</text>
           </a>
         ))
@@ -166,18 +302,69 @@ const prasina = Array.from({ length: 90 }, (_, i) => {
       radial-gradient(ellipse 80% 60% at 50% 110%, #4a3d4f 0, transparent 70%),
       linear-gradient(175deg, #18202f 0%, #222b3d 45%, #2e2f42 80%, #3a3343 100%);
   }
-  .nebo__boje,
   .nebo__svetlo {
     position: absolute;
     inset: 0;
     pointer-events: none;
   }
-  .nebo__boje svg {
-    width: 100%;
-    height: 100%;
+  /* Tri varijante za izbor (oblik boje i zvezde): data-v na .nebo. */
+  .nebo :is(.samo-v-a, .samo-v-b, .samo-v-c) {
+    display: none;
+  }
+  .nebo[data-v='a'] .samo-v-a,
+  .nebo[data-v='b'] .samo-v-b,
+  .nebo[data-v='c'] .samo-v-c {
+    display: inline;
+  }
+  .nebo__obrisi path {
+    fill: none;
+    stroke: #e9d9b2;
+    stroke-width: 1.1;
+    stroke-dasharray: 7 4 2 4;
+    opacity: 0.4;
+  }
+  .nebo__potez {
+    fill: none;
+    stroke-width: 70;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  /* Zvezda A: kapljica mastila sa zracima perom. */
+  .z-kap {
+    fill: #f6e8c4;
+    stroke: color-mix(in srgb, var(--boja-epohe) 55%, #fff3d6);
+    stroke-width: 1;
+    filter: url(#ruka);
+  }
+  .z-zraci {
+    fill: none;
+    stroke: #efdfb8;
+    stroke-width: 1;
+    stroke-linecap: round;
+    opacity: 0.75;
+    filter: url(#ruka-drhtavo);
+  }
+  /* Zvezda B: petokraka sa stare nebeske karte, akvarel u boji epohe. */
+  .z-petokraka {
+    fill: color-mix(in srgb, var(--boja-epohe) 45%, #f7ebcc);
+    stroke: #f6ecd4;
+    stroke-width: 1.1;
+    stroke-linejoin: round;
+    filter: url(#ruka);
+  }
+  /* Zvezda C: kap zlatnog akvarela, tamnija na ivici, sa svetlim srcem. */
+  .z-akvarel {
+    fill: color-mix(in srgb, var(--boja-epohe) 35%, #e8c77a);
+    opacity: 0.6;
+    stroke: color-mix(in srgb, var(--boja-epohe) 40%, #b88a3a);
+    stroke-width: 1.4;
+    filter: url(#akvarel-sitno);
+  }
+  .z-srce {
+    fill: #fff6df;
   }
   .nebo__oblak {
-    opacity: 0.17;
+    opacity: 0.2;
     transition: opacity 0.8s ease;
   }
   /* Fenjer koji prati miš. */
