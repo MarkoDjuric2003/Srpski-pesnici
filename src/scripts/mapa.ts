@@ -62,7 +62,7 @@ function pokreni(koren: HTMLElement) {
   const mapa = L.map(kontejner, {
     zoomControl: true,
     minZoom: 3,
-    maxZoom: 12,
+    maxZoom: 10,
     worldCopyJump: true,
     zoomSnap: 0.25,
     attributionControl: true,
@@ -177,7 +177,7 @@ function pokreni(koren: HTMLElement) {
         className: 'mesto-oznaka',
       });
       mk.on('click', () => {
-        if (spojeno) mapa.flyToBounds(L.latLngBounds(g.clanovi.map((c) => [c.m.lat, c.m.lon] as [number, number])).pad(0.6), { maxZoom: 11, duration: 0.8 });
+        if (spojeno) mapa.flyToBounds(L.latLngBounds(g.clanovi.map((c) => [c.m.lat, c.m.lon] as [number, number])).pad(0.6), { maxZoom: 10, duration: 0.8 });
         else izaberi(g.vodja.m.id, false);
       });
       mk.addTo(sloj);

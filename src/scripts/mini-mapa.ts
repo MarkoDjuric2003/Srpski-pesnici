@@ -17,7 +17,7 @@ const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 document.querySelectorAll<HTMLElement>('.mini-mapa[data-tacke]').forEach((el) => {
   const tacke = JSON.parse(el.dataset.tacke!) as Tacka[];
   if (!tacke.length) return;
-  const mapa = L.map(el, { scrollWheelZoom: false, zoomControl: true, minZoom: 3, maxZoom: 11 });
+  const mapa = L.map(el, { scrollWheelZoom: false, zoomControl: true, minZoom: 3, maxZoom: 10 });
   mapa.attributionControl.setPrefix(false);
   podlogaStareKarte(mapa);
   mrezaStareKarte(mapa);

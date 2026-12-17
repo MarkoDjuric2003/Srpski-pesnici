@@ -9,22 +9,51 @@ export function oblikMrlje(id: string): string {
   return `${p(0)}% ${100 - p(0)}% ${p(1)}% ${100 - p(1)}% / ${p(2)}% ${p(3)}% ${100 - p(3)}% ${100 - p(2)}%`;
 }
 
-/** Meridijani i paralele na svaka dva stepena, kao na staroj štampanoj karti. */
+/** Meridijani i paralele kao na staroj štampanoj karti; razmak se menja sa zumom (2°, 5° ili 10°). */
 export function mrezaStareKarte(mapa: L.Map) {
   const okno = mapa.createPane('mreza');
-  okno.style.zIndex = '250';
+  okno.style.zIndex = '260';
   okno.style.pointerEvents = 'none';
-  const stil = { pane: 'mreza', color: '#5e4c3a', weight: 1, opacity: 0.5, dashArray: '8 5', interactive: false };
-  for (let lat = 30; lat <= 60; lat += 2) L.polyline([[lat, -10], [lat, 50]], stil).addTo(mapa);
-  for (let lon = -10; lon <= 50; lon += 2) L.polyline([[28, lon], [62, lon]], stil).addTo(mapa);
+  const sloj = L.layerGroup().addTo(mapa);
+  const stil = { pane: 'mreza', color: '#5e4c3a', weight: 1, opacity: 0.4, dashArray: '8 5', interactive: false };
+  let korak = 0;
+  const crtaj = () => {
+    const z = mapa.getZoom();
+    const k = z >= 7 ? 2 : z >= 5 ? 5 : 10;
+    if (k === korak) return;
+    korak = k;
+    sloj.clearLayers();
+    for (let lat = -80; lat <= 80; lat += k) L.polyline([[lat, -180], [lat, 180]], stil).addTo(sloj);
+    for (let lon = -180; lon <= 180; lon += k) L.polyline([[-80, lon], [80, lon]], stil).addTo(sloj);
+  };
+  mapa.on('zoomend', crtaj);
+  mapa.whenReady(crtaj);
 }
 
-/** Podloga stare karte: OpenStreetMap, u sepiji preko CSS filtera. */
-export function podlogaStareKarte(mapa: L.Map, maxZoom = 12) {
-  L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-    maxZoom,
-    attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-  }).addTo(mapa);
+/**
+ * Nacrtana podloga (bez pločica): kopno, jezera, reke i granice iz Natural Earth, perom i akvarelom.
+ * Granica prema Kosovu i Metohiji je tanka tačkasta administrativna linija; natpisi su samo naši, na srpskom.
+ */
+export function podlogaStareKarte(mapa: L.Map) {
+  mapa.getContainer().classList.add('nacrtana-karta');
+  const okno = mapa.createPane('podloga');
+  okno.style.zIndex = '250';
+  okno.style.pointerEvents = 'none';
+  const r = L.svg({ pane: 'podloga', padding: 0.5 });
+  mapa.attributionControl.addAttribution('Подлога: Natural Earth');
+  type P = { kopno: number[][][][]; jezera: number[][][][]; granice: number[][][]; admin: number[][][]; reke: number[][][] };
+  fetch(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/karta/podloga.json`)
+    .then((o) => o.json() as Promise<P>)
+    .then((k) => {
+      const ll = (l: number[][]) => l.map(([x, y]) => [y, x] as [number, number]);
+      const o = { pane: 'podloga', renderer: r, interactive: false };
+      L.polygon(k.kopno.map((p) => p.map(ll)), { ...o, className: 'nk-obala' }).addTo(mapa);
+      L.polygon(k.kopno.map((p) => p.map(ll)), { ...o, className: 'nk-kopno' }).addTo(mapa);
+      L.polygon(k.jezera.map((p) => p.map(ll)), { ...o, className: 'nk-jezero' }).addTo(mapa);
+      L.polyline(k.reke.map(ll), { ...o, className: 'nk-reka' }).addTo(mapa);
+      L.polyline(k.granice.map(ll), { ...o, className: 'nk-granica' }).addTo(mapa);
+      L.polyline(k.admin.map(ll), { ...o, className: 'nk-admin' }).addTo(mapa);
+    });
 }
 
 /** Znaci perom: rođenje (izdanak), smrt (krst), mesto iz pesme (pero). */

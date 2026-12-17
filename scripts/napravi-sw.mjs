@@ -25,17 +25,6 @@ const { count, size, warnings } = await generateSW({
   inlineWorkboxRuntime: true,
   sourcemap: false,
   mode: 'production',
-  runtimeCaching: [
-    {
-      urlPattern: /^https:\/\/tile\.openstreetmap\.org\//,
-      handler: 'CacheFirst',
-      options: {
-        cacheName: 'mapa-plocice',
-        expiration: { maxEntries: 600, maxAgeSeconds: 30 * 24 * 60 * 60 },
-        cacheableResponse: { statuses: [0, 200] },
-      },
-    },
-  ],
 });
 for (const w of warnings) console.warn('Workbox:', w);
 console.log(`Service worker: ${count} фајлова, ${(size / 1024 / 1024).toFixed(1)} MB за рад без интернета.`);
