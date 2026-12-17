@@ -676,20 +676,15 @@ main h2.ceka {
   top: 50%;
   transform: translateY(-52%);
   white-space: nowrap;
-  font: 400 0.82rem/1 var(--font-tekst);
-  color: #4a3627;
+  /* Isto pismo i kurziv kao nazivi naših mesta; gradovi su samo manji i tanji. */
+  font: italic 400 13px/1.1 var(--font-tekst);
   letter-spacing: 0.02em;
+  color: #5a4535;
   text-shadow: 0 0 2px #efe3c6, 0 0 3px #efe3c6;
 }
 .nk-grad--1 span {
-  font-size: 0.95rem;
-  font-variant: small-caps;
-  letter-spacing: 0.05em;
-}
-.nk-grad--3 span {
-  font-size: 0.75rem;
-  font-style: italic;
-  opacity: 0.85;
+  font-size: 14px;
+  color: var(--sepija);
 }
 .nk-grad--levo span {
   left: auto;
