@@ -19,10 +19,15 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
 
 <Osnova naslov="Мапа" bezZaglavljaStrane siroko mapa opis="Места рођења и смрти српских песника и места која се помињу у песмама.">
   <PodaciZaKlijent />
-  <div class="mapa-strana" data-linija={u('/linija/')}>
+  <div class="mapa-strana" data-linija={u('/linija/')} data-v="1" data-pv="1">
     <h1 class="mapa__naslov">Мапа</h1>
 
     <aside class="mapa__strana" aria-label="Приказ и списак места">
+      <div class="trazi">
+        <label class="nadnaslov" for="trazi-pesnika">Пронађи песника</label>
+        <input id="trazi-pesnika" type="search" autocomplete="off" placeholder="нпр. Душан Васиљев" aria-controls="predlozi-pesnika" />
+        <ul class="predlozi" id="predlozi-pesnika" hidden></ul>
+      </div>
       <div class="prikaz" role="radiogroup" aria-labelledby="prikaz-naslov">
         <p class="nadnaslov samo-racunar" id="prikaz-naslov">Приказ</p>
         <button type="button" role="radio" class="prikaz__dugme" data-prikaz="rodjenje" aria-checked="true">
@@ -115,13 +120,91 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     width: 100%;
     margin: 0 0 0.1rem;
   }
+  /* Izbor prikaza je glavni izbor na mapi: veći od epoha ispod mape. */
   .prikaz__dugme {
-    min-height: 40px;
+    min-height: 48px;
+    padding: 0 1.1rem;
+    border: 0;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
+    font: 500 1.15rem/1.1 var(--font-tekst);
+  }
+  .rezim-pesnik .prikaz__dugme[aria-checked='true'] {
+    background: var(--pozadina-okvir-malo);
+    color: inherit;
+  }
+  .trazi {
+    position: relative;
+    margin-bottom: 1.1rem;
+  }
+  .trazi label {
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .trazi input {
+    width: 100%;
+    min-height: 46px;
     padding: 0 0.9rem;
     border: 0;
     border-radius: 6px;
     background: var(--pozadina-okvir-malo);
-    font-size: 0.98rem;
+    font-size: 1.05rem;
+  }
+  .predlozi {
+    position: absolute;
+    z-index: 950;
+    left: 0;
+    right: 0;
+    top: 100%;
+    margin: 0.2rem 0 0;
+    padding: 0.3rem;
+    list-style: none;
+    background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #fbf5e6;
+    box-shadow: var(--senka-jaka);
+  }
+  .predlozi :global(button) {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 0.6rem;
+    border: 0;
+    background: none;
+    text-align: left;
+    font-size: 1rem;
+  }
+  .predlozi :global(button:hover),
+  .predlozi :global(button:focus-visible) {
+    background: color-mix(in srgb, var(--akvarel-oker) 22%, transparent);
+  }
+  .predlozi :global(span),
+  .predlozi :global(.nema) {
+    color: var(--priguseno);
+    font-style: italic;
+    font-size: 0.9rem;
+  }
+  .predlozi :global(.nema) {
+    padding: 0.5rem;
+  }
+  .mesto-kartica :global(.pk-lista) {
+    list-style: none;
+    margin: 0.4rem 0 0.6rem;
+    padding: 0;
+    display: grid;
+    gap: 0.55rem;
+  }
+  .mesto-kartica :global(.pk-lista li) {
+    display: flex;
+    gap: 0.5rem;
+    align-items: flex-start;
+    line-height: 1.35;
+  }
+  .mesto-kartica :global(.pt-broj-l) {
+    font: 600 1.2rem/1 var(--font-rukopis);
+    color: var(--bordo);
+    min-width: 1rem;
+    display: none;
+  }
+  .mapa-strana[data-pv='3'] .mesto-kartica :global(.pt-broj-l) {
+    display: inline;
   }
   .prikaz__dugme[aria-checked='true'] {
     background: var(--pozadina-izabrano);

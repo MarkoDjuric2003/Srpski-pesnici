@@ -521,6 +521,94 @@ main h2.ceka {
 .leaflet-marker-icon:focus-visible .krug {
   outline: 3px solid var(--mastilo);
 }
+/* Mesto sa više epoha: tri načina (data-v na .mapa-strana). */
+.mesto-ikona .krug.vise {
+  position: relative;
+  background: none;
+  box-shadow: none;
+}
+.mesto-ikona .krug b {
+  position: relative;
+  z-index: 2;
+  font-weight: 600;
+}
+.krug .kv {
+  position: absolute;
+  inset: 0;
+  display: none;
+  border-radius: inherit;
+}
+[data-v='1'] .krug .kv1,
+[data-v='2'] .krug .kv2,
+[data-v='3'] .krug .kv3 {
+  display: block;
+}
+.krug .kv1 {
+  opacity: 0.85;
+  filter: blur(1.5px);
+  -webkit-mask: radial-gradient(closest-side, #000 50%, rgb(0 0 0 / 70%) 78%, transparent 100%);
+  mask: radial-gradient(closest-side, #000 50%, rgb(0 0 0 / 70%) 78%, transparent 100%);
+}
+.krug .kv2 i {
+  position: absolute;
+  translate: -50% -50%;
+  border-radius: 58% 42% 55% 45% / 45% 60% 40% 55%;
+  background: radial-gradient(ellipse at 44% 42%, color-mix(in srgb, var(--boja-epohe) 75%, transparent) 0 30%, color-mix(in srgb, var(--boja-epohe) 45%, transparent) 65%, color-mix(in srgb, var(--boja-epohe) 12%, transparent) 100%);
+  mix-blend-mode: multiply;
+}
+.krug .kv3 {
+  background: radial-gradient(ellipse at 44% 42%, color-mix(in srgb, var(--boja-epohe) 78%, transparent) 0 30%, color-mix(in srgb, var(--boja-epohe) 52%, transparent) 64%, color-mix(in srgb, var(--boja-epohe) 22%, transparent) 100%);
+  box-shadow: inset 0 0 3px 1px color-mix(in srgb, var(--boja-epohe) 70%, var(--sepija));
+}
+.krug .kv3-rub {
+  position: absolute;
+  inset: -6px;
+  border-radius: 50%;
+  -webkit-mask: radial-gradient(closest-side, transparent 80%, #000 84%, #000 94%, transparent 100%);
+  mask: radial-gradient(closest-side, transparent 80%, #000 84%, #000 94%, transparent 100%);
+  filter: blur(0.4px);
+}
+/* Jedan pesnik na mapi: znaci perom (rođenje, smrt, pesma), broj redosleda, put. */
+.pesnik-tacka .pt-znaci {
+  display: flex;
+  gap: 1px;
+}
+.pz svg {
+  width: 17px;
+  height: 17px;
+  fill: none;
+  stroke: var(--mastilo);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.pesnik-tacka .pt-broj {
+  display: none;
+  font: 700 17px/1 var(--font-rukopis);
+}
+[data-pv='3'] .pesnik-tacka .pt-znaci {
+  display: none;
+}
+[data-pv='3'] .pesnik-tacka .pt-broj {
+  display: block;
+}
+.leaflet-overlay-pane .put {
+  fill: none;
+  stroke: var(--bordo-tamna);
+  stroke-width: 2;
+  stroke-dasharray: 7 6;
+  stroke-linecap: round;
+  opacity: 0.75;
+  display: none;
+}
+[data-pv='1'] .put.pv1,
+[data-pv='3'] .put.pv3 {
+  display: inline;
+}
+.mesto-oznaka .vrsta {
+  font-size: 13px;
+  color: var(--priguseno);
+}
 /* Nazivi mesta kurzivom, kao na staroj karti. */
 .leaflet-tooltip.mesto-oznaka {
   background: transparent;
