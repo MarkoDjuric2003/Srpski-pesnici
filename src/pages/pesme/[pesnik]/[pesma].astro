@@ -1,5 +1,5 @@
 ---
-/** Stranica pesme: tekst, klasifikacija, obrazloženje, izvor i slične pesme. */
+/** Stranica pesme: tekst, klasifikacija i slične pesme. */
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Osnova from '../../../layouts/Osnova.astro';
 import Stihovi from '../../../components/Stihovi.astro';
@@ -8,7 +8,6 @@ import EpohaOznaka from '../../../components/EpohaOznaka.astro';
 import { ucitajOsnovu } from '../../../lib/podaci';
 import { klijentPodaci, kljucPesme } from '../../../lib/klijent-podaci';
 import { slicnePesme, uParametre } from '../../../lib/filteri';
-import { zivotTekst } from '../../../lib/pesnici';
 import { u } from '../../../lib/url';
 
 export async function getStaticPaths() {
@@ -45,10 +44,6 @@ const slicne = slicnePesme(ova, kp.pesme);
 const imePesnika = new Map(kp.pesnici.map((x) => [x.id, x.ime]));
 const mestaPesme = d.mesta_u_pesmi.map((m) => ({ id: m.id, ...mesta.get(m.id)! }));
 
-const datum = (iso: string) => {
-  const [g, m, dan] = iso.split('-').map(Number);
-  return `${dan}. ${m}. ${g}.`;
-};
 const opis = `„${d.naslov}“, ${p.ime}. ${nVrsta.get(d.glavna_vrsta.id)?.naziv} песма; теме: ${d.teme
   .map((t) => nTema.get(t.id)?.naziv)
   .join(', ')}.`;
@@ -102,18 +97,13 @@ const crtez = {
                 : 'Сајт за сада преноси само песме објављене до 1928, а за ову песму то није потврђено.'}
             </p>
             <a class="dugme" href={d.izvor.url} rel="noopener" target="_blank">
-              Прочитај у извору ({d.izvor.naziv})
+              Прочитај песму
             </a>
           </div>
         ) : (
           <Stihovi tekst={e.body ?? ''} pismo={d.pismo} ukras={ukrasPoVrsti(d.glavna_vrsta.id)} />
         )
       }
-
-      <section class="obrazlozenje" aria-labelledby="zasto">
-        <h2 id="zasto" class="nadnaslov">Зашто {nVrsta.get(d.glavna_vrsta.id)?.naziv}</h2>
-        <p>{d.obrazlozenje}</p>
-      </section>
     </div>
 
     <aside class="pesma__strana">
@@ -196,16 +186,6 @@ const crtez = {
           </section>
         )
       }
-
-      <section class="izvor" aria-labelledby="izvor">
-        <h2 id="izvor" class="nadnaslov">Извор</h2>
-        <p>
-          <a href={d.izvor.url} rel="noopener" target="_blank">{d.izvor.naziv}</a>, приступљено {datum(d.izvor.pristupljeno)}
-          {!d.bez_teksta && <><br />Текст је пренет дословно из извора.</>}
-        </p>
-        {d.napomena && <p class="napomena"><strong>Напомена:</strong> {d.napomena}</p>}
-        <p class="zivot">{p.ime}, {zivotTekst(p.rodjen, p.umro)}</p>
-      </section>
     </aside>
   </div>
 </Osnova>
@@ -243,16 +223,6 @@ const crtez = {
     padding: 1.25rem 1.5rem;
     max-width: var(--sirina-pesme);
     margin-bottom: 1.5rem;
-  }
-  .obrazlozenje {
-    max-width: var(--sirina-pesme);
-    margin-top: 1rem;
-    padding-top: 1rem;
-    border-top: 1px solid var(--linija);
-  }
-  .obrazlozenje p {
-    font-size: 1.02rem;
-    line-height: 1.6;
   }
   .pesma__strana {
     display: grid;
@@ -344,16 +314,6 @@ const crtez = {
   }
   .slicne__pesnik {
     color: var(--priguseno);
-  }
-  .izvor {
-    color: var(--priguseno);
-    font-size: 0.92rem;
-  }
-  .izvor p {
-    margin-bottom: 0.6rem;
-  }
-  .napomena {
-    line-height: 1.5;
   }
 
   @media (max-width: 1023px) {
