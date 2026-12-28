@@ -111,8 +111,8 @@
 .zivoti__sklopi {
   display: flex;
   flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0 0.6rem;
+  align-items: center;
+  gap: 0.2rem 0.7rem;
   min-height: var(--meta-dodir);
   padding: 0.35rem 0.4rem;
   border: 0;
@@ -128,7 +128,6 @@
   font-size: 1rem;
   color: var(--priguseno);
 }
-.zivoti__sklopi u {
-  color: var(--bordo);
-  text-underline-offset: 0.18em;
+.zivoti__sklopi:hover .dugme {
+  background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 22%, transparent);
 }

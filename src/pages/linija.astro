@@ -92,11 +92,6 @@ const lista = pesnici.map((p) => {
       }
     </div>
 
-    <p class="lupa__veze">
-      <a data-veza="/mapa/" href={u('/mapa/')}>Овај избор на мапи</a>
-      <a data-veza="/pesme/" href={u('/pesme/')}>Песме овог избора</a>
-    </p>
-
     <dialog class="karton" aria-labelledby="karton-ime">
       <h2 class="bez-crte karton__ime" id="karton-ime"></h2>
       <p class="karton__opis"></p>
@@ -261,14 +256,6 @@ const lista = pesnici.map((p) => {
   .lupa__prazno {
     padding: 3rem 0;
     text-align: center;
-    font-style: italic;
-  }
-
-  .lupa__veze {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem 1.5rem;
-    margin: 1.6rem 0 0;
     font-style: italic;
   }
 

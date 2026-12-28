@@ -1,7 +1,7 @@
 /**
  * Vremenska linija „Lupa“: čitalac bira koje epohe gleda (ostale nestaju) i koji komad vremena,
  * a svaki pesnik je linija svog života, od rođenja do smrti.
- * Stanje je u URL-u: ?epoha=barok,romantizam&od=1600&do=1850 (isti parametri kao mapa).
+ * Stanje je u URL-u: ?epoha=barok,romantizam&od=1600&do=1850.
  */
 import { napraviSkalu, promeniIzbor, type Skala } from '../lib/lupa.ts';
 import { godineZivota } from '../lib/zivoti.ts';
@@ -26,8 +26,6 @@ function pokreni(koren: HTMLElement) {
   const niti = [...koren.querySelectorAll<HTMLElement>('.lupa__nit')];
   const senke = [...koren.querySelectorAll<HTMLElement>('.lupa__senka')];
   const cipovi = [...koren.querySelectorAll<HTMLButtonElement>('[data-epoha]')];
-  const veze = [...koren.querySelectorAll<HTMLAnchorElement>('[data-veza]')];
-  const baza = (document.documentElement.dataset.baza ?? '').replace(/\/$/, '');
   const karton = $<HTMLDialogElement>('dialog');
 
   const pocetno = izParametara(location.search);
@@ -117,7 +115,6 @@ function pokreni(koren: HTMLElement) {
     else prikaz.innerHTML = '<p class="lupa__prazno">У овом периоду на сајту нема песника. Прошири прозор.</p>';
 
     const upit = uParametre({ epoha: izbor, od: ceo ? null : a, do: ceo ? null : b });
-    for (const v of veze) v.href = baza + v.dataset.veza! + upit;
     clearTimeout(cekaUrl);
     cekaUrl = window.setTimeout(() => history.replaceState(history.state, '', location.pathname + upit + location.hash), 250);
   }

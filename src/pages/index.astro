@@ -82,8 +82,7 @@ const epohe = [...epoheMapa]
       Насумична песма
     </a>
 
-    <section class="istrazi" aria-labelledby="istrazi-naslov">
-      <h2 id="istrazi-naslov" class="nadnaslov">Истражи</h2>
+    <section class="istrazi" aria-label="Делови сајта">
       <ul class="istrazi__mreza">
         <li>
           <a class="istrazi__kartica kartica" href={u('/linija/')}>
@@ -257,10 +256,6 @@ const epohe = [...epoheMapa]
     grid-area: istrazi;
     display: flex;
     flex-direction: column;
-  }
-  .istrazi h2 {
-    font-family: var(--font-ui);
-    margin-bottom: 0.75rem;
   }
   .istrazi__mreza {
     display: grid;

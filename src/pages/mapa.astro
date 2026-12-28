@@ -7,7 +7,6 @@ import Osnova from '../layouts/Osnova.astro';
 import Crtez from '../components/Crtez.astro';
 import PodaciZaKlijent from '../components/PodaciZaKlijent.astro';
 import { klijentPodaci } from '../lib/klijent-podaci';
-import { u } from '../lib/url';
 
 const kp = await klijentPodaci();
 // Spisak mesta rođenja za prikaz bez JavaScript-a (skripta ga zamenjuje).
@@ -19,7 +18,7 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
 
 <Osnova naslov="Мапа" bezZaglavljaStrane siroko mapa opis="Места рођења и смрти српских песника и места која се помињу у песмама.">
   <PodaciZaKlijent />
-  <div class="mapa-strana" data-linija={u('/linija/')}>
+  <div class="mapa-strana">
     <h1 class="mapa__naslov">Мапа</h1>
 
     <aside class="mapa__strana" aria-label="Приказ и списак места">
@@ -80,8 +79,6 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
             ))
           }
         </div>
-        <span class="raspon" id="raspon-filter" hidden></span>
-        <a class="veza-linija" id="veza-linija" href={u('/linija/')}>повезано са временском линијом</a>
       </div>
     </section>
   </div>
@@ -474,24 +471,6 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     background: radial-gradient(ellipse 62% 62% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 70%, var(--mastilo)) 0 55%, color-mix(in srgb, var(--boja-epohe) 45%, var(--mastilo)) 80%, color-mix(in srgb, var(--boja-epohe) 20%, transparent) 100%);
     color: #fffaf0;
   }
-  .raspon {
-    padding: 0.3rem 0.7rem;
-    border-radius: 6px;
-    background: radial-gradient(ellipse 60% 60% at 50% 55%, color-mix(in srgb, var(--akvarel-crvena) 26%, transparent) 0 55%, transparent 100%);
-    color: var(--bordo-tamna);
-    font-size: 0.9rem;
-  }
-  .raspon :global(button) {
-    border: 0;
-    background: none;
-    color: inherit;
-    min-width: 28px;
-    min-height: 28px;
-  }
-  .veza-linija {
-    margin-left: auto;
-    color: var(--priguseno);
-  }
   .bez-js {
     padding: 2rem;
   }
@@ -554,8 +533,7 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
       overflow-x: auto;
       padding: 0 0 0.6rem;
     }
-    .mapa__dno .nadnaslov,
-    .veza-linija {
+    .mapa__dno .nadnaslov {
       display: none;
     }
     .epohe {

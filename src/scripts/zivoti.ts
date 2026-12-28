@@ -125,7 +125,7 @@ export function obeStrane(o: Opcije) {
     const nazivi = ja ? (id === 'gore' ? 'Старији' : 'Млађи') : [...new Set(l.map((p) => p.e))].map((e) => boje.get(e)!.naziv).join(', ') + (jednaEpoha ? (id === 'gore' ? ' (горе)' : ' (доле)') : '');
     const skl = o.sklonjeno.has(id);
     const glava = l.length
-      ? `<button type="button" class="zivoti__sklopi" data-sklopi="${id}" aria-expanded="${!skl}"><b>${nazivi}</b> <small>${brojPesnika(l.length)}</small> <u>${skl ? 'прикажи' : 'склони'}</u></button>`
+      ? `<button type="button" class="zivoti__sklopi" data-sklopi="${id}" aria-expanded="${!skl}"><b>${nazivi}</b> <small>${brojPesnika(l.length)}</small> <span class="dugme">${skl ? 'Прикажи' : 'Склони'}</span></button>`
       : '';
     if (skl || !l.length) return { glava, polje: '' };
     const r = l.map((p) => polozaj(p, X, W, o.a, o.b));

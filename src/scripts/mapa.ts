@@ -1,13 +1,13 @@
 /**
  * Mapa (Leaflet, reljef bez granica + naše granice i reke). Tri prikaza: mesta rođenja, mesta smrti, mesta iz pesama.
  * Krug je veći što je više pesnika (pesama); klik otvara spisak; mesta van prikaza su naznačena na ivici.
- * URL: ?prikaz=rodjenje|smrt|pesme&epoha=…&od=…&do=…&pesnik=…&mesto=…
+ * URL: ?prikaz=rodjenje|smrt|pesme&epoha=…&pesnik=…&mesto=…
  */
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { podaci, uKlijent, esc } from './podaci';
 import { normalizuj } from '../lib/pismo';
-import { izParametara, uParametre, pesnikUEpohama, uRasponu } from '../lib/filteri';
+import { izParametara, uParametre, pesnikUEpohama } from '../lib/filteri';
 import type { KMesto } from '../lib/tipovi';
 import { oblikMrlje, mrezaStareKarte, podlogaStareKarte, rasporediOznake, ZNAK } from './stara-karta';
 
@@ -44,8 +44,6 @@ function pokreni(koren: HTMLElement) {
   const f = izParametara(parametri);
   let prikaz: Prikaz = PRIKAZI.includes(parametri.get('prikaz') as Prikaz) ? (parametri.get('prikaz') as Prikaz) : 'rodjenje';
   let epohe = f.epoha;
-  let od = f.od;
-  let doG = f.do;
   let pesnik = f.pesnik[0] && d.pesnikPo.has(f.pesnik[0]) ? f.pesnik[0] : null;
   let izabrano: string | null = parametri.get('mesto');
 
@@ -56,8 +54,6 @@ function pokreni(koren: HTMLElement) {
   const kartica = koren.querySelector<HTMLElement>('#mesto-kartica')!;
   const vanOkvira = koren.querySelector<HTMLElement>('#van-okvira')!;
   const filterPesnik = koren.querySelector<HTMLElement>('#filter-pesnik')!;
-  const rasponFilter = koren.querySelector<HTMLElement>('#raspon-filter')!;
-  const vezaLinija = koren.querySelector<HTMLAnchorElement>('#veza-linija')!;
 
   const mapa = L.map(kontejner, {
     zoomControl: true,
@@ -90,12 +86,11 @@ function pokreni(koren: HTMLElement) {
       for (const s of d.pesme) {
         const p = d.pesnikPo.get(s.p)!;
         if (epohe.length && !epohe.includes(s.e)) continue;
-        if ((od !== null || doG !== null) && !(s.g !== null ? (od === null || s.g >= od) && (doG === null || s.g <= doG) : uRasponu(p, od, doG))) continue;
         for (const m of s.m) dodaj(m, { naslov: `„${s.n}“`, href: uKlijent(`/pesme/${s.k}/`), epoha: s.e, dodatak: p.ime });
       }
     } else {
       for (const p of d.pesnici) {
-        if (!pesnikUEpohama(p, epohe) || !uRasponu(p, od, doG)) continue;
+        if (!pesnikUEpohama(p, epohe)) continue;
         const mid = prikaz === 'rodjenje' ? p.mr : p.ms;
         if (mid) dodaj(mid, { naslov: p.ime, href: uKlijent(`/pesnici/${p.id}/`), epoha: p.e, dodatak: prikaz === 'rodjenje' ? p.odT : p.doT });
       }
@@ -415,20 +410,15 @@ function pokreni(koren: HTMLElement) {
     koren.querySelectorAll<HTMLButtonElement>('.epoha-cip').forEach((b) => b.setAttribute('aria-pressed', String(epohe.includes(b.dataset.id!))));
     // Pesnik se prikazuje u kartici na mapi (sa dugmetom za zatvaranje), ne posebnom oznakom.
     filterPesnik.hidden = true;
-    if (od !== null || doG !== null) {
-      rasponFilter.innerHTML = `${od ?? '…'}–${doG ?? '…'} <button type="button" data-ukloni-raspon aria-label="Уклони распон година">×</button>`;
-      rasponFilter.hidden = false;
-    } else rasponFilter.hidden = true;
   }
 
   function upisiUrl() {
-    const upit = uParametre({ epoha: epohe, od, do: doG, pesnik: pesnik ? [pesnik] : [] });
+    const upit = uParametre({ epoha: epohe, pesnik: pesnik ? [pesnik] : [] });
     const p = new URLSearchParams(upit);
     if (prikaz !== 'rodjenje') p.set('prikaz', prikaz);
     if (izabrano) p.set('mesto', izabrano);
     const s = p.toString().replace(/%2C/g, ',');
     history.replaceState(null, '', location.pathname + (s ? '?' + s : ''));
-    vezaLinija.href = uKlijent('/linija/') + uParametre({ epoha: epohe, od, do: doG });
   }
 
   koren.addEventListener('click', (e) => {
@@ -486,12 +476,6 @@ function pokreni(koren: HTMLElement) {
       uskladiKontrole();
       crtaj(true);
       return;
-    }
-    if (t.closest('[data-ukloni-raspon]')) {
-      od = null;
-      doG = null;
-      uskladiKontrole();
-      crtaj(false);
     }
   });
   document.addEventListener('keydown', (e) => {

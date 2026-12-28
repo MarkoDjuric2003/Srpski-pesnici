@@ -13,10 +13,6 @@ const grupe = redEpoha
 ---
 
 <Osnova naslov="Песници" naslovStrane={`Песници (${pesnici.length})`} crtez={{ motiv: 'pero', boja: 'var(--akvarel-zelena)', boja2: 'var(--akvarel-oker)' }}>
-  <p class="uvod">
-    Песници од барока до авангарде, по епохама и по години рођења.
-  </p>
-
   <nav class="skok" aria-label="Епохе">
     {
       grupe.map((g) => (
@@ -54,10 +50,6 @@ const grupe = redEpoha
 </Osnova>
 
 <style>
-  .uvod {
-    color: var(--priguseno);
-    max-width: 44rem;
-  }
   .skok {
     display: flex;
     flex-wrap: wrap;
