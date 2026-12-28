@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { godinaTekst, zivotTekst, mestoTekst, kratkaImena, rasporediURedove } from '../src/lib/pesnici.ts';
+import { godinaTekst, zivotTekst, mestoTekst, kratkaImena, imenaNaLiniji } from '../src/lib/pesnici.ts';
 import { slug } from '../src/lib/pismo.ts';
 
 test('slug: latinica bez dijakritika', () => {
@@ -43,17 +43,11 @@ test('kratka imena za liniju (kao na mokapu, sa inicijalom kad se ponavlja)', ()
   assert.equal(m.get('d'), 'Дис');
 });
 
-test('raspored traka u redove bez preklapanja', () => {
-  const trake = [
-    { od: 1824, do: 1853 },
-    { od: 1832, do: 1878 },
-    { od: 1860, do: 1894 },
-    { od: 1880, do: 1917 },
-  ];
-  const r = rasporediURedove(trake, 2);
-  assert.deepEqual(r, [0, 1, 0, 1]);
-  // u istom redu se ne preklapaju
-  for (let i = 0; i < trake.length; i++)
-    for (let j = i + 1; j < trake.length; j++)
-      if (r[i] === r[j]) assert.ok(trake[i]!.do + 2 <= trake[j]!.od || trake[j]!.do + 2 <= trake[i]!.od);
+test('imena na liniji: jasna i jedinstvena', () => {
+  const m = imenaNaLiniji([
+    { id: 'rastko-petrovic', ime: 'Растко Петровић' },
+    { id: 'vladislav-petkovic-dis', ime: 'Владислав Петковић Дис' },
+  ]);
+  assert.equal(m.get('rastko-petrovic'), 'Растко Петровић');
+  assert.equal(m.get('vladislav-petkovic-dis'), 'Дис');
 });

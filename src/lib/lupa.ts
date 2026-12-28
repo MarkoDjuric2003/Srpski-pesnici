@@ -97,20 +97,6 @@ export function napraviSkalu(godine: number[], { prag = 25, rub = 3, prekid = 0.
   };
 }
 
-/** Raspoređuje natpise u redove tako da se u istom redu nikad ne preklope. Vraća broj redova i red svakog. */
-export function uRedove(stavke: { x: number; w: number }[]): { broj: number; red: number[] } {
-  const kraj: number[] = [];
-  const red = new Array<number>(stavke.length);
-  const redosled = stavke.map((s, i) => ({ s, i })).sort((a, b) => a.s.x - b.s.x);
-  for (const { s, i } of redosled) {
-    let r = kraj.findIndex((k) => k <= s.x);
-    if (r < 0) r = kraj.push(0) - 1;
-    kraj[r] = s.x + s.w;
-    red[i] = r;
-  }
-  return { broj: kraj.length, red };
-}
-
 /** Dodir na epohu: dodaje je ili sklanja iz izbora. Prazan izbor znači „sve epohe“. */
 export function promeniIzbor(izbor: string[], id: string, redosled: string[]): string[] {
   const novi = izbor.includes(id) ? izbor.filter((x) => x !== id) : [...izbor, id];

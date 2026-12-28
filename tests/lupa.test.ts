@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { napraviSkalu, promeniIzbor, uRedove } from '../src/lib/lupa.ts';
+import { napraviSkalu, promeniIzbor } from '../src/lib/lupa.ts';
 
 const barokIRomantizam = [1589, 1592, 1606, 1675, 1680, 1791, 1810, 1824, 1846];
 
@@ -27,15 +27,6 @@ test('skala: jedan pesnik i prazan spisak ne prave grešku', () => {
   const s = napraviSkalu([1806]);
   assert.ok(s.uX(1806) > 0.4 && s.uX(1806) < 0.6);
   assert.ok(napraviSkalu([]).max > 0);
-});
-
-test('redovi: natpisi u istom redu se ne preklapaju', () => {
-  const st = [{ x: 0, w: 50 }, { x: 20, w: 50 }, { x: 60, w: 50 }, { x: 60, w: 50 }];
-  const { broj, red } = uRedove(st);
-  assert.equal(broj, 3);
-  for (let i = 0; i < st.length; i++)
-    for (let j = i + 1; j < st.length; j++)
-      if (red[i] === red[j]) assert.ok(st[i].x + st[i].w <= st[j].x || st[j].x + st[j].w <= st[i].x);
 });
 
 test('izbor epoha: dodavanje, sklanjanje, sve', () => {

@@ -82,7 +82,7 @@ function podeoci(sk: Skala, W: number): { g: number; x: number }[] {
     const korak = [5, 10, 20, 50, 100].find((k) => k * poGodini >= 54) ?? 100;
     for (let g = Math.ceil(d.od / korak) * korak; g <= d.do; g += korak) {
       const x = sk.uX(g) * W;
-      if (x <= W - 72) izlaz.push({ g, x });
+      if (x >= 14 && x <= W - 72) izlaz.push({ g, x });
     }
   }
   return izlaz;
@@ -135,6 +135,6 @@ export function obeStrane(o: Opcije) {
   };
   const g = strana('gore', gore);
   const d = strana('dole', dole);
-  const jaRed = ja ? `<div class="zivoti__polje zivoti__polje--ja" style="height:${RED + 14}px">${linija(polozaj(ja, X, W, o.a, o.b), 4, boje.get(ja.e)!.boja, true)}</div>` : '';
+  const jaRed = ja ? `<div class="zivoti__polje zivoti__polje--ja" style="height:${RED + 18}px">${linija(polozaj(ja, X, W, o.a, o.b), 4, boje.get(ja.e)!.boja, true)}</div>` : '';
   o.kont.innerHTML = g.glava + g.polje + jaRed + osa(sk, W - 4) + d.polje + d.glava;
 }
