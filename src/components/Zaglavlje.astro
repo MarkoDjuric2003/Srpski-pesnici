@@ -32,7 +32,7 @@ const putanja = bezOsnove(Astro.url.pathname);
     <form class="pretraga-polje" action={u('/pesme/')} method="get" role="search">
       <label for="zaglavlje-q" class="sr-only">Тражи песника или песму</label>
       <Ikonica ime="pretraga" velicina={20} />
-      <input id="zaglavlje-q" name="q" type="search" placeholder="Тражи песника или песму…" autocomplete="off" />
+      <input id="zaglavlje-q" name="q" type="search" placeholder="Претрага…" autocomplete="off" />
     </form>
 
     <PrekidacPisma />
@@ -125,7 +125,7 @@ const putanja = bezOsnove(Astro.url.pathname);
     gap: 0.5rem;
     margin-left: auto;
     min-width: 0;
-    width: clamp(240px, 27vw, 360px);
+    flex: 0 1 360px;
     min-height: var(--meta-dodir);
     padding: 0 0.9rem;
     border: 0;
@@ -146,6 +146,22 @@ const putanja = bezOsnove(Astro.url.pathname);
   }
   .pretraga-polje input::placeholder {
     color: var(--priguseno);
+  }
+
+  /* Uži računar: šest stavki menija ne staje uz polje za pretragu (pretraga je i u meniju „Песме“). */
+  @media (max-width: 1199px) {
+    .pretraga-polje {
+      display: none;
+    }
+    nav {
+      margin-right: auto;
+    }
+    .zaglavlje__unutra {
+      gap: 1rem;
+    }
+    .meni a {
+      padding: 0 0.7rem;
+    }
   }
 
   /* Tablet: manje razmaka, bez natpisa pored logotipa i bez polja za pretragu (ima je u meniju „Песме“). */

@@ -1,5 +1,5 @@
 ---
-/** Donja traka sa 5 kartica, samo na telefonu (< 768 px). */
+/** Donja traka sa 6 kartica, samo na telefonu (< 768 px). */
 import Ikonica from './Ikonica.astro';
 import { MENI, jeAktivna } from '../lib/navigacija';
 import { u, bezOsnove } from '../lib/url';
@@ -35,7 +35,7 @@ const putanja = bezOsnove(Astro.url.pathname);
   }
   ul {
     display: grid;
-    grid-template-columns: repeat(5, 1fr);
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     list-style: none;
     margin: 0;
     padding: 0;

@@ -25,3 +25,26 @@ export function indeksDana(iso: string, n: number): number {
   while (nzd(k, n) !== 1) k++;
   return (((dan * k + 11) % n) + n) % n;
 }
+
+/**
+ * Početak pesme za karticu na početnoj: cele strofe dok se ne skupe bar 4 stiha.
+ * Predugačka strofa se seče na 4 stiha, a usamljeni red na početku (moto, posveta) se ne broji.
+ * Prazan red u nizu označava razmak između strofa.
+ */
+export function pocetakPesme(tekst: string, najmanje = 4, najvise = 8): string[] {
+  const strofe = tekst
+    .replace(/\r/g, '')
+    .split(/\n\s*\n/)
+    .map((s) => s.split('\n').map((r) => r.trim()).filter(Boolean))
+    .filter((s) => s.length > 0);
+  const redovi: string[] = [];
+  let stihova = 0;
+  for (const strofa of strofe) {
+    if (stihova >= najmanje || redovi.length >= najvise) break;
+    const deo = redovi.length + strofa.length > najvise ? strofa.slice(0, najmanje) : strofa;
+    if (redovi.length) redovi.push('');
+    redovi.push(...deo);
+    if (strofa.length > 1) stihova += deo.length;
+  }
+  return redovi;
+}

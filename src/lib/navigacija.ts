@@ -1,4 +1,4 @@
-export type Ikonica = 'pocetna' | 'linija' | 'mapa' | 'pretraga' | 'kviz';
+export type Ikonica = 'pocetna' | 'linija' | 'mapa' | 'pesnici' | 'pretraga' | 'kviz';
 
 export interface StavkaMenija {
   /** Putanja bez osnove sajta. */
@@ -15,6 +15,7 @@ export const MENI: StavkaMenija[] = [
   { href: '/', naziv: 'Почетна', kratko: 'Почетна', ikonica: 'pocetna' },
   { href: '/linija/', naziv: 'Временска линија', kratko: 'Линија', ikonica: 'linija' },
   { href: '/mapa/', naziv: 'Мапа', kratko: 'Мапа', ikonica: 'mapa' },
+  { href: '/pesnici/', naziv: 'Песници', kratko: 'Песници', ikonica: 'pesnici' },
   { href: '/pesme/', naziv: 'Песме', kratko: 'Претрага', ikonica: 'pretraga' },
   { href: '/kviz/', naziv: 'Квиз', kratko: 'Квиз', ikonica: 'kviz' },
 ];

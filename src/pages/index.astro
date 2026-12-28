@@ -2,12 +2,13 @@
 import { getCollection } from 'astro:content';
 import Osnova from '../layouts/Osnova.astro';
 import Ikonica from '../components/Ikonica.astro';
+import EpohaOznaka from '../components/EpohaOznaka.astro';
 import Crtez from '../components/Crtez.astro';
 import NeboPesnika from '../components/NeboPesnika.astro';
 import { u } from '../lib/url';
 import { ucitajOsnovu } from '../lib/podaci';
 import { kljucPesme } from '../lib/klijent-podaci';
-import { danasISO, indeksDana } from '../lib/pesma-dana';
+import { danasISO, indeksDana, pocetakPesme } from '../lib/pesma-dana';
 import { jsonZaSkriptu } from '../lib/klijent-podaci';
 
 // Pesme za „песму дана“: samo one sa tekstom; redosled po ključu je stalan, da izbor zavisi samo od datuma.
@@ -28,7 +29,6 @@ const kandidati = svePesme
   .map((e) => {
     const p = pesnikPo.get(e.data.pesnik.id)!;
     const ep = e.data.epoha_pesme ? epoheMapa.get(e.data.epoha_pesme.id)! : p.epohaPodaci;
-    const stihovi = (e.body ?? '').split('\n').map((x) => x.trim()).filter(Boolean);
     return {
       k: kljucPesme(e),
       n: e.data.naslov,
@@ -36,23 +36,43 @@ const kandidati = svePesme
       g: `${p.rodjen.tekst ?? p.rodjen.godina}–${p.umro.tekst ?? p.umro.godina}`,
       e: ep.naziv.toLowerCase(),
       b: ep.boja,
-      s: stihovi.slice(0, 2),
+      s: pocetakPesme(e.body ?? ''),
       o: [kV.get(e.data.glavna_vrsta.id)!, kT.get(e.data.teme[0].id)!, kR.get(e.data.raspolozenja[0].id)!],
     };
   })
   .sort((a, b) => a.k.localeCompare(b.k));
 // Pri build-u: pesma za dan izgradnje (prikazuje se i bez JavaScript-a); pregledač je zameni današnjom.
 const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
+const epohe = [...epoheMapa]
+  .map(([id, e]) => ({ id, naziv: e.naziv, boja: e.boja, n: pesnici.filter((p) => p.epohaId === id).length }))
+  .filter((e) => e.n > 0);
 ---
 
 <Osnova naslov="Српска поезија" bezZaglavljaStrane opis="Српска поезија од барока до авангарде: песма дана, песници, песме, временска линија, мапа и квиз.">
   <NeboPesnika />
   <div class="pocetna">
+    <section class="svi-pesnici" aria-labelledby="svi-pesnici-naslov">
+      <Crtez motiv="pero" boja="var(--akvarel-plava)" boja2="var(--akvarel-oker)" jacina={0.45} klasa="svi-pesnici__slika" />
+      <div class="svi-pesnici__tekst">
+        <h2 id="svi-pesnici-naslov" class="bez-crte">Сви песници</h2>
+        <ul class="svi-pesnici__epohe" aria-label="Песници по епохама">
+          {epohe.map((e) => (
+            <li>
+              <a href={u(`/pesnici/#${e.id}`)}>
+                <EpohaOznaka naziv={`${e.naziv} (${e.n})`} boja={e.boja} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+      <a class="dugme dugme--glavno svi-pesnici__dugme" href={u('/pesnici/')}>Погледај свих {pesnici.length}</a>
+    </section>
+
     <section class="pesma-dana kartica" aria-labelledby="pd-naslov" id="pesma-dana" style={`--boja-epohe: ${pd.b}`}>
       <p class="nadnaslov pesma-dana__datum">Песма дана</p>
       <h2 id="pd-naslov"><a href={u(`/pesme/${pd.k}/`)} data-pd="veza-naslov">{pd.n}</a></h2>
       <p class="pesma-dana__pesnik" data-pd="opis">{pd.p} · {pd.g} · {pd.e}</p>
-      <p class="pesma-dana__stihovi" data-pd="stihovi">{pd.s.map((x, i) => <>{i > 0 && <br />}{x}</>)}</p>
+      <p class="pesma-dana__stihovi" data-pd="stihovi">{pd.s.map((x) => <span class:list={['pd-stih', { 'pd-razmak': !x }]}>{x}</span>)}</p>
       <p class="pesma-dana__oznake" data-pd="oznake">{pd.o.map((x) => <span class="oznaka">{x}</span>)}</p>
       <a class="dugme dugme--glavno" href={u(`/pesme/${pd.k}/`)} data-pd="veza">Прочитај песму</a>
     </section>
@@ -90,9 +110,6 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
           </a>
         </li>
       </ul>
-      <p class="svi-pesnici">
-        <a href={u('/pesnici/')}>Сви песници ({pesnici.length}) →</a>
-      </p>
     </section>
 
     <p class="o-projektu-link samo-telefon">
@@ -137,7 +154,14 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
     kartica.querySelector<HTMLAnchorElement>('[data-pd="veza"]')!.href = href;
     kartica.querySelector('[data-pd="opis"]')!.textContent = `${pd.p} · ${pd.g} · ${pd.e}`;
     const st = kartica.querySelector('[data-pd="stihovi"]')!;
-    st.replaceChildren(...pd.s.flatMap((x, i) => (i ? [document.createElement('br'), document.createTextNode(x)] : [document.createTextNode(x)])));
+    st.replaceChildren(
+      ...pd.s.map((x) => {
+        const red = document.createElement('span');
+        red.className = x ? 'pd-stih' : 'pd-stih pd-razmak';
+        red.textContent = x;
+        return red;
+      }),
+    );
     const oz = kartica.querySelector('[data-pd="oznake"]')!;
     oz.replaceChildren(
       ...pd.o.map((x) => {
@@ -162,15 +186,18 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
     display: grid;
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
     grid-template-areas:
+      'pesnici pesnici'
       'dana istrazi'
       'nasumicna istrazi'
       'link link';
     gap: 1.25rem 2rem;
-    align-items: start;
+    grid-template-rows: auto 1fr auto auto;
   }
   .pesma-dana {
     grid-area: dana;
-    padding: 1.5rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    padding: 2rem 2.25rem;
     /* Akvarel u boji epohe pesme, razliven iz gornjeg levog ugla. */
     background:
       var(--slika-okvir) 0 0 / 100% 100% no-repeat,
@@ -181,7 +208,7 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
     margin: 0 0 0.2rem;
   }
   .pesma-dana h2 {
-    font-size: clamp(1.7rem, 1.35rem + 1.2vw, 2.2rem);
+    font-size: clamp(2rem, 1.5rem + 1.6vw, 2.8rem);
     margin-bottom: 0.3rem;
   }
   .pesma-dana h2 a {
@@ -197,13 +224,23 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
     margin-bottom: 0.9rem;
   }
   .pesma-dana__stihovi {
-    font: italic 400 var(--vel-pesma) / 1.6 var(--font-tekst);
-    margin-bottom: 1rem;
+    font: italic 400 clamp(1.3rem, 1.1rem + 0.8vw, 1.7rem) / 1.55 var(--font-tekst);
+    margin: 0.4rem 0 1.4rem;
+  }
+  /* Dug stih se lomi sa uvučenim nastavkom, da se vidi gde počinje sledeći. */
+  .pesma-dana__stihovi :global(.pd-stih) {
+    display: block;
+    padding-left: 1.2em;
+    text-indent: -1.2em;
+  }
+  .pesma-dana__stihovi :global(.pd-razmak) {
+    height: 0.7em;
   }
   .pesma-dana__oznake {
     display: flex;
     flex-wrap: wrap;
     gap: 0.4rem;
+    margin-top: auto;
     margin-bottom: 1.1rem;
   }
   .pesma-dana .dugme {
@@ -218,6 +255,8 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
   }
   .istrazi {
     grid-area: istrazi;
+    display: flex;
+    flex-direction: column;
   }
   .istrazi h2 {
     font-family: var(--font-ui);
@@ -225,7 +264,9 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
   }
   .istrazi__mreza {
     display: grid;
+    flex: 1;
     grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 1fr;
     gap: 1rem;
     list-style: none;
     margin: 0;
@@ -236,6 +277,7 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
     flex-direction: column;
     justify-content: space-between;
     gap: 1rem;
+    height: 100%;
     min-height: 170px;
     padding: 1.1rem;
     color: var(--mastilo);
@@ -279,14 +321,50 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
     background: #e6ecd9;
     border-color: var(--epoha-moderna);
   }
+  /* „Сви песници“: široka traka odmah ispod neba, na razlivenom akvarelu. */
   .svi-pesnici {
-    margin: 0.75rem 0 0;
-  }
-  .svi-pesnici a {
-    display: inline-flex;
+    grid-area: pesnici;
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
     align-items: center;
-    min-height: var(--meta-dodir);
-    font-weight: 500;
+    gap: 0.5rem 1.75rem;
+    padding: 1.25rem 2rem;
+    margin-bottom: 0.75rem;
+    background:
+      var(--slika-okvir) 0 0 / 100% 100% no-repeat,
+      radial-gradient(ellipse 45% 120% at 0% 50%, color-mix(in srgb, var(--akvarel-plava) 30%, transparent), transparent 75%),
+      radial-gradient(ellipse 45% 120% at 100% 50%, color-mix(in srgb, var(--akvarel-oker) 30%, transparent), transparent 75%),
+      color-mix(in srgb, var(--kartica) 88%, transparent);
+  }
+  .svi-pesnici :global(.svi-pesnici__slika) {
+    position: static;
+    z-index: 0;
+    width: 130px;
+    height: auto;
+  }
+  .svi-pesnici h2 {
+    margin: 0 0 0.35rem;
+    font: 700 clamp(2.4rem, 1.9rem + 1.6vw, 3.2rem) / 1 var(--font-rukopis);
+  }
+  .svi-pesnici__epohe {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.1rem 0.3rem;
+    list-style: none;
+    margin: 0 0 0 -0.6rem;
+    padding: 0;
+  }
+  .svi-pesnici__epohe a {
+    display: inline-flex;
+    text-decoration: none;
+  }
+  .svi-pesnici__epohe a:hover {
+    filter: saturate(1.6) brightness(0.95);
+  }
+  .svi-pesnici__dugme {
+    min-height: 58px;
+    padding: 0 2rem;
+    font-size: 1.2rem;
   }
   .o-projektu-link {
     grid-area: link;
@@ -298,10 +376,57 @@ const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
     min-height: var(--meta-dodir);
   }
 
+  /* Na računaru su kartice visoke koliko i pesma dana, pa crtež popunjava prostor. */
+  @media (min-width: 1024px) {
+    .istrazi__kartica {
+      font-size: 1.3rem;
+    }
+    .istrazi__kartica :global(.istrazi__slika) {
+      flex: 1;
+      width: min(210px, 88%);
+      min-height: 0;
+    }
+  }
   @media (max-width: 1023px) {
+    /* Tablet: crtež i dugme u prvom redu, epohe ispod preko cele širine. */
+    .svi-pesnici__tekst {
+      display: contents;
+    }
+    .svi-pesnici__epohe {
+      grid-row: 2;
+      grid-column: 1 / -1;
+    }
+    .svi-pesnici__dugme {
+      grid-row: 1;
+      grid-column: 3;
+    }
     .pocetna {
       grid-template-columns: minmax(0, 1fr);
-      grid-template-areas: 'dana' 'nasumicna' 'istrazi' 'link';
+      grid-template-rows: none;
+      grid-template-areas: 'pesnici' 'dana' 'nasumicna' 'istrazi' 'link';
+    }
+  }
+  @media (max-width: 767px) {
+    .pesma-dana {
+      padding: 1.5rem 1.4rem;
+    }
+    /* Na telefonu su epohe na samoj strani pesnika, pa traka ostaje niska. */
+    .svi-pesnici {
+      grid-template-columns: auto minmax(0, 1fr);
+      gap: 0.75rem 1rem;
+      padding: 1rem 1.2rem 1.2rem;
+      margin-bottom: 0;
+    }
+    .svi-pesnici :global(.svi-pesnici__slika) {
+      width: 84px;
+    }
+    .svi-pesnici__epohe {
+      display: none;
+    }
+    .svi-pesnici__dugme {
+      grid-row: 2;
+      grid-column: 1 / -1;
+      min-height: 52px;
     }
   }
 </style>
