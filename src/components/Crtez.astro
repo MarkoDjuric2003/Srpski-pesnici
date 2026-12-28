@@ -4,7 +4,7 @@
  * (klase .crtez i .mrlja, vidi scripts/otkrivanje.ts). Filteri #akvarel i #ruka su u Osnova.astro.
  * Boja je obično boja epohe ili mirna akvarel boja; jačina određuje koliko je boja izražena.
  */
-export type Motiv = 'manastir' | 'pejzaz' | 'grana' | 'pero' | 'knjiga' | 'kompas' | 'sat' | 'lira' | 'mesec' | 'ruza' | 'mac' | 'sveca' | 'gusle' | 'ptica' | 'kuca' | 'ladja' | 'jablan' | 'list' | 'more' | 'kruna';
+export type Motiv = 'manastir' | 'pejzaz' | 'grana' | 'pero' | 'knjiga' | 'kompas' | 'sat' | 'lira' | 'mesec' | 'ruza' | 'mac' | 'sveca' | 'gusle' | 'ptica' | 'kuca' | 'ladja' | 'jablan' | 'list' | 'more' | 'kruna' | 'cekic' | 'salute' | 'reka' | 'oblak' | 'klasje' | 'bunar' | 'pehar' | 'planina' | 'prozor' | 'krin';
 export type Drhtaj = 'mirno' | 'obicno' | 'drhtavo';
 
 interface Props {
@@ -206,6 +206,100 @@ const stil = `--c1: ${boja}; --c2: ${boja2}; --j: ${jacina}`;
             <ellipse cx="120" cy="100" rx="100" ry="72" class="b2 slabo" />
             <path d="M60 130 L 52 70 L 86 100 L 120 56 L 154 100 L 188 70 L 180 130 Z" class="b1" />
             <rect x="60" y="128" width="120" height="20" class="b3 slabo" />
+          </>
+        )
+      }
+      {
+        motiv === 'cekic' && (
+          <>
+            <ellipse cx="122" cy="88" rx="104" ry="74" class="b2" />
+            <path d="M40 106 L 196 106 L 196 122 C 168 124, 150 134, 146 150 L 168 178 L 72 178 L 94 150 C 90 134, 66 130, 40 106 Z" class="b1" />
+            <ellipse cx="124" cy="98" rx="26" ry="10" class="b3" />
+          </>
+        )
+      }
+      {
+        motiv === 'salute' && (
+          <>
+            <ellipse cx="120" cy="74" rx="106" ry="62" class="b2 slabo" />
+            <ellipse cx="120" cy="182" rx="116" ry="16" class="voda" />
+            <path d="M76 96 C 76 38, 164 38, 164 96 Z" class="b2" />
+            <rect x="56" y="130" width="128" height="36" class="b3 slabo" />
+          </>
+        )
+      }
+      {
+        motiv === 'reka' && (
+          <>
+            <ellipse cx="120" cy="66" rx="106" ry="46" class="b2 slabo" />
+            <path d="M52 116 L 190 116 C 192 142, 212 162, 228 188 L 12 188 C 32 162, 56 142, 52 116 Z" class="voda" />
+            <ellipse cx="34" cy="116" rx="30" ry="24" class="b2" />
+            <ellipse cx="210" cy="116" rx="28" ry="24" class="b2" />
+          </>
+        )
+      }
+      {
+        motiv === 'oblak' && (
+          <>
+            <path d="M58 118 C 30 118, 28 82, 58 80 C 58 50, 100 42, 112 66 C 128 48, 166 56, 164 84 C 194 82, 196 118, 168 118 Z" class="b1" />
+            <ellipse cx="176" cy="36" rx="38" ry="22" class="b2" />
+            <ellipse cx="112" cy="156" rx="84" ry="24" class="b1 slabo" />
+          </>
+        )
+      }
+      {
+        motiv === 'klasje' && (
+          <>
+            <ellipse cx="120" cy="90" rx="106" ry="72" class="b2 slabo" />
+            <ellipse cx="120" cy="58" rx="20" ry="50" class="b1" />
+            <ellipse cx="66" cy="70" rx="24" ry="38" class="b1" />
+            <ellipse cx="174" cy="70" rx="24" ry="38" class="b1" />
+          </>
+        )
+      }
+      {
+        motiv === 'bunar' && (
+          <>
+            <ellipse cx="120" cy="84" rx="106" ry="64" class="b2 slabo" />
+            <path d="M54 66 L 120 26 L 186 66 Z" class="b3" />
+            <path d="M64 130 L 176 130 L 170 186 L 70 186 Z" class="b1" />
+          </>
+        )
+      }
+      {
+        motiv === 'pehar' && (
+          <>
+            <ellipse cx="116" cy="96" rx="98" ry="78" class="b2 slabo" />
+            <path d="M70 62 C 74 104, 92 116, 108 118 C 124 116, 142 104, 146 62 Z" class="b3" />
+            <ellipse cx="184" cy="152" rx="28" ry="28" class="b1" />
+          </>
+        )
+      }
+      {
+        motiv === 'planina' && (
+          <>
+            <ellipse cx="124" cy="62" rx="104" ry="46" class="b2 slabo" />
+            <path d="M8 172 L 70 72 L 100 112 L 142 34 L 186 110 L 202 92 L 234 160 Z" class="b1" />
+            <ellipse cx="196" cy="38" rx="20" ry="18" class="b3" />
+          </>
+        )
+      }
+      {
+        motiv === 'prozor' && (
+          <>
+            <path d="M84 168 L 84 70 Q 120 18 156 70 L 156 168 Z" class="b1" />
+            <path d="M84 74 L 46 60 L 46 184 L 84 168 Z M156 74 L 194 60 L 194 184 L 156 168 Z" class="b2" />
+            <ellipse cx="120" cy="100" rx="108" ry="80" class="b2 slabo" />
+          </>
+        )
+      }
+      {
+        motiv === 'krin' && (
+          <>
+            <ellipse cx="120" cy="92" rx="100" ry="80" class="b2 slabo" />
+            <path d="M120 100 C 98 72, 106 40, 120 16 C 134 40, 142 72, 120 100 Z" class="b1" />
+            <path d="M118 100 C 88 92, 68 66, 60 38 C 88 44, 110 68, 118 100 Z M122 100 C 152 92, 172 66, 180 38 C 152 44, 130 68, 122 100 Z" class="b1 slabo" />
+            <ellipse cx="98" cy="146" rx="18" ry="24" class="b2" />
           </>
         )
       }
@@ -458,6 +552,135 @@ const stil = `--c1: ${boja}; --c2: ${boja2}; --j: ${jacina}`;
         </>
       )
     }
+    {
+      motiv === 'cekic' && (
+        <>
+          <path pathLength="1" d="M40 106 L 196 106 L 196 122 C 168 124, 150 134, 146 150 L 168 178 L 72 178 L 94 150 C 90 134, 66 130, 40 106 Z" />
+          <path pathLength="1" d="M110 83 L 91 94 L 65 49 L 84 38 Z" />
+          <path pathLength="1" d="M99 64 L 194 9 L 190 2 L 95 57" />
+          <path pathLength="1" d="M126 96 l 12 -10 M134 100 l 18 -4 M122 90 l 4 -14 M66 114 L 184 114" class="tanko" />
+          <path pathLength="1" d="M14 188 C 80 182, 160 192, 226 184" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'salute' && (
+        <>
+          <path pathLength="1" d="M76 96 C 76 38, 164 38, 164 96" />
+          <path pathLength="1" d="M112 54 L 112 40 C 112 30, 128 30, 128 40 L 128 54 M120 32 L 120 22" />
+          <path pathLength="1" d="M70 96 L 170 96 L 170 112 L 70 112 Z" />
+          <path pathLength="1" d="M70 112 C 56 108, 46 120, 54 130 C 62 136, 70 126, 62 120 M170 112 C 184 108, 194 120, 186 130 C 178 136, 170 126, 178 120" />
+          <path pathLength="1" d="M56 134 L 56 166 M184 134 L 184 166 M40 166 L 200 166" />
+          <path pathLength="1" d="M94 134 L 120 116 L 146 134 Z M94 134 L 94 166 M146 134 L 146 166" />
+          <path pathLength="1" d="M108 166 L 108 148 Q 120 136 132 148 L 132 166" />
+          <path pathLength="1" d="M100 94 C 98 72, 104 58, 114 52 M140 94 C 142 72, 136 58, 126 52 M88 100 L 88 108 M120 100 L 120 108 M152 100 L 152 108 M74 142 L 74 158 M166 142 L 166 158" class="tanko" />
+          <path pathLength="1" d="M138 178 C 154 192, 196 192, 218 174 L 222 164" />
+          <path pathLength="1" d="M10 180 c 12 -6 24 6 36 0 s 24 6 36 0 s 24 6 36 0 M30 194 c 12 -5 24 5 36 0 s 24 5 36 0" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'reka' && (
+        <>
+          <path pathLength="1" d="M10 98 C 70 66, 170 66, 230 98" />
+          <path pathLength="1" d="M10 118 L 46 118 Q 80 76 114 118 L 126 118 Q 160 76 194 118 L 230 118" />
+          <path pathLength="1" d="M46 118 C 56 146, 30 164, 10 190 M194 118 C 190 146, 212 164, 230 188" />
+          <path pathLength="1" d="M114 118 L 112 134 L 128 134 L 126 118 M70 88 L 72 96 M120 84 L 120 96 M168 88 L 166 96" class="tanko" />
+          <path pathLength="1" d="M66 146 c 10 -6 20 6 30 0 s 20 6 30 0 M114 160 c 10 -6 20 6 30 0 s 20 6 30 0 M54 176 c 12 -6 24 6 36 0 s 24 6 36 0 s 24 6 36 0" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'oblak' && (
+        <>
+          <path pathLength="1" d="M58 118 C 30 118, 28 82, 58 80 C 58 50, 100 42, 112 66 C 128 48, 166 56, 164 84 C 194 82, 196 118, 168 118 Z" />
+          <path pathLength="1" d="M152 46 C 136 46, 136 28, 152 28 C 156 12, 182 14, 184 28 C 202 28, 202 46, 188 46 Z" />
+          <path pathLength="1" d="M72 98 C 80 88, 94 88, 100 98 M126 88 C 134 78, 146 80, 150 90" class="tanko" />
+          <path pathLength="1" d="M70 132 l -8 20 M94 132 l -12 30 M118 132 l -8 20 M142 132 l -12 30 M164 132 l -8 20 M76 164 l -6 14 M124 162 l -6 14" class="tanko" />
+          <path pathLength="1" d="M16 190 C 80 184, 160 196, 224 186" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'klasje' && (
+        <>
+          <path pathLength="1" d="M120 192 L 120 92" />
+          <path pathLength="1" d="M112 192 C 108 156, 98 126, 82 98 M128 192 C 132 156, 142 126, 158 98" />
+          <path pathLength="1" d="M120 92 C 112 91, 107 84, 109 76 C 117 77, 122 84, 120 92 Z M120 92 C 118 84, 123 77, 131 76 C 133 84, 128 91, 120 92 Z M120 81 C 112 80, 107 73, 109 65 C 117 66, 122 73, 120 81 Z M120 81 C 118 73, 123 66, 131 65 C 133 73, 128 80, 120 81 Z M120 70 C 112 69, 107 62, 109 54 C 117 55, 122 62, 120 70 Z M120 70 C 118 62, 123 55, 131 54 C 133 62, 128 69, 120 70 Z M120 59 C 112 58, 107 51, 109 43 C 117 44, 122 51, 120 59 Z M120 59 C 118 51, 123 44, 131 43 C 133 51, 128 58, 120 59 Z M120 48 C 112 47, 107 40, 109 32 C 117 33, 122 40, 120 48 Z M120 48 C 118 40, 123 33, 131 32 C 133 40, 128 47, 120 48 Z M120 37 C 112 36, 107 29, 109 21 C 117 22, 122 29, 120 37 Z M120 37 C 118 29, 123 22, 131 21 C 133 29, 128 36, 120 37 Z M120 26 C 114 20, 114 12, 120 7 C 126 12, 126 20, 120 26 Z" />
+          <path pathLength="1" d="M82 98 C 74 101, 67 97, 65 89 C 72 86, 80 90, 82 98 Z M82 98 C 77 92, 78 83, 84 79 C 90 85, 89 93, 82 98 Z M77 89 C 69 92, 62 88, 61 80 C 68 77, 75 81, 77 89 Z M77 89 C 72 83, 73 74, 80 70 C 85 76, 84 84, 77 89 Z M73 80 C 65 83, 57 79, 56 71 C 63 68, 70 72, 73 80 Z M73 80 C 67 74, 68 65, 75 61 C 80 67, 79 75, 73 80 Z M68 71 C 60 74, 53 70, 51 62 C 58 59, 66 63, 68 71 Z M68 71 C 63 65, 64 56, 70 52 C 76 58, 75 66, 68 71 Z M63 62 C 55 65, 48 61, 47 53 C 54 50, 61 54, 63 62 Z M63 62 C 58 56, 59 47, 66 43 C 71 49, 70 57, 63 62 Z M59 53 C 51 56, 43 52, 42 44 C 49 41, 56 45, 59 53 Z M59 53 C 53 47, 54 38, 61 34 C 66 40, 65 48, 59 53 Z M54 44 C 46 42, 42 34, 45 27 C 53 29, 57 36, 54 44 Z" />
+          <path pathLength="1" d="M158 98 C 151 93, 150 85, 156 79 C 162 83, 163 92, 158 98 Z M158 98 C 160 90, 168 86, 175 89 C 173 97, 166 101, 158 98 Z M163 89 C 156 84, 155 76, 160 70 C 167 74, 168 83, 163 89 Z M163 89 C 165 81, 172 77, 179 80 C 178 88, 171 92, 163 89 Z M167 80 C 161 75, 160 67, 165 61 C 172 65, 173 74, 167 80 Z M167 80 C 170 72, 177 68, 184 71 C 183 79, 175 83, 167 80 Z M172 71 C 165 66, 164 58, 170 52 C 176 56, 177 65, 172 71 Z M172 71 C 174 63, 182 59, 189 62 C 187 70, 180 74, 172 71 Z M177 62 C 170 57, 169 49, 174 43 C 181 47, 182 56, 177 62 Z M177 62 C 179 54, 186 50, 193 53 C 192 61, 185 65, 177 62 Z M181 53 C 175 48, 174 40, 179 34 C 186 38, 187 47, 181 53 Z M181 53 C 184 45, 191 41, 198 44 C 197 52, 189 56, 181 53 Z M186 44 C 183 36, 187 29, 195 27 C 198 34, 194 42, 186 44 Z" />
+          <path pathLength="1" d="M118 160 C 100 156, 80 164, 66 180 M122 150 C 144 144, 164 154, 178 172" />
+          <path pathLength="1" d="M120 8 L 120 -2 M112 14 L 106 0 M128 14 L 134 0 M40 28 L 34 16 M52 24 L 50 12 M200 28 L 206 16 M188 24 L 190 12" class="tanko" />
+          <path pathLength="1" d="M20 194 C 80 188, 160 198, 222 190" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'bunar' && (
+        <>
+          <path pathLength="1" d="M54 66 L 120 26 L 186 66 Z" />
+          <path pathLength="1" d="M76 118 L 76 66 M164 118 L 164 66" />
+          <path pathLength="1" d="M64 130 C 64 114, 176 114, 176 130 C 176 146, 64 146, 64 130 Z" />
+          <path pathLength="1" d="M64 130 L 70 186 L 170 186 L 176 130" />
+          <path pathLength="1" d="M76 80 L 164 80 M164 80 L 182 80 L 182 94" />
+          <path pathLength="1" d="M120 80 L 120 98 M108 98 L 132 98 L 128 118 L 112 118 Z" />
+          <path pathLength="1" d="M68 158 C 100 166, 140 166, 173 158 M94 143 L 96 162 M146 143 L 144 162 M120 164 L 120 186 M82 162 L 84 186 M158 162 L 156 186" class="tanko" />
+          <path pathLength="1" d="M16 190 C 80 184, 160 194, 224 186" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'pehar' && (
+        <>
+          <path pathLength="1" d="M68 38 C 68 28, 148 28, 148 38 C 148 48, 68 48, 68 38 Z" />
+          <path pathLength="1" d="M68 38 C 68 98, 86 114, 104 118 L 104 156 C 104 168, 84 170, 76 180 L 140 180 C 132 170, 112 168, 112 156 L 112 118 C 130 114, 148 98, 148 38" />
+          <path pathLength="1" d="M70 62 C 84 70, 132 70, 146 62 M102 136 L 114 136 M82 74 C 84 90, 90 100, 98 106" class="tanko" />
+          <path pathLength="1" d="M184 124 C 184 112, 194 106, 202 108" />
+          <circle pathLength="1" cx="172" cy="134" r="9" />
+          <circle pathLength="1" cx="190" cy="134" r="9" />
+          <circle pathLength="1" cx="163" cy="149" r="9" />
+          <circle pathLength="1" cx="181" cy="149" r="9" />
+          <circle pathLength="1" cx="199" cy="149" r="9" />
+          <circle pathLength="1" cx="172" cy="164" r="9" />
+          <circle pathLength="1" cx="190" cy="164" r="9" />
+          <circle pathLength="1" cx="181" cy="179" r="9" />
+        </>
+      )
+    }
+    {
+      motiv === 'planina' && (
+        <>
+          <path pathLength="1" d="M8 168 L 70 72 L 98 110 L 142 34 L 186 110 L 202 90 L 234 152" />
+          <path pathLength="1" d="M54 98 L 64 92 L 72 102 L 82 90 M120 74 L 132 66 L 142 78 L 152 66 L 164 74" class="tanko" />
+          <path pathLength="1" d="M142 78 L 136 118 M150 90 L 160 120 M70 102 L 64 130 M108 104 L 100 132" class="tanko" />
+          <path pathLength="1" d="M4 176 C 60 150, 110 178, 150 166 S 210 160, 236 172" />
+          <path pathLength="1" d="M20 190 C 80 184, 160 194, 224 186 M40 40 q 6 -7 12 0 q 6 -7 12 0 M70 26 q 5 -5 9 0 q 4 -5 9 0" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'prozor' && (
+        <>
+          <path pathLength="1" d="M84 168 L 84 70 Q 120 18 156 70 L 156 168" />
+          <path pathLength="1" d="M74 168 L 166 168 L 166 178 L 74 178 Z" />
+          <path pathLength="1" d="M84 74 L 46 60 L 46 184 L 84 168 M156 74 L 194 60 L 194 184 L 156 168" />
+          <path pathLength="1" d="M124 66 C 104 68, 100 96, 120 102 C 128 104, 136 100, 138 96 C 122 96, 114 80, 124 66 Z" />
+          <path pathLength="1" d="M54 82 L 76 88 M54 100 L 76 104 M54 118 L 76 120 M54 136 L 76 136 M54 154 L 76 150 M186 82 L 164 88 M186 100 L 164 104 M186 118 L 164 120 M186 136 L 164 136 M186 154 L 164 150" class="tanko" />
+          <path pathLength="1" d="M100 124 l 0 8 M96 128 l 8 0 M142 118 l 0 8 M138 122 l 8 0 M122 142 l 0 8 M118 146 l 8 0" class="tanko" />
+        </>
+      )
+    }
+    {
+      motiv === 'krin' && (
+        <>
+          <path pathLength="1" d="M120 102 C 98 72, 106 40, 120 16 C 134 40, 142 72, 120 102 Z" />
+          <path pathLength="1" d="M118 102 C 88 94, 62 72, 50 34 C 80 38, 100 56, 107 70 M122 102 C 152 94, 178 72, 190 34 C 160 38, 140 56, 133 70" />
+          <path pathLength="1" d="M120 102 C 122 134, 116 162, 120 194" />
+          <path pathLength="1" d="M119 176 C 96 166, 80 140, 74 116 C 98 126, 114 148, 119 176 Z M120 188 C 146 176, 160 152, 166 128 C 142 138, 126 160, 120 188 Z" />
+          <path pathLength="1" d="M120 96 L 120 46 M116 94 C 110 80, 98 68, 84 56 M124 94 C 130 80, 142 68, 156 56" class="tanko" />
+        </>
+      )
+    }
   </g>
 </svg>
 
@@ -478,6 +701,11 @@ const stil = `--c1: ${boja}; --c2: ${boja2}; --j: ${jacina}`;
   }
   .crtez-e :global(.b3) {
     fill: var(--akvarel-crvena);
+    opacity: calc(var(--j) * 0.9);
+  }
+  /* Voda je uvek plava, bez obzira na raspoloženje pesme. */
+  .crtez-e :global(.voda) {
+    fill: var(--akvarel-plava);
     opacity: calc(var(--j) * 0.9);
   }
   .crtez-e :global(.slabo) {

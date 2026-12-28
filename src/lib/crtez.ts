@@ -21,10 +21,10 @@ const PO_TEMI: Record<string, Motiv> = {
  * Reči u pesmi koje biraju motiv (počeci reči, ćirilicom; ekavski i ijekavski).
  * Reč mora da počne ovim slovima; sa „=“ ispred mora biti baš ta reč.
  */
-const RECI: Record<Motiv, string[]> = {
+const RECI: Partial<Record<Motiv, string[]>> = {
   mesec: ['месец', 'месеч', 'мјесец', 'мјесеч', 'звезд', 'звијезд', 'ноћ', 'мрак', 'зор'],
   ruza: ['руж', 'ђул', 'цвет', 'цвијет', 'цвећ', 'цвијећ', 'јасмин', 'зумбул', 'љиљан', 'љубич', 'каранфил'],
-  mac: ['мач', 'сабљ', 'бој', 'војск', 'јунак', 'јуна', 'крв', 'барјак', 'рат', 'бојишт', 'копљ', 'топов'],
+  mac: ['мач', 'сабљ', 'бој', 'војск', 'јунак', 'јуна', 'крв', 'барјак', '=рат', '=рата', '=рату', '=ратом', 'ратн', 'ратов', 'бојишт', 'копљ', 'топов'],
   sveca: ['свећ', 'свијећ', 'пламен', 'кандил', 'ватр', 'огањ', 'плам', 'молитв', 'бог'],
   gusle: ['гусл', 'гуслар', 'певач', 'пјевач', 'слеп', 'слијеп', 'предањ', 'косов'],
   ptica: ['птиц', 'ласт', 'славуј', 'орао', 'орл', 'соко', 'сокол', 'голуб', 'крил', 'ждрал', 'гавран', 'ластав'],
@@ -38,11 +38,96 @@ const RECI: Record<Motiv, string[]> = {
   sat: ['време', 'вријеме', 'час', 'сат', 'пролаз', 'смрт', 'умр', 'вечн', 'вјечн', 'живот', 'старост'],
   lira: ['песм', 'пјесм', 'лир', 'муз', 'пева', 'пјева', 'песник', 'пјесник', 'стих', 'лепот', 'љепот'],
   pejzaz: ['пољ', 'брд', 'брег', 'бријег', 'планин', 'ливад', 'сунц', 'небо', 'небес', 'облак', 'поток', 'река', 'ријека', 'долин'],
-  grana: ['гран', 'грањ', 'пролећ', 'пролјећ', '=мај', 'бехар', 'пупољ', 'млад', 'вишњ', 'јабук'],
+  grana: ['гран', 'грањ', 'пролећ', 'пролјећ', '=мај', 'бехар', 'пупољ', 'млад', '=вишња', '=вишње', '=вишњу', 'вишњев', 'јабук'],
   pero: ['перо', 'мастил', 'писм', 'слов', 'хартиј', 'писа', 'књиж'],
   knjiga: ['књиг', 'страниц', 'наук', 'школ', 'учи'],
   kompas: ['пут', 'путем', 'стаз', 'судбин', '=свет', '=света', '=свету', 'свијет', 'смисао', 'циљ', 'лута'],
 };
+
+/**
+ * Ručno izabran motiv za pesmu („pesnik/pesma“): ima prednost nad rečima i temom.
+ * Ovde je i ono što reči ne mogu da pogode (npr. „grob“ u ljubavnoj pesmi, „bog“ u izreci).
+ */
+const RUCNO: Record<string, Motiv> = {
+  'aleksa-santic/mi-znamo-sudbu': 'planina',
+  'aleksa-santic/o-klasje-moje': 'klasje',
+  'aleksa-santic/vece-na-skolju': 'more',
+  'avdo-karabegovic-halidbegov/oh-ta-ljubim-te': 'kuca',
+  'branislav-nusic/cemane': 'gusle',
+  'branko-radicevic/kad-mlidijah-umreti': 'list',
+  'branko-radicevic/molitva': 'sveca',
+  'branko-radicevic/zelja': 'ptica',
+  'danica-markovic/na-bunaru': 'bunar',
+  'djordje-rajkovic/kamen-i-crv': 'klasje',
+  'djura-jaksic/na-liparu': 'ptica',
+  'djura-jaksic/otadzbina': 'planina',
+  'djura-jaksic/ponoc': 'mesec',
+  'dositej-obradovic/vostani-serbije': 'mac',
+  'dragutin-ilic/hram': 'manastir',
+  'dusan-vasiljev/septembar': 'list',
+  'ignjat-djurdjevic/pjesan-xxii': 'krin',
+  'ivan-bunic-vucic/usred-poludna': 'bunar',
+  'ivan-gundulic/himna-slobodi': 'ladja',
+  'ivan-gundulic/pjesan-sesta': 'sveca',
+  'jelena-dimitrijevic/na-moravi': 'reka',
+  'jelena-dimitrijevic/pozna-jesen': 'list',
+  'jovan-dragasevic/caric': 'ptica',
+  'jovan-ducic/jablanovi': 'jablan',
+  'jovan-ilic/jedinom': 'sveca',
+  'jovan-ilic/zima': 'kuca',
+  'jovan-jovanovic-zmaj/evo-njena-maramica': 'kuca',
+  'jovan-jovanovic-zmaj/tijo-noci': 'prozor',
+  'jovan-subotic/zetelacka': 'klasje',
+  'kosta-abrasevic/radnik-na-radu': 'cekic',
+  'laza-kostic/santa-maria-della-salute': 'salute',
+  'laza-kostic/sinoc': 'mesec',
+  'luka-milovanov-georgijevic/na-knjizicu-za-novoljetni-dar': 'knjiga',
+  'matija-ban/prvo-vidjenje': 'ruza',
+  'milan-kujundzic-aberdar/bog-milosti': 'ruza',
+  'milan-rakic/iskrena-pesma': 'ruza',
+  'milan-rakic/jefimija': 'manastir',
+  'milan-rakic/ocajna-pesma': 'ruza',
+  'milan-rakic/simonida': 'manastir',
+  'milica-stojadinovic-srpkinja/karadjordju': 'mac',
+  'milorad-mitrovic/kraj-mora': 'more',
+  'milorad-mitrovic/oblak': 'oblak',
+  'milutin-bojic/plava-grobnica': 'ladja',
+  'momcilo-nastasijevic/vecernja': 'mesec',
+  'nikanor-grujic/siva-maglo': 'oblak',
+  'nikola-i-petrovic-njegos/onamo-namo': 'planina',
+  'nikola-i-petrovic-njegos/pijmo-vino': 'pehar',
+  'osman-djikic/ja-sam-mlado-hercegovce': 'mac',
+  'petar-ii-petrovic-njegos/nevo-rjeko': 'reka',
+  'petar-ii-petrovic-njegos/noc-skuplja-vijeka': 'mesec',
+  'sima-milutinovic-sarajlija/nepoznatoj': 'ruza',
+  'stanislav-vinaver/reka': 'reka',
+  'stevan-vladislav-kacanski/haj': 'mac',
+  'stevan-vladislav-kacanski/moje-srce': 'pehar',
+  'stevan-vladislav-kacanski/oj-oblaci-mutna-oka': 'oblak',
+  'svetislav-stefanovic/kroz-vardarsku-klisuru': 'reka',
+  'svetislav-stefanovic/trijumf-venere': 'ruza',
+  'vasilije-zivkovic/cvet': 'krin',
+  'vasilije-zivkovic/u-noci': 'prozor',
+  'vladislav-petkovic-dis/mozda-spava': 'prozor',
+  'vojislav-ilic/sivo-sumorno-nebo': 'oblak',
+  'vojislav-ilic/u-poznu-jesen': 'list',
+};
+
+/**
+ * Pesnici muslimani i katolici: uz njihove pesme se crkva nikad ne bira sama.
+ * Može samo ručno (RUCNO), ako pesma zaista govori o pravoslavlju.
+ */
+export const BEZ_CRKVE = new Set([
+  'avdo-karabegovic-halidbegov',
+  'avdo-karabegovic-hasanbegov',
+  'osman-djikic',
+  'ivan-gundulic',
+  'ivan-bunic-vucic',
+  'ignjat-djurdjevic',
+  'junije-palmotic',
+  'matija-ban',
+  'medo-pucic',
+]);
 
 const LAT: [string, string][] = [
   ['lj', 'љ'], ['nj', 'њ'], ['dž', 'џ'], ['dj', 'ђ'], ['a', 'а'], ['b', 'б'], ['c', 'ц'], ['č', 'ч'], ['ć', 'ћ'],
@@ -66,13 +151,18 @@ function hes(t: string): number {
 /**
  * Motiv crteža za pesmu: najviše pogodaka među rečima pesme i naslova,
  * a tema pesme daje prednost svom motivu. Bez teksta bira se po temi.
+ * `kljuc` je „pesnik/pesma“: ručni izbor ima prednost, a kod BEZ_CRKVE nema crkve.
  */
-export function motivPesme(temaId: string | undefined, tekst = '', naslov = ''): Motiv {
-  const poTemi = (temaId && PO_TEMI[temaId]) || 'pero';
+export function motivPesme(temaId: string | undefined, tekst = '', naslov = '', kljuc = ''): Motiv {
+  if (RUCNO[kljuc]) return RUCNO[kljuc];
+  const bezCrkve = BEZ_CRKVE.has(kljuc.split('/')[0]);
+  let poTemi: Motiv = (temaId && PO_TEMI[temaId]) || 'pero';
+  if (bezCrkve && poTemi === 'manastir') poTemi = 'planina';
   const reci = uCirilicu(`${naslov} ${naslov} ${tekst}`).split(/[^\p{L}]+/u).filter(Boolean);
   if (reci.length === 0) return poTemi;
   const bodovi = new Map<Motiv, number>();
   for (const [motiv, pocetci] of Object.entries(RECI) as [Motiv, string[]][]) {
+    if (bezCrkve && motiv === 'manastir') continue;
     let n = 0;
     for (const r of reci) if (pocetci.some((p) => (p[0] === '=' ? r === p.slice(1) : r.startsWith(p)))) n++;
     bodovi.set(motiv, n);
