@@ -1,368 +1,554 @@
 ---
 /**
- * Vremenska linija kao hronika: skroluje se kroz vreme, epoha po epoha.
- * Levo je velika godina (rukopisom) koja prati pesnika na sredini ekrana, desno se pesnici
- * redom „upisuju“ perom, a pozadina se razlije u boji epohe u kojoj se čitalac nalazi.
- * Bez JavaScript-a sve radi kao običan spisak po epohama.
+ * Vremenska linija „Lupa“: biraš koje epohe gledaš (ostale nestaju) i koji komad vremena,
+ * a prikaz se prilagođava broju pesnika (mrlje epoha → imena → kartice).
+ * Bez JavaScript-a ostaje običan spisak pesnika po epohama.
  */
 import Osnova from '../layouts/Osnova.astro';
-import Crtez, { type Motiv } from '../components/Crtez.astro';
-import Portret from '../components/Portret.astro';
-import { klijentPodaci } from '../lib/klijent-podaci';
-import { uParametre } from '../lib/filteri';
+import { klijentPodaci, jsonZaSkriptu } from '../lib/klijent-podaci';
+import { ucitajOsnovu } from '../lib/podaci';
+import { zivotTekst } from '../lib/pesnici';
 import { u } from '../lib/url';
 
 const kp = await klijentPodaci();
-const MOTIV_EPOHE: Record<string, Motiv> = {
-  barok: 'sveca',
-  prosvetiteljstvo: 'knjiga',
-  klasicizam: 'lira',
-  romantizam: 'mesec',
-  realizam: 'kuca',
-  moderna: 'jablan',
-  avangarda: 'kompas',
+const { pesnici } = await ucitajOsnovu();
+const kratko = new Map(kp.pesnici.map((p) => [p.id, p.kratko]));
+// Gde je poslednja reč imena nejasna sama za sebe.
+const JASNIJE: Record<string, string> = {
+  'ivan-bunic-vucic': 'Бунић Вучић',
+  'rastko-petrovic': 'Растко Петровић',
+  'jovan-grcic-milenko': 'Грчић Миленко',
+  'vojislav-ilic-mladji': 'В. Илић Млађи',
+  'jovan-sterija-popovic': 'Стерија Поповић',
+  'luka-milovanov-georgijevic': 'Лука Милованов',
+  'svetislav-stefanovic': 'С. Стефановић',
+  'milan-kujundzic-aberdar': 'Кујунџић Абердар',
+  'avdo-karabegovic-halidbegov': 'А. К. Халидбегов',
+  'avdo-karabegovic-hasanbegov': 'А. К. Хасанбегов',
+  'milica-stojadinovic-srpkinja': 'Милица Српкиња',
 };
 const brojPesama = new Map<string, number>();
 for (const s of kp.pesme) brojPesama.set(s.p, (brojPesama.get(s.p) ?? 0) + 1);
 const reciPesme = (n: number) => (n % 10 === 1 && n % 100 !== 11 ? 'песма' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'песме' : 'песама');
-const poEpohi = kp.epohe.map((e) => ({
-  e,
-  pesnici: kp.pesnici.filter((p) => p.e === e.id).sort((a, b) => a.od - b.od || a.ime.localeCompare(b.ime, 'sr')),
-}));
-// Dužina linije života: 100 godina = cela širina.
-const zivot = (p: { od: number; do: number }) => Math.max(8, Math.min(100, p.do - p.od));
-const prvaGodina = poEpohi[0].pesnici[0]?.od ?? poEpohi[0].e.od;
+
+const lista = pesnici.map((p) => {
+  const n = brojPesama.get(p.id) ?? 0;
+  return {
+    id: p.id,
+    ime: p.ime,
+    k: JASNIJE[p.id] ?? kratko.get(p.id) ?? p.ime,
+    od: p.rodjen.godina,
+    z: zivotTekst(p.rodjen, p.umro),
+    e: p.epohaId,
+    pr: p.pravac ?? '',
+    bio: p.biografija ?? '',
+    n: n ? `${n} ${reciPesme(n)}` : '',
+    href: u(`/pesnici/${p.id}/`),
+  };
+});
 ---
 
-<Osnova naslov="Временска линија" bezZaglavljaStrane siroko opis="Хроника српске поезије: епоха по епоха, песник по песник, од барока до авангарде.">
-  <div class="hronika" style={`--boja-hronike: ${poEpohi[0].e.boja}`}>
-    <div class="hronika__pozadina" aria-hidden="true"></div>
-
-    <header class="hronika__uvod">
-      <p class="nadnaslov">Хроника</p>
+<Osnova naslov="Временска линија" bezZaglavljaStrane siroko opis="Временска линија српске поезије: изабери епохе и период, од барока до авангарде.">
+  <div class="lupa">
+    <header class="lupa__uvod">
       <h1>Временска линија</h1>
-      <p class="hronika__podnaslov">
-        Скролујте кроз време: година лево прати песника на средини екрана, а боја стране прелази у боју епохе.
-      </p>
-      <nav class="hronika__skok" aria-label="Скок на епоху">
-        {
-          poEpohi.map(({ e }) => (
-            <a href={`#${e.id}`} style={`--boja-epohe: ${e.boja}`}>
-              {e.naziv}
-            </a>
-          ))
-        }
-      </nav>
+      <p>Додирни епохе које желиш да гледаш, остале нестају. Затим ручкама изабери период: што је ужи, видиш више о сваком песнику.</p>
     </header>
 
-    <div class="hronika__tok">
-      <aside class="hronika__godina" aria-hidden="true">
-        <span class="hronika__broj" id="hronika-broj">{prvaGodina}</span>
-        <span class="hronika__epoha" id="hronika-epoha">{poEpohi[0].e.naziv}</span>
-      </aside>
+    <div class="lupa__alat" role="group" aria-label="Епохе">
+      <button type="button" class="lupa__cip lupa__cip--sve" data-sve aria-pressed="true">Све епохе</button>
+      {
+        kp.epohe.map((e) => (
+          <button type="button" class="lupa__cip" data-epoha={e.id} aria-pressed="false" style={`--boja-epohe: ${e.boja}`}>
+            {e.naziv}
+          </button>
+        ))
+      }
+    </div>
 
-      <div class="hronika__epohe">
-        {
-          poEpohi.map(({ e, pesnici }) => (
-            <section class="poglavlje" id={e.id} data-epoha={e.id} data-boja={e.boja} data-naziv={e.naziv} style={`--boja-epohe: ${e.boja}`}>
-              <header class="poglavlje__glava">
-                <div>
-                  <h2 class="bez-crte">{e.naziv}</h2>
-                  <p class="poglavlje__raspon">
-                    {e.od}–{e.do} · {pesnici.length} {pesnici.length === 1 ? 'песник' : 'песника'}
-                  </p>
-                </div>
-                <Crtez motiv={MOTIV_EPOHE[e.id] ?? 'pero'} boja={e.boja} boja2="var(--akvarel-oker)" jacina={0.42} klasa="poglavlje__crtez" />
-              </header>
-              <ol class="poglavlje__pesnici">
-                {pesnici.map((p) => {
-                  const n = brojPesama.get(p.id) ?? 0;
-                  return (
-                    <li class="zapis" data-god={p.od} data-otkrij>
-                      <span class="zapis__mrlja" aria-hidden="true" />
-                      <a href={u(`/pesnici/${p.id}/`)}>
-                        <Portret ime={p.ime} boja={e.boja} velicina="mala" />
-                        <span class="zapis__tekst">
-                          <span class="zapis__god">{p.odT}</span>
-                          <span class="zapis__ime">{p.ime}</span>
-                          <span class="zapis__opis">
-                            {p.odT}–{p.doT}
-                            {p.pr && ` · ${p.pr}`}
-                            {n > 0 && ` · ${n} ${reciPesme(n)}`}
-                          </span>
-                          <span class="zapis__zivot" aria-hidden="true" style={`width: ${zivot(p)}%`} />
-                        </span>
-                      </a>
-                    </li>
-                  );
-                })}
-              </ol>
-              <p class="poglavlje__veze">
-                <a href={u('/mapa/') + uParametre({ epoha: [e.id] })}>{e.naziv} на мапи</a>
-                <a href={u('/pesme/') + uParametre({ epoha: [e.id] })}>Песме ове епохе</a>
-              </p>
-            </section>
-          ))
-        }
+    <div class="lupa__birac">
+      <div class="lupa__traka">
+        <svg class="lupa__brda" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="lupa__prekidi" aria-hidden="true"></div>
+        <span class="lupa__senka"></span>
+        <span class="lupa__senka lupa__senka--desno"></span>
+        <div class="lupa__prozor"></div>
+        <span class="lupa__nit"></span>
+        <span class="lupa__nit"></span>
+        <button type="button" class="lupa__ruka" role="slider" aria-label="Почетак периода"></button>
+        <button type="button" class="lupa__ruka" role="slider" aria-label="Крај периода"></button>
+      </div>
+      <div class="lupa__pomaci">
+        <button type="button" class="dugme" data-pomak="levo">← Раније</button>
+        <button type="button" class="dugme" data-pomak="blize">Ближе</button>
+        <button type="button" class="dugme" data-pomak="dalje">Даље</button>
+        <button type="button" class="dugme" data-pomak="desno">Касније →</button>
       </div>
     </div>
+
+    <p class="lupa__stanje" aria-live="polite"></p>
+    <div class="lupa__prikaz">
+      {
+        kp.epohe.map((e) => (
+          <section class="lupa__grupa" style={`--boja-epohe: ${e.boja}`}>
+            <h2 class="bez-crte">{e.naziv}</h2>
+            <ul>
+              {lista.filter((p) => p.e === e.id).map((p) => (
+                <li>
+                  <a href={p.href}>{p.ime}</a> {p.z}
+                </li>
+              ))}
+            </ul>
+          </section>
+        ))
+      }
+    </div>
+
+    <p class="lupa__veze">
+      <a data-veza="/mapa/" href={u('/mapa/')}>Овај избор на мапи</a>
+      <a data-veza="/pesme/" href={u('/pesme/')}>Песме овог избора</a>
+    </p>
+
+    <dialog class="karton" aria-labelledby="karton-ime">
+      <h2 class="bez-crte karton__ime" id="karton-ime"></h2>
+      <p class="karton__opis"></p>
+      <p class="karton__bio"></p>
+      <div class="karton__dno">
+        <button type="button" class="dugme" data-zatvori>Затвори</button>
+        <a class="karton__veza" href={u('/pesnici/')}>Страна песника</a>
+      </div>
+    </dialog>
   </div>
+  <script type="application/json" id="podaci-linija" set:html={jsonZaSkriptu({ epohe: kp.epohe, pesnici: lista })} />
 </Osnova>
 
 <script>
-  import '../scripts/hronika.ts';
+  import '../scripts/lupa.ts';
 </script>
 
-<style>
-  .hronika {
-    position: relative;
-    --godina-sirina: clamp(180px, 22vw, 300px);
+<style is:global>
+  .lupa {
+    max-width: 1240px;
+    margin: 0 auto;
   }
-  /* Pozadina cele strane: blaga akvarel mrlja u boji epohe u kojoj se čitalac nalazi. */
-  .hronika__pozadina {
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    pointer-events: none;
-    background:
-      radial-gradient(ellipse 55% 45% at 18% 38%, color-mix(in srgb, var(--boja-hronike) 20%, transparent), transparent 70%),
-      radial-gradient(ellipse 40% 35% at 85% 80%, color-mix(in srgb, var(--boja-hronike) 13%, transparent), transparent 70%);
+  .lupa:not(.spremna) :is(.lupa__alat, .lupa__birac) {
+    display: none;
   }
-  @property --boja-hronike {
-    syntax: '<color>';
-    inherits: true;
-    initial-value: #5f86b3;
+  .lupa__uvod {
+    max-width: 44rem;
+    margin-bottom: 1.1rem;
   }
-  .hronika {
-    transition: --boja-hronike 1.2s ease;
-  }
-
-  .hronika__uvod {
-    max-width: 46rem;
-    margin: 0.5rem 0 2rem;
-  }
-  .hronika__uvod h1 {
+  .lupa__uvod h1 {
     margin: 0 0 0.4rem;
   }
-  .hronika__podnaslov {
+  .lupa__uvod p {
+    margin: 0;
     color: var(--priguseno);
     font-size: 1.1rem;
-    margin: 0 0 1.2rem;
-  }
-  .hronika__skok {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.4rem 0.9rem;
-  }
-  .hronika__skok a {
-    padding: 0.15em 0.6em 0.25em;
-    color: var(--mastilo);
-    text-decoration: none;
-    font: 600 1.35rem/1 var(--font-rukopis);
-    background: radial-gradient(ellipse 60% 58% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 30%, transparent) 0 50%, color-mix(in srgb, var(--boja-epohe) 8%, transparent) 80%, transparent 100%);
-  }
-  .hronika__skok a:hover {
-    background: radial-gradient(ellipse 62% 62% at 45% 55%, color-mix(in srgb, var(--boja-epohe) 48%, transparent) 0 55%, color-mix(in srgb, var(--boja-epohe) 14%, transparent) 85%, transparent 100%);
   }
 
-  .hronika__tok {
-    display: grid;
-    grid-template-columns: var(--godina-sirina) minmax(0, 1fr);
-    gap: 0 2.5rem;
+  /* Epohe: izabrana je obojena i ima kvačicu, sklonjena je bleda. */
+  .lupa__alat {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.2rem;
   }
-  /* Velika godina koja stoji dok se skroluje. */
-  .hronika__godina {
-    position: sticky;
-    top: calc(var(--visina-zaglavlja) + 2rem);
-    align-self: start;
-    display: grid;
-    justify-items: end;
-    padding-top: 1rem;
+  .lupa__cip {
+    min-height: var(--meta-dodir);
+    padding: 0 0.95rem 0.1rem;
+    border: 0;
+    border-radius: 6px;
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--boja-epohe, var(--kartica)) 24%, var(--kartica));
+    font: 600 1.4rem/1 var(--font-rukopis);
+    cursor: pointer;
   }
-  .hronika__broj {
-    font: 700 clamp(4rem, 8vw, 7rem)/0.9 var(--font-rukopis);
-    color: color-mix(in srgb, var(--boja-hronike) 55%, var(--sepija));
-    font-variant-numeric: tabular-nums;
+  .lupa__cip[aria-pressed='true'] {
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--boja-epohe) 62%, var(--kartica));
   }
-  .hronika__epoha {
-    margin-top: 0.4rem;
-    font: italic 500 1.25rem/1.1 var(--font-tekst);
+  .lupa__cip[data-epoha][aria-pressed='true']::before {
+    content: '✓ ';
+    font-family: var(--font-tekst);
+    font-size: 1.05rem;
+  }
+  .lupa__cip--sve[aria-pressed='true'] {
+    background: var(--pozadina-izabrano);
+    color: #fffaf0;
+  }
+  .lupa__cip.sklonjena {
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat;
     color: var(--priguseno);
   }
 
-  .hronika__epohe {
+  /* Traka sa brdima i dve ručke. */
+  .lupa__birac {
+    margin: 0 24px;
+  }
+  .lupa__traka {
     position: relative;
-    /* Kičma hronike: tanka linija perom duž svih zapisa. */
-    background: url('../assets/kicma.svg') repeat-y 14px 0 / 12px 600px;
-    padding-left: 3rem;
+    height: 140px;
+    user-select: none;
+    -webkit-user-select: none;
   }
-  .poglavlje {
-    padding: 1rem 0 3rem;
-    scroll-margin-top: calc(var(--visina-zaglavlja) + 1rem);
+  .lupa__brda {
+    position: absolute;
+    inset: 0 0 auto;
+    width: 100%;
+    height: 88px;
+    border-bottom: 1.5px solid var(--sepija);
   }
-  .poglavlje__glava {
+  .lupa__brda path {
+    fill-opacity: 0.6;
+    stroke: var(--sepija);
+    stroke-width: 1;
+    vector-effect: non-scaling-stroke;
+  }
+  .lupa__prekidi span {
+    position: absolute;
+    top: 0;
+    height: 92px;
+    background:
+      linear-gradient(105deg, transparent calc(50% - 5px), var(--sepija) calc(50% - 5px) calc(50% - 3.5px), var(--papir) calc(50% - 3.5px) calc(50% + 3.5px), var(--sepija) calc(50% + 3.5px) calc(50% + 5px), transparent calc(50% + 5px)) 0 100% / 100% 22px no-repeat;
+  }
+  .lupa__senka {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 88px;
+    background: rgb(233 222 198 / 74%);
+  }
+  .lupa__senka--desno {
+    right: 0;
+  }
+  .lupa__prozor {
+    position: absolute;
+    top: 0;
+    height: 88px;
+    border-top: 1.5px solid var(--sepija);
+    cursor: grab;
+    touch-action: pan-y;
+  }
+  .lupa__nit {
+    position: absolute;
+    top: -4px;
+    width: 28px;
+    height: 100px;
+    margin-left: -14px;
+    background: linear-gradient(var(--sepija), var(--sepija)) center / 4px 100% no-repeat;
+    cursor: ew-resize;
+    touch-action: none;
+  }
+  .lupa__ruka {
+    position: absolute;
+    top: 93px;
+    width: 72px;
+    height: 46px;
+    padding: 0 0 3px;
+    border: 0;
+    background: var(--pozadina-izabrano);
+    color: #fffaf0;
+    font: 600 1.6rem/1 var(--font-rukopis);
+    cursor: ew-resize;
+    touch-action: none;
+  }
+  .lupa__pomaci {
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 1rem;
-    margin: 0 0 1rem -3rem;
-    padding-left: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 0.6rem -24px 0;
   }
-  .poglavlje__glava h2 {
+  .lupa__pomaci .dugme {
+    cursor: pointer;
+  }
+  .lupa__stanje {
+    margin: 1.1rem 0 0.8rem;
+    color: var(--priguseno);
+    font-style: italic;
+    font-size: 1.1rem;
+  }
+  .lupa__prikaz {
+    min-height: 330px;
+  }
+  .lupa__prazno {
+    padding: 3rem 0;
+    text-align: center;
+    font-style: italic;
+  }
+
+  /* Mrlje epoha. */
+  .lupa__osa {
+    position: relative;
+  }
+  .lupa__mrlja {
+    display: grid;
+    align-content: center;
+    justify-items: center;
+    padding: 0;
+    border: 0;
+    background: none;
+    isolation: isolate;
+    cursor: pointer;
+  }
+  .lupa__mrlja::before {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    z-index: -1;
+    border-radius: 58% 42% 55% 45% / 48% 58% 42% 52%;
+    background: radial-gradient(ellipse at 42% 40%, color-mix(in srgb, var(--boja-epohe) 40%, transparent), color-mix(in srgb, var(--boja-epohe) 68%, transparent) 88%);
+    filter: url(#akvarel);
+  }
+  .lupa__mrlja {
+    position: relative;
+  }
+  .lupa__mrlja b {
+    font: 600 1.6rem/1 var(--font-rukopis);
+  }
+  .lupa__mrlja small {
+    font-size: 0.98rem;
+  }
+  .lupa__mrlja:hover b {
+    text-decoration: underline;
+  }
+  .lupa__mrlje-uske {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 2px;
+  }
+
+  /* Imena na osi: kapljica stoji tačno na godini rođenja. */
+  .lupa__crta,
+  .lupa__prekid {
+    position: absolute;
+    inset-block: 0;
+    border-left: 1px dashed var(--linija);
+  }
+  .lupa__crta i {
+    position: absolute;
+    bottom: 0;
+    left: 5px;
+    font: 600 1.25rem/1 var(--font-rukopis);
+    color: var(--priguseno);
+  }
+  .lupa__prekid {
+    width: 10px;
+    margin-left: -5px;
+    border: solid var(--sepija);
+    border-width: 0 1.5px;
+    rotate: 1.2deg;
+    opacity: 0.7;
+  }
+  .lupa__prekid i {
+    position: absolute;
+    bottom: 0;
+    right: 100%;
+    padding: 0 6px;
+    white-space: nowrap;
+  }
+  .lupa__ime {
+    position: absolute;
+    height: 44px;
+    padding: 0 6px 0 17px;
+    color: var(--mastilo);
+    text-decoration: none;
+    white-space: nowrap;
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 1.12;
+  }
+  .lupa__ime :is(span, small) {
+    text-shadow:
+      0 0 3px var(--papir),
+      0 0 4px var(--papir);
+  }
+  .lupa__ime::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 5px;
+    width: 13px;
+    height: 11px;
+    border-radius: 55% 45% 60% 40% / 50% 60% 40% 50%;
+    background: var(--boja-epohe);
+    box-shadow: 0 0 0 1px rgb(59 42 30 / 35%);
+  }
+  .lupa__ime small {
+    display: block;
+    font-weight: 400;
+    font-size: 15px;
+    color: var(--priguseno);
+  }
+  :is(.lupa__ime, .lupa__listic):hover span,
+  .lupa__kartica:hover strong {
+    text-decoration: underline;
+    text-decoration-color: var(--boja-epohe);
+    text-decoration-thickness: 3px;
+  }
+
+  /* Imena po decenijama. */
+  .lupa__grupa {
+    margin-bottom: 1.8rem;
+  }
+  .lupa__grupa h2 {
     display: inline-block;
     margin: 0;
-    padding: 0.05em 0.9em 0.15em 0.5em;
-    font: 700 clamp(2.2rem, 4vw, 3rem)/1.1 var(--font-rukopis);
-    background: radial-gradient(ellipse 58% 55% at 42% 55%, color-mix(in srgb, var(--boja-epohe) 34%, transparent) 0 50%, color-mix(in srgb, var(--boja-epohe) 10%, transparent) 72%, transparent 100%);
+    padding: 0.05em 0.9em 0.15em 0.4em;
+    font: 600 2.2rem/1.1 var(--font-rukopis);
+    background: radial-gradient(ellipse 58% 55% at 42% 55%, color-mix(in srgb, var(--boja-epohe) 40%, transparent) 0 50%, color-mix(in srgb, var(--boja-epohe) 12%, transparent) 72%, transparent 100%);
   }
-  .poglavlje__raspon {
-    margin: 0.2rem 0 0 0.5rem;
+  .lupa__grupa > p {
+    display: inline-block;
+    margin: 0;
     color: var(--priguseno);
     font-style: italic;
   }
-  .poglavlje__glava :global(.poglavlje__crtez) {
-    width: 140px;
-    height: auto;
-    flex: none;
-  }
-  .poglavlje__pesnici {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+  .lupa__decenija {
     display: grid;
-    gap: 0.4rem;
+    grid-template-columns: 5.2rem minmax(0, 1fr);
+    align-items: start;
+    padding: 0.5rem 0;
+    border-bottom: 1px solid var(--linija);
   }
-  .zapis {
-    position: relative;
+  .lupa__decenija h3 {
+    margin: 0;
+    font: 600 1.55rem/44px var(--font-rukopis);
+    white-space: nowrap;
+    color: var(--priguseno);
   }
-  /* Mala mrlja na kičmi, na visini zapisa. */
-  .zapis__mrlja {
-    position: absolute;
-    left: calc(-3rem + 4px);
-    top: 1.5rem;
-    width: 30px;
-    height: 20px;
-    border-radius: 62% 38% 55% 45% / 40% 64% 36% 60%;
-    rotate: -12deg;
-    background: radial-gradient(ellipse at 40% 45%, color-mix(in srgb, var(--boja-epohe) 62%, transparent) 0 25%, color-mix(in srgb, var(--boja-epohe) 30%, transparent) 65%, transparent 100%);
-    box-shadow: inset 0 0 2px 0.5px color-mix(in srgb, var(--boja-epohe) 55%, transparent);
+  .lupa__decenija > div {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+    gap: 6px;
   }
-  .zapis a {
+  .lupa__listic {
     display: flex;
-    gap: 1rem;
-    align-items: flex-start;
-    padding: 0.7rem 0.9rem;
-    border-radius: var(--r-srednje);
+    flex-wrap: wrap;
+    align-items: center;
+    align-content: center;
+    gap: 0 0.4rem;
+    min-height: 44px;
+    padding: 2px 10px;
+    border-radius: 12px 5px 10px 4px / 5px 10px 4px 12px;
+    background: color-mix(in srgb, var(--boja-epohe) 26%, transparent);
     color: var(--mastilo);
     text-decoration: none;
-    transition: background 0.3s ease;
+    font-weight: 500;
+    line-height: 1.1;
   }
-  .zapis a:hover,
-  .zapis a:focus-visible {
-    background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--kartica) 70%, transparent);
-  }
-  .zapis__tekst {
-    display: grid;
-    flex: 1;
-    min-width: 0;
-  }
-  .zapis__god {
-    font: 600 1.3rem/1 var(--font-rukopis);
-    color: color-mix(in srgb, var(--boja-epohe) 60%, var(--sepija));
-  }
-  .zapis__ime {
-    font: 500 1.35rem/1.25 var(--font-tekst);
-  }
-  .zapis a:hover .zapis__ime {
-    color: var(--bordo);
-  }
-  .zapis__opis {
+  .lupa__listic small {
+    font-weight: 400;
     color: var(--priguseno);
-    font-size: 0.98rem;
+    font-size: 0.95rem;
   }
-  /* Linija života perom: 100 godina = cela širina. */
-  .zapis__zivot {
-    display: block;
-    height: 7px;
-    margin-top: 0.35rem;
-    max-width: 100%;
-    background: var(--slika-crta) no-repeat 0 0 / 100% 100%;
-    opacity: 0.75;
-    clip-path: inset(0 0 0 0);
-    transition: clip-path 1.6s ease-in-out 0.4s;
+  .lupa__pauza {
+    margin: 0 0 1.4rem;
+    text-align: center;
+    font-style: italic;
+    color: var(--priguseno);
+    background: linear-gradient(var(--linija), var(--linija)) center / 100% 1px no-repeat;
   }
-  .zapis.ceka:not(.vidljivo) .zapis__zivot {
-    clip-path: inset(0 100% 0 0);
+  .lupa__pauza span {
+    padding: 0 0.8rem;
+    background: var(--papir);
   }
-  /* Zapis se „upiše“: pojavi se i blago klizne, mrlja se razlije, linija života se iscrta. */
-  .zapis.ceka {
-    opacity: 0;
-    transform: translateX(14px);
-    transition:
-      opacity 0.7s ease,
-      transform 0.7s ease;
-  }
-  .zapis.ceka.vidljivo {
-    opacity: 1;
-    transform: none;
-  }
-  .zapis.ceka .zapis__mrlja {
-    transform: scale(0.2);
-    transition: transform 1.2s cubic-bezier(0.3, 0.1, 0.2, 1) 0.3s;
-  }
-  .zapis.ceka.vidljivo .zapis__mrlja {
-    transform: none;
-  }
-  .poglavlje__veze {
+
+  .lupa__veze {
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem 1.5rem;
-    margin: 1.2rem 0 0 0.9rem;
+    margin: 1.6rem 0 0;
     font-style: italic;
   }
 
+  /* Kartice. */
+  .lupa__kartice {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(255px, 1fr));
+    gap: 12px;
+  }
+  .lupa__kartica,
+  .karton {
+    border: var(--ivica-rucno);
+    background: linear-gradient(150deg, color-mix(in srgb, var(--boja-epohe) 32%, var(--kartica)), var(--kartica) 60%);
+    color: var(--mastilo);
+  }
+  .lupa__kartica {
+    display: grid;
+    align-content: start;
+    padding: 0.8rem 1rem 0.9rem;
+    border-radius: var(--r-srednje);
+    text-decoration: none;
+    line-height: 1.3;
+  }
+  .lupa__kartica b {
+    font: 600 1.7rem/1 var(--font-rukopis);
+  }
+  .lupa__kartica strong {
+    font-weight: 600;
+    font-size: 1.25rem;
+    line-height: 1.2;
+  }
+  .lupa__kartica small {
+    font-size: 1rem;
+    color: var(--priguseno);
+  }
+  .karton {
+    max-width: min(480px, calc(100vw - 24px));
+    padding: 1.5rem 1.7rem;
+    border-radius: var(--r-veliko);
+    box-shadow: var(--senka-jaka);
+  }
+  .karton::backdrop {
+    background: rgb(43 33 25 / 45%);
+  }
+  .karton__ime {
+    margin: 0 0 0.3rem;
+    font: 600 2.3rem/1.05 var(--font-rukopis);
+  }
+  .karton__opis {
+    font-style: italic;
+  }
+  .karton__dno {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.8rem 1.2rem;
+  }
+
   @media (max-width: 767px) {
-    .hronika__tok {
-      grid-template-columns: minmax(0, 1fr);
+    .lupa__uvod h1 {
+      padding-right: 7rem;
     }
-    /* Na telefonu godina je uska traka koja stoji ispod zaglavlja. */
-    .hronika__godina {
-      top: 0;
-      z-index: 5;
-      grid-auto-flow: column;
-      justify-content: start;
-      align-items: baseline;
-      gap: 0.8rem;
-      padding: 0.3rem 0.5rem 0.4rem;
-      margin: 0 -0.5rem 0.5rem;
-      background: linear-gradient(var(--papir) 75%, transparent);
+    .lupa__alat {
+      gap: 0.4rem;
     }
-    .hronika__broj {
-      font-size: 2.8rem;
+    .lupa__cip {
+      padding-inline: 0.7rem;
+      font-size: 1.3rem;
     }
-    .hronika__epoha {
-      margin: 0;
+    .lupa__mrlja b {
+      font-size: 1.38rem;
     }
-    .hronika__epohe {
-      padding-left: 2.2rem;
-      background-position: 6px 0;
+    .lupa__pomaci {
+      display: grid;
+      grid-template-columns: repeat(4, auto);
+      gap: 0.3rem;
     }
-    .poglavlje {
-      scroll-margin-top: 4.5rem;
+    .lupa__pomaci .dugme {
+      padding: 0 0.3rem;
+      font-size: 1rem;
+      white-space: nowrap;
     }
-    .poglavlje__glava {
-      margin-left: -2.2rem;
-      padding-left: 0.4rem;
+    .lupa__decenija {
+      grid-template-columns: 4.1rem minmax(0, 1fr);
     }
-    .poglavlje__glava :global(.poglavlje__crtez) {
-      width: 88px;
+    .lupa__decenija h3 {
+      font-size: 1.35rem;
     }
-    .zapis__mrlja {
-      left: calc(-2.2rem - 4px);
-    }
-    .zapis a {
-      padding: 0.6rem 0.4rem;
-      gap: 0.7rem;
+    .lupa__decenija > div {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
     }
   }
 </style>
