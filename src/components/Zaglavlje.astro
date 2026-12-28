@@ -2,6 +2,7 @@
 /** Gornji meni za računar i tablet (≥ 768 px). Na telefonu se ne prikazuje. */
 import Ikonica from './Ikonica.astro';
 import PrekidacPisma from './PrekidacPisma.astro';
+import Znak from './Znak.astro';
 import { MENI, jeAktivna } from '../lib/navigacija';
 import { u, bezOsnove } from '../lib/url';
 
@@ -11,7 +12,7 @@ const putanja = bezOsnove(Astro.url.pathname);
 <header class="zaglavlje samo-racunar">
   <div class="zaglavlje__unutra">
     <a class="logo" href={u('/')}>
-      <Ikonica ime="knjiga" velicina={28} />
+      <Znak velicina={44} />
       <span>Српска поезија</span>
     </a>
 
