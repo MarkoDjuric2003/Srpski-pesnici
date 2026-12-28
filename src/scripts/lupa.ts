@@ -91,7 +91,7 @@ function pokreni(koren: HTMLElement) {
     senke[1]!.style.left = `${x1}px`;
     // Ručke stoje sa spoljnih strana prozora, pa se ne preklope ni kad je prozor uzak.
     const s = ruke[0]!.offsetWidth;
-    const viri = s;
+    const viri = 24;
     const leva = Math.min(Math.max(x0 - s, -viri), W + viri - 2 * s);
     const desna = Math.max(Math.min(x1, W + viri - s), leva + s);
     ruke[0]!.style.left = `${leva}px`;
@@ -111,7 +111,10 @@ function pokreni(koren: HTMLElement) {
     const lista = uProzoru();
     $('.lupa__stanje').textContent = `Живели између ${a}. и ${b}. године: ${brojPesnika(lista.length)}`;
     if (lista.length) iznadOse({ kont: prikaz, godine: $('.lupa__godine'), lista, epohe, a, b });
-    else prikaz.innerHTML = '<p class="lupa__prazno">У овом периоду на сајту нема песника. Прошири прозор.</p>';
+    else {
+      $('.lupa__godine').innerHTML = '';
+      prikaz.innerHTML = '<p class="lupa__prazno">У овом периоду на сајту нема песника. Прошири прозор.</p>';
+    }
 
     const upit = uParametre({ epoha: izbor, od: ceo ? null : a, do: ceo ? null : b });
     clearTimeout(cekaUrl);
@@ -185,14 +188,6 @@ function pokreni(koren: HTMLElement) {
       if (pomak === 'dalje') naPolozaj(x0 - s * 0.35, x1 + s * 0.35);
       if (pomak === 'levo') naPolozaj(x0 - s * 0.6, x1 - s * 0.6);
       if (pomak === 'desno') naPolozaj(x0 + s * 0.6, x1 + s * 0.6);
-      return;
-    }
-    const sklopi = meta.closest('.lupa__sklopi');
-    if (sklopi) {
-      const otvoreno = sklopi.getAttribute('aria-expanded') !== 'true';
-      sklopi.setAttribute('aria-expanded', String(otvoreno));
-      $('.lupa__izbor').hidden = !otvoreno;
-      if (otvoreno) osvezi();
       return;
     }
     if (meta === karton || meta.closest('[data-zatvori]')) return karton.close();

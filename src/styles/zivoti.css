@@ -108,6 +108,11 @@
   padding-left: 5px;
   font: 600 1.3rem/32px var(--font-rukopis);
 }
+.zivoti__osa--dno b {
+  width: 46px;
+  padding: 0;
+  text-align: center;
+}
 .zivoti__sklopi {
   display: flex;
   flex-wrap: wrap;

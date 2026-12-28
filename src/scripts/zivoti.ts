@@ -75,23 +75,23 @@ function linija(r: Red, y: number, boja: string, istaknut = false): string {
   return `<a class="${klase}" href="${r.p.href}" data-pesnik="${r.p.id}" title="${esc(r.p.ime)}, ${r.p.z}" style="--boja-epohe:${boja};left:${r.x.toFixed(1)}px;top:${y}px;width:${(r.w - REZERVA).toFixed(1)}px"><span class="zivot__ime" style="left:${(r.ime - r.x).toFixed(1)}px">${esc(r.p.k)}${r.datum ? ` <small>${r.p.z}</small>` : ''}</span><i style="left:${(r.l0 - r.x).toFixed(1)}px;width:${(r.l1 - r.l0).toFixed(1)}px"></i></a>`;
 }
 
-function podeoci(sk: Skala, W: number): { g: number; x: number }[] {
+function podeoci(sk: Skala, W: number, od = 14, do_ = W - 72): { g: number; x: number }[] {
   const izlaz: { g: number; x: number }[] = [];
   for (const d of sk.delovi) {
     const poGodini = ((d.x1 - d.x0) * W) / (d.do - d.od);
     const korak = [5, 10, 20, 50, 100].find((k) => k * poGodini >= 54) ?? 100;
     for (let g = Math.ceil(d.od / korak) * korak; g <= d.do; g += korak) {
       const x = sk.uX(g) * W;
-      if (x >= 14 && x <= W - 72) izlaz.push({ g, x });
+      if (x >= od && x <= do_) izlaz.push({ g, x });
     }
   }
   return izlaz;
 }
-const crte = (sk: Skala, W: number) =>
-  podeoci(sk, W).map((t) => `<span class="zivoti__crta" style="left:${t.x}px"></span>`).join('') +
+const crte = (sk: Skala, W: number, od?: number, do_?: number) =>
+  podeoci(sk, W, od, do_).map((t) => `<span class="zivoti__crta" style="left:${t.x}px"></span>`).join('') +
   sk.prekidi.map((p) => `<span class="zivoti__rez" style="left:${((p.x0 + p.x1) / 2) * W}px"></span>`).join('');
-const osa = (sk: Skala, W: number, od = 0, do_ = W) =>
-  `<div class="zivoti__osa">${podeoci(sk, W).filter((t) => t.x >= od && t.x <= do_).map((t) => `<b style="left:${t.x}px">${t.g}</b>`).join('')}</div>`;
+const osa = (sk: Skala, W: number) =>
+  `<div class="zivoti__osa">${podeoci(sk, W).map((t) => `<b style="left:${t.x}px">${t.g}</b>`).join('')}</div>`;
 
 export interface Opcije {
   kont: HTMLElement;
@@ -139,12 +139,27 @@ export function obeStrane(o: Opcije) {
   o.kont.innerHTML = g.glava + g.polje + jaRed + osa(sk, W - 4) + d.polje + d.glava;
 }
 
+/** Širina jednog natpisa godine na potezu. */
+const GODINA = 46;
+
+/** Godine na potezu: svaka je na sredini svoje crte; uz krajeve se pomeri unutra, a ako nema mesta, izostaje. */
+function godineNaPotezu(sk: Skala, W: number): string {
+  const rub = Math.max(8, W * 0.025);
+  let kraj = 0;
+  const natpisi = podeoci(sk, W, 4, W - 14).flatMap(({ g, x }) => {
+    const levo = Math.max(rub, Math.min(W - rub - GODINA, x - GODINA / 2));
+    if (Math.abs(levo + GODINA / 2 - x) > 20 || levo < kraj) return [];
+    kraj = levo + GODINA + 2;
+    return `<b style="left:${levo.toFixed(1)}px">${g}</b>`;
+  });
+  return `<div class="zivoti__osa zivoti__osa--dno">${natpisi.join('')}</div>`;
+}
+
 /** Svi životi su iznad, najstariji na vrhu; glavna linija sa godinama je posebno (zalepljena za dno ekrana). */
 export function iznadOse(o: Omit<Opcije, 'sklonjeno' | 'ja'> & { godine: HTMLElement }) {
   const { W, sk, X, boje } = pripremi({ ...o, sklonjeno: new Set() });
   const r = [...o.lista].sort((x, y) => x.od - y.od).map((p) => polozaj(p, X, W, o.a, o.b));
   const { broj, red } = uSlobodneRedove(r);
-  o.kont.innerHTML = `<div class="zivoti__polje" style="height:${broj * RED + 6}px">${crte(sk, W - 4)}${r.map((x, i) => linija(x, red[i]! * RED, boje.get(x.p.e)!.boja)).join('')}</div>`;
-  // Krajevi poteza su tanji, a desno stoji dugme za sklapanje.
-  o.godine.innerHTML = osa(sk, W - 4, W * 0.025, W * 0.955 - 90);
+  o.kont.innerHTML = `<div class="zivoti__polje" style="height:${broj * RED + 6}px">${crte(sk, W - 4, 4, W - 14)}${r.map((x, i) => linija(x, red[i]! * RED, boje.get(x.p.e)!.boja)).join('')}</div>`;
+  o.godine.innerHTML = godineNaPotezu(sk, W - 4);
 }

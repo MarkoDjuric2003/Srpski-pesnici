@@ -40,7 +40,39 @@ const lista = pesnici.map((p) => {
   <div class="lupa">
     <header class="lupa__uvod">
       <h1>Временска линија</h1>
+      <p>Додирни епохе које желиш да гледаш, остале нестају. Свака линија је један живот, од рођења до смрти. Ручкама бираш период.</p>
     </header>
+
+    <div class="lupa__alat" role="group" aria-label="Епохе">
+      <button type="button" class="lupa__cip lupa__cip--sve" data-sve aria-pressed="true">Све епохе</button>
+      {
+        kp.epohe.map((e) => (
+          <button type="button" class="lupa__cip" data-epoha={e.id} aria-pressed="false" style={`--boja-epohe: ${e.boja}`}>
+            {e.naziv}
+          </button>
+        ))
+      }
+    </div>
+
+    <div class="lupa__birac">
+      <div class="lupa__traka">
+        <svg class="lupa__brda" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="lupa__prekidi" aria-hidden="true"></div>
+        <span class="lupa__senka"></span>
+        <span class="lupa__senka lupa__senka--desno"></span>
+        <div class="lupa__prozor"></div>
+        <span class="lupa__nit"></span>
+        <span class="lupa__nit"></span>
+        <button type="button" class="lupa__ruka" role="slider" aria-label="Почетак периода"></button>
+        <button type="button" class="lupa__ruka" role="slider" aria-label="Крај периода"></button>
+      </div>
+      <div class="lupa__pomaci">
+        <button type="button" class="dugme" data-pomak="levo">← Раније</button>
+        <button type="button" class="dugme" data-pomak="blize">Ближе</button>
+        <button type="button" class="dugme" data-pomak="dalje">Даље</button>
+        <button type="button" class="dugme" data-pomak="desno">Касније →</button>
+      </div>
+    </div>
 
     <p class="lupa__stanje" aria-live="polite"></p>
     <div class="lupa__prikaz">
@@ -60,43 +92,7 @@ const lista = pesnici.map((p) => {
       }
     </div>
 
-    <div class="lupa__dno">
-      <div class="lupa__osa">
-        <div class="lupa__godine"></div>
-        <button type="button" class="lupa__sklopi" aria-expanded="true" aria-controls="lupa-izbor" aria-label="Избор епоха и периода"></button>
-      </div>
-      <div class="lupa__izbor" id="lupa-izbor">
-        <div class="lupa__alat" role="group" aria-label="Епохе">
-          <button type="button" class="lupa__cip lupa__cip--sve" data-sve aria-pressed="true">Све епохе</button>
-          {
-            kp.epohe.map((e) => (
-              <button type="button" class="lupa__cip" data-epoha={e.id} aria-pressed="false" style={`--boja-epohe: ${e.boja}`}>
-                {e.naziv}
-              </button>
-            ))
-          }
-        </div>
-        <div class="lupa__birac">
-          <div class="lupa__traka">
-            <svg class="lupa__brda" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"></svg>
-            <div class="lupa__prekidi" aria-hidden="true"></div>
-            <span class="lupa__senka"></span>
-            <span class="lupa__senka lupa__senka--desno"></span>
-            <div class="lupa__prozor"></div>
-            <span class="lupa__nit"></span>
-            <span class="lupa__nit"></span>
-            <button type="button" class="lupa__ruka" role="slider" aria-label="Почетак периода"></button>
-            <button type="button" class="lupa__ruka" role="slider" aria-label="Крај периода"></button>
-          </div>
-          <div class="lupa__pomaci">
-            <button type="button" class="dugme" data-pomak="levo">← Раније</button>
-            <button type="button" class="dugme" data-pomak="blize">Ближе</button>
-            <button type="button" class="dugme" data-pomak="dalje">Даље</button>
-            <button type="button" class="dugme" data-pomak="desno">Касније →</button>
-          </div>
-        </div>
-      </div>
-    </div>
+    <div class="lupa__godine" aria-hidden="true"></div>
 
     <dialog class="karton" aria-labelledby="karton-ime">
       <h2 class="bez-crte karton__ime" id="karton-ime"></h2>
@@ -120,14 +116,20 @@ const lista = pesnici.map((p) => {
     max-width: 1240px;
     margin: 0 auto;
   }
-  .lupa:not(.spremna) .lupa__dno {
+  .lupa:not(.spremna) :is(.lupa__alat, .lupa__birac) {
     display: none;
   }
   .lupa__uvod {
     max-width: 44rem;
+    margin-bottom: 1.1rem;
   }
   .lupa__uvod h1 {
+    margin: 0 0 0.4rem;
+  }
+  .lupa__uvod p {
     margin: 0;
+    color: var(--priguseno);
+    font-size: 1.1rem;
   }
 
   /* Epohe: izabrana je obojena i ima kvačicu, sklonjena je bleda. */
@@ -245,7 +247,7 @@ const lista = pesnici.map((p) => {
     cursor: pointer;
   }
   .lupa__stanje {
-    margin: 0.3rem 0 0.8rem;
+    margin: 1.1rem 0 0.8rem;
     color: var(--priguseno);
     font-style: italic;
     font-size: 1.1rem;
@@ -259,7 +261,7 @@ const lista = pesnici.map((p) => {
     font-style: italic;
   }
 
-  /* Dno: godine, epohe i period stoje zalepljeni za dno ekrana, a životi teku iznad njih. */
+  /* Godine stoje zalepljene za dno ekrana i menjaju se sa izborom; životi teku iznad njih. */
   .lupa.spremna {
     display: flex;
     flex-direction: column;
@@ -272,91 +274,18 @@ const lista = pesnici.map((p) => {
     justify-content: flex-end;
     min-height: 0;
   }
-  .lupa__dno {
+  .lupa__godine {
     position: sticky;
     bottom: 0;
     z-index: 5;
-    padding-bottom: 0.7rem;
+    padding: 2px 0 8px;
     background: var(--papir);
     /* Hartija ide do ivica ekrana, bez vodoravnog pomeranja strane. */
     box-shadow: 0 0 0 100vmax var(--papir);
     clip-path: inset(0 -100vmax);
   }
-  .lupa__osa {
-    position: relative;
-  }
-  .lupa__sklopi {
-    position: absolute;
-    top: 0;
-    right: 4.5%;
-    width: 44px;
-    height: 34px;
-    border: 0;
-    background: none;
-    color: #fffaf0;
-    cursor: pointer;
-  }
-  .lupa__sklopi::before {
-    content: '';
-    position: absolute;
-    inset: -5px 0;
-  }
-  .lupa__sklopi::after {
-    content: '';
-    display: block;
-    width: 10px;
-    height: 10px;
-    margin: -6px auto 0;
-    border: solid currentColor;
-    border-width: 0 2.5px 2.5px 0;
-    rotate: 45deg;
-  }
-  .lupa__sklopi[aria-expanded='false']::after {
-    margin-top: 5px;
-    rotate: 225deg;
-  }
-  .lupa__sklopi[aria-expanded='false'] {
-    outline-offset: -4px;
-  }
-  .lupa__izbor {
-    display: grid;
-    gap: 0.6rem;
-    padding-top: 0.7rem;
-  }
-  .lupa__izbor[hidden] {
+  .lupa:not(.spremna) .lupa__godine {
     display: none;
-  }
-  .lupa__dno .lupa__alat {
-    justify-content: center;
-    margin: 0;
-  }
-  .lupa__dno .lupa__birac {
-    display: flex;
-    align-items: center;
-    gap: 1rem;
-    margin: 0;
-  }
-  .lupa__dno .lupa__traka {
-    flex: 1;
-    height: 46px;
-    margin: 0 72px;
-  }
-  .lupa__dno :is(.lupa__brda, .lupa__senka, .lupa__prozor) {
-    height: 46px;
-  }
-  .lupa__dno .lupa__prekidi span {
-    height: 48px;
-  }
-  .lupa__dno .lupa__nit {
-    top: 0;
-    height: 46px;
-  }
-  .lupa__dno .lupa__ruka {
-    top: 0;
-  }
-  .lupa__dno .lupa__pomaci {
-    flex-wrap: nowrap;
-    margin: 0;
   }
 
   /* Kartica pesnika. */
@@ -392,6 +321,10 @@ const lista = pesnici.map((p) => {
     .lupa__uvod h1 {
       padding-right: 7rem;
     }
+    .lupa__uvod p {
+      font-size: 1.02rem;
+      line-height: 1.45;
+    }
     .lupa__alat {
       gap: 0.4rem;
     }
@@ -412,41 +345,9 @@ const lista = pesnici.map((p) => {
     .lupa.spremna {
       min-height: calc(100vh - var(--visina-trake) - 1.2rem);
     }
-    .lupa__dno {
+    .lupa__godine {
       bottom: calc(var(--visina-trake) + env(safe-area-inset-bottom));
-      padding-bottom: 0.4rem;
-    }
-    .lupa__izbor {
-      gap: 0.4rem;
-      padding-top: 0.45rem;
-    }
-    .lupa__dno .lupa__alat {
-      gap: 0.3rem;
-    }
-    .lupa__dno .lupa__cip {
-      flex: 1 1 auto;
-      padding-inline: 0.35rem;
-      font-size: 1.15rem;
-    }
-    .lupa__dno .lupa__cip::before {
-      display: none;
-    }
-    .lupa__dno .lupa__traka {
-      margin: 0 56px;
-    }
-    .lupa__dno .lupa__ruka {
-      width: 56px;
-      font-size: 1.35rem;
-    }
-    /* Na telefonu se period bira prstom na traci; dugmad bi zauzela pola ekrana. */
-    .lupa__dno .lupa__pomaci {
-      display: none;
-    }
-  }
-  @media (max-width: 380px) {
-    .lupa__dno .lupa__cip {
-      padding-inline: 0.2rem;
-      font-size: 1rem;
+      padding-bottom: 4px;
     }
   }
 </style>
