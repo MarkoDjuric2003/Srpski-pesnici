@@ -101,23 +101,73 @@ const putanja = bezOsnove(Astro.url.pathname);
     padding: 0;
   }
   .meni a {
+    position: relative;
+    isolation: isolate;
     display: inline-flex;
     align-items: center;
     min-height: var(--meta-dodir);
     padding: 0 0.9rem;
     border-radius: var(--r-malo);
-    color: var(--priguseno);
+    color: var(--mastilo);
     font-size: 1.15rem;
+    font-weight: 500;
     text-decoration: none;
     white-space: nowrap;
   }
-  .meni a:hover {
-    color: var(--mastilo);
+  /* Prelazak mišem: potez akvarela se razlije ispod naziva, a pero podvuče crtu. */
+  .meni a::before,
+  .meni a::after {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    pointer-events: none;
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.28s ease-out;
   }
-  .meni a[aria-current='page'] {
-    color: var(--mastilo);
-    font-weight: 500;
-    background: url('../assets/crta.svg') no-repeat center calc(100% - 6px) / calc(100% - 1.2rem) 8px;
+  .meni a::before {
+    inset: 1px 0;
+    background: var(--potez, var(--akvarel-oker));
+    mask: url('../assets/potez-meni.svg') center / 100% 100% no-repeat;
+    opacity: 0.62;
+  }
+  .meni a::after {
+    left: 0.6rem;
+    right: 0.6rem;
+    bottom: 5px;
+    height: 8px;
+    background: url('../assets/crta.svg') center / 100% 100% no-repeat;
+  }
+  .meni li:nth-child(2) a {
+    --potez: var(--akvarel-plava);
+  }
+  .meni li:nth-child(3) a {
+    --potez: var(--akvarel-zelena);
+  }
+  .meni li:nth-child(4) a {
+    --potez: var(--epoha-prosvetiteljstvo);
+  }
+  .meni li:nth-child(5) a {
+    --potez: var(--epoha-avangarda);
+  }
+  .meni li:nth-child(6) a {
+    --potez: var(--epoha-klasicizam);
+  }
+  .meni a[aria-current='page']::after,
+  .meni a:focus-visible::before,
+  .meni a:focus-visible::after {
+    clip-path: inset(0);
+  }
+  @media (hover: hover) {
+    .meni a:hover::before,
+    .meni a:hover::after {
+      clip-path: inset(0);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .meni a::before,
+    .meni a::after {
+      transition: none;
+    }
   }
   .pretraga-polje {
     display: flex;
