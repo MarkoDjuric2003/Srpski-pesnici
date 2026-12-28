@@ -126,9 +126,9 @@ const putanja = bezOsnove(Astro.url.pathname);
   }
   .meni a::before {
     inset: 1px 0;
-    background: var(--potez, var(--akvarel-oker));
+    background: color-mix(in srgb, var(--sepija) 45%, var(--linija));
     mask: url('../assets/potez-meni.svg') center / 100% 100% no-repeat;
-    opacity: 0.62;
+    opacity: 0.55;
   }
   .meni a::after {
     left: 0.6rem;
@@ -136,21 +136,6 @@ const putanja = bezOsnove(Astro.url.pathname);
     bottom: 5px;
     height: 8px;
     background: url('../assets/crta.svg') center / 100% 100% no-repeat;
-  }
-  .meni li:nth-child(2) a {
-    --potez: var(--akvarel-plava);
-  }
-  .meni li:nth-child(3) a {
-    --potez: var(--akvarel-zelena);
-  }
-  .meni li:nth-child(4) a {
-    --potez: var(--epoha-prosvetiteljstvo);
-  }
-  .meni li:nth-child(5) a {
-    --potez: var(--epoha-avangarda);
-  }
-  .meni li:nth-child(6) a {
-    --potez: var(--epoha-klasicizam);
   }
   .meni a[aria-current='page']::after,
   .meni a:focus-visible::before,
