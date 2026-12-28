@@ -148,7 +148,7 @@ function godineNaPotezu(sk: Skala, W: number): string {
   let kraj = 0;
   const natpisi = podeoci(sk, W, 4, W - 14).flatMap(({ g, x }) => {
     const levo = Math.max(rub, Math.min(W - rub - GODINA, x - GODINA / 2));
-    if (Math.abs(levo + GODINA / 2 - x) > 20 || levo < kraj) return [];
+    if (Math.abs(levo + GODINA / 2 - x) > GODINA / 2 || levo < kraj) return [];
     kraj = levo + GODINA + 2;
     return `<b style="left:${levo.toFixed(1)}px">${g}</b>`;
   });
