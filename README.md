@@ -118,5 +118,5 @@ u `izvestaji/lighthouse.md`. Pokreće se ručno (Actions → Lighthouse → Run 
 
 ## Licence
 
-Kod: MIT. Tekstovi pesama: javno vlasništvo (autori umrli pre više od 70 godina); izvor je naveden uz svaku pesmu.
+Kod: MIT. Tekstovi pesama: javno vlasništvo (autori umrli pre više od 70 godina); izvor je zapisan u podacima svake pesme.
 Podloga mape: © saradnici OpenStreetMap-a (ODbL).
