@@ -10,7 +10,7 @@ rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["smisao-zivota-i-sudbina","smrt-i-prolaznost"]
-raspolozenja: ["pesimisticno"]
+raspolozenja: ["tuzno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%94%D0%BE%D1%86%D0%BA%D0%B0%D0%BD&oldid=66156","pristupljeno":"2026-12-14"}
 status: "predlog"

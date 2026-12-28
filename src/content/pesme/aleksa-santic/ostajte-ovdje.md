@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
-teme: ["zavicaj-i-tudjina","otadzbina-i-istorija"]
+teme: ["dom-i-zavicaj","otadzbina-i-istorija"]
 raspolozenja: ["svecano"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%81%D1%82%D0%B0%D1%98%D1%82%D0%B5_%D0%BE%D0%B2%D0%B4%D1%98%D0%B5...&oldid=144516","pristupljeno":"2026-12-14"}

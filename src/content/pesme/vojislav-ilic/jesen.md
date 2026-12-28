@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "pejzazna"
 sporedne_vrste: []
-teme: ["priroda-i-godisnja-doba","porodica-i-dom","noc-san-i-secanje"]
+teme: ["priroda-i-godisnja-doba","dom-i-zavicaj","noc-san-i-secanje"]
 raspolozenja: ["vedro"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D1%81%D0%B5%D0%BD_(%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B)&oldid=114876","pristupljeno":"2026-12-14"}

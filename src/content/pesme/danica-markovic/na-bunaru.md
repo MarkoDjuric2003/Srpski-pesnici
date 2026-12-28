@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "ljubavna"
 sporedne_vrste: []
-teme: ["ljubav","priroda-i-godisnja-doba","mladost-i-drustvo"]
+teme: ["ljubav","priroda-i-godisnja-doba","mladost-i-veselje"]
 raspolozenja: ["setno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%B1%D1%83%D0%BD%D0%B0%D1%80%D1%83_(%D0%94%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B)&oldid=109124","pristupljeno":"2026-12-14"}

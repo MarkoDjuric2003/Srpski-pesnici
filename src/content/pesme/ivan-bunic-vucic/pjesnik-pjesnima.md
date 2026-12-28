@@ -10,7 +10,7 @@ rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","smrt-i-prolaznost"]
-raspolozenja: ["pesimisticno","ironicno"]
+raspolozenja: ["tuzno","ironicno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Pjesnik_pjesnima&oldid=53234","pristupljeno":"2026-12-14"}
 status: "predlog"

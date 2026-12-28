@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "porodicna"
 sporedne_vrste: ["misaona"]
-teme: ["porodica-i-dom","smrt-i-prolaznost"]
+teme: ["dom-i-zavicaj","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","buntovno"]
 mesta_u_pesmi: ["pariz"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D1%9B_%D0%BF%D0%B0%D1%80%D0%B8%D0%B7%D0%B0&oldid=115564","pristupljeno":"2026-12-14"}

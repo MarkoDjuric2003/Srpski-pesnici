@@ -26,6 +26,16 @@ export function prazniFilteri(): Filteri {
   return { q: '', epoha: [], vrsta: [], tema: [], rasp: [], pesnik: [], od: null, do: null };
 }
 
+/** Ukinute oznake (28. 12. 2026) i njihove zamene, da stari linkovi i dalje rade. */
+const ZAMENE: Partial<Record<ListaFiltera, Record<string, string>>> = {
+  tema: {
+    'porodica-i-dom': 'dom-i-zavicaj',
+    'zavicaj-i-tudjina': 'dom-i-zavicaj',
+    'mladost-i-drustvo': 'mladost-i-veselje',
+  },
+  rasp: { pesimisticno: 'tuzno' },
+};
+
 const ID = /^[a-z0-9-]+$/;
 
 /** Čita filtere iz URL parametara (nepoznate vrednosti se odbacuju kasnije, pri primeni). */
@@ -34,10 +44,12 @@ export function izParametara(search: string | URLSearchParams): Filteri {
   const f = prazniFilteri();
   f.q = (p.get('q') ?? '').slice(0, 100);
   for (const k of LISTE) {
-    f[k] = (p.get(k) ?? '')
+    const vrednosti = (p.get(k) ?? '')
       .split(',')
       .map((s) => s.trim())
-      .filter((s) => ID.test(s));
+      .filter((s) => ID.test(s))
+      .map((s) => ZAMENE[k]?.[s] ?? s);
+    f[k] = [...new Set(vrednosti)];
   }
   const broj = (s: string | null) => {
     if (!s || !/^\d{3,4}$/.test(s)) return null;

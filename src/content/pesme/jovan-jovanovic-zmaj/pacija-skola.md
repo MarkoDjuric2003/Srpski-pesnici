@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "pesma-za-decu"
 sporedne_vrste: ["satiricna"]
-teme: ["mladost-i-drustvo"]
+teme: ["mladost-i-veselje"]
 raspolozenja: ["vedro"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B0%D1%87%D0%B8%D1%98%D0%B0_%D1%88%D0%BA%D0%BE%D0%BB%D0%B0&oldid=39285","pristupljeno":"2026-12-14"}

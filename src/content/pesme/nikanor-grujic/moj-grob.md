@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: []
-teme: ["smrt-i-prolaznost","zavicaj-i-tudjina","priroda-i-godisnja-doba"]
+teme: ["smrt-i-prolaznost","dom-i-zavicaj","priroda-i-godisnja-doba"]
 raspolozenja: ["tuzno","setno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98_%D0%B3%D1%80%D0%BE%D0%B1&oldid=115147","pristupljeno":"2026-12-14"}

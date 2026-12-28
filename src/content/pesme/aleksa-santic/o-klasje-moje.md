@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "socijalna"
 sporedne_vrste: []
-teme: ["drustvo-i-vlast","priroda-i-godisnja-doba","zavicaj-i-tudjina"]
+teme: ["drustvo-i-vlast","priroda-i-godisnja-doba","dom-i-zavicaj"]
 raspolozenja: ["tuzno","buntovno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E_%D0%BA%D0%BB%D0%B0%D1%81%D1%98%D0%B5_%D0%BC%D0%BE%D1%98%D0%B5&oldid=143283","pristupljeno":"2026-12-14"}

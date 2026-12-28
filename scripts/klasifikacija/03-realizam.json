@@ -9,7 +9,7 @@
   "sporedne_vrste": [],
   "teme": [
    "priroda-i-godisnja-doba",
-   "porodica-i-dom",
+   "dom-i-zavicaj",
    "noc-san-i-secanje"
   ],
   "raspolozenja": [
@@ -84,7 +84,7 @@
    "smrt-i-prolaznost"
   ],
   "raspolozenja": [
-   "pesimisticno"
+   "tuzno"
   ],
   "obrazlozenje": "Живот је „пустош и беда”, а срећа можда постоји негде другде; поента „Ох, све је прошло! Доцкан је, доцкан сад!” је мрачна мисао о промашеном животу.",
   "ukloni_pocetak": 1
@@ -104,8 +104,7 @@
    "smrt-i-prolaznost"
   ],
   "raspolozenja": [
-   "tuzno",
-   "pesimisticno"
+   "tuzno"
   ],
   "obrazlozenje": "Опис порушеног храма прелази у поређење „Нисам ли и ја у самоћи овој ко што је овај напуштени храм”, а крај је гавран који „весело гракћућ здрави густи мрак”.",
   "napomena": "Година и место према запису испод песме у извору. У извору стоји „прошлсст“ (словна грешка), пренето без измене."
@@ -161,7 +160,7 @@
   "glavna_vrsta": "rodoljubiva",
   "sporedne_vrste": [],
   "teme": [
-   "zavicaj-i-tudjina",
+   "dom-i-zavicaj",
    "priroda-i-godisnja-doba"
   ],
   "raspolozenja": [
@@ -264,7 +263,7 @@
   "teme": [
    "otadzbina-i-istorija",
    "umetnost-i-lepota",
-   "zavicaj-i-tudjina"
+   "dom-i-zavicaj"
   ],
   "raspolozenja": [
    "svecano"

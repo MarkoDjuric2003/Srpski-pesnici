@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
-teme: ["zavicaj-i-tudjina","otadzbina-i-istorija","priroda-i-godisnja-doba"]
+teme: ["dom-i-zavicaj","otadzbina-i-istorija","priroda-i-godisnja-doba"]
 raspolozenja: ["setno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%98_%D0%BE%D0%B1%D0%BB%D0%B0%D1%86%D0%B8_%D0%BC%D1%83%D1%82%D0%BD%D0%B0_%D0%BE%D0%BA%D0%B0&oldid=134517","pristupljeno":"2026-12-14"}

@@ -57,6 +57,11 @@ test('ukinuti filter roda: stari link „?rod=…“ se zanemaruje', () => {
   assert.deepEqual(filtrirajPesme(PESME, MAPA, f).map((s) => s.k), ['laza/santa']);
 });
 
+test('spojene teme i raspoloženja: stari linkovi vode na nove oznake, bez ponavljanja', () => {
+  const f = izParametara('?tema=porodica-i-dom,zavicaj-i-tudjina,mladost-i-drustvo&rasp=tuzno,pesimisticno');
+  assert.equal(uParametre(f), '?tema=dom-i-zavicaj,mladost-i-veselje&rasp=tuzno');
+});
+
 test('filteri pesnika: druga epoha i raspon', () => {
   const f = { epoha: ['moderna'], tema: [], rasp: [], od: null, do: null };
   assert.deepEqual(filtrirajPesnike(PESNICI, PESME, f).map((p) => p.id), ['rakic', 'laza']);

@@ -32,7 +32,7 @@
   "teme": [
    "drustvo-i-vlast",
    "priroda-i-godisnja-doba",
-   "zavicaj-i-tudjina"
+   "dom-i-zavicaj"
   ],
   "raspolozenja": [
    "tuzno",
@@ -138,7 +138,7 @@
    "smrt-i-prolaznost"
   ],
   "raspolozenja": [
-   "pesimisticno"
+   "tuzno"
   ],
   "obrazlozenje": "Страсни позив („Упиј се у мене загрљајем једним”) извире из очаја што ће свет трајати и кад песника више не буде: љубавна песма песимистичког тона."
  },
@@ -241,7 +241,7 @@
    "smisao-zivota-i-sudbina"
   ],
   "raspolozenja": [
-   "pesimisticno",
+   "tuzno",
    "misticno"
   ],
   "obrazlozenje": "Ноћу песника походе мртви, мртва мора, мртва љубав и „нирвана” с погледом „мртвим и празним”: мисаона песма о ништавилу."
@@ -260,7 +260,7 @@
    "ljubav"
   ],
   "raspolozenja": [
-   "pesimisticno",
+   "tuzno",
    "misticno"
   ],
   "obrazlozenje": "Жеља „још једном само” за младошћу и лепотом завршава се сликом покрова „под којим леже утопљене душе”: мисао о изгубљеном животу."
@@ -356,7 +356,7 @@
   "sporedne_vrste": [],
   "teme": [
    "priroda-i-godisnja-doba",
-   "zavicaj-i-tudjina"
+   "dom-i-zavicaj"
   ],
   "raspolozenja": [
    "vedro",
@@ -469,7 +469,7 @@
   "sporedne_vrste": [],
   "teme": [
    "ljubav",
-   "mladost-i-drustvo",
+   "mladost-i-veselje",
    "priroda-i-godisnja-doba"
   ],
   "raspolozenja": [
@@ -488,7 +488,7 @@
   "sporedne_vrste": [],
   "teme": [
    "ljubav",
-   "porodica-i-dom"
+   "dom-i-zavicaj"
   ],
   "raspolozenja": [
    "vedro"
@@ -628,8 +628,8 @@
   "sporedne_vrste": [],
   "teme": [
    "otadzbina-i-istorija",
-   "zavicaj-i-tudjina",
-   "mladost-i-drustvo"
+   "dom-i-zavicaj",
+   "mladost-i-veselje"
   ],
   "raspolozenja": [
    "svecano",
@@ -695,7 +695,7 @@
    "smrt-i-prolaznost"
   ],
   "raspolozenja": [
-   "pesimisticno",
+   "tuzno",
    "setno"
   ],
   "obrazlozenje": "Магловит јесењи дан постаје слика песниковог живота („Живот ми је тужни … теби налик доста!”), а крај најављује зиму и „мртви покој”."
@@ -730,7 +730,7 @@
    "noc-san-i-secanje"
   ],
   "raspolozenja": [
-   "pesimisticno"
+   "tuzno"
   ],
   "obrazlozenje": "Рефрен „Мислио сам…” о љубави и миру који није дошао завршава се поентом „Како човек брзо стигне да с’ о свему разочара!”."
  },
@@ -786,7 +786,7 @@
    "smisao-zivota-i-sudbina"
   ],
   "raspolozenja": [
-   "pesimisticno",
+   "tuzno",
    "buntovno"
   ],
   "obrazlozenje": "Песник оставља завет како да га сахране, без крста и цркве („он се свагда молби оглушио”), уз претњу да ће из руже никнути оструга ако завет не испуне."
@@ -804,7 +804,7 @@
   ],
   "teme": [
    "rat-i-stradanje",
-   "porodica-i-dom",
+   "dom-i-zavicaj",
    "otadzbina-i-istorija"
   ],
   "raspolozenja": [
@@ -927,7 +927,7 @@
   "sporedne_vrste": [],
   "teme": [
    "smrt-i-prolaznost",
-   "mladost-i-drustvo",
+   "mladost-i-veselje",
    "umetnost-i-lepota"
   ],
   "raspolozenja": [
@@ -947,7 +947,7 @@
   "teme": [
    "ljubav",
    "priroda-i-godisnja-doba",
-   "mladost-i-drustvo"
+   "mladost-i-veselje"
   ],
   "raspolozenja": [
    "setno"

@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "satiricna"
 sporedne_vrste: []
-teme: ["priroda-i-godisnja-doba","drustvo-i-vlast","porodica-i-dom"]
+teme: ["priroda-i-godisnja-doba","drustvo-i-vlast","dom-i-zavicaj"]
 raspolozenja: ["ironicno","vedro"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B8%D0%BC%D0%B0_(%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B)&oldid=128165","pristupljeno":"2026-12-14"}

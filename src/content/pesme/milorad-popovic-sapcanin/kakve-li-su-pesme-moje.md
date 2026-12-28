@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "ljubavna"
 sporedne_vrste: []
-teme: ["ljubav","umetnost-i-lepota","mladost-i-drustvo"]
+teme: ["ljubav","umetnost-i-lepota","mladost-i-veselje"]
 raspolozenja: ["vedro"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D0%BA%D0%B2%D0%B5_%D0%BB%D0%B8_%D1%81%D1%83_%D0%BF%D0%B5%D1%81%D0%BC%D0%B5_%D0%BC%D0%BE%D1%98%D0%B5%3F&oldid=128227","pristupljeno":"2026-12-14"}

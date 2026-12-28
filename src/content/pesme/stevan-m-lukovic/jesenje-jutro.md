@@ -10,7 +10,7 @@ rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: ["pejzazna"]
 teme: ["priroda-i-godisnja-doba","smisao-zivota-i-sudbina","smrt-i-prolaznost"]
-raspolozenja: ["pesimisticno","setno"]
+raspolozenja: ["tuzno","setno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D1%81%D0%B5%D1%9A%D0%B5_%D1%98%D1%83%D1%82%D1%80%D0%BE&oldid=135410","pristupljeno":"2026-12-14"}
 status: "predlog"

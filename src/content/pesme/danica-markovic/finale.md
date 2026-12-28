@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: []
-teme: ["smrt-i-prolaznost","mladost-i-drustvo","umetnost-i-lepota"]
+teme: ["smrt-i-prolaznost","mladost-i-veselje","umetnost-i-lepota"]
 raspolozenja: ["svecano"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Finale&oldid=135404","pristupljeno":"2026-12-14"}

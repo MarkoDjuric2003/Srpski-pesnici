@@ -92,7 +92,7 @@
    "smrt-i-prolaznost"
   ],
   "raspolozenja": [
-   "pesimisticno",
+   "tuzno",
    "ironicno"
   ],
   "obrazlozenje": "Песник се обраћа својим „ispraznim” љубавним песмама и каје се за изгубљену младост; поента је ваниталска („ljepos … nije neg zemlja i gnjila”), па је песма мисаона. Почиње подсмехом самом себи, а завршава се мрачно.",
@@ -217,7 +217,7 @@
    "smisao-zivota-i-sudbina"
   ],
   "raspolozenja": [
-   "pesimisticno"
+   "tuzno"
   ],
   "obrazlozenje": "„Велики ђаво … као црни биво у срдцу” и људска „зла ћуд” јача од „божија закона” чине религиозну поенту о греху, са мрачним завршетком („ни саме вечне муке”).",
   "ukloni_pocetak": 1
@@ -235,7 +235,7 @@
    "smrt-i-prolaznost"
   ],
   "raspolozenja": [
-   "pesimisticno"
+   "tuzno"
   ],
   "obrazlozenje": "Земаљско благо је „прах и дим у маглу”, као сенка коју човек хвата руком; поента „Нити је што тврдо ни стојеће!” је мисао о пролазности.",
   "ukloni_pocetak": 1
@@ -311,7 +311,7 @@
    "smrt-i-prolaznost"
   ],
   "raspolozenja": [
-   "pesimisticno"
+   "tuzno"
   ],
   "obrazlozenje": "На крају године песник сабира несрећу: „Срећа ми се, худом, ах! не смеје”, а „Мог живота солнце буд запало”. Мисао о судбини, мрачног тона.",
   "napomena": "Година према наслову песме."
@@ -380,7 +380,7 @@
   "glavna_vrsta": "pesma-za-decu",
   "sporedne_vrste": [],
   "teme": [
-   "mladost-i-drustvo",
+   "mladost-i-veselje",
    "umetnost-i-lepota"
   ],
   "raspolozenja": [
@@ -402,7 +402,7 @@
    "drustvo-i-vlast"
   ],
   "raspolozenja": [
-   "pesimisticno"
+   "tuzno"
   ],
   "obrazlozenje": "Живот је „бурно море” неправде, а слобода, једнакост и братство постоје само у гробу; поента „прави покој тек у земљи, беда на земљи” је мрачна мисао о свету."
  },

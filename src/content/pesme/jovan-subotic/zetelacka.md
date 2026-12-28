@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "religiozna"
 sporedne_vrste: []
-teme: ["bog-i-vera","drustvo-i-vlast","mladost-i-drustvo"]
+teme: ["bog-i-vera","drustvo-i-vlast","mladost-i-veselje"]
 raspolozenja: ["vedro"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%96%D0%B5%D1%82%D0%B5%D0%BB%D0%B0%D1%87%D0%BA%D0%B0&oldid=32922","pristupljeno":"2026-12-14"}

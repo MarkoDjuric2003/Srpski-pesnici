@@ -10,7 +10,7 @@ rod: "lirska"
 glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","smrt-i-prolaznost"]
-raspolozenja: ["pesimisticno"]
+raspolozenja: ["tuzno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%87%D0%B0%D1%98%D0%BD%D0%B0_%D0%BF%D0%B5%D1%81%D0%BC%D0%B0&oldid=38465","pristupljeno":"2026-12-14"}
 status: "predlog"

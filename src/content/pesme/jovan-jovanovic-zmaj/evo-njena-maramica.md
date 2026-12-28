@@ -9,7 +9,7 @@ ciklus: "Ђулићи увеоци"
 rod: "lirska"
 glavna_vrsta: "porodicna"
 sporedne_vrste: ["ljubavna"]
-teme: ["smrt-i-prolaznost","porodica-i-dom","ljubav"]
+teme: ["smrt-i-prolaznost","dom-i-zavicaj","ljubav"]
 raspolozenja: ["tuzno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_%D0%A3%D0%92%D0%95%D0%9E%D0%A6%D0%98_XIX&oldid=39563","pristupljeno":"2026-12-14"}

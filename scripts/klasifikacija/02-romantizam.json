@@ -8,7 +8,7 @@
   "glavna_vrsta": "porodicna",
   "sporedne_vrste": [],
   "teme": [
-   "porodica-i-dom",
+   "dom-i-zavicaj",
    "umetnost-i-lepota"
   ],
   "raspolozenja": [
@@ -44,7 +44,7 @@
   "glavna_vrsta": "ljubavna",
   "sporedne_vrste": [],
   "teme": [
-   "mladost-i-drustvo",
+   "mladost-i-veselje",
    "ljubav"
   ],
   "raspolozenja": [
@@ -82,11 +82,11 @@
   "sporedne_vrste": [],
   "teme": [
    "noc-san-i-secanje",
-   "porodica-i-dom",
+   "dom-i-zavicaj",
    "smisao-zivota-i-sudbina"
   ],
   "raspolozenja": [
-   "pesimisticno",
+   "tuzno",
    "misticno"
   ],
   "obrazlozenje": "Тајанствена поноћ доводи сен мајке, а песник јој исповеда да је „свет пакостан” (злоба, завист, лаж, подлост); поента „Живот је, мајко, врло жалостан” је мрачна мисао о свету.",
@@ -122,7 +122,7 @@
    "satiricna"
   ],
   "teme": [
-   "mladost-i-drustvo"
+   "mladost-i-veselje"
   ],
   "raspolozenja": [
    "vedro"
@@ -276,7 +276,7 @@
   "sporedne_vrste": [],
   "teme": [
    "ljubav",
-   "mladost-i-drustvo"
+   "mladost-i-veselje"
   ],
   "raspolozenja": [
    "vedro"
@@ -314,7 +314,7 @@
    "bog-i-vera"
   ],
   "raspolozenja": [
-   "pesimisticno"
+   "tuzno"
   ],
   "obrazlozenje": "Низ питања („Шта је слава и јунаштво…”) води ка закључку да све нестаје са телом („Кости у прах, прах у ништо”): мисаона песма мрачног тона."
  },
@@ -346,7 +346,7 @@
   "sporedne_vrste": [],
   "teme": [
    "smrt-i-prolaznost",
-   "zavicaj-i-tudjina",
+   "dom-i-zavicaj",
    "priroda-i-godisnja-doba"
   ],
   "raspolozenja": [
@@ -383,7 +383,7 @@
   "glavna_vrsta": "satiricna",
   "sporedne_vrste": [],
   "teme": [
-   "mladost-i-drustvo"
+   "mladost-i-veselje"
   ],
   "raspolozenja": [
    "vedro"
@@ -401,7 +401,7 @@
    "pesma-za-decu"
   ],
   "teme": [
-   "porodica-i-dom",
+   "dom-i-zavicaj",
    "noc-san-i-secanje"
   ],
   "raspolozenja": [
@@ -420,7 +420,7 @@
   "teme": [
    "bog-i-vera",
    "drustvo-i-vlast",
-   "mladost-i-drustvo"
+   "mladost-i-veselje"
   ],
   "raspolozenja": [
    "vedro"
@@ -543,7 +543,7 @@
    "ljubavna"
   ],
   "teme": [
-   "zavicaj-i-tudjina",
+   "dom-i-zavicaj",
    "umetnost-i-lepota"
   ],
   "raspolozenja": [
@@ -619,7 +619,7 @@
   "teme": [
    "priroda-i-godisnja-doba",
    "drustvo-i-vlast",
-   "porodica-i-dom"
+   "dom-i-zavicaj"
   ],
   "raspolozenja": [
    "ironicno",
@@ -704,8 +704,7 @@
   "glavna_vrsta": "porodicna",
   "sporedne_vrste": [],
   "teme": [
-   "porodica-i-dom",
-   "zavicaj-i-tudjina",
+   "dom-i-zavicaj",
    "priroda-i-godisnja-doba"
   ],
   "raspolozenja": [
@@ -857,7 +856,7 @@
   "glavna_vrsta": "rodoljubiva",
   "sporedne_vrste": [],
   "teme": [
-   "zavicaj-i-tudjina",
+   "dom-i-zavicaj",
    "otadzbina-i-istorija",
    "priroda-i-godisnja-doba"
   ],
@@ -932,7 +931,7 @@
   "sporedne_vrste": [],
   "teme": [
    "otadzbina-i-istorija",
-   "mladost-i-drustvo"
+   "mladost-i-veselje"
   ],
   "raspolozenja": [
    "svecano",
@@ -954,7 +953,7 @@
   "teme": [
    "ljubav",
    "umetnost-i-lepota",
-   "mladost-i-drustvo"
+   "mladost-i-veselje"
   ],
   "raspolozenja": [
    "vedro"
@@ -1135,7 +1134,7 @@
   "sporedne_vrste": [],
   "teme": [
    "otadzbina-i-istorija",
-   "mladost-i-drustvo"
+   "mladost-i-veselje"
   ],
   "raspolozenja": [
    "svecano",

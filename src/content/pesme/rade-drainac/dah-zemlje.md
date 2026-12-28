@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["pejzazna"]
-teme: ["zavicaj-i-tudjina","priroda-i-godisnja-doba","noc-san-i-secanje"]
+teme: ["dom-i-zavicaj","priroda-i-godisnja-doba","noc-san-i-secanje"]
 raspolozenja: ["setno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/wiki/%D0%94%D0%B0%D1%85_%D0%B7%D0%B5%D0%BC%D1%99%D0%B5","pristupljeno":"2026-12-14"}

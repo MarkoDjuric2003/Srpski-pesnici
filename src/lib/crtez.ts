@@ -11,10 +11,9 @@ const PO_TEMI: Record<string, Motiv> = {
   'bog-i-vera': 'sveca',
   'smisao-zivota-i-sudbina': 'kompas',
   'drustvo-i-vlast': 'kruna',
-  'porodica-i-dom': 'kuca',
-  'zavicaj-i-tudjina': 'ladja',
+  'dom-i-zavicaj': 'kuca',
   'umetnost-i-lepota': 'lira',
-  'mladost-i-drustvo': 'grana',
+  'mladost-i-veselje': 'grana',
 };
 
 /**
@@ -51,6 +50,7 @@ const RECI: Partial<Record<Motiv, string[]>> = {
 const RUCNO: Record<string, Motiv> = {
   'aleksa-santic/mi-znamo-sudbu': 'planina',
   'aleksa-santic/o-klasje-moje': 'klasje',
+  'aleksa-santic/ostajte-ovdje': 'ladja',
   'aleksa-santic/vece-na-skolju': 'more',
   'avdo-karabegovic-halidbegov/oh-ta-ljubim-te': 'kuca',
   'branislav-nusic/cemane': 'gusle',
@@ -99,6 +99,7 @@ const RUCNO: Record<string, Motiv> = {
   'osman-djikic/ja-sam-mlado-hercegovce': 'mac',
   'petar-ii-petrovic-njegos/nevo-rjeko': 'reka',
   'petar-ii-petrovic-njegos/noc-skuplja-vijeka': 'mesec',
+  'rade-drainac/dah-zemlje': 'ladja',
   'sima-milutinovic-sarajlija/nepoznatoj': 'ruza',
   'stanislav-vinaver/reka': 'reka',
   'stevan-vladislav-kacanski/haj': 'mac',
@@ -181,12 +182,35 @@ const PO_RASPOLOZENJU: Record<string, { boja: string; jacina: number; drhtaj: Dr
   svecano: { boja: 'var(--akvarel-crvena)', jacina: 0.56, drhtaj: 'mirno' },
   buntovno: { boja: 'var(--akvarel-crvena)', jacina: 0.64, drhtaj: 'drhtavo' },
   misticno: { boja: 'var(--epoha-avangarda)', jacina: 0.46, drhtaj: 'obicno' },
-  pesimisticno: { boja: 'var(--priguseno)', jacina: 0.3, drhtaj: 'drhtavo' },
   ironicno: { boja: 'var(--akvarel-oker)', jacina: 0.46, drhtaj: 'obicno' },
   nezno: { boja: 'color-mix(in srgb, var(--akvarel-crvena) 55%, #f2cfc6)', jacina: 0.44, drhtaj: 'mirno' },
 };
 
-export function izgledPoRaspolozenju(raspolozenjeId: string | undefined) {
+/**
+ * Mračne pesme među „tužnim i mračnim“ (ranije zasebno raspoloženje „pesimistično“):
+ * crtež im ostaje prigušen umesto plav.
+ */
+const MRACNE = new Set([
+  'djura-jaksic/ponoc',
+  'dragutin-ilic/dockan',
+  'gavril-stefanovic-venclovic/crni-bivo-u-srcu',
+  'gavril-stefanovic-venclovic/hvatanje-senke',
+  'ivan-bunic-vucic/pjesnik-pjesnima',
+  'jovan-pacic/pri-koncu-leta-1825',
+  'jovan-sterija-popovic/groblje',
+  'milan-rakic/ocajna-pesma',
+  'sima-milutinovic-sarajlija/razvrat',
+  'stevan-m-lukovic/jesenje-jutro',
+  'stevan-m-lukovic/za-nestalim-snom',
+  'velimir-rajic/zavet',
+  'vladislav-petkovic-dis/nirvana',
+  'vladislav-petkovic-dis/tamnica',
+  'vladislav-petkovic-dis/utopljene-duse',
+]);
+
+/** `kljuc` je „pesnik/pesma“. */
+export function izgledPoRaspolozenju(raspolozenjeId: string | undefined, kljuc = '') {
+  if (raspolozenjeId === 'tuzno' && MRACNE.has(kljuc)) return { ...PO_RASPOLOZENJU.tuzno, boja: 'var(--priguseno)' };
   return (raspolozenjeId && PO_RASPOLOZENJU[raspolozenjeId]) || { boja: 'var(--akvarel-oker)', jacina: 0.45, drhtaj: 'obicno' as Drhtaj };
 }
 

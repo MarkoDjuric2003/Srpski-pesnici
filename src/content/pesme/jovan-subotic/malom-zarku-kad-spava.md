@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "porodicna"
 sporedne_vrste: ["pesma-za-decu"]
-teme: ["porodica-i-dom","noc-san-i-secanje"]
+teme: ["dom-i-zavicaj","noc-san-i-secanje"]
 raspolozenja: ["nezno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D0%BB%D0%BE%D0%BC_%D0%96%D0%B0%D1%80%D0%BA%D1%83_%D0%BA%D0%B0%D0%B4_%D1%81%D0%BF%D0%B0%D0%B2%D0%B0&oldid=32914","pristupljeno":"2026-12-14"}

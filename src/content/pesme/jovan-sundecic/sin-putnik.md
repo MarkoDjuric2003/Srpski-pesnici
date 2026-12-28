@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "porodicna"
 sporedne_vrste: []
-teme: ["porodica-i-dom","zavicaj-i-tudjina","priroda-i-godisnja-doba"]
+teme: ["dom-i-zavicaj","priroda-i-godisnja-doba"]
 raspolozenja: ["nezno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B8%D0%BD_%D0%BF%D1%83%D1%82%D0%BD%D0%B8%D0%BA&oldid=64907","pristupljeno":"2026-12-14"}

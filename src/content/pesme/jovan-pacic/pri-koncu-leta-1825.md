@@ -10,7 +10,7 @@ rod: "lirska"
 glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["smisao-zivota-i-sudbina","ljubav","smrt-i-prolaznost"]
-raspolozenja: ["pesimisticno"]
+raspolozenja: ["tuzno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B8_%D0%BA%D0%BE%D0%BD%D1%86%D1%83_%D0%BB%D0%B5%D1%82%D0%B0_1825&oldid=115076","pristupljeno":"2026-12-14"}
 status: "predlog"

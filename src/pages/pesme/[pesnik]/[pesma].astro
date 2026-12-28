@@ -54,7 +54,7 @@ const opis = `„${d.naslov}“, ${p.ime}. ${nVrsta.get(d.glavna_vrsta.id)?.nazi
   .join(', ')}.`;
 const upit = (f: Parameters<typeof uParametre>[0]) => u('/pesme/') + uParametre(f);
 const bojaEpohe = (epohaPesme ?? p.epohaPodaci).boja;
-const raspolozenje = izgledPoRaspolozenju(d.raspolozenja[0]?.id);
+const raspolozenje = izgledPoRaspolozenju(d.raspolozenja[0]?.id, kljuc);
 const crtez = {
   motiv: motivPesme(d.teme[0]?.id, e.body ?? '', d.naslov, kljuc),
   boja: raspolozenje.boja,

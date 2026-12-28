@@ -9,7 +9,7 @@ ciklus: null
 rod: "lirska"
 glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
-teme: ["otadzbina-i-istorija","mladost-i-drustvo"]
+teme: ["otadzbina-i-istorija","mladost-i-veselje"]
 raspolozenja: ["svecano","vedro"]
 mesta_u_pesmi: ["prizren"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B8%D1%98%D0%BC%D0%BE_%D0%B2%D0%B8%D0%BD%D0%BE_!&oldid=144532","pristupljeno":"2026-12-14"}
