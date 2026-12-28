@@ -33,7 +33,7 @@ const pesniciPoEpohi = kp.epohe
   .filter((x) => x.pesnici.length);
 ---
 
-<Osnova naslov="Песме" naslovStrane="Претрага" crtez={{ motiv: 'knjiga', boja: 'var(--akvarel-crvena)', boja2: 'var(--akvarel-oker)', jacina: 0.32 }} opis="Претрага песама по наслову, песнику или стиху, са филтерима по епохи, теми, расположењу и врсти.">
+<Osnova naslov="Песме" naslovStrane="Претрага" crtezUzNaslov crtez={{ motiv: 'knjiga', boja: 'var(--akvarel-crvena)', boja2: 'var(--akvarel-oker)', jacina: 0.32 }} opis="Претрага песама по наслову, песнику или стиху, са филтерима по епохи, теми, расположењу и врсти.">
   <PodaciZaKlijent />
   <div class="pretraga" data-stihovi={u('/podaci/stihovi.json')}>
     <form class="polje" role="search" action={u('/pesme/')} method="get">
@@ -41,6 +41,32 @@ const pesniciPoEpohi = kp.epohe
       <Ikonica ime="pretraga" velicina={22} />
       <input id="q" name="q" type="search" placeholder="Песма, песник или стих…" autocomplete="off" spellcheck="false" enterkeyhint="search" />
     </form>
+
+    <!-- Telefon: svaki filter otvara prozor sa spiskom za štikliranje (scripts/filter-prozor.ts). -->
+    <div class="izbori samo-telefon" role="group" aria-label="Филтери">
+      {
+        [['epoha', 'Епоха'], ['tema', 'Тема'], ['rasp', 'Расположење'], ['vrsta', 'Врста'], ['pesnik', 'Песник']].map(([kljuc, naslov]) => (
+          <button type="button" class="izbor" data-izbor={kljuc} aria-haspopup="dialog">
+            <span>{naslov}</span>
+            <b class="izbor__broj" hidden />
+            <svg class="strelica" viewBox="0 0 16 10" aria-hidden="true"><path d="M1.5 2 C 4 4, 6 6.2, 8.2 8.4 C 10 6, 12 3.8, 14.6 1.6" /></svg>
+          </button>
+        ))
+      }
+    </div>
+    <dialog class="prozor" aria-labelledby="prozor-naslov">
+      <div class="prozor__vrh">
+        <h2 class="bez-crte" id="prozor-naslov"></h2>
+        <button type="button" class="prozor__x" data-zatvori aria-label="Затвори">
+          <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2.4 C 4.6 4.6, 7 7.4, 10.2 9.8 M9.9 1.9 C 7.6 4.4, 4.6 7, 1.9 10.2" /></svg>
+        </button>
+      </div>
+      <div class="prozor__spisak" tabindex="-1"></div>
+      <div class="prozor__dno">
+        <button type="button" class="dugme" data-ponisti>Поништи</button>
+        <button type="button" class="dugme dugme--glavno" data-zatvori data-rezultat></button>
+      </div>
+    </dialog>
 
     <aside class="filteri" aria-label="Филтери">
       {
@@ -467,10 +493,171 @@ const pesniciPoEpohi = kp.epohe
     width: 100%;
   }
 
+  /* Dugmad i prozor za filtere na telefonu. */
+  .izbori {
+    grid-area: filteri;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+  .izbor {
+    position: relative;
+    display: inline-flex;
+    flex: 1 1 auto;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 46px;
+    padding: 0 0.85rem;
+    border: 0;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
+    font-weight: 500;
+    font-size: 1.08rem;
+  }
+  .izbor .strelica {
+    width: 13px;
+    height: 8px;
+  }
+  .izbor.ima {
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, radial-gradient(ellipse 60% 60% at 45% 55%, color-mix(in srgb, var(--akvarel-oker) 38%, transparent) 0 50%, color-mix(in srgb, var(--akvarel-oker) 12%, transparent) 80%, transparent 100%);
+  }
+  /* Broj je na uglu, da se raspored dugmadi ne menja kad se nešto izabere. */
+  .izbor__broj {
+    position: absolute;
+    top: -7px;
+    right: -5px;
+    display: grid;
+    place-items: center;
+    min-width: 25px;
+    height: 23px;
+    padding: 0 0.3rem;
+    background: var(--pozadina-izabrano);
+    color: #fffaf0;
+    font: 600 0.92rem/1 var(--font-tekst);
+  }
+  .prozor {
+    position: fixed;
+    inset: auto 0 0;
+    width: 100%;
+    max-width: none;
+    max-height: 82dvh;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    background: var(--papir) url('../../assets/hartija.svg') repeat 0 0 / 260px 260px;
+    color: var(--mastilo);
+    box-shadow: 0 -8px 40px rgb(43 33 25 / 35%);
+  }
+  .prozor[open] {
+    display: flex;
+    flex-direction: column;
+    animation: prozor-gore 0.28s ease-out;
+  }
+  @keyframes prozor-gore {
+    from {
+      transform: translateY(40%);
+      opacity: 0;
+    }
+  }
+  .prozor::backdrop {
+    background: rgb(43 33 25 / 50%);
+  }
+  .prozor__vrh {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0.7rem 0.5rem 0.7rem 1.2rem;
+    background: var(--slika-crta) no-repeat center bottom / 96% 8px;
+  }
+  .prozor__vrh h2 {
+    margin: 0;
+    font: 600 1.9rem/1.1 var(--font-rukopis);
+  }
+  .prozor__x {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    border: 0;
+    background: none;
+  }
+  .prozor__x svg {
+    width: 19px;
+    height: 19px;
+    fill: none;
+    stroke: var(--sepija);
+    stroke-width: 1.2;
+    stroke-linecap: round;
+  }
+  .prozor__spisak {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 0.3rem 1.2rem;
+    outline: none;
+  }
+  .prozor__spisak :global(h3) {
+    margin: 1rem 0 0.1rem;
+    font: 600 1.35rem/1.2 var(--font-rukopis);
+    color: var(--priguseno);
+  }
+  .prozor__spisak :global(label) {
+    display: flex;
+    align-items: center;
+    gap: 0.85rem;
+    min-height: 48px;
+    border-bottom: 1px solid var(--linija);
+    font-size: 1.18rem;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .prozor__spisak :global(label:last-child) {
+    border-bottom: 0;
+  }
+  .prozor__spisak :global(label:has(input:checked)) {
+    font-weight: 600;
+  }
+  .prozor__spisak :global(label:has(input:disabled)) {
+    opacity: 0.45;
+  }
+  .prozor__spisak :global(input) {
+    appearance: none;
+    flex: none;
+    width: 26px;
+    height: 26px;
+    margin: 0;
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--boja-epohe, var(--kartica)) 35%, var(--kartica));
+  }
+  /* Kvačica perom. */
+  .prozor__spisak :global(input:checked) {
+    background:
+      url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M5.5 13.5 C 7.6 15.4, 9.2 17.4, 10.8 20 C 13.4 14.6, 17 9.4, 22.5 4.4' fill='none' stroke='%232b2119' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 100% 100% no-repeat,
+      var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat,
+      color-mix(in srgb, var(--boja-epohe, var(--akvarel-oker)) 45%, var(--kartica));
+  }
+  .prozor__dno {
+    display: flex;
+    gap: 0.7rem;
+    padding: 0.8rem 1.2rem calc(0.8rem + env(safe-area-inset-bottom));
+    background: var(--slika-crta) no-repeat center top / 96% 8px;
+  }
+  .prozor__dno .dugme {
+    min-height: 50px;
+  }
+  .prozor__dno .dugme--glavno {
+    flex: 1;
+  }
+
   @media (max-width: 1023px) {
     .pretraga {
       grid-template-columns: 220px minmax(0, 1fr);
       gap: 1rem 1.5rem;
+    }
+  }
+  @media (min-width: 768px) {
+    .prozor {
+      display: none !important;
     }
   }
   @media (max-width: 767px) {
@@ -478,45 +665,10 @@ const pesniciPoEpohi = kp.epohe
       grid-template-columns: minmax(0, 1fr);
       grid-template-rows: auto;
       grid-template-areas: 'polje' 'filteri' 'rezultati';
-      gap: 1rem;
+      gap: 0.9rem;
     }
     .filteri {
-      position: static;
-      max-height: none;
-      overflow: visible;
-    }
-    .grupa {
-      margin-bottom: 0.6rem;
-    }
-    .grupa legend {
-      margin-bottom: 0.3rem;
-    }
-    /* Na telefonu je svaka grupa jedan red koji se pomera vodoravno, da rezultati ostanu blizu. */
-    .grupa .cipovi {
-      flex-wrap: nowrap;
-      overflow-x: auto;
-      margin: 0 -1rem;
-      padding: 0 1rem 0.35rem;
-      scrollbar-width: none;
-    }
-    .grupa .cipovi::-webkit-scrollbar {
       display: none;
-    }
-    .cip {
-      white-space: nowrap;
-      flex: none;
-    }
-    .cip--skriven {
-      display: inline-flex;
-    }
-    .cip--jos {
-      display: none;
-    }
-    .jos-filtera .cipovi {
-      flex-wrap: wrap;
-      overflow: visible;
-      margin: 0;
-      padding: 0;
     }
     .rezultat__naslov {
       font-size: 1.2rem;

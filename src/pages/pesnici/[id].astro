@@ -327,5 +327,33 @@ const nazivIzvora = (url: string) =>
       gap: 0;
       margin-bottom: 0.3rem;
     }
+    /* Oznake uvek u svom redu ispod naslova pesme, da spisak bude ravan. */
+    .pesma__naslov {
+      min-height: 36px;
+    }
+    .pesma__oznake {
+      flex-basis: 100%;
+      margin-left: 0;
+      gap: 0.3rem 0.6rem;
+    }
+    .pesma__oznake .oznaka {
+      padding-left: 0;
+      font-size: 0.95rem;
+    }
+    /* Slojevi karte ostaju ispod donje trake. */
+    .mini-mapa {
+      isolation: isolate;
+      margin: 0 6px;
+      height: 340px;
+    }
+    .mini-mapa :global(.vrsta) {
+      display: block;
+      max-width: 8.5rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .mini-mapa__veza {
+      margin-top: 0.9rem;
+    }
   }
 </style>

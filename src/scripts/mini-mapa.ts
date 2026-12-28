@@ -17,7 +17,9 @@ const esc = (t: string) => t.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 document.querySelectorAll<HTMLElement>('.mini-mapa[data-tacke]').forEach((el) => {
   const tacke = JSON.parse(el.dataset.tacke!) as Tacka[];
   if (!tacke.length) return;
-  const mapa = L.map(el, { scrollWheelZoom: false, zoomControl: true, minZoom: 3, maxZoom: 10 });
+  // Na telefonu jedan prst lista stranu (karta se uvećava sa dva prsta ili dugmadima).
+  const telefon = matchMedia('(max-width: 767px)').matches;
+  const mapa = L.map(el, { scrollWheelZoom: false, dragging: !telefon, zoomControl: true, minZoom: 3, maxZoom: 10 });
   mapa.attributionControl.setPrefix(false);
   podlogaStareKarte(mapa);
   mrezaStareKarte(mapa);
@@ -46,7 +48,8 @@ document.querySelectorAll<HTMLElement>('.mini-mapa[data-tacke]').forEach((el) =>
   const sm = tacke.find((t) => t.vrste.includes('smrt'));
   if (rod && sm && rod !== sm) L.polyline([[rod.lat, rod.lon], [sm.lat, sm.lon]], { className: 'put', interactive: false }).addTo(mapa);
   const granice = L.latLngBounds(tacke.map((t) => [t.lat, t.lon] as [number, number]));
-  if (tacke.length === 1) mapa.setView(granice.getCenter(), 7);
+  if (telefon) mapa.fitBounds(granice, { maxZoom: 7, paddingTopLeft: [60, 40], paddingBottomRight: [160, 50] });
+  else if (tacke.length === 1) mapa.setView(granice.getCenter(), 7);
   else mapa.fitBounds(granice.pad(0.35), { maxZoom: 8 });
   rasporediOznake(mapa, svi);
 });

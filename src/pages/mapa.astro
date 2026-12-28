@@ -517,6 +517,9 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
       border: 0;
       border-radius: 0;
       min-height: var(--meta-dodir);
+      padding: 0 0.3rem;
+      font-size: 1.1rem;
+      white-space: nowrap;
       font-weight: 600;
       color: var(--priguseno);
     }
@@ -531,7 +534,9 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     .mapa__dno {
       flex-wrap: nowrap;
       overflow-x: auto;
-      padding: 0 0 0.6rem;
+      margin: 0 -1rem;
+      padding: 0 1rem 0.6rem;
+      scrollbar-width: none;
     }
     .mapa__dno .nadnaslov {
       display: none;
@@ -543,8 +548,10 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
       white-space: nowrap;
     }
     .mapa__okvir {
-      height: calc(100dvh - 15rem - var(--visina-trake));
-      min-height: 380px;
+      /* Karta staje tačno iznad donje trake, a njeni slojevi ostaju ispod nje. */
+      isolation: isolate;
+      height: calc(100dvh - 18.2rem - var(--visina-trake) - env(safe-area-inset-bottom));
+      min-height: 340px;
     }
     .mesto-kartica {
       top: auto;

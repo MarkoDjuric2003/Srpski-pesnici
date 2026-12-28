@@ -17,6 +17,7 @@ import {
   type ListaFiltera,
 } from '../lib/filteri';
 import { normalizuj } from '../lib/pismo';
+import { pokreniProzor } from './filter-prozor';
 
 const KORAK = 40;
 /** Krstić nacrtan perom na oznaci izabranog filtera. */
@@ -58,6 +59,8 @@ function pokreni(koren: HTMLElement) {
       stihovi: (stihovi?.[s.k] ?? []).map(normalizuj),
     }));
   }
+
+  const osveziProzor = pokreniProzor(koren, { stanje: () => f, promeni: (novo) => promeni(novo) });
 
   // Stihovi se učitavaju posebno (veći fajl); dok ne stignu, traži se po naslovu i imenu.
   fetch(koren.dataset.stihovi!)
@@ -146,6 +149,7 @@ function pokreni(koren: HTMLElement) {
     broj.innerHTML = `<strong>${red.length} ${padez(red.length, 'песма', 'песме', 'песама')}</strong>${
       imaFiltera() || f.q ? (red.length % 10 === 1 && red.length % 100 !== 11 ? ' одговара' : ' одговарају') + (imaFiltera() ? ' филтерима' : ' упиту') : ''
     }`;
+    osveziProzor(red.length ? `Прикажи ${red.length} ${padez(red.length, 'песму', 'песме', 'песама')}` : 'Нема таквих песама');
     prikaziPesnike();
     prikaziAktivne();
   }

@@ -111,9 +111,6 @@ const epohe = [...epoheMapa]
       </ul>
     </section>
 
-    <p class="o-projektu-link samo-telefon">
-      <a href={u('/o-projektu/')}>О пројекту</a>
-    </p>
   </div>
 </Osnova>
 
@@ -187,10 +184,9 @@ const epohe = [...epoheMapa]
     grid-template-areas:
       'pesnici pesnici'
       'dana istrazi'
-      'nasumicna istrazi'
-      'link link';
+      'nasumicna istrazi';
     gap: 1.25rem 2rem;
-    grid-template-rows: auto 1fr auto auto;
+    grid-template-rows: auto 1fr auto;
   }
   .pesma-dana {
     grid-area: dana;
@@ -361,15 +357,6 @@ const epohe = [...epoheMapa]
     padding: 0 2rem;
     font-size: 1.2rem;
   }
-  .o-projektu-link {
-    grid-area: link;
-    margin: 0;
-  }
-  .o-projektu-link a {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--meta-dodir);
-  }
 
   /* Na računaru su kartice visoke koliko i pesma dana, pa crtež popunjava prostor. */
   @media (min-width: 1024px) {
@@ -380,6 +367,11 @@ const epohe = [...epoheMapa]
       flex: 1;
       width: min(210px, 88%);
       min-height: 0;
+    }
+  }
+  @media (min-width: 768px) {
+    .pocetna {
+      padding-bottom: 1.25rem;
     }
   }
   @media (max-width: 1023px) {
@@ -398,7 +390,7 @@ const epohe = [...epoheMapa]
     .pocetna {
       grid-template-columns: minmax(0, 1fr);
       grid-template-rows: none;
-      grid-template-areas: 'pesnici' 'dana' 'nasumicna' 'istrazi' 'link';
+      grid-template-areas: 'pesnici' 'dana' 'nasumicna' 'istrazi';
     }
   }
   @media (max-width: 767px) {

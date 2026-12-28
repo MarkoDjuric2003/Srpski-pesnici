@@ -26,13 +26,11 @@ function pokreni(nebo: HTMLElement) {
   const oblaci = [...nebo.querySelectorAll<SVGGElement>('.nebo__oblak')];
   const svetlo = nebo.querySelector<HTMLElement>('.nebo__svetlo')!;
   const kartica = nebo.querySelector<HTMLElement>('#nebo-kartica')!;
-  const skrol = nebo.querySelector<HTMLElement>('.nebo__skrol')!;
   const mirno = matchMedia('(prefers-reduced-motion: reduce)').matches;
   let izabrana: SVGAElement | null = null;
 
   if (!mirno) nebo.classList.add('pali');
-  // Na telefonu nebo počinje od sredine (romantizam), da se vidi najviše zvezda.
-  if (skrol.scrollWidth > skrol.clientWidth) skrol.scrollLeft = (skrol.scrollWidth - skrol.clientWidth) * 0.45;
+  pokreniTelefon(nebo);
 
   function osvetliEpohu(epoha: string | null) {
     for (const l of linije) l.classList.toggle('svetli', l.dataset.epoha === epoha);
@@ -110,4 +108,48 @@ function pokreni(nebo: HTMLElement) {
   document.addEventListener('click', (e) => {
     if (izabrana && !(e.target as Element).closest('.zvezda, #nebo-kartica')) zatvori();
   });
+}
+
+/** Telefon: jedno sazvežđe po ekranu; prevlačenje, strelice i zvezdice ispod vode na drugu epohu. */
+function pokreniTelefon(nebo: HTMLElement) {
+  const traka = nebo.querySelector<HTMLElement>('.nt__traka');
+  const nav = nebo.querySelector<HTMLElement>('.nt__nav');
+  if (!traka || !nav) return;
+  const strane = [...traka.querySelectorAll<HTMLElement>('.nt__strana')];
+  const tacke = [...nav.querySelectorAll<HTMLButtonElement>('[data-na]')];
+  const [pre, posle] = ['pre', 'posle'].map((x) => nav.querySelector<HTMLButtonElement>(`[data-smer="${x}"]`)!);
+  let sada = -1;
+
+  function oznaci(i: number) {
+    if (i === sada) return;
+    sada = i;
+    strane.forEach((s, k) => {
+      s.classList.toggle('aktivna', k === i);
+      s.inert = k !== i;
+    });
+    tacke.forEach((t, k) => (k === i ? t.setAttribute('aria-current', 'true') : t.removeAttribute('aria-current')));
+    pre.style.visibility = i > 0 ? '' : 'hidden';
+    posle.style.visibility = i < strane.length - 1 ? '' : 'hidden';
+  }
+  const idi = (i: number, ponasanje: ScrollBehavior = 'smooth') => {
+    const s = strane[Math.max(0, Math.min(strane.length - 1, i))];
+    traka.scrollTo({ left: s.offsetLeft, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : ponasanje });
+  };
+  const izmeri = () => traka.clientWidth && oznaci(Math.round(traka.scrollLeft / traka.clientWidth));
+
+  traka.addEventListener('scroll', izmeri, { passive: true });
+  tacke.forEach((t, i) => t.addEventListener('click', () => idi(i)));
+  pre.addEventListener('click', () => idi(sada - 1));
+  posle.addEventListener('click', () => idi(sada + 1));
+
+  // Počinje se od romantizma: ima najviše pesnika, a vidi se da postoji i pre i posle.
+  const pocetna = Math.max(0, strane.findIndex((s) => s.dataset.epoha === 'romantizam'));
+  // Na računaru je sakriveno (širina 0); ako se prozor suzi, namesti se tada.
+  let sirina = 0;
+  new ResizeObserver(() => {
+    if (!traka.clientWidth || traka.clientWidth === sirina) return;
+    sirina = traka.clientWidth;
+    idi(sada < 0 ? pocetna : sada, 'instant');
+    izmeri();
+  }).observe(traka);
 }

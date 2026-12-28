@@ -12,7 +12,7 @@ const grupe = redEpoha
   .filter((g) => g.lista.length > 0);
 ---
 
-<Osnova naslov="Песници" naslovStrane={`Песници (${pesnici.length})`} crtez={{ motiv: 'pero', boja: 'var(--akvarel-zelena)', boja2: 'var(--akvarel-oker)' }}>
+<Osnova naslov="Песници" naslovStrane="Песници" naslovDodatak={`(${pesnici.length})`} crtezUzNaslov crtez={{ motiv: 'pero', boja: 'var(--akvarel-zelena)', boja2: 'var(--akvarel-oker)' }}>
   <nav class="skok" aria-label="Епохе">
     {
       grupe.map((g) => (
@@ -48,6 +48,31 @@ const grupe = redEpoha
     ))
   }
 </Osnova>
+
+<script>
+  // Telefon: traka epoha prati listanje i ističe epohu koja se upravo gleda.
+  const traka = document.querySelector<HTMLElement>('.skok')!;
+  const veze = new Map([...traka.querySelectorAll('a')].map((a) => [a.hash.slice(1), a]));
+  const telefon = matchMedia('(max-width: 767px)');
+  let sada: HTMLAnchorElement | undefined;
+  const pratilac = new IntersectionObserver(
+    (stavke) => {
+      const a = veze.get(stavke.find((s) => s.isIntersecting)?.target.id ?? '');
+      if (!a || a === sada) return;
+      sada?.removeAttribute('aria-current');
+      sada = a;
+      a.setAttribute('aria-current', 'true');
+      if (telefon.matches) traka.scrollTo({ left: a.offsetLeft - (traka.clientWidth - a.offsetWidth) / 2, behavior: 'smooth' });
+    },
+    { rootMargin: '-90px 0px -80% 0px' },
+  );
+  // Podloga trake se pojavi tek kad se zalepi za vrh, da ne preseče akvarel iza naslova.
+  new IntersectionObserver(([s]) => traka.classList.toggle('zalepljena', s.intersectionRatio < 1 && s.boundingClientRect.top < 1), {
+    rootMargin: '-1px 0px 0px 0px',
+    threshold: [0.9, 1],
+  }).observe(traka);
+  document.querySelectorAll('section.grupa').forEach((g) => pratilac.observe(g));
+</script>
 
 <style>
   .skok {
@@ -110,5 +135,36 @@ const grupe = redEpoha
   .pesnik__podaci {
     color: var(--priguseno);
     font-size: 0.9rem;
+  }
+
+  @media (max-width: 767px) {
+    /* Epohe su jedan red koji ostaje na vrhu, pa se u svakom trenutku može skočiti na drugu. */
+    .skok {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      flex-wrap: nowrap;
+      overflow-x: auto;
+      scrollbar-width: none;
+      margin: 0 -1rem 1.25rem;
+      padding: 0.45rem 1rem;
+    }
+    .skok.zalepljena {
+      background: var(--papir) url('../../assets/hartija.svg') repeat 0 0 / 260px 260px;
+    }
+    .skok::-webkit-scrollbar {
+      display: none;
+    }
+    .skok a {
+      flex: none;
+      min-height: var(--meta-dodir);
+      padding: 0 0.4rem;
+    }
+    .skok a[aria-current] {
+      background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 30%, transparent);
+    }
+    .grupa {
+      scroll-margin-top: 4.5rem;
+    }
   }
 </style>

@@ -54,7 +54,7 @@ const grupe = [
       <section class="grupa" id={g.id} aria-labelledby={`${g.id}-naslov`}>
         <h2 id={`${g.id}-naslov`}>{g.naslov}</h2>
         <p class="uvod">{g.uvod}</p>
-        <ul class="mreza">
+        <ul class="mreza" data-mreza>
           {g.stavke.map((x) => (
             <li class="kartica stavka">
               <h3>
@@ -87,6 +87,35 @@ const grupe = [
   }
   <p class="napomena">Класификацију већине песама је предложио Claude (вештачка интелигенција), а аутор пројекта је проверава; такве песме имају ознаку „непроверено“.</p>
 </Osnova>
+
+<script>
+  // Telefon: tema je jedan red (naziv i broj pesama); dodir je otvara. Bez skripte je sve otvoreno.
+  const telefon = matchMedia('(max-width: 767px)');
+  const stavke = [...document.querySelectorAll<HTMLElement>('[data-mreza] > li')];
+  function postavi() {
+    for (const s of stavke) {
+      s.classList.toggle('sklopiva', telefon.matches);
+      const a = s.querySelector('h3 a')!;
+      if (telefon.matches) {
+        a.setAttribute('role', 'button');
+        a.setAttribute('aria-expanded', String(s.classList.contains('otvorena')));
+      } else {
+        a.removeAttribute('role');
+        a.removeAttribute('aria-expanded');
+      }
+    }
+  }
+  for (const s of stavke) {
+    s.querySelector('h3')!.addEventListener('click', (e) => {
+      if (!telefon.matches) return;
+      e.preventDefault();
+      const otvorena = s.classList.toggle('otvorena');
+      s.querySelector('h3 a')!.setAttribute('aria-expanded', String(otvorena));
+    });
+  }
+  telefon.addEventListener('change', postavi);
+  postavi();
+</script>
 
 <style>
   .skok {
@@ -184,5 +213,51 @@ const grupe = [
   .napomena {
     color: var(--priguseno);
     font-size: 0.9rem;
+  }
+
+  @media (max-width: 767px) {
+    /* Manji crtež, da ne zađe preko dugmadi. */
+    :global(.glava-strane.glava-strane--crtez .glava-strane__crtez.glava-strane__crtez) {
+      width: 66px;
+    }
+    .grupa {
+      scroll-margin-top: 1rem;
+    }
+    .mreza {
+      gap: 0.6rem;
+    }
+    .stavka {
+      padding: 0.35rem 1.1rem;
+    }
+    .stavka h3 {
+      align-items: center;
+      min-height: 48px;
+      margin: 0;
+      font-size: 1.22rem;
+    }
+    .stavka h3 a,
+    .stavka h3 a:hover {
+      flex: 1;
+      color: var(--mastilo);
+    }
+    .stavka h3::after {
+      content: '';
+      flex: none;
+      width: 15px;
+      height: 10px;
+      background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 10'%3E%3Cpath d='M1.5 2 C 4 4, 6 6.2, 8.2 8.4 C 10 6, 12 3.8, 14.6 1.6' fill='none' stroke='%233b2a1e' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E") center / contain no-repeat;
+      transition: transform 0.25s ease;
+    }
+    .stavka.otvorena h3::after {
+      transform: rotate(180deg);
+    }
+    .stavka.sklopiva:not(.otvorena) > :not(h3) {
+      display: none;
+    }
+    .primeri a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 40px;
+    }
   }
 </style>

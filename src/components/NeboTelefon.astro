@@ -1,0 +1,338 @@
+---
+/**
+ * Nebo pesnika na telefonu: jedno sazvežđe (epoha) po ekranu, sa ispisanim imenima.
+ * Prevlači se levo-desno; ispod su susedne epohe i zvezdica za svaku epohu.
+ * Dodir na zvezdu otvara istu karticu kao na računaru (scripts/nebo.ts).
+ */
+import { u } from '../lib/url';
+import { hes, kapljica, zraci, sazvezdje } from '../lib/zvezda';
+
+interface Zvezda {
+  p: { id: string; ime: string; kratko: string; e: string; od: number; odT: string; doT: string };
+  r: number;
+  boja: string;
+  epoha: string;
+  treptaj: number;
+}
+interface Props {
+  epohe: { id: string; naziv: string; boja: string }[];
+  zvezde: Zvezda[];
+}
+const { epohe, zvezde } = Astro.props;
+
+const SIRINA = 360;
+const VISINA = 500;
+/** Koliko mesta zauzima zvezda sa imenom ispod (polovina širine, iznad i ispod sredine). */
+const okvir = (s: Zvezda) => ({ w: Math.max(21, s.p.kratko.length * 3.9 + 5), gore: 19, dole: 31 });
+
+/**
+ * Raspored: zvezde krenu sa stalnih nasumičnih mesta (stariji pesnici više gore), pa se guraju dok se
+ * zvezda i ime nikome ne preklapaju. Proba se više početaka i uzima prvi u kome je sve čisto.
+ */
+function rasporedi(z: Zvezda[], kljuc: string) {
+  if (z.length === 1) return [{ ...z[0], x: SIRINA / 2, y: Math.round(VISINA * 0.42) }];
+  let najbolji: { x: number; y: number }[] = [];
+  let najmanje = Infinity;
+  // Malo zvezda ne treba da se razbaca po celom ekranu.
+  const visina = Math.min(VISINA, 200 + z.length * 26);
+  const vrh = (VISINA - visina) / 2;
+  for (let proba = 0; proba < 60 && najmanje > 0; proba++) {
+    const t = z.map((s, i) => {
+      const o = okvir(s);
+      const h = hes(`${kljuc}${proba}${s.p.id}`);
+      return { ...o, x: o.w + ((h % 1000) / 1000) * (SIRINA - 2 * o.w), y: vrh + ((i + ((h >>> 12) % 100) / 100) / z.length) * visina };
+    });
+    let sudara = 0;
+    for (let k = 0; k < 400; k++) {
+      sudara = 0;
+      for (let i = 0; i < t.length; i++)
+        for (let j = i + 1; j < t.length; j++) {
+          const [a, b] = [t[i], t[j]];
+          const px = a.w + b.w + 4 - Math.abs(a.x - b.x);
+          const py = (a.y < b.y ? a.dole + b.gore : b.dole + a.gore) - Math.abs(a.y - b.y);
+          if (px <= 0.5 || py <= 0.5) continue;
+          sudara++;
+          if (px < py) {
+            const p = (a.x < b.x ? -1 : 1) * px * 0.3;
+            a.x += p;
+            b.x -= p;
+          } else {
+            const p = (a.y < b.y ? -1 : 1) * py * 0.3;
+            a.y += p;
+            b.y -= p;
+          }
+        }
+      for (const a of t) {
+        a.x = Math.max(a.w + 3, Math.min(SIRINA - a.w - 3, a.x));
+        a.y = Math.max(a.gore + 4, Math.min(VISINA - a.dole - 2, a.y));
+      }
+      if (!sudara) break;
+    }
+    if (sudara < najmanje) {
+      najmanje = sudara;
+      najbolji = t.map(({ x, y }) => ({ x: Math.round(x), y: Math.round(y) }));
+    }
+  }
+  if (najmanje > 0) console.warn(`Небо на телефону: ${kljuc} има ${najmanje} преклапања.`);
+  return z.map((s, i) => ({ ...s, ...najbolji[i] }));
+}
+
+const strane = epohe.map((e) => {
+  const t = rasporedi(
+    zvezde.filter((s) => s.p.e === e.id).sort((a, b) => a.p.od - b.p.od || a.p.id.localeCompare(b.p.id)),
+    e.id,
+  );
+  const prasina = Array.from({ length: 34 }, (_, i) => {
+    const h = hes(e.id + i);
+    return { x: h % SIRINA, y: (h >>> 11) % VISINA, r: 0.6 + ((h >>> 3) % 10) / 12, o: 0.25 + ((h >>> 7) % 50) / 100 };
+  });
+  return { e, z: t, veze: sazvezdje(t), prasina };
+});
+---
+
+<div class="nt">
+  <div class="nt__traka">
+    {
+      strane.map((s) => (
+        <section class="nt__strana" data-epoha={s.e.id} aria-label={s.e.naziv} style={`--boja-epohe: ${s.e.boja}`}>
+          <h2 class="nt__epoha bez-crte">{s.e.naziv}</h2>
+          <svg class="nt__platno" viewBox={`0 0 ${SIRINA} ${VISINA}`} role="group" aria-label={`Песници: ${s.e.naziv}`}>
+            <g class="nt__prasina" aria-hidden="true">
+              {s.prasina.map((z) => <circle cx={z.x} cy={z.y} r={z.r} style={`opacity: ${z.o}`} />)}
+            </g>
+            <g class="nt__oblak" filter="url(#akvarel)" aria-hidden="true">
+              {s.z.map((t) => <circle cx={t.x} cy={t.y} r="50" />)}
+            </g>
+            <g class="nt__linije" aria-hidden="true">
+              {s.veze.map(([a, b], i) => <path d={`M${a.x} ${a.y} L${b.x} ${b.y}`} pathLength="1" style={`--i: ${i}`} />)}
+            </g>
+            {s.z.map((t) => (
+              <a
+                href={u(`/pesnici/${t.p.id}/`)}
+                class="zvezda"
+                transform={`translate(${t.x} ${t.y})`}
+                data-epoha={t.p.e}
+                data-id={t.p.id}
+                aria-label={`${t.p.ime}, ${t.p.odT}–${t.p.doT}, ${t.epoha}`}
+              >
+                <rect x="-48" y="-22" width="96" height="50" class="nt__meta" />
+                <circle r={t.r * 2.5} class="nt__sjaj" />
+                <g class="nt__oblik" style={`--treptaj: ${t.treptaj}s`}>
+                  <path d={zraci(t.r, hes(t.p.id))} class="nt__zraci" />
+                  <path d={kapljica(t.r * 1.15, hes(t.p.id))} class="nt__kap" />
+                </g>
+                <text y="27" text-anchor="middle">{t.p.kratko}</text>
+              </a>
+            ))}
+          </svg>
+        </section>
+      ))
+    }
+  </div>
+
+  <div class="nt__nav" role="group" aria-label="Епохе">
+    <button type="button" class="nt__strelica" data-smer="pre" aria-label="Претходна епоха">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 4.5 C 12 8, 9.5 10, 7.5 12.2 C 10.5 14.6, 13 17, 15.8 19.8" /></svg>
+    </button>
+    <div class="nt__tacke">
+      {
+        strane.map((s) => (
+          <button type="button" data-na={s.e.id} aria-label={s.e.naziv} style={`--boja-epohe: ${s.e.boja}`}>
+            <svg viewBox="-14 -14 28 28" aria-hidden="true">
+              <path d={zraci(4.6, hes(s.e.id))} class="nt__zraci" />
+              <path d={kapljica(5, hes(s.e.id))} class="nt__kap" />
+            </svg>
+          </button>
+        ))
+      }
+    </div>
+    <button type="button" class="nt__strelica" data-smer="posle" aria-label="Следећа епоха">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 4.5 C 12 8, 14.5 10, 16.5 12.2 C 13.5 14.6, 11 17, 8.2 19.8" /></svg>
+    </button>
+  </div>
+</div>
+
+<style>
+  .nt {
+    display: none;
+  }
+  @media (max-width: 767px) {
+    .nt {
+      position: relative;
+      z-index: 2;
+      display: block;
+      min-width: 0;
+      padding-bottom: 2.6rem;
+    }
+  }
+  .nt__traka {
+    position: relative;
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    overscroll-behavior-x: contain;
+    scrollbar-width: none;
+  }
+  .nt__traka::-webkit-scrollbar {
+    display: none;
+  }
+  .nt__strana {
+    flex: 0 0 100%;
+    min-width: 0;
+    overflow: hidden;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+  }
+  .nt__epoha {
+    margin: 0.5rem 0 0;
+    text-align: center;
+    font: 600 1.9rem/1.1 var(--font-rukopis);
+    color: color-mix(in srgb, var(--boja-epohe) 45%, #fff3d6);
+  }
+  /* Celo sazvežđe staje iznad donje trake i na nižim telefonima. */
+  .nt__platno {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: max(400px, calc(100svh - 16.5rem));
+    overflow: visible;
+  }
+  .nt__prasina {
+    fill: #f4e6c4;
+  }
+  .nt__oblak {
+    fill: var(--boja-epohe);
+    opacity: 0.26;
+  }
+  .nt__linije path {
+    fill: none;
+    stroke: #eadbb6;
+    stroke-width: 1.1;
+    stroke-linecap: round;
+    opacity: 0.45;
+    stroke-dasharray: 1 1;
+  }
+  .nt__strana.aktivna .nt__linije path {
+    animation: nt-crtaj 0.9s ease-in-out calc(0.15s + var(--i) * 45ms) both;
+  }
+  @keyframes nt-crtaj {
+    from {
+      stroke-dashoffset: 1;
+    }
+  }
+  .zvezda {
+    outline: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .nt__meta {
+    fill: transparent;
+  }
+  .nt__sjaj {
+    fill: color-mix(in srgb, var(--boja-epohe) 60%, #fff3d6);
+    opacity: 0.22;
+    transition: opacity 0.3s ease;
+  }
+  .nt__kap {
+    fill: #f6e8c4;
+    stroke: color-mix(in srgb, var(--boja-epohe) 55%, #fff3d6);
+    stroke-width: 1;
+  }
+  .nt__zraci {
+    fill: none;
+    stroke: #efdfb8;
+    stroke-width: 1;
+    stroke-linecap: round;
+    opacity: 0.75;
+  }
+  .nt__oblik {
+    transform-box: fill-box;
+    transform-origin: center;
+    transition: transform 0.3s ease;
+  }
+  .aktivna .nt__oblik {
+    animation: nt-treptaj 4s ease-in-out var(--treptaj, 0s) infinite;
+  }
+  @keyframes nt-treptaj {
+    50% {
+      opacity: 0.6;
+    }
+  }
+  .zvezda text {
+    font: italic 500 15px var(--font-tekst);
+    fill: #f9f0da;
+    paint-order: stroke;
+    stroke: rgb(24 32 47 / 75%);
+    stroke-width: 3px;
+    pointer-events: none;
+  }
+  .zvezda:is(.izabrana, :focus-visible) .nt__sjaj {
+    opacity: 0.65;
+  }
+  .zvezda:is(.izabrana, :focus-visible) .nt__oblik {
+    transform: scale(1.45) rotate(20deg);
+  }
+  .zvezda:focus-visible .nt__meta {
+    stroke: #f6ecd4;
+    stroke-width: 1.5;
+    stroke-dasharray: 3 3;
+  }
+
+  .nt__nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 0.5rem;
+  }
+  .nt__nav button {
+    border: 0;
+    background: none;
+    padding: 0;
+    min-height: var(--meta-dodir);
+    -webkit-tap-highlight-color: transparent;
+  }
+  .nt__strelica {
+    width: var(--meta-dodir);
+  }
+  .nt__strelica svg {
+    width: 28px;
+    height: 28px;
+    fill: none;
+    stroke: #f6ecd4;
+    stroke-width: 1.8;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .nt__tacke {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+  }
+  .nt__tacke button {
+    flex: 0 1 38px;
+    min-width: 0;
+    display: grid;
+    place-items: center;
+  }
+  .nt__tacke svg {
+    width: 22px;
+    height: 22px;
+    overflow: visible;
+    opacity: 0.5;
+    transition:
+      transform 0.3s ease,
+      opacity 0.3s ease;
+  }
+  .nt__tacke [aria-current] svg {
+    opacity: 1;
+    transform: scale(1.5);
+  }
+  .nt__nav button:focus-visible {
+    outline-color: #f6ecd4;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .nt__strana.aktivna .nt__linije path,
+    .aktivna .nt__oblik {
+      animation: none;
+    }
+  }
+</style>

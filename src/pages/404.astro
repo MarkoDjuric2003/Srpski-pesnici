@@ -7,3 +7,12 @@ import { u } from '../lib/url';
   <p>Ова страница не постоји или је премештена.</p>
   <p><a class="dugme dugme--glavno" href={u('/')}>Почетна</a></p>
 </Osnova>
+
+<style>
+  @media (max-width: 767px) {
+    /* Manji crtež, da ne zađe preko teksta. */
+    :global(.glava-strane.glava-strane--crtez .glava-strane__crtez.glava-strane__crtez) {
+      width: 66px;
+    }
+  }
+</style>

@@ -131,20 +131,19 @@ export function rasporediOznake(mapa: L.Map, markeri: L.Marker[], slusaj = true)
         (tt.options as { _x?: number })._x = x0;
         const p = mapa.latLngToContainerPoint(mk.getLatLng());
         const el = tt.getElement();
-        return { tt, x: p.x + x0, y: p.y, s: el ? el.offsetWidth : 120, x0 };
+        return { tt, x: p.x + x0, y: p.y, s: el ? el.offsetWidth : 120, v: Math.max(19, el ? el.offsetHeight : 0), x0 };
       })
       .filter((s): s is NonNullable<typeof s> => !!s)
       .sort((a, b) => a.y - b.y || a.x - b.x);
-    const visina = 19;
-    const postavljene: { x: number; y: number; s: number }[] = [];
+    const postavljene: { x: number; y: number; s: number; v: number }[] = [];
     for (const st of stavke) {
       let y = st.y;
       for (let i = 0; i < 12; i++) {
-        const sudar = postavljene.find((o) => Math.abs(o.y - y) < visina && st.x < o.x + o.s && o.x < st.x + st.s);
+        const sudar = postavljene.find((o) => Math.abs(o.y - y) < (o.v + st.v) / 2 && st.x < o.x + o.s && o.x < st.x + st.s);
         if (!sudar) break;
-        y = sudar.y + visina;
+        y = sudar.y + (sudar.v + st.v) / 2;
       }
-      postavljene.push({ x: st.x, y, s: st.s });
+      postavljene.push({ x: st.x, y, s: st.s, v: st.v });
       st.tt.options.offset = L.point(st.x0, y - st.y);
       st.tt.update();
     }

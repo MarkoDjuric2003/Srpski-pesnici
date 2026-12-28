@@ -27,6 +27,8 @@ interface Props {
   naslov: string;
   /** Glavni naslov strane (h1). Ako se izostavi, koristi se `naslov`. */
   naslovStrane?: string;
+  /** Dodatak naslovu samo na računaru i tabletu (npr. broj pesnika). */
+  naslovDodatak?: string;
   /** Mali natpis iznad naslova (npr. datum). */
   nadnaslov?: string;
   /** Veza „nazad“ iznad naslova (npr. ka pesniku sa stranice pesme). */
@@ -48,11 +50,14 @@ interface Props {
   jacina?: number;
   /** Crtež perom i akvarelom desno od naslova. */
   crtez?: { motiv: Motiv; boja?: string; boja2?: string; jacina?: number; drhtaj?: Drhtaj };
+  /** Kratak naslov: na telefonu crtež stoji u istom redu, između naslova i prekidača pisma. */
+  crtezUzNaslov?: boolean;
 }
 
 const {
   naslov,
   naslovStrane = naslov,
+  naslovDodatak,
   nadnaslov,
   nazad,
   opis = 'Српска поезија од барока до авангарде: песници, песме, временска линија, мапа и квиз.',
@@ -64,6 +69,7 @@ const {
   boja = 'var(--akvarel-oker)',
   jacina = 0.32,
   crtez,
+  crtezUzNaslov = false,
 } = Astro.props;
 
 const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov} · Српска поезија`;
@@ -147,7 +153,7 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     <main id="sadrzaj" class:list={['sadrzaj', { 'sadrzaj--siroko': siroko }]} tabindex="-1">
       {
         !bezZaglavljaStrane && (
-          <header class:list={['glava-strane', { 'glava-strane--sopstveni': sopstveniNaslov, 'glava-strane--crtez': crtez }]}>
+          <header class:list={['glava-strane', { 'glava-strane--sopstveni': sopstveniNaslov, 'glava-strane--crtez': crtez, 'glava-strane--uz-naslov': crtezUzNaslov }]}>
             {crtez && <Crtez {...crtez} klasa="glava-strane__crtez" />}
             {!sopstveniNaslov && jacina > 0 && (
               <svg class="mrlja glava-strane__mrlja" viewBox="0 0 480 220" aria-hidden="true" focusable="false" style={`--boja-mrlje: ${boja}; --jacina: ${jacina}`}>
@@ -168,7 +174,7 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
                   </a>
                 )}
                 {nadnaslov && <p class="nadnaslov">{nadnaslov}</p>}
-                {!sopstveniNaslov && <h1>{naslovStrane}</h1>}
+                {!sopstveniNaslov && <h1>{naslovStrane}{naslovDodatak && <span class="samo-racunar"> {naslovDodatak}</span>}</h1>}
               </div>
               <PrekidacPisma klasa="samo-telefon" />
             </div>
@@ -308,7 +314,35 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
       min-height: 0;
     }
     .glava-strane--crtez h1 {
-      padding-right: 6rem;
+      padding-right: 0;
+    }
+    .glava-strane--uz-naslov {
+      margin-bottom: 1.1rem;
+    }
+    .glava-strane--uz-naslov h1 {
+      padding: 0.3rem 0 0;
+      font-size: 2.1rem;
+      white-space: nowrap;
+    }
+    .glava-strane--uz-naslov :global(.glava-strane__crtez) {
+      top: -0.1rem;
+      right: 7.7rem;
+      width: 54px;
+    }
+    @media (max-width: 379px) {
+      .glava-strane--uz-naslov h1 {
+        font-size: 1.9rem;
+      }
+      .glava-strane--uz-naslov :global(.glava-strane__crtez) {
+        width: 46px;
+      }
+    }
+    /* Prekidač pisma ostaje na vrhu strane, da pri listanju ne prekriva sadržaj. */
+    .plutajuci-prekidac {
+      position: absolute;
+    }
+    .plutajuci-prekidac :global(.prekidac-pisma) {
+      background-color: var(--kartica);
     }
     .sadrzaj {
       padding: 1.25rem 1rem 2rem;

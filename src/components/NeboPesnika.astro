@@ -3,22 +3,19 @@
  * Nebo pesnika (početna): svaki pesnik je zvezda, svaka epoha sazvežđe.
  * Zvezde idu sleva nadesno po godini rođenja; linije sazvežđa vežu pesnika sa najbližim
  * starijim pesnikom iste epohe. Mišem se osvetljava deo neba, klik na zvezdu otvara
- * karticu sa stihom. Bez JavaScript-a zvezde su obične veze ka stranicama pesnika.
+ * karticu sa stihom. Na telefonu je nebo drugačije: jedno sazvežđe po ekranu (NeboTelefon). Bez JavaScript-a zvezde su obične veze ka stranicama pesnika.
  */
 import { getCollection } from 'astro:content';
 import { klijentPodaci, kljucPesme } from '../lib/klijent-podaci';
 import { u } from '../lib/url';
+import { hes, kapljica, zraci, sazvezdje } from '../lib/zvezda';
+import NeboTelefon from './NeboTelefon.astro';
 
 const kp = await klijentPodaci();
 const svePesme = (await getCollection('pesme')).filter((e) => !e.data.bez_teksta).sort((a, b) => kljucPesme(a).localeCompare(kljucPesme(b)));
 
 const SIRINA = 1200;
 const VISINA = 560;
-function hes(t: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < t.length; i++) h = Math.imul(h ^ t.charCodeAt(i), 16777619) >>> 0;
-  return h;
-}
 const brojPesama = new Map<string, number>();
 for (const s of kp.pesme) brojPesama.set(s.p, (brojPesama.get(s.p) ?? 0) + 1);
 const epohaPo = new Map(kp.epohe.map((e) => [e.id, e]));
@@ -98,25 +95,7 @@ const zvezde = kp.pesnici.map((p) => {
 const linije: { epoha: string; d: string; i: number }[] = [];
 const sazvezdja = kp.epohe.map((e, ei) => {
   const z = zvezde.filter((s) => s.p.e === e.id).sort((a, b) => a.p.od - b.p.od);
-  // Najkraće stablo (Prim): svaka nova zvezda se veže za najbližu već povezanu, pa su linije kratke.
-  const u = [z[0]];
-  const van = z.slice(1);
-  while (van.length) {
-    let best: [number, (typeof z)[number]] = [0, u[0]];
-    let min = Infinity;
-    van.forEach((s, i) => {
-      for (const t of u) {
-        const dd = (t.x - s.x) ** 2 + (t.y - s.y) ** 2;
-        if (dd < min) {
-          min = dd;
-          best = [i, t];
-        }
-      }
-    });
-    const [s] = van.splice(best[0], 1);
-    linije.push({ epoha: e.id, d: `M${best[1].x} ${best[1].y} L${s.x} ${s.y}`, i: linije.length });
-    u.push(s);
-  }
+  for (const [t, s] of sazvezdje(z)) linije.push({ epoha: e.id, d: `M${t.x} ${t.y} L${s.x} ${s.y}`, i: linije.length });
   const cx = z.reduce((a, s) => a + s.x, 0) / Math.max(z.length, 1);
   const cy = z.reduce((a, s) => a + s.y, 0) / Math.max(z.length, 1);
   const minY = Math.min(...z.map((s) => s.y));
@@ -125,26 +104,6 @@ const sazvezdja = kp.epohe.map((e, ei) => {
   const natpisY = ei % 2 ? Math.min(VISINA - 6, maxY + 40) : Math.max(24, minY - 28);
   return { e, z, cx: Math.round(cx), cy: Math.round(cy), natpisY, sirina: Math.max(...z.map((s) => s.x)) - Math.min(...z.map((s) => s.x)) };
 });
-// Zvezda: kapljica mastila nepravilnog ruba sa zracima perom.
-function kapljica(r: number, h: number): string {
-  let d = '';
-  for (let k = 0; k < 8; k++) {
-    const u = (k * Math.PI) / 4;
-    const rr = r * (0.85 + ((h >>> (k * 3)) % 7) / 20);
-    d += `${k ? ' L' : 'M'}${(Math.cos(u) * rr).toFixed(1)} ${(Math.sin(u) * rr).toFixed(1)}`;
-  }
-  return d + ' Z';
-}
-function zraci(r: number, h: number): string {
-  let d = '';
-  for (let k = 0; k < 6; k++) {
-    const u = (k * Math.PI) / 3 + ((h % 10) / 30);
-    const d1 = r * 1.5;
-    const d2 = r * (2.3 + ((h >>> (k * 2)) % 5) / 5);
-    d += ` M${(Math.cos(u) * d1).toFixed(1)} ${(Math.sin(u) * d1).toFixed(1)} L${(Math.cos(u) * d2).toFixed(1)} ${(Math.sin(u) * d2).toFixed(1)}`;
-  }
-  return d;
-}
 // Sitne pozadinske zvezde, uvek iste.
 const prasina = Array.from({ length: 90 }, (_, i) => {
   const h = hes('z' + i);
@@ -159,6 +118,8 @@ const prasina = Array.from({ length: 90 }, (_, i) => {
     <p class="nebo__nadnaslov">Српска поезија од барока до авангарде</p>
     <h1 id="nebo-naslov">Небо песника</h1>
   </div>
+
+  <NeboTelefon epohe={kp.epohe} zvezde={zvezde} />
 
   <div class="nebo__skrol">
   <svg class="nebo__platno" viewBox={`0 0 ${SIRINA} ${VISINA}`} preserveAspectRatio="xMidYMid meet" role="group" aria-label="Песници као звезде, по епохама">
@@ -471,23 +432,19 @@ const prasina = Array.from({ length: 90 }, (_, i) => {
       grid-template-rows: auto auto;
     }
     .nebo__uvod {
-      padding: 1.4rem 7.5rem 0 1rem;
+      padding: 1.2rem 8.2rem 0 1rem;
     }
-    /* Na telefonu nebo je šire od ekrana i prevlači se vodoravno. */
+    .nebo__nadnaslov {
+      font-size: 0.95rem;
+      line-height: 1.25;
+    }
+    .nebo h1 {
+      font-size: 2.75rem;
+      white-space: nowrap;
+    }
+    /* Umesto celog neba prikazuje se NeboTelefon. */
     .nebo__skrol {
-      position: relative;
-      inset: auto;
-      overflow-x: auto;
-      overscroll-behavior-x: contain;
-      scrollbar-width: none;
-    }
-    .nebo__platno {
-      width: 980px;
-      height: auto;
-      padding: 0 0 2.5rem;
-    }
-    .nebo__natpisi text {
-      font-size: 28px;
+      display: none;
     }
     .nebo__kartica {
       position: fixed;
