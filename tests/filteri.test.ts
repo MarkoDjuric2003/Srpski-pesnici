@@ -51,9 +51,10 @@ test('filteri pesama: „ili“ unutar grupe, „и“ između grupa', () => {
   assert.deepEqual(filtrirajPesme(PESME, MAPA, { ...prazniFilteri(), vrsta: ['rodoljubiva'] }).map((s) => s.k), ['rakic/simonida'], 'sporedna vrsta se računa');
 });
 
-test('filteri pesama: raspon godina (godina pesme, inače život pesnika)', () => {
-  const f = { ...prazniFilteri(), od: 1900, do: 1920 };
-  assert.deepEqual(filtrirajPesme(PESME, MAPA, f).map((s) => s.k), ['rakic/simonida', 'laza/santa']);
+test('ukinuti filter roda: stari link „?rod=…“ se zanemaruje', () => {
+  const f = izParametara('?rod=lirska&tema=ljubav');
+  assert.equal(uParametre(f), '?tema=ljubav');
+  assert.deepEqual(filtrirajPesme(PESME, MAPA, f).map((s) => s.k), ['laza/santa']);
 });
 
 test('filteri pesnika: druga epoha i raspon', () => {

@@ -8,7 +8,6 @@ export interface Podaci extends KPodaci {
   temaPo: Map<string, KStavka>;
   raspPo: Map<string, KStavka>;
   vrstaPo: Map<string, KStavka>;
-  rodPo: Map<string, KStavka>;
   /** Redosled pesnika po godini rođenja (za sortiranje). */
   redPesnika: Map<string, number>;
 }
@@ -29,7 +28,6 @@ export function podaci(): Podaci {
     temaPo: po(d.teme),
     raspPo: po(d.raspolozenja),
     vrstaPo: po(d.vrste),
-    rodPo: po(d.rodovi),
     redPesnika: new Map(d.pesnici.map((p, i) => [p.id, i])),
   };
   return kes;

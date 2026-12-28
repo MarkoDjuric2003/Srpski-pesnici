@@ -9,6 +9,7 @@ import {
   izParametara,
   uParametre,
   filtrirajPesme,
+  LISTE,
   trazi,
   reciUpita,
   type DokumentPretrage,
@@ -18,6 +19,9 @@ import {
 import { normalizuj } from '../lib/pismo';
 
 const KORAK = 40;
+/** Krstić nacrtan perom na oznaci izabranog filtera. */
+const KRSTIC =
+  '<svg class="krstic" viewBox="0 0 12 12" aria-hidden="true"><path d="M2 2.4 C 4.6 4.6, 7 7.4, 10.2 9.8 M9.9 1.9 C 7.6 4.4, 4.6 7, 1.9 10.2"/></svg>';
 
 const koren = document.querySelector<HTMLElement>('.pretraga');
 if (koren) pokreni(koren);
@@ -33,15 +37,14 @@ function pokreni(koren: HTMLElement) {
   const slicni = koren.querySelector<HTMLElement>('#slicni')!;
   const pesniciPogoci = koren.querySelector<HTMLElement>('#pesnici-pogoci')!;
   const izborPesnika = koren.querySelector<HTMLSelectElement>('#pesnik')!;
-  const poljeOd = koren.querySelector<HTMLInputElement>('#od')!;
-  const poljeDo = koren.querySelector<HTMLInputElement>('#do')!;
   const detalji = koren.querySelector<HTMLDetailsElement>('.jos-filtera')!;
 
   const stavke = new Map<string, HTMLLIElement>();
   lista.querySelectorAll<HTMLLIElement>('li[data-k]').forEach((li) => stavke.set(li.dataset.k!, li));
   const pocetniRed = [...stavke.keys()];
 
-  let f: Filteri = izParametara(location.search);
+  // Raspon godina iz starih linkova se ovde ne koristi (samo na vremenskoj liniji).
+  let f: Filteri = { ...izParametara(location.search), od: null, do: null };
   let prikazano = KORAK;
   let stihovi: Record<string, string[]> | null = null;
   let dokumenti: DokumentPretrage[] = napraviDokumente();
@@ -79,9 +82,7 @@ function pokreni(koren: HTMLElement) {
       });
     });
     izborPesnika.value = f.pesnik[0] ?? '';
-    poljeOd.value = f.od?.toString() ?? '';
-    poljeDo.value = f.do?.toString() ?? '';
-    if (f.vrsta.length || f.rod.length || f.pesnik.length || f.od !== null || f.do !== null) detalji.open = true;
+    if (f.vrsta.length || f.pesnik.length) detalji.open = true;
   }
 
   /* ---------- Prikaz ---------- */
@@ -171,21 +172,22 @@ function pokreni(koren: HTMLElement) {
   }
 
   function imaFiltera(): boolean {
-    return (['epoha', 'rod', 'vrsta', 'tema', 'rasp', 'pesnik'] as const).some((k) => f[k].length > 0) || f.od !== null || f.do !== null;
+    return LISTE.some((k) => f[k].length > 0);
   }
 
   function prikaziAktivne() {
     const delovi: string[] = [];
     const naziv = (g: ListaFiltera, id: string) => {
-      const m = { epoha: d.epohaPo, tema: d.temaPo, rasp: d.raspPo, vrsta: d.vrstaPo, rod: d.rodPo, pesnik: d.pesnikPo }[g];
+      const m = { epoha: d.epohaPo, tema: d.temaPo, rasp: d.raspPo, vrsta: d.vrstaPo, pesnik: d.pesnikPo }[g];
       const x = m.get(id) as { naziv?: string; kratko?: string; ime?: string } | undefined;
       return x?.kratko ?? x?.ime ?? x?.naziv ?? id;
     };
-    for (const g of ['epoha', 'tema', 'rasp', 'vrsta', 'rod', 'pesnik'] as const) {
-      for (const id of f[g]) delovi.push(`<button type="button" data-ukloni="${g}" data-id="${esc(id)}">${esc(naziv(g, id))} <span aria-hidden="true">×</span><span class="sr-only">(уклони)</span></button>`);
-    }
-    if (f.od !== null || f.do !== null) {
-      delovi.push(`<button type="button" data-ukloni="godine">${f.od ?? '…'}–${f.do ?? '…'} <span aria-hidden="true">×</span><span class="sr-only">(уклони)</span></button>`);
+    for (const g of ['epoha', 'tema', 'rasp', 'vrsta', 'pesnik'] as const) {
+      for (const id of f[g]) {
+        const ime = esc(naziv(g, id));
+        const boja = g === 'epoha' ? d.epohaPo.get(id)?.boja : null;
+        delovi.push(`<button type="button" data-ukloni="${g}" data-id="${esc(id)}" aria-label="Уклони: ${ime}"${boja ? ` style="--boja-oznake:${boja}"` : ''}>${ime}${KRSTIC}</button>`);
+      }
     }
     if (delovi.length > 1) delovi.push('<button type="button" class="obrisi-sve" data-obrisi>Обриши све</button>');
     aktivni.innerHTML = delovi.join('');
@@ -236,20 +238,16 @@ function pokreni(koren: HTMLElement) {
     }
     const ukloni = t.closest<HTMLButtonElement>('[data-ukloni]');
     if (ukloni) {
-      const g = ukloni.dataset.ukloni!;
-      if (g === 'godine') promeni({ od: null, do: null });
-      else promeni({ [g]: f[g as ListaFiltera].filter((x) => x !== ukloni.dataset.id) } as Partial<Filteri>);
+      const g = ukloni.dataset.ukloni as ListaFiltera;
+      promeni({ [g]: f[g].filter((x) => x !== ukloni.dataset.id) } as Partial<Filteri>);
       return;
     }
     if (t.closest('[data-obrisi]')) {
-      promeni({ epoha: [], rod: [], vrsta: [], tema: [], rasp: [], pesnik: [], od: null, do: null });
+      promeni({ epoha: [], vrsta: [], tema: [], rasp: [], pesnik: [] });
     }
   });
 
   izborPesnika.addEventListener('change', () => promeni({ pesnik: izborPesnika.value ? [izborPesnika.value] : [] }));
-  const godina = (v: string) => (/^\d{3,4}$/.test(v) ? Number(v) : null);
-  poljeOd.addEventListener('change', () => promeni({ od: godina(poljeOd.value) }));
-  poljeDo.addEventListener('change', () => promeni({ do: godina(poljeDo.value) }));
 
   jos.addEventListener('click', () => {
     prikazano += KORAK;

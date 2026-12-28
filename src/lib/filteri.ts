@@ -1,7 +1,8 @@
 /**
  * Filteri i deljeno stanje prikaza (pretraga, vremenska linija, mapa).
  * Stanje živi u URL parametrima, pa link može da se podeli:
- *   ?q=…&epoha=romantizam,realizam&tema=ljubav&rasp=setno&vrsta=…&rod=…&pesnik=…&od=1840&do=1880
+ *   ?q=…&epoha=romantizam,realizam&tema=ljubav&rasp=setno&vrsta=…&pesnik=…
+ * Raspon godina (&od=1840&do=1880) koristi samo vremenska linija.
  * Bez zavisnosti od pregledača, da bi moglo da se testira.
  */
 import { normalizuj } from './pismo.ts';
@@ -10,7 +11,6 @@ import type { KPesma, KPesnik } from './tipovi.ts';
 export interface Filteri {
   q: string;
   epoha: string[];
-  rod: string[];
   vrsta: string[];
   tema: string[];
   rasp: string[];
@@ -19,11 +19,11 @@ export interface Filteri {
   do: number | null;
 }
 
-export const LISTE = ['epoha', 'rod', 'vrsta', 'tema', 'rasp', 'pesnik'] as const;
+export const LISTE = ['epoha', 'vrsta', 'tema', 'rasp', 'pesnik'] as const;
 export type ListaFiltera = (typeof LISTE)[number];
 
 export function prazniFilteri(): Filteri {
-  return { q: '', epoha: [], rod: [], vrsta: [], tema: [], rasp: [], pesnik: [], od: null, do: null };
+  return { q: '', epoha: [], vrsta: [], tema: [], rasp: [], pesnik: [], od: null, do: null };
 }
 
 const ID = /^[a-z0-9-]+$/;
@@ -83,20 +83,12 @@ const nekiOd = (izabrano: string[], vrednosti: string[]) => izabrano.length === 
  */
 export function filtrirajPesme(pesme: KPesma[], pesnici: Map<string, KPesnik>, f: Filteri): KPesma[] {
   return pesme.filter((s) => {
-    const p = pesnici.get(s.p);
-    if (!p) return false;
+    if (!pesnici.has(s.p)) return false;
     if (f.epoha.length && !f.epoha.includes(s.e)) return false;
-    if (!nekiOd(f.rod, [s.r])) return false;
     if (!nekiOd(f.vrsta, [s.v, ...s.sv])) return false;
     if (!nekiOd(f.tema, s.t)) return false;
     if (!nekiOd(f.rasp, s.ra)) return false;
     if (!nekiOd(f.pesnik, [s.p])) return false;
-    if (f.od !== null || f.do !== null) {
-      if (s.g !== null) {
-        if (f.od !== null && s.g < f.od) return false;
-        if (f.do !== null && s.g > f.do) return false;
-      } else if (!uRasponu(p, f.od, f.do)) return false;
-    }
     return true;
   });
 }
