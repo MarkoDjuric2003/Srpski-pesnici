@@ -90,8 +90,8 @@ function podeoci(sk: Skala, W: number): { g: number; x: number }[] {
 const crte = (sk: Skala, W: number) =>
   podeoci(sk, W).map((t) => `<span class="zivoti__crta" style="left:${t.x}px"></span>`).join('') +
   sk.prekidi.map((p) => `<span class="zivoti__rez" style="left:${((p.x0 + p.x1) / 2) * W}px"></span>`).join('');
-const osa = (sk: Skala, W: number) =>
-  `<div class="zivoti__osa">${podeoci(sk, W).map((t) => `<b style="left:${t.x}px">${t.g}</b>`).join('')}</div>`;
+const osa = (sk: Skala, W: number, od = 0, do_ = W) =>
+  `<div class="zivoti__osa">${podeoci(sk, W).filter((t) => t.x >= od && t.x <= do_).map((t) => `<b style="left:${t.x}px">${t.g}</b>`).join('')}</div>`;
 
 export interface Opcije {
   kont: HTMLElement;
@@ -137,4 +137,14 @@ export function obeStrane(o: Opcije) {
   const d = strana('dole', dole);
   const jaRed = ja ? `<div class="zivoti__polje zivoti__polje--ja" style="height:${RED + 18}px">${linija(polozaj(ja, X, W, o.a, o.b), 4, boje.get(ja.e)!.boja, true)}</div>` : '';
   o.kont.innerHTML = g.glava + g.polje + jaRed + osa(sk, W - 4) + d.polje + d.glava;
+}
+
+/** Svi životi su iznad, najstariji na vrhu; glavna linija sa godinama je posebno (zalepljena za dno ekrana). */
+export function iznadOse(o: Omit<Opcije, 'sklonjeno' | 'ja'> & { godine: HTMLElement }) {
+  const { W, sk, X, boje } = pripremi({ ...o, sklonjeno: new Set() });
+  const r = [...o.lista].sort((x, y) => x.od - y.od).map((p) => polozaj(p, X, W, o.a, o.b));
+  const { broj, red } = uSlobodneRedove(r);
+  o.kont.innerHTML = `<div class="zivoti__polje" style="height:${broj * RED + 6}px">${crte(sk, W - 4)}${r.map((x, i) => linija(x, red[i]! * RED, boje.get(x.p.e)!.boja)).join('')}</div>`;
+  // Krajevi poteza su tanji, a desno stoji dugme za sklapanje.
+  o.godine.innerHTML = osa(sk, W - 4, W * 0.025, W * 0.955 - 90);
 }

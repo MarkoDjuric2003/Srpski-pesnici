@@ -6,7 +6,7 @@
 import { napraviSkalu, promeniIzbor, type Skala } from '../lib/lupa.ts';
 import { godineZivota } from '../lib/zivoti.ts';
 import { izParametara, uParametre } from '../lib/filteri.ts';
-import { brojPesnika, obeStrane, zaboraviMere, type Epoha, type PesnikKartice as Pesnik } from './zivoti.ts';
+import { brojPesnika, iznadOse, zaboraviMere, type Epoha, type PesnikKartice as Pesnik } from './zivoti.ts';
 
 /** Najkraći period koji može da se izabere. */
 const NAJMANJE = 10;
@@ -36,7 +36,6 @@ function pokreni(koren: HTMLElement) {
   /** Prozor u godinama. */
   let a = 0;
   let b = 0;
-  const sklonjeno = new Set<string>();
 
   const uProzoru = () => vidljivi.filter((p) => p.od <= b && p.do >= a);
   const telefon = () => prikaz.clientWidth < 720;
@@ -92,7 +91,7 @@ function pokreni(koren: HTMLElement) {
     senke[1]!.style.left = `${x1}px`;
     // Ručke stoje sa spoljnih strana prozora, pa se ne preklope ni kad je prozor uzak.
     const s = ruke[0]!.offsetWidth;
-    const viri = 24;
+    const viri = s;
     const leva = Math.min(Math.max(x0 - s, -viri), W + viri - 2 * s);
     const desna = Math.max(Math.min(x1, W + viri - s), leva + s);
     ruke[0]!.style.left = `${leva}px`;
@@ -111,7 +110,7 @@ function pokreni(koren: HTMLElement) {
 
     const lista = uProzoru();
     $('.lupa__stanje').textContent = `Живели између ${a}. и ${b}. године: ${brojPesnika(lista.length)}`;
-    if (lista.length) obeStrane({ kont: prikaz, lista, epohe, a, b, sklonjeno });
+    if (lista.length) iznadOse({ kont: prikaz, godine: $('.lupa__godine'), lista, epohe, a, b });
     else prikaz.innerHTML = '<p class="lupa__prazno">У овом периоду на сајту нема песника. Прошири прозор.</p>';
 
     const upit = uParametre({ epoha: izbor, od: ceo ? null : a, do: ceo ? null : b });
@@ -188,10 +187,12 @@ function pokreni(koren: HTMLElement) {
       if (pomak === 'desno') naPolozaj(x0 + s * 0.6, x1 + s * 0.6);
       return;
     }
-    const sklopi = meta.closest<HTMLElement>('.lupa__prikaz [data-sklopi]')?.dataset.sklopi;
+    const sklopi = meta.closest('.lupa__sklopi');
     if (sklopi) {
-      if (!sklonjeno.delete(sklopi)) sklonjeno.add(sklopi);
-      osvezi();
+      const otvoreno = sklopi.getAttribute('aria-expanded') !== 'true';
+      sklopi.setAttribute('aria-expanded', String(otvoreno));
+      $('.lupa__izbor').hidden = !otvoreno;
+      if (otvoreno) osvezi();
       return;
     }
     if (meta === karton || meta.closest('[data-zatvori]')) return karton.close();
