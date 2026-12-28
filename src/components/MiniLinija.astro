@@ -1,118 +1,76 @@
 ---
 /**
- * „У свом времену“: svi pesnici kao tanke trake (statički SVG), izabrani pesnik istaknut,
- * savremenici (životi se preklapaju) jače obojeni. Ispod je spisak savremenika kao veze.
+ * „У свом времену“: pesnikov život u sredini, iznad stariji i ispod mlađi savremenici,
+ * isti crtež kao na vremenskoj liniji. Bez JavaScript-a ostaje spisak savremenika.
  */
-import { rasporediURedove } from '../lib/pesnici';
+import '../styles/zivoti.css';
+import type { Pesnik } from '../lib/podaci';
+import { jsonZaSkriptu } from '../lib/klijent-podaci';
+import { imenaNaLiniji, zivotTekst } from '../lib/pesnici';
+import { najbliziSavremenici } from '../lib/zivoti';
 import { u } from '../lib/url';
 
-interface Traka {
-  id: string;
-  ime: string;
-  od: number;
-  do: number;
-  boja: string;
-}
 interface Props {
-  trake: Traka[];
+  pesnici: Pesnik[];
   izabran: string;
 }
-const { trake, izabran } = Astro.props;
+const { pesnici, izabran } = Astro.props;
 
-const OD = 1580;
-const DO = 1960;
-const SIRINA = 800;
-const VISINA_REDA = 4.5;
-const x = (g: number) => ((g - OD) / (DO - OD)) * SIRINA;
-
-const redovi = rasporediURedove(trake, 1);
-const brojRedova = Math.max(...redovi) + 1;
-const visina = brojRedova * VISINA_REDA + 24;
-const ja = trake.find((t) => t.id === izabran)!;
-const jeSavremenik = (t: Traka) => t.id !== ja.id && t.od <= ja.do && t.do >= ja.od;
-const savremenici = trake.filter(jeSavremenik).sort((a, b) => a.od - b.od);
-const iRed = redovi[trake.indexOf(ja)]!;
-const vekovi = [1600, 1700, 1800, 1900];
+const kratko = imenaNaLiniji(pesnici);
+const svi = pesnici.map((p) => ({
+  id: p.id,
+  ime: p.ime,
+  k: kratko.get(p.id)!,
+  od: p.rodjen.godina,
+  do: p.umro.godina,
+  z: zivotTekst(p.rodjen, p.umro),
+  e: p.epohaId,
+  href: u(`/pesnici/${p.id}/`),
+}));
+const ja = svi.find((p) => p.id === izabran)!;
+/** Od najbližeg (najduže živeli u isto vreme) ka najdaljem. */
+const savremenici = najbliziSavremenici(ja, svi);
+const koriscene = new Set([ja, ...savremenici].map((p) => p.e));
+const epohe = [...new Map(pesnici.map((p) => [p.epohaId, { id: p.epohaId, ...p.epohaPodaci }])).values()].filter((e) => koriscene.has(e.id));
+const poGodini = [...savremenici].sort((a, b) => a.od - b.od);
 ---
 
 <figure class="mini-linija">
-  <svg
-    viewBox={`0 0 ${SIRINA} ${visina}`}
-    role="img"
-    aria-label={`${ja.ime} (${ja.od}–${ja.do}) међу ${trake.length} песника; савременика: ${savremenici.length}.`}
-  >
-    {
-      vekovi.map((g) => (
-        <g>
-          <line x1={x(g)} x2={x(g)} y1="0" y2={visina - 18} class="vek" />
-          <text x={x(g)} y={visina - 4} class="vek-natpis" text-anchor="middle">
-            {g}
-          </text>
-        </g>
-      ))
-    }
-    {
-      trake.map((t, i) => (
-        <rect
-          x={x(t.od)}
-          y={redovi[i]! * VISINA_REDA + 2}
-          width={Math.max(2, x(t.do) - x(t.od))}
-          height="3"
-          rx="1.5"
-          fill={t.boja}
-          opacity={t.id === ja.id ? 1 : jeSavremenik(t) ? 0.55 : 0.18}
-        />
-      ))
-    }
-    <rect
-      x={x(ja.od) - 4}
-      y={iRed * VISINA_REDA - 1}
-      width={x(ja.do) - x(ja.od) + 8}
-      height="9"
-      rx="4"
-      class="okvir"
-    />
-  </svg>
+  <div class="mini-linija__crtez"></div>
+  <button type="button" class="dugme mini-linija__jos" hidden></button>
   {
-    savremenici.length > 0 && (
+    savremenici.length > 0 ? (
       <figcaption>
         <details>
-          <summary>Савременици ({savremenici.length})</summary>
+          <summary>Списак савременика ({savremenici.length})</summary>
           <ul>
-            {savremenici.map((s) => (
+            {poGodini.map((s) => (
               <li>
-                <a href={u(`/pesnici/${s.id}/`)}>{s.ime}</a> <span class="godine">{s.od}–{s.do}</span>
+                <a href={s.href}>{s.ime}</a> <span class="godine">{s.z}</span>
               </li>
             ))}
           </ul>
         </details>
       </figcaption>
+    ) : (
+      <figcaption>На сајту нема песника који су живели у исто време.</figcaption>
     )
   }
+  <script type="application/json" class="mini-linija__podaci" set:html={jsonZaSkriptu({ ja, savremenici, epohe })} />
 </figure>
+
+<script>
+  import '../scripts/mala-linija.ts';
+</script>
 
 <style>
   .mini-linija {
+    max-width: 48rem;
     margin: 0;
   }
-  svg {
-    width: 100%;
-    max-width: 44rem;
-    height: auto;
-    display: block;
-  }
-  .vek {
-    stroke: var(--linija);
-    stroke-width: 1;
-  }
-  .vek-natpis {
-    font: 400 11px var(--font-grafikon);
-    fill: var(--priguseno);
-  }
-  .okvir {
-    fill: none;
-    stroke: var(--mastilo);
-    stroke-width: 1.6;
+  .mini-linija__jos {
+    margin-top: 0.8rem;
+    cursor: pointer;
   }
   details {
     margin-top: 0.5rem;
@@ -123,6 +81,7 @@ const vekovi = [1600, 1700, 1800, 1900];
     min-height: var(--meta-dodir);
     color: var(--bordo);
     font-weight: 500;
+    cursor: pointer;
   }
   ul {
     columns: 2 14rem;
@@ -136,6 +95,6 @@ const vekovi = [1600, 1700, 1800, 1900];
   }
   .godine {
     color: var(--priguseno);
-    font-size: 0.85rem;
+    font-size: 0.95rem;
   }
 </style>

@@ -48,23 +48,23 @@ export function kratkaImena(imena: { id: string; ime: string }[]): Map<string, s
   return izlaz;
 }
 
-/**
- * Raspoređivanje traka u redove bez preklapanja (pohlepno, po godini rođenja).
- * Vraća indeks reda za svaki element; `razmak` je najmanji broj godina između traka u istom redu.
- */
-export function rasporediURedove<T extends { od: number; do: number }>(trake: T[], razmak = 2): number[] {
-  const redosled = trake.map((t, i) => ({ t, i })).sort((a, b) => a.t.od - b.t.od || a.t.do - b.t.do);
-  const krajReda: number[] = [];
-  const red = new Array<number>(trake.length);
-  for (const { t, i } of redosled) {
-    let r = krajReda.findIndex((kraj) => kraj + razmak <= t.od);
-    if (r === -1) {
-      r = krajReda.length;
-      krajReda.push(t.do);
-    } else {
-      krajReda[r] = t.do;
-    }
-    red[i] = r;
-  }
-  return red;
+/** Gde je poslednja reč imena nejasna sama za sebe. */
+const JASNIJE: Record<string, string> = {
+  'ivan-bunic-vucic': 'Бунић Вучић',
+  'rastko-petrovic': 'Растко Петровић',
+  'jovan-grcic-milenko': 'Грчић Миленко',
+  'vojislav-ilic-mladji': 'В. Илић Млађи',
+  'jovan-sterija-popovic': 'Стерија Поповић',
+  'luka-milovanov-georgijevic': 'Лука Милованов',
+  'svetislav-stefanovic': 'С. Стефановић',
+  'milan-kujundzic-aberdar': 'Кујунџић Абердар',
+  'avdo-karabegovic-halidbegov': 'А. К. Халидбегов',
+  'avdo-karabegovic-hasanbegov': 'А. К. Хасанбегов',
+  'milica-stojadinovic-srpkinja': 'Милица Српкиња',
+};
+
+/** Imena na vremenskoj liniji: kratka, ali jasna i bez konteksta. */
+export function imenaNaLiniji(imena: { id: string; ime: string }[]): Map<string, string> {
+  const kratka = kratkaImena(imena);
+  return new Map(imena.map(({ id }) => [id, JASNIJE[id] ?? kratka.get(id)!]));
 }

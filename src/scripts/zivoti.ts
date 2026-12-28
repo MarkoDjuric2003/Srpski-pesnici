@@ -1,4 +1,4 @@
-/** Crtanje života kao linija: tri načina (obe strane, po epohama, vreme teče). */
+/** Crtanje života kao linija iznad i ispod glavne linije (vremenska linija i „U svom vremenu“ kod pesnika). */
 import { napraviSkalu, type Skala } from '../lib/lupa.ts';
 import { godineZivota, podeliStrane, uSlobodneRedove } from '../lib/zivoti.ts';
 
@@ -10,10 +10,13 @@ export interface Pesnik {
   do: number;
   z: string;
   e: string;
+  href: string;
+}
+/** Podaci za karticu na vremenskoj liniji. */
+export interface PesnikKartice extends Pesnik {
   pr: string;
   bio: string;
   n: string;
-  href: string;
 }
 export interface Epoha {
   id: string;
@@ -96,7 +99,7 @@ export interface Opcije {
   epohe: Epoha[];
   a: number;
   b: number;
-  /** Sklonjene strane („gore“, „dole“) ili epohe (njihov id). */
+  /** Sklonjene strane („gore“, „dole“). */
   sklonjeno: Set<string>;
   /** Pesnik čija je strana (mala linija). */
   ja?: string;
@@ -108,7 +111,7 @@ const pripremi = (o: Opcije) => {
   return { W, sk, X: (g: number) => sk.uX(g) * (W - 4), boje: new Map(o.epohe.map((e) => [e.id, e])) };
 };
 
-/** 1. Obe strane: glavna linija je u sredini, životi teku iznad i ispod nje. */
+/** Glavna linija je u sredini, životi teku iznad i ispod nje. */
 export function obeStrane(o: Opcije) {
   const { W, sk, X, boje } = pripremi(o);
   let { gore, dole } = podeliStrane(o.lista);
@@ -117,8 +120,9 @@ export function obeStrane(o: Opcije) {
     gore = o.lista.filter((p) => p !== ja && p.od <= ja.od);
     dole = o.lista.filter((p) => p !== ja && p.od > ja.od);
   }
+  const jednaEpoha = new Set(o.lista.map((p) => p.e)).size === 1;
   const strana = (id: 'gore' | 'dole', l: Pesnik[]) => {
-    const nazivi = ja ? (id === 'gore' ? 'Старији' : 'Млађи') : [...new Set(l.map((p) => p.e))].map((e) => boje.get(e)!.naziv).join(', ');
+    const nazivi = ja ? (id === 'gore' ? 'Старији' : 'Млађи') : [...new Set(l.map((p) => p.e))].map((e) => boje.get(e)!.naziv).join(', ') + (jednaEpoha ? (id === 'gore' ? ' (горе)' : ' (доле)') : '');
     const skl = o.sklonjeno.has(id);
     const glava = l.length
       ? `<button type="button" class="zivoti__sklopi" data-sklopi="${id}" aria-expanded="${!skl}"><b>${nazivi}</b> <small>${brojPesnika(l.length)}</small> <u>${skl ? 'прикажи' : 'склони'}</u></button>`
@@ -133,104 +137,4 @@ export function obeStrane(o: Opcije) {
   const d = strana('dole', dole);
   const jaRed = ja ? `<div class="zivoti__polje zivoti__polje--ja" style="height:${RED + 14}px">${linija(polozaj(ja, X, W, o.a, o.b), 4, boje.get(ja.e)!.boja, true)}</div>` : '';
   o.kont.innerHTML = g.glava + g.polje + jaRed + osa(sk, W - 4) + d.polje + d.glava;
-}
-
-/** 2. Po epohama: svaka epoha je svoj pojas koji se sklapa u tanku traku. */
-export function poEpohama(o: Opcije) {
-  const { W, sk, X, boje } = pripremi(o);
-  let html = `<div class="zivoti__lepi">${osa(sk, W - 4)}</div>`;
-  for (const e of o.epohe) {
-    const l = o.lista.filter((p) => p.e === e.id);
-    if (!l.length) continue;
-    const skl = o.sklonjeno.has(e.id);
-    html += `<section class="zivoti__epoha" style="--boja-epohe:${boje.get(e.id)!.boja}"><button type="button" class="zivoti__sklopi" data-sklopi="${e.id}" aria-expanded="${!skl}"><b>${e.naziv}</b> <small>${brojPesnika(l.length)}</small> <u>${skl ? 'прикажи' : 'склони'}</u></button>`;
-    const r = l.map((p) => polozaj(p, X, W, o.a, o.b));
-    if (skl) {
-      const { broj, red } = uSlobodneRedove(r.map((x) => ({ x: x.l0, w: x.l1 - x.l0 + 2 })));
-      const h = Math.min(4, 40 / broj);
-      html += `<div class="zivoti__polje zivoti__polje--tanko" style="height:${broj * h + 6}px">${r.map((x, i) => `<i style="left:${x.l0}px;width:${x.l1 - x.l0}px;top:${red[i]! * h + 2}px;height:${Math.max(1.5, h - 1)}px"></i>`).join('')}</div>`;
-    } else {
-      const { broj, red } = uSlobodneRedove(r);
-      html += `<div class="zivoti__polje" style="height:${broj * RED + 4}px">${crte(sk, W - 4)}${r.map((x, i) => linija(x, red[i]! * RED, e.boja, x.p.id === o.ja)).join('')}</div>`;
-    }
-    html += '</section>';
-  }
-  o.kont.innerHTML = html;
-}
-
-/**
- * 3. Vreme teče: pero stoji desno na „sadašnjoj“ godini, a životi se ispisuju dok vreme prolazi.
- * Ko umre, njegova linija stane i odlazi ulevo; red se oslobodi za sledećeg.
- */
-export class VremeTece {
-  private redovi = new Map<string, number>();
-  private el = new Map<string, HTMLElement>();
-  private polje: HTMLElement;
-  private godina: HTMLElement;
-  private broj: HTMLElement;
-  constructor(
-    private kont: HTMLElement,
-    private epohe: Epoha[],
-    private ja?: string,
-  ) {
-    kont.innerHTML = `<div class="tok"><div class="tok__glava"><output class="tok__godina"></output><span class="tok__broj"></span></div><div class="tok__polje"></div></div>`;
-    this.polje = kont.querySelector('.tok__polje')!;
-    this.godina = kont.querySelector('.tok__godina')!;
-    this.broj = kont.querySelector('.tok__broj')!;
-  }
-  uKontejneru(k: HTMLElement) {
-    return k === this.kont && k.contains(this.polje);
-  }
-  ocisti() {
-    this.redovi.clear();
-    this.el.clear();
-    this.polje.innerHTML = '';
-  }
-  /** x0 i x1 su položaji na skali (0–1); x1 je „sada“. */
-  crtaj(lista: Pesnik[], skala: Skala, x0: number, x1: number) {
-    const W = this.polje.clientWidth;
-    const pero = W - 14;
-    const X = (g: number) => ((skala.uX(g) - x0) / (x1 - x0)) * pero;
-    const sada = skala.uGodinu(x1);
-    this.godina.textContent = String(sada);
-    const zivi = lista.filter((p) => p.od <= sada && p.do >= sada);
-    this.broj.textContent = `${zivi.length === 1 ? 'жив је' : 'живих је'} ${brojPesnika(zivi.length)}`;
-    // Pokojnik ostaje dok mu linija ne ode ulevo za petinu širine.
-    const vidi = lista.filter((p) => p.od <= sada && X(p.do) > pero * 0.8);
-    const jesu = new Set(vidi.map((p) => p.id));
-    for (const [id, e] of this.el)
-      if (!jesu.has(id)) {
-        e.remove();
-        this.el.delete(id);
-        this.redovi.delete(id);
-      }
-    const zauzeti = new Set(this.redovi.values());
-    for (const p of [...vidi].sort((q, r) => Number(r.id === this.ja) - Number(q.id === this.ja) || q.od - r.od)) {
-      if (!this.redovi.has(p.id)) {
-        let r = 0;
-        while (zauzeti.has(r)) r++;
-        zauzeti.add(r);
-        this.redovi.set(p.id, r);
-        const boja = this.epohe.find((e) => e.id === p.e)!.boja;
-        this.polje.insertAdjacentHTML('beforeend', `<a class="zivot${p.id === this.ja ? ' zivot--ja' : ''}" href="${p.href}" data-pesnik="${p.id}" title="${esc(p.ime)}, ${p.z}" style="--boja-epohe:${boja};left:0;width:100%"><span class="zivot__ime">${esc(p.k)} <small></small></span><i></i></a>`);
-        this.el.set(p.id, this.polje.lastElementChild as HTMLElement);
-      }
-      const e = this.el.get(p.id)!;
-      const l0 = Math.max(0, X(p.od));
-      const l1 = Math.min(pero, X(p.do));
-      const mrtav = p.do < sada;
-      const [ime, crta] = [e.firstElementChild as HTMLElement, e.lastElementChild as HTMLElement];
-      const small = ime.lastElementChild!;
-      const t = mrtav ? `† ${p.do}` : `${sada - p.od} год.`;
-      if (small.textContent !== t) small.textContent = t;
-      e.style.top = `${this.redovi.get(p.id)! * RED}px`;
-      e.classList.toggle('zivot--mrtav', mrtav);
-      e.classList.toggle('zivot--posle', !mrtav);
-      e.classList.toggle('zivot--pre', X(p.od) < 0);
-      crta.style.left = `${l0}px`;
-      crta.style.width = `${Math.max(3, l1 - l0)}px`;
-      ime.style.left = `${Math.max(0, Math.min(l0, W - meri(p.k, '500 17px') - 74))}px`;
-    }
-    this.polje.style.height = `${(Math.max(5, ...this.redovi.values()) + 1) * RED + 6}px`;
-  }
 }

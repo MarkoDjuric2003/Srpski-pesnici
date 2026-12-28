@@ -21,13 +21,6 @@ interface Props {
 }
 const { p, sviPesnici } = Astro.props;
 
-const trake = sviPesnici.map((x) => ({
-  id: x.id,
-  ime: x.ime,
-  od: x.rodjen.godina,
-  do: x.umro.godina,
-  boja: x.epohaPodaci.boja,
-}));
 const [svePesme, vrste, raspolozenja] = await Promise.all([
   getCollection('pesme', (e) => e.data.pesnik.id === p.id),
   getCollection('vrste'),
@@ -105,7 +98,7 @@ const nazivIzvora = (url: string) =>
 
     <section aria-labelledby="u-svom-vremenu">
       <h2 id="u-svom-vremenu" class="nadnaslov">У свом времену</h2>
-      <MiniLinija trake={trake} izabran={p.id} />
+      <MiniLinija pesnici={sviPesnici} izabran={p.id} />
     </section>
 
     <section aria-labelledby="pesme">

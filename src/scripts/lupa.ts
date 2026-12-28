@@ -6,7 +6,7 @@
 import { napraviSkalu, promeniIzbor, type Skala } from '../lib/lupa.ts';
 import { godineZivota } from '../lib/zivoti.ts';
 import { izParametara, uParametre } from '../lib/filteri.ts';
-import { brojPesnika, obeStrane, poEpohama, VremeTece, zaboraviMere, type Epoha, type Pesnik } from './zivoti.ts';
+import { brojPesnika, obeStrane, zaboraviMere, type Epoha, type PesnikKartice as Pesnik } from './zivoti.ts';
 
 /** Najkraći period koji može da se izabere. */
 const NAJMANJE = 10;
@@ -38,9 +38,7 @@ function pokreni(koren: HTMLElement) {
   /** Prozor u godinama. */
   let a = 0;
   let b = 0;
-  let nacin = Number(new URLSearchParams(location.search).get('nacin')) || 1;
   const sklonjeno = new Set<string>();
-  let tok: VremeTece | null = null;
 
   const uProzoru = () => vidljivi.filter((p) => p.od <= b && p.do >= a);
   const telefon = () => prikaz.clientWidth < 720;
@@ -48,7 +46,6 @@ function pokreni(koren: HTMLElement) {
   /* ---------- Izbor epoha ---------- */
 
   function postaviIzbor(novi: string[], od?: number | null, doG?: number | null) {
-    stani();
     izbor = novi;
     vidljivi = izbor.length ? pesnici.filter((p) => izbor.includes(p.e)) : pesnici;
     skala = napraviSkalu(godineZivota(vidljivi), { prag: 20, rub: 2, prekid: telefon() ? 0.09 : 0.06 });
@@ -60,14 +57,6 @@ function pokreni(koren: HTMLElement) {
       c.classList.toggle('sklonjena', izbor.length > 0 && !ukljucen);
     }
     $('[data-sve]').setAttribute('aria-pressed', String(izbor.length === 0));
-    if (nacin === 3 && od == null) {
-      // Kreće se od trenutka kad već ima dosta živih, sa oko 60 godina iza pera.
-      const raspon = 60 / (skala.max - skala.min);
-      const kraj = izbor.length ? Math.max(raspon, 0.25) : skala.uX(1850);
-      b = skala.uGodinu(Math.min(1, kraj));
-      a = skala.uGodinu(Math.max(0, kraj - raspon));
-    }
-    tok?.ocisti();
     nacrtajTraku();
     osvezi();
   }
@@ -124,16 +113,8 @@ function pokreni(koren: HTMLElement) {
 
     const lista = uProzoru();
     $('.lupa__stanje').textContent = `Живели између ${a}. и ${b}. године: ${brojPesnika(lista.length)}`;
-    if (!lista.length) {
-      tok = null;
-      prikaz.innerHTML = '<p class="lupa__prazno">У овом периоду на сајту нема песника. Прошири прозор.</p>';
-    } else if (nacin === 3) {
-      if (!tok || !tok.uKontejneru(prikaz)) tok = new VremeTece(prikaz, epohe);
-      tok.crtaj(vidljivi, skala, fx?.[0] ?? skala.uX(a), fx?.[1] ?? skala.uX(b));
-    } else {
-      tok = null;
-      (nacin === 1 ? obeStrane : poEpohama)({ kont: prikaz, lista, epohe, a, b, sklonjeno });
-    }
+    if (lista.length) obeStrane({ kont: prikaz, lista, epohe, a, b, sklonjeno });
+    else prikaz.innerHTML = '<p class="lupa__prazno">У овом периоду на сајту нема песника. Прошири прозор.</p>';
 
     const upit = uParametre({ epoha: izbor, od: ceo ? null : a, do: ceo ? null : b });
     for (const v of veze) v.href = baza + v.dataset.veza! + upit;
@@ -143,50 +124,6 @@ function pokreni(koren: HTMLElement) {
   let cekaUrl = 0;
 
   const boja = (p: Pesnik) => poId.get(p.e)!.boja;
-
-  /* ---------- Vreme teče ---------- */
-
-  /** Tačan položaj prozora dok vreme teče (godine su cele, pa bi inače skakutalo). */
-  let fx: [number, number] | null = null;
-  let ide = 0;
-  const pusti = $<HTMLButtonElement>('[data-pusti]');
-  function stani() {
-    cancelAnimationFrame(ide);
-    ide = 0;
-    pusti.textContent = '▶ Пусти време';
-  }
-  function kreni() {
-    const s = skala.uX(b) - skala.uX(a);
-    let x = b >= skala.max ? Math.max(s, 0.02) : skala.uX(b);
-    let t0 = performance.now();
-    // Oko 5 godina u sekundi.
-    const brzina = 5 / (skala.max - skala.min);
-    pusti.textContent = '❚❚ Заустави';
-    const korak = (t: number) => {
-      x = Math.min(1, x + ((t - t0) / 1000) * brzina);
-      t0 = t;
-      fx = [x - s, x];
-      a = skala.uGodinu(Math.max(0, x - s));
-      b = skala.uGodinu(x);
-      osvezi();
-      fx = null;
-      if (x < 1) ide = requestAnimationFrame(korak);
-      else stani();
-    };
-    ide = requestAnimationFrame(korak);
-  }
-  pusti.addEventListener('click', () => (ide ? stani() : kreni()));
-
-  function postaviNacin(n: number) {
-    stani();
-    nacin = n;
-    tok = null;
-    for (const d of koren.querySelectorAll<HTMLElement>('[data-nacin]')) d.setAttribute('aria-pressed', String(Number(d.dataset.nacin) === n));
-    koren.dataset.prikaz = String(n);
-    postaviIzbor(izbor);
-    koren.dispatchEvent(new CustomEvent('nacin', { detail: n }));
-  }
-  for (const d of koren.querySelectorAll<HTMLElement>('[data-nacin]')) d.addEventListener('click', () => postaviNacin(Number(d.dataset.nacin)));
 
   /* ---------- Upravljanje ---------- */
 
@@ -215,7 +152,6 @@ function pokreni(koren: HTMLElement) {
       if (e.button) return;
       el.setPointerCapture(e.pointerId);
       x = e.clientX;
-      stani();
       korak = pocni();
     });
     el.addEventListener('pointermove', (e) => korak?.((e.clientX - x) / traka.clientWidth));
@@ -247,7 +183,6 @@ function pokreni(koren: HTMLElement) {
     const meta = e.target as Element;
     const pomak = meta.closest<HTMLElement>('[data-pomak]')?.dataset.pomak;
     if (pomak) {
-      stani();
       const [x0, x1] = [skala.uX(a), skala.uX(b)];
       const s = x1 - x0;
       if (pomak === 'blize') naPolozaj(x0 + s * 0.2, x1 - s * 0.2);
@@ -283,11 +218,7 @@ function pokreni(koren: HTMLElement) {
   });
 
   koren.classList.add('spremna');
-  if (pocetno.od === null && pocetno.do === null) postaviNacin(nacin);
-  else {
-    koren.dataset.prikaz = String(nacin);
-    postaviIzbor(izbor, pocetno.od, pocetno.do);
-  }
+  postaviIzbor(izbor, pocetno.od, pocetno.do);
   document.fonts?.ready.then(() => {
     zaboraviMere();
     osvezi();
