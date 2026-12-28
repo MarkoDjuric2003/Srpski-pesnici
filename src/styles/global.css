@@ -251,6 +251,10 @@ select {
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+  /* Karta meri natpise čim ih postavi; i najkraći prelaz bi joj vratio staro mesto, pa bi se natpisi preklopili. */
+  .leaflet-container * {
+    transition-property: none !important;
+  }
 }
 
 /* ---------- Akvarel mrlja (iza naslova strane i drugde) ---------- */

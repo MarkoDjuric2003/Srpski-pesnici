@@ -532,25 +532,26 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
       flex-direction: column-reverse;
     }
     .mapa__dno {
-      flex-wrap: nowrap;
-      overflow-x: auto;
-      margin: 0 -1rem;
-      padding: 0 1rem 0.6rem;
-      scrollbar-width: none;
+      padding: 0 0 0.6rem;
     }
     .mapa__dno .nadnaslov {
       display: none;
     }
+    /* Svih sedam epoha se vidi odjednom, u dva reda (3 + 4). */
     .epohe {
-      flex-wrap: nowrap;
+      flex: 1;
+      gap: 0.15rem 0.3rem;
     }
     .epoha-cip {
+      flex: 1 1 auto;
+      padding: 0 0.35rem;
+      font-size: clamp(1.05rem, 4.75vw, 1.35rem);
       white-space: nowrap;
     }
     .mapa__okvir {
       /* Karta staje tačno iznad donje trake, a njeni slojevi ostaju ispod nje. */
       isolation: isolate;
-      height: calc(100dvh - 18.2rem - var(--visina-trake) - env(safe-area-inset-bottom));
+      height: calc(100dvh - 21rem - var(--visina-trake) - env(safe-area-inset-bottom));
       min-height: 340px;
     }
     .mesto-kartica {
