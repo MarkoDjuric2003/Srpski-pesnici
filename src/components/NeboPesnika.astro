@@ -14,62 +14,72 @@ import NeboTelefon from './NeboTelefon.astro';
 const kp = await klijentPodaci();
 const svePesme = (await getCollection('pesme')).filter((e) => !e.data.bez_teksta).sort((a, b) => kljucPesme(a).localeCompare(kljucPesme(b)));
 
-const SIRINA = 1200;
-const VISINA = 560;
+const SIRINA = 1440;
+const VISINA = 810;
 const brojPesama = new Map<string, number>();
 for (const s of kp.pesme) brojPesama.set(s.p, (brojPesama.get(s.p) ?? 0) + 1);
 const epohaPo = new Map(kp.epohe.map((e) => [e.id, e]));
 
-// Raspored: svaka epoha dobija svoj deo neba (sleva nadesno kroz vreme), širok prema broju pesnika,
-// sa razmakom između epoha. Unutar dela zvezde se raziđu da ne budu zbijene.
-const MARGINA = 40;
-const RAZMAK = 34;
-const VRH = 46;
-const DNO = VISINA - 36;
-const deloviEpoha = new Map<string, { od: number; do: number }>();
+// Raspored: svaka epoha dobija svoj deo neba (sleva nadesno kroz vreme). Širina prati broj pesnika i
+// raspoloživu visinu, da razmak između zvezda bude svuda sličan; levo gore je mesto za naslov.
+const MARGINA = 62;
+const RAZMAK = 92;
+const brojU = (id: string) => kp.pesnici.filter((p) => p.e === id).length;
+/** Veličina zvezde prati broj pesama. */
+const poluprecnik = (id: string) => 1.7 + Math.min(9, Math.sqrt(brojPesama.get(id) ?? 0) * 0.95);
+const deloviEpoha = new Map<string, { od: number; do: number; vrh: number; dno: number }>();
 {
-  const tezine = kp.epohe.map((e) => Math.max(2.2, Math.sqrt(kp.pesnici.filter((p) => p.e === e.id).length) * 2));
+  const dno = VISINA - 78;
+  const vrh = (i: number) => (i < 4 ? 262 : 100);
+  const tezine = kp.epohe.map((e, i) => Math.max(5, brojU(e.id)) ** 0.8 / (dno - vrh(i)));
   const ukupno = tezine.reduce((a, b) => a + b, 0);
   const slobodno = SIRINA - 2 * MARGINA - RAZMAK * (kp.epohe.length - 1);
   let x = MARGINA;
   kp.epohe.forEach((e, i) => {
     const w = (tezine[i] / ukupno) * slobodno;
-    deloviEpoha.set(e.id, { od: x, do: x + w });
+    deloviEpoha.set(e.id, { od: x, do: x + w, vrh: vrh(i), dno });
     x += w + RAZMAK;
   });
 }
+
 const polozaj = new Map<string, { x: number; y: number }>();
 for (const e of kp.epohe) {
   const deo = deloviEpoha.get(e.id)!;
+  const [cx, cy, a, b] = [(deo.od + deo.do) / 2, (deo.vrh + deo.dno) / 2, (deo.do - deo.od) / 2, (deo.dno - deo.vrh) / 2];
   const ps = kp.pesnici.filter((p) => p.e === e.id).sort((a, b) => a.od - b.od || a.id.localeCompare(b.id));
   const t = ps.map((p, i) => {
     const h = hes(p.id);
-    return {
-      id: p.id,
-      x: deo.od + ((i + 0.5) / ps.length) * (deo.do - deo.od),
-      y: VRH + 20 + ((h >>> 4) % 1000) / 1000 * (DNO - VRH - 40),
-    };
+    return { id: p.id, r: poluprecnik(p.id), x: deo.od + ((i + 0.5) / ps.length) * 2 * a, y: cy + (((h >>> 4) % 1000) / 500 - 1) * b * 0.9 };
   });
-  // Blago razmicanje: zvezde koje su bliže od 46 se odguruju, ali ostaju u delu svoje epohe.
-  for (let k = 0; k < 80; k++) {
-    for (const a of t)
-      for (const b of t) {
-        if (a === b) continue;
-        const dx = a.x - b.x;
-        const dy = a.y - b.y;
-        const d = Math.hypot(dx, dy) || 1;
-        if (d < 46) {
-          const f = (46 - d) / 2 / d;
-          a.x += dx * f * 0.5;
-          a.y += dy * f;
-        }
+  // Zvezde se odguruju dok ne popune svoj deo; malo zvezda ostaje na okupu.
+  const cilj = Math.min(105, Math.sqrt((4 * a * b) / ps.length) * 1.04);
+  for (let k = 0; k < 500; k++) {
+    for (let i = 0; i < t.length; i++)
+      for (let j = i + 1; j < t.length; j++) {
+        const [p, q] = [t[i], t[j]];
+        const dx = p.x - q.x || 0.1;
+        const dy = p.y - q.y || 0.1;
+        const d = Math.hypot(dx, dy);
+        // Velike zvezde traže više mesta oko sebe.
+        const treba = cilj * 0.9 + (p.r + q.r) * 0.9;
+        if (d >= treba) continue;
+        const f = ((treba - d) / d) * 0.25;
+        p.x += dx * f;
+        q.x -= dx * f;
+        p.y += dy * f;
+        q.y -= dy * f;
       }
-    for (const a of t) {
-      a.x = Math.max(deo.od + 10, Math.min(deo.do - 10, a.x));
-      a.y = Math.max(VRH, Math.min(DNO, a.y));
+    // Zaobljen rub, da epoha ne izgleda kao kutija.
+    for (const p of t) {
+      const [ux, uy] = [(p.x - cx) / a, (p.y - cy) / b];
+      const m = (Math.abs(ux) ** 3.2 + Math.abs(uy) ** 3.2) ** (1 / 3.2);
+      if (m > 1) {
+        p.x = cx + (ux / m) * a;
+        p.y = cy + (uy / m) * b;
+      }
     }
   }
-  for (const a of t) polozaj.set(a.id, { x: a.x, y: a.y });
+  for (const p of t) polozaj.set(p.id, { x: p.x, y: p.y });
 }
 
 const zvezde = kp.pesnici.map((p) => {
@@ -82,7 +92,7 @@ const zvezde = kp.pesnici.map((p) => {
     p,
     x: Math.round(x),
     y: Math.round(y),
-    r: 4 + Math.min(n, 6) * 0.9,
+    r: poluprecnik(p.id),
     boja: epohaPo.get(p.e)?.boja ?? '#c4a04e',
     epoha: epohaPo.get(p.e)?.naziv ?? '',
     n,
@@ -99,13 +109,11 @@ const sazvezdja = kp.epohe.map((e, ei) => {
   const cx = z.reduce((a, s) => a + s.x, 0) / Math.max(z.length, 1);
   const cy = z.reduce((a, s) => a + s.y, 0) / Math.max(z.length, 1);
   const minY = Math.min(...z.map((s) => s.y));
-  const maxY = Math.max(...z.map((s) => s.y));
-  // Naziv sazvežđa naizmenično iznad i ispod, da se susedni ne preklope.
-  const natpisY = ei % 2 ? Math.min(VISINA - 6, maxY + 40) : Math.max(24, minY - 28);
+  const natpisY = minY - 34;
   return { e, z, cx: Math.round(cx), cy: Math.round(cy), natpisY, sirina: Math.max(...z.map((s) => s.x)) - Math.min(...z.map((s) => s.x)) };
 });
 // Sitne pozadinske zvezde, uvek iste.
-const prasina = Array.from({ length: 90 }, (_, i) => {
+const prasina = Array.from({ length: 130 }, (_, i) => {
   const h = hes('z' + i);
   return { x: h % SIRINA, y: (h >>> 11) % VISINA, r: 0.6 + ((h >>> 3) % 10) / 10, o: 0.25 + ((h >>> 7) % 50) / 100 };
 });
@@ -122,14 +130,14 @@ const prasina = Array.from({ length: 90 }, (_, i) => {
   <NeboTelefon epohe={kp.epohe} zvezde={zvezde} />
 
   <div class="nebo__skrol">
-  <svg class="nebo__platno" viewBox={`0 0 ${SIRINA} ${VISINA}`} preserveAspectRatio="xMidYMid meet" role="group" aria-label="Песници као звезде, по епохама">
+  <svg class="nebo__platno" viewBox={`0 0 ${SIRINA} ${VISINA}`} preserveAspectRatio="xMidYMax meet" role="group" aria-label="Песници као звезде, по епохама">
     <g class="nebo__prasina" aria-hidden="true">
       {prasina.map((z) => <circle cx={z.x} cy={z.y} r={z.r} style={`opacity: ${z.o}`} />)}
     </g>
     <g class="nebo__boje" aria-hidden="true">
       {sazvezdja.map((s) => (
           <g class="nebo__oblak" data-epoha={s.e.id} filter="url(#akvarel)" style={`fill: ${s.e.boja}`}>
-            {s.z.map((t) => <circle cx={t.x} cy={t.y} r="52" />)}
+            {s.z.map((t) => <circle cx={t.x} cy={t.y} r="42" />)}
           </g>
         ))}
     </g>
@@ -181,7 +189,7 @@ const prasina = Array.from({ length: 90 }, (_, i) => {
     /* Preko cele širine prozora, i kad je sadržaj uži. */
     width: 100vw;
     margin: -2rem calc(50% - 50vw) 2.5rem;
-    min-height: min(82vh, 760px);
+    min-height: min(90vh, 56.25vw, 900px);
     display: grid;
     overflow: hidden;
     color: #f4ead2;
@@ -253,7 +261,6 @@ const prasina = Array.from({ length: 90 }, (_, i) => {
     width: 100%;
     height: 100%;
     max-width: none;
-    padding: 12.5rem 2rem 3rem;
   }
   .nebo__prasina circle {
     fill: #f4e6c4;
