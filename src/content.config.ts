@@ -121,7 +121,7 @@ const pesme = defineCollection({
     napomena: z.string().optional(),
     /** Pismo teksta na sajtu: „lat“ samo ako tekst na sajtu nije ćirilicom (trenutno nijedna). */
     pismo: z.enum(['cir', 'lat']).default('cir'),
-    /** Pesma objavljena 1929. ili kasnije: na sajtu bez celog teksta, samo kartica i veza ka izvoru. */
+    /** Autor je još zaštićen (nije prošlo 70 godina od smrti): bez teksta, samo kartica i veza ka izvoru. */
     bez_teksta: z.boolean().default(false),
   }),
 });
