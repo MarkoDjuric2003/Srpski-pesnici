@@ -14,11 +14,15 @@ const DVOSLOVI = { lj: 'љ', nj: 'њ', dž: 'џ' };
 /** Počeci reči u kojima su n+j, l+j ili d+ž dva glasa. */
 const IZUZECI = /^(nadž|podž|odž|injek|konjug|konjunk|tanjug)/i;
 
+/** Provereni izuzeci: ovde je d+ž (pod + žižati). */
+const RAZDVOJENO = { podžižu: 'поджижу' };
+
 const veliko = (c) => c !== c.toLowerCase();
 
 function rec(r) {
   // Rimski broj (XXI) ostaje; samo „I“ je veznik.
   if (/^[IVXLC]{2,}$/.test(r)) return r;
+  if (RAZDVOJENO[r]) return RAZDVOJENO[r];
   if (IZUZECI.test(r)) throw new Error(`„${r}“: proveriti da li je dvoslov jedno slovo`);
   let izlaz = '';
   for (let i = 0; i < r.length; i++) {

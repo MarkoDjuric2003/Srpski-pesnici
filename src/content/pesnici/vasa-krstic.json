@@ -1,0 +1,24 @@
+{
+  "id": "vasa-krstic",
+  "ime": "Васа Крстић",
+  "prezime_za_sortiranje": "Крстић",
+  "rodjen": {
+    "godina": 1849,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1910,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "sremska-mitrovica",
+  "mesto_smrti": "beograd",
+  "epoha": "realizam",
+  "biografija": "Српски књижевник, хумориста и преводилац. Рођен је у Сремској Митровици, а умро је у Београду.",
+  "portret": null,
+  "wikidata": "Q28360704",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q28360704",
+    "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B0_%D0%9A%D1%80%D1%81%D1%82%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%92%D0%B0%D1%81%D0%B0_%D0%9A%D1%80%D1%81%D1%82%D0%B8%D1%9B"
+  ]
+}

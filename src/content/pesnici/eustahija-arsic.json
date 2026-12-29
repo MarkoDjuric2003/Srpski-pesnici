@@ -1,0 +1,24 @@
+{
+  "id": "eustahija-arsic",
+  "ime": "Еустахија Арсић",
+  "prezime_za_sortiranje": "Арсић",
+  "rodjen": {
+    "godina": 1776,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1843,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "irig",
+  "mesto_smrti": "arad",
+  "epoha": "klasicizam",
+  "biografija": "Српска књижевница и добротворка, рођена у Иригу. Живела је и умрла у Араду, а позната је и као Евстахија Арсић.",
+  "portret": null,
+  "wikidata": "Q993414",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q993414",
+    "https://sr.wikipedia.org/wiki/%D0%95%D0%B2%D1%81%D1%82%D0%B0%D1%85%D0%B8%D1%98%D0%B0_%D0%90%D1%80%D1%81%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%95%D1%83%D1%81%D1%82%D0%B0%D1%85%D0%B8%D1%98%D0%B0_%D0%90%D1%80%D1%81%D0%B8%D1%9B"
+  ]
+}

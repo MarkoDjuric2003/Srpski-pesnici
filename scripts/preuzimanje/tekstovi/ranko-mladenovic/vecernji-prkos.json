@@ -1,0 +1,19 @@
+{
+  "pesnik": "ranko-mladenovic",
+  "id": "vecernji-prkos",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Вечерњи пркос",
+  "revid": 147108,
+  "url": "https://sr.wikisource.org/wiki/%D0%92%D0%B5%D1%87%D0%B5%D1%80%D1%9A%D0%B8_%D0%BF%D1%80%D0%BA%D0%BE%D1%81",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%87%D0%B5%D1%80%D1%9A%D0%B8_%D0%BF%D1%80%D0%BA%D0%BE%D1%81&oldid=147108",
+  "preuzeto": "2026-12-29",
+  "izvor_teksta": "poem",
+  "stihova": 20,
+  "godine": [
+    1928,
+    1943
+  ],
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

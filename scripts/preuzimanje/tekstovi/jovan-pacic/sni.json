@@ -1,0 +1,19 @@
+{
+  "pesnik": "jovan-pacic",
+  "id": "sni",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Сни",
+  "revid": 115079,
+  "url": "https://sr.wikisource.org/wiki/%D0%A1%D0%BD%D0%B8",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BD%D0%B8&oldid=115079",
+  "preuzeto": "2026-12-29",
+  "izvor_teksta": "poem",
+  "stihova": 44,
+  "godine": [
+    1964,
+    1849
+  ],
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

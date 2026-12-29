@@ -1,0 +1,24 @@
+{
+  "id": "aleksandar-v-popovic",
+  "ime": "Александар В. Поповић",
+  "prezime_za_sortiranje": "Поповић",
+  "rodjen": {
+    "godina": 1847,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1877,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "becej",
+  "mesto_smrti": "novi-sad",
+  "epoha": "romantizam",
+  "biografija": "Српски геолог, песник и преводилац, звани и Шандор. Међу првима је истраживао и описао Фрушку гору и писао гимназијске уџбенике на српском језику.",
+  "portret": null,
+  "wikidata": "Q4714854",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q4714854",
+    "https://sr.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D0%B0%D1%80-%D0%A8%D0%B0%D0%BD%D0%B4%D0%BE%D1%80_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D0%B0%D1%80_%D0%92._%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

@@ -1002,41 +1002,6 @@
   "obrazlozenje": "Песник у природи тражи Бога („Има л’ каква паметара да нам каже где је Бог?”), а одговара му „Бога глас”; религиозна песма са мисаоним питањима и тајанственим крајем."
  },
  {
-  "pesnik": "mita-popovic",
-  "id": "nebo",
-  "naslov": "Небо",
-  "godina": null,
-  "rod": "lirska",
-  "glavna_vrsta": "misaona",
-  "sporedne_vrste": [],
-  "teme": [
-   "priroda-i-godisnja-doba",
-   "drustvo-i-vlast"
-  ],
-  "raspolozenja": [
-   "ironicno",
-   "vedro"
-  ],
-  "obrazlozenje": "Хвала плавом небу завршава се поуком да ономе ко седи „подвитих руку” ни небо не даје оброк: мисаона песма са ироничном поентом."
- },
- {
-  "pesnik": "mita-popovic",
-  "id": "pod-lipom",
-  "naslov": "Под липом",
-  "godina": null,
-  "rod": "lirska",
-  "glavna_vrsta": "ljubavna",
-  "sporedne_vrste": [],
-  "teme": [
-   "ljubav",
-   "priroda-i-godisnja-doba"
-  ],
-  "raspolozenja": [
-   "setno"
-  ],
-  "obrazlozenje": "Под липом где је седела драга ни сунце није могло да јој пољуби лице, као ни песник, јер увек наиђе на „чуваре пакосне”: сетна љубавна песма."
- },
- {
   "pesnik": "milan-kujundzic-aberdar",
   "id": "prvoj-zeni",
   "naslov": "Првој жени",

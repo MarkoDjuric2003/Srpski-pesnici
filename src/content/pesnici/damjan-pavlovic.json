@@ -1,0 +1,24 @@
+{
+  "id": "damjan-pavlovic",
+  "ime": "Дамјан Павловић",
+  "prezime_za_sortiranje": "Павловић",
+  "rodjen": {
+    "godina": 1840,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1866,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "novi-sad",
+  "mesto_smrti": "beograd",
+  "epoha": "romantizam",
+  "biografija": "Српски инжењер, књижевник, преводилац и позоришни критичар. Рођен је у Новом Саду, а умро је у Београду у двадесет шестој години.",
+  "portret": null,
+  "wikidata": "Q61131682",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q61131682",
+    "https://sr.wikipedia.org/wiki/%D0%94%D0%B0%D0%BC%D1%98%D0%B0%D0%BD_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D0%B0%D0%BC%D1%98%D0%B0%D0%BD_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

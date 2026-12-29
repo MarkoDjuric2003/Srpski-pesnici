@@ -1,0 +1,23 @@
+{
+  "id": "jovan-dosenovic",
+  "ime": "Јован Дошеновић",
+  "prezime_za_sortiranje": "Дошеновић",
+  "rodjen": {
+    "godina": 1781,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1813,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "pocitelj",
+  "mesto_smrti": "budim",
+  "epoha": "klasicizam",
+  "biografija": "Српски филозоф, песник и преводилац, рођен у Почитељу у Лици. Један је од првих српских књижевних естетичара.",
+  "portret": null,
+  "wikidata": "Q368697",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q368697",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%94%D0%BE%D1%88%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

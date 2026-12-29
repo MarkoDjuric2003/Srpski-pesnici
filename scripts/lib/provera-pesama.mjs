@@ -1,7 +1,7 @@
 /**
  * Provera pesama (poziva je scripts/proveri.mjs čim postoji bar jedna pesma).
  * Pravila iz specifikacije: teme 1–3 (odluka autora 14. 12. 2026; ranije 1–5), raspoloženja 1–2, sporedne vrste ≤ 2, vrsta pripada rodu,
- * samo lirske i lirsko-epske pesme, svaka pesma ima izvor, svaki pesnik ima bar 3 pesme (1–2 = upozorenje).
+ * samo lirske i lirsko-epske pesme, svaka pesma ima izvor. Broj pesama po pesniku nije ograničen (odluka autora 29. 12. 2026).
  */
 import { readFileSync } from 'node:fs';
 import { relative, basename, dirname } from 'node:path';
@@ -69,8 +69,6 @@ export function proveriPesme(k) {
 
   for (const [pesnik, n] of poPesniku) {
     if (n === 0) upozori(`песник ${pesnik}: нема ниједне песме`);
-    else if (n < 3) upozori(`песник ${pesnik}: ${n} ${n === 1 ? 'песма' : 'песме'} (тражено бар 3)`);
-    else if (n > 5) upozori(`песник ${pesnik}: ${n} песама (тражено 3–5)`);
   }
   console.log(`Песме: ${pesme.length} (предлога: ${predloga}).`);
 }

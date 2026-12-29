@@ -1,0 +1,1945 @@
+[
+ {
+  "pesnik": "zaharije-orfelin",
+  "id": "sjetovanije",
+  "naslov": "Сјетованије",
+  "godina": 1764,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "socijalna"
+  ],
+  "teme": [
+   "mladost-i-veselje",
+   "drustvo-i-vlast",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "ironicno"
+  ],
+  "obrazlozenje": "Учен младић не налази место у свету који цени само богатство."
+ },
+ {
+  "pesnik": "jovan-dosenovic",
+  "id": "moj-prolaz",
+  "naslov": "Мој пролаз",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "ljubavna"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Песник бежи од градских сплетки у свет песме и љубави."
+ },
+ {
+  "pesnik": "jovan-dosenovic",
+  "id": "moje-pokajanije-ili-zapocetak-novoga-pjenija",
+  "naslov": "Моје покајаније или Започетак новога пјенија",
+  "godina": 1809,
+  "priblizno": true,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Разговор са Музом, која песника позива да пева свом роду."
+ },
+ {
+  "pesnik": "eustahija-arsic",
+  "id": "pjesn-pozivanija",
+  "naslov": "Пјесн позиванија",
+  "godina": 1814,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "vedro"
+  ],
+  "obrazlozenje": "Похвала Урошу Несторовићу, добротвору српских школа."
+ },
+ {
+  "pesnik": "eustahija-arsic",
+  "id": "pesn",
+  "naslov": "Песн",
+  "godina": 1814,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Захвалност Богу за сунце, пролеће и плодове земље."
+ },
+ {
+  "pesnik": "eustahija-arsic",
+  "id": "ljeto",
+  "naslov": "Љето",
+  "godina": 1816,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "mladost-i-veselje"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Лето долази у сјају, а песникиња пева младима."
+ },
+ {
+  "pesnik": "eustahija-arsic",
+  "id": "jesen",
+  "naslov": "Јесен",
+  "godina": 1816,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Јесен доноси плодове и награђује оне који је посматрају."
+ },
+ {
+  "pesnik": "eustahija-arsic",
+  "id": "zima",
+  "naslov": "Зима",
+  "godina": 1816,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Зима у природи и зима живота песникиње."
+ },
+ {
+  "pesnik": "sava-mrkalj",
+  "id": "madrigal-za-novu-godinu",
+  "naslov": "Мадригал за нову годину",
+  "godina": 1829,
+  "priblizno": true,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Новогодишња жеља упућена песнику и његовој Вили."
+ },
+ {
+  "pesnik": "milovan-vidakovic",
+  "id": "vidim-nebo-otvoreno",
+  "naslov": "Видим небо отворено",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "noc-san-i-secanje",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Сан о небу које се отвара и цркви која силази на земљу."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "pri-podnoseniju-stihova-djevojci-hloji",
+  "naslov": "При подношенију стихова дјевојци Хлоји",
+  "godina": 1815,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Стихови се шаљу девојци уз молбу да их отпева уз клавир."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "pri-podnoseniju-pjesana-dvjema-djevojkama",
+  "naslov": "При подношенију пјесана двјема дјевојкама",
+  "godina": 1815,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "vedro"
+  ],
+  "obrazlozenje": "Мали дар у песмама двема девојкама."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "andreju-volnomu",
+  "naslov": "Андреју Волному",
+  "godina": 1809,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Одбрана српског језика као способног за класичан стих."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "prijateljem",
+  "naslov": "Пријатељем",
+  "godina": 1811,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "О песницима који славе врлину и о дружењу без богатства."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "utjesenije-moje",
+  "naslov": "Утјешеније моје",
+  "godina": 1811,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Песник, остављен сам у манастиру, теши се лиром."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "ljubiteljima-serpske-lire",
+  "naslov": "Љубитељима серпске лире",
+  "godina": 1819,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Одговор онима који траже да пева на српском језику."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "vezilicu",
+  "naslov": "Везиличу",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Похвала Алексију Везилићу, певцу спокојног живота."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "k-lire-mojej",
+  "naslov": "К лире мојеј",
+  "godina": 1820,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Лира као сапутница и завет да се чувају језик, вера и име."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "oda",
+  "naslov": "Ода",
+  "godina": 1821,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Мала ода лири која се спрема за песму."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "pesma",
+  "naslov": "Песма",
+  "godina": 1826,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Песма о српском језику и песми која диже род."
+ },
+ {
+  "pesnik": "lukijan-musicki",
+  "id": "natpis-o-ljudskom-rodu",
+  "naslov": "Натпис о људском роду",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Школској младежи: свет је море, а историја најбољи сапутник."
+ },
+ {
+  "pesnik": "pavle-solaric",
+  "id": "pesna-o-gozbi-1807",
+  "naslov": "Песна о гозби 1807",
+  "godina": 1807,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Време као Сатурн прождире све што је створило."
+ },
+ {
+  "pesnik": "jovan-hadzic",
+  "id": "mome-duhu",
+  "naslov": "Моме духу",
+  "godina": 1821,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "mladost-i-veselje"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Подстицај сопственом духу да пева док траје младост."
+ },
+ {
+  "pesnik": "jovan-hadzic",
+  "id": "srpskom-poeti",
+  "naslov": "Српском поети",
+  "godina": 1823,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Похвала Лукијану Мушицком и недоумица о класичном стиху."
+ },
+ {
+  "pesnik": "jovan-hadzic",
+  "id": "moja-muza",
+  "naslov": "Моја муза",
+  "godina": 1838,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "setno"
+  ],
+  "obrazlozenje": "Муза теши уморног песника и доноси му ружу."
+ },
+ {
+  "pesnik": "jovan-hadzic",
+  "id": "opet-moja-muza",
+  "naslov": "Опет моја муза",
+  "godina": 1839,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "У свету се боре добро и зло, али ће песма победити."
+ },
+ {
+  "pesnik": "jovan-hadzic",
+  "id": "zora-i-poezija",
+  "naslov": "Зора и поезија",
+  "godina": 1852,
+  "priblizno": true,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "basna"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "vedro",
+   "svecano"
+  ],
+  "obrazlozenje": "Зора и Поезија се надмећу, а Зевс пресуђује да су обе лепе."
+ },
+ {
+  "pesnik": "nikola-borojevic",
+  "id": "glas-rodoljupca",
+  "naslov": "Глас родољупца",
+  "godina": 1840,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Позив да се српска песма и језик негују сложно."
+ },
+ {
+  "pesnik": "nikola-borojevic",
+  "id": "sjeni-musickoga",
+  "naslov": "Сјени Мушицкога",
+  "godina": 1841,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Похвала песнику Лукијану Мушицком после смрти."
+ },
+ {
+  "pesnik": "nikola-borojevic",
+  "id": "bolesni-krilas",
+  "naslov": "Болесни крилаш",
+  "godina": 1858,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "satiricna",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Шала о песнику коме је Пегаз остао без снаге."
+ },
+ {
+  "pesnik": "vasilije-subotic",
+  "id": "melpomeni",
+  "naslov": "Мелпомени",
+  "godina": 1839,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Похвала музи која спутаног изводи на светлост."
+ },
+ {
+  "pesnik": "vasilije-subotic",
+  "id": "stihotvorstvo",
+  "naslov": "Стихотворство",
+  "godina": 1844,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Поезија чува јунаке и богове од заборава."
+ },
+ {
+  "pesnik": "vasilije-subotic",
+  "id": "poeziji",
+  "naslov": "Поезији",
+  "godina": 1847,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Поезија као небески дар који песника диже изнад света."
+ },
+ {
+  "pesnik": "vasilije-subotic",
+  "id": "cas-smrti",
+  "naslov": "Час смрти",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Последњи тренуци умирућег."
+ },
+ {
+  "pesnik": "vasilije-subotic",
+  "id": "severni-putnik-k-antiki",
+  "naslov": "Северни путник к Антики",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Путник са севера пред лепотом античке Грчке."
+ },
+ {
+  "pesnik": "vasilije-subotic",
+  "id": "besmertije",
+  "naslov": "Бесмертије",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "smrt-i-prolaznost",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "svecano"
+  ],
+  "obrazlozenje": "Размишљање о бесмртности душе."
+ },
+ {
+  "pesnik": "nikanor-grujic",
+  "id": "usamljeni-pjevac",
+  "naslov": "Усамљени пјевац",
+  "godina": 1841,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Усамљеном песнику остаје верност Музе."
+ },
+ {
+  "pesnik": "nikanor-grujic",
+  "id": "ocajanje",
+  "naslov": "Очајање",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Слика потпуног очаја и пада душе у таму."
+ },
+ {
+  "pesnik": "nikanor-grujic",
+  "id": "muza-pri-pozaru",
+  "naslov": "Муза при пожару",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Док град гори, Муза учи да су само духовна добра трајна."
+ },
+ {
+  "pesnik": "nikanor-grujic",
+  "id": "nasoj-staroj-smokovnici",
+  "naslov": "Нашој старој смоковници",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "otadzbina-i-istorija",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Стара смоква без плода као слика посрнуле величине."
+ },
+ {
+  "pesnik": "djordje-maletic",
+  "id": "pevcu",
+  "naslov": "Певцу",
+  "godina": 1841,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "ironicno",
+   "svecano"
+  ],
+  "obrazlozenje": "Савети песнику да пре певања просвети ум."
+ },
+ {
+  "pesnik": "djordje-maletic",
+  "id": "prirodnoj-prestupnici",
+  "naslov": "Природној преступници",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "mladost-i-veselje"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Прекор лепотици која је гордо одбила љубав."
+ },
+ {
+  "pesnik": "svetozar-vujic",
+  "id": "melanholija",
+  "naslov": "Меланхолија",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Душа као пуста башта у којој расте само туга."
+ },
+ {
+  "pesnik": "ognjeslav-utjesenovic",
+  "id": "sretno-cvijece",
+  "naslov": "Сретно цвијеће",
+  "godina": 1871,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Цвеће пуштено низ воду носи жељу за срећом."
+ },
+ {
+  "pesnik": "ognjeslav-utjesenovic",
+  "id": "namjena",
+  "naslov": "Намјена",
+  "godina": 1871,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Вила дарује песме својој посестрими."
+ },
+ {
+  "pesnik": "ognjeslav-utjesenovic",
+  "id": "vile-i-umjetnici",
+  "naslov": "Виле и умјетници",
+  "godina": 1871,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Виле су учитељице свих уметника."
+ },
+ {
+  "pesnik": "ognjeslav-utjesenovic",
+  "id": "mac-i-lira",
+  "naslov": "Мач и лира",
+  "godina": 1871,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Сабља и лира се надмећу чија је слава већа."
+ },
+ {
+  "pesnik": "ognjeslav-utjesenovic",
+  "id": "poputnica-sroku",
+  "naslov": "Попутница сроку",
+  "godina": 1871,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "satiricna"
+  ],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "ironicno",
+   "vedro"
+  ],
+  "obrazlozenje": "Шаљиво опраштање од риме."
+ },
+ {
+  "pesnik": "ognjeslav-utjesenovic",
+  "id": "zlotvorima-pjesnikovijem",
+  "naslov": "Злотворима пјесниковијем",
+  "godina": 1871,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "satiricna"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "buntovno"
+  ],
+  "obrazlozenje": "Псалам против оних који нападају песника."
+ },
+ {
+  "pesnik": "medo-pucic",
+  "id": "narodna-pjevacica",
+  "naslov": "Народна пјевачица",
+  "godina": 1844,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Народна песма сама говори како чува славу рода."
+ },
+ {
+  "pesnik": "medo-pucic",
+  "id": "zaman-kvarim-ove-bijele-liste",
+  "naslov": "Заман кварим ове бијеле листе",
+  "godina": 1851,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Песник не зна коме да повери скривену жељу."
+ },
+ {
+  "pesnik": "medo-pucic",
+  "id": "pazar",
+  "naslov": "Пазар",
+  "godina": 1852,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "umetnost-i-lepota",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Песник и богаташ се погађају око цене песама."
+ },
+ {
+  "pesnik": "medo-pucic",
+  "id": "more",
+  "naslov": "Море",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Љубав према мору које може бити и мирно и страшно."
+ },
+ {
+  "pesnik": "milutin-ilic",
+  "id": "moje-pesme",
+  "naslov": "Моје песме",
+  "godina": 1882,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Глас који прети заборавом и глас који обећава трајање."
+ },
+ {
+  "pesnik": "milutin-ilic",
+  "id": "sudba",
+  "naslov": "Судба",
+  "godina": 1888,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Бог песнику нуди мач, злато и лиру, а он бира лиру."
+ },
+ {
+  "pesnik": "milutin-ilic",
+  "id": "djenije",
+  "naslov": "Ђеније",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "setno"
+  ],
+  "obrazlozenje": "Песник који у својој песми носи туђе јаде и љубав."
+ },
+ {
+  "pesnik": "milutin-ilic",
+  "id": "orao",
+  "naslov": "Орао",
+  "godina": 1887,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "socijalna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "drustvo-i-vlast",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "setno"
+  ],
+  "obrazlozenje": "Орао изнад града види тамнице и враћа се у гору."
+ },
+ {
+  "pesnik": "milutin-ilic",
+  "id": "sudjaje",
+  "naslov": "Суђаје",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "setno"
+  ],
+  "obrazlozenje": "Суђаје дају име и славу, а трећа трнов венац."
+ },
+ {
+  "pesnik": "milutin-ilic",
+  "id": "stihodeljac",
+  "naslov": "Стиходељац",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "satiricna",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Шала о младом писцу који носи своје списе као Атлант свет."
+ },
+ {
+  "pesnik": "jasa-tomic",
+  "id": "prut",
+  "naslov": "Прут",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "socijalna",
+  "sporedne_vrste": [
+   "satiricna"
+  ],
+  "teme": [
+   "drustvo-i-vlast",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "ironicno"
+  ],
+  "obrazlozenje": "Песник уместо крила тражи прут за оне који не виде неправду."
+ },
+ {
+  "pesnik": "anica-savic-rebac",
+  "id": "praksitelju",
+  "naslov": "Пракситељу",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Мајска ноћ и месечина као божански мрамор."
+ },
+ {
+  "pesnik": "anica-savic-rebac",
+  "id": "romeo-i-julija",
+  "naslov": "Ромео и Јулија",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Зора љубавника спојена са заласком њиховог живота."
+ },
+ {
+  "pesnik": "avdo-karabegovic-hasanbegov",
+  "id": "na-rusevinama",
+  "naslov": "На рушевинама",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Двоје младих на рушевинама старог града."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "lepota",
+  "naslov": "Лепота",
+  "godina": 1925,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "nezno"
+  ],
+  "obrazlozenje": "Два млада грома чувају сан о лепоти."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "zivi-vetar",
+  "naslov": "Живи ветар",
+  "godina": 1929,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "misticno"
+  ],
+  "obrazlozenje": "Ветар на гробљу и цвет никао из нечијих очију."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "zver-jagnje",
+  "naslov": "Звер – јагње",
+  "godina": 1929,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "vedro"
+  ],
+  "obrazlozenje": "Химна сунцу као пламеном јагњету."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "mir",
+  "naslov": "Мир",
+  "godina": 1930,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "vedro"
+  ],
+  "obrazlozenje": "Тиха срећа хода ливадом."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "bivsi-andjeli",
+  "naslov": "Бивши анђели",
+  "godina": 1930,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "setno"
+  ],
+  "obrazlozenje": "Трагање за анђелима који су нестали из ока и срца."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "neko",
+  "naslov": "Неко",
+  "godina": 1930,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "noc-san-i-secanje",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "У самоћи се јавља нечије непознато присуство."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "ponoc-mene",
+  "naslov": "Поноћ мене",
+  "godina": 1931,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "smrt-i-prolaznost",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "misticno"
+  ],
+  "obrazlozenje": "Дозивање мртве вољене жене."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "zemljo-moja",
+  "naslov": "Земљо моја!",
+  "godina": 1941,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "dom-i-zavicaj"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Чежња за поробљеном земљом из даљине."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "pod-istim-zvezdama",
+  "naslov": "Под истим звездама",
+  "godina": 1941,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "dom-i-zavicaj",
+   "rat-i-stradanje"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Исто звездано небо над пустињом и над завичајем."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "lim",
+  "naslov": "Лим",
+  "godina": 1941,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "dom-i-zavicaj",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno",
+   "nezno"
+  ],
+  "obrazlozenje": "Сећање на завичајну реку из далеке пустиње."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "vojnici",
+  "naslov": "Војници",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "socijalna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "rat-i-stradanje",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "ironicno",
+   "setno"
+  ],
+  "obrazlozenje": "Војници у ноћи бомбардоване Александрије."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "ona",
+  "naslov": "Она",
+  "godina": 1942,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Лик жене која излази из мора."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "tri-rastanka",
+  "naslov": "Три растанка",
+  "godina": 1942,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Опроштај од Каира, Јерусалима и Багдада."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "izlet",
+  "naslov": "Излет",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "rat-i-stradanje"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Разговор са шумом у времену смртоносних птица."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "devojka-bez-mladosti",
+  "naslov": "Девојка без младости",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "socijalna",
+  "sporedne_vrste": [],
+  "teme": [
+   "mladost-i-veselje",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Судбина сиромашне девојчице продате бегу."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "zemlja-tihog-svitanja",
+  "naslov": "Земља тихог свитања",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "socijalna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "rat-i-stradanje",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Корејска земља пре рата и у рату."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "laz",
+  "naslov": "Лаж",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "ironicno"
+  ],
+  "obrazlozenje": "Измишљена прича о Рембоу која ипак није лаж."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "toci",
+  "naslov": "Точи",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "setno",
+   "buntovno"
+  ],
+  "obrazlozenje": "Опијање тамом вољених очију."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "kad-bogorodica-spava",
+  "naslov": "Кад Богородица спава",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "nezno"
+  ],
+  "obrazlozenje": "Слика уснуле Богородице коју чувају два грома."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "usnuli-jastuci",
+  "naslov": "Уснули јастуци",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "noc-san-i-secanje",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Надреална слика несанице."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "bela-kisa",
+  "naslov": "Бела киша",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "noc-san-i-secanje",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "misticno"
+  ],
+  "obrazlozenje": "Мали слепи крокодил који гледа у небо."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "mati",
+  "naslov": "Мати",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirsko-epska",
+  "glavna_vrsta": "balada",
+  "sporedne_vrste": [
+   "socijalna"
+  ],
+  "teme": [
+   "smrt-i-prolaznost",
+   "dom-i-zavicaj"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Сиромашна мајка остаје без јединца и силази с ума."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "mapa-ljubavi",
+  "naslov": "Мапа љубави",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "ljubav",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "setno"
+  ],
+  "obrazlozenje": "Слике растанка између сна и праскозорја."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "unutarnji-sneg",
+  "naslov": "Унутарњи снег",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Исповест о празнини поред снега."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "siromahovo-pismo-mrtvoj-nepismenoj-majci",
+  "naslov": "Сиромахово писмо мртвој неписменој мајци",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [],
+  "teme": [
+   "dom-i-zavicaj",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "nezno"
+  ],
+  "obrazlozenje": "Писмо умрлој мајци и молба да се јави у сну."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "slucajna-ulica",
+  "naslov": "Случајна улица",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "socijalna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "drustvo-i-vlast",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "ironicno",
+   "nezno"
+  ],
+  "obrazlozenje": "Пијан човек лежи насред улице, а чувају га анђели."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "u-podrumu",
+  "naslov": "У подруму",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "socijalna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "drustvo-i-vlast",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Забринути људи у мрачном подруму сањају воду и траву."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "bajka-o-duhu",
+  "naslov": "Бајка о духу",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "socijalna"
+  ],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Људи чекају комад неба, а заборављају гладне."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "ikona",
+  "naslov": "Икона",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "nezno"
+  ],
+  "obrazlozenje": "Жеља да се пред сликом умрле жене упали кандило."
+ },
+ {
+  "pesnik": "risto-ratkovic",
+  "id": "otadzbina-u-meni",
+  "naslov": "Отаџбина у мени",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Отаџбина као жена, вила и лепотица."
+ }
+]

@@ -1,0 +1,23 @@
+{
+  "id": "djordje-maletic",
+  "ime": "Ђорђе Малетић",
+  "prezime_za_sortiranje": "Малетић",
+  "rodjen": {
+    "godina": 1816,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1888,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "jasenovo",
+  "mesto_smrti": "beograd",
+  "epoha": "klasicizam",
+  "biografija": "Српски песник, драмски писац и критичар, рођен у Јасенову. Био је професор и управник Народног позоришта у Београду.",
+  "portret": null,
+  "wikidata": null,
+  "izvori": [
+    "https://sr.wikipedia.org/wiki/%C4%90or%C4%91e_Maleti%C4%87",
+    "https://zuov.gov.rs/wp-content/uploads/2019/08/Pjesnik-i-Pjesma.pdf"
+  ]
+}

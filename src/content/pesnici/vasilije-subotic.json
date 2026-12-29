@@ -1,0 +1,22 @@
+{
+  "id": "vasilije-subotic",
+  "ime": "Василије Суботић",
+  "prezime_za_sortiranje": "Суботић",
+  "rodjen": {
+    "godina": 1807,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1869,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "dobrinci",
+  "mesto_smrti": null,
+  "epoha": "klasicizam",
+  "biografija": "Српски песник и свештеник, рођен у Добринцима у Срему. Песме је објављивао у Летопису Матице српске и другим листовима.",
+  "portret": null,
+  "wikidata": null,
+  "izvori": [
+    "https://zuov.gov.rs/wp-content/uploads/2019/08/Pjesnik-i-Pjesma.pdf"
+  ]
+}

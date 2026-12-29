@@ -1,0 +1,24 @@
+{
+  "id": "lukijan-musicki",
+  "ime": "Лукијан Мушицки",
+  "prezime_za_sortiranje": "Мушицки",
+  "rodjen": {
+    "godina": 1777,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1837,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "temerin",
+  "mesto_smrti": "karlovac",
+  "epoha": "klasicizam",
+  "biografija": "Српски владика и песник, најпознатији представник српског класицизма. Писао је оде по угледу на Хорација, а рођен је у Темерину.",
+  "portret": null,
+  "wikidata": "Q1278425",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1278425",
+    "https://sr.wikipedia.org/wiki/%D0%95%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF_%D0%B3%D0%BE%D1%80%D1%9A%D0%BE%D0%BA%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%9B%D1%83%D0%BA%D0%B8%D1%98%D0%B0%D0%BD_(%D0%9C%D1%83%D1%88%D0%B8%D1%86%D0%BA%D0%B8)",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9B%D1%83%D0%BA%D0%B8%D1%98%D0%B0%D0%BD_%D0%9C%D1%83%D1%88%D0%B8%D1%86%D0%BA%D0%B8"
+  ]
+}

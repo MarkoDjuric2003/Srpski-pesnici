@@ -1,0 +1,22 @@
+{
+  "id": "dimitrije-mita-oreskovic",
+  "ime": "Димитрије Мита Орешковић",
+  "prezime_za_sortiranje": "Орешковић",
+  "rodjen": {
+    "godina": 1816,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1867,
+    "priblizno": false
+  },
+  "mesto_rodjenja": null,
+  "mesto_smrti": null,
+  "epoha": "romantizam",
+  "biografija": "Представник српске грађанске поезије у Мађарској. Био је и тамбураш, а стварао је напеве за своје и туђе стихове.",
+  "portret": null,
+  "wikidata": null,
+  "izvori": [
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D1%82%D0%B0_%D0%9E%D1%80%D0%B5%D1%88%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

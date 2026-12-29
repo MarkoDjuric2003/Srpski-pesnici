@@ -1,0 +1,24 @@
+{
+  "id": "vladimir-vasic",
+  "ime": "Владимир Васић",
+  "prezime_za_sortiranje": "Васић",
+  "rodjen": {
+    "godina": 1842,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1864,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "sabac",
+  "mesto_smrti": null,
+  "epoha": "romantizam",
+  "biografija": "Српски песник, рођен у Шапцу. Умро је у Лозници у двадесет другој години.",
+  "portret": null,
+  "wikidata": "Q25460902",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q25460902",
+    "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%92%D0%B0%D1%81%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%92%D0%B0%D1%81%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "pesnik": "vojislav-ilic",
+  "id": "zrtva",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Жртва",
+  "revid": 38071,
+  "url": "https://sr.wikisource.org/wiki/%D0%96%D1%80%D1%82%D0%B2%D0%B0",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%96%D1%80%D1%82%D0%B2%D0%B0&oldid=38071",
+  "preuzeto": "2026-12-29",
+  "izvor_teksta": "telo",
+  "stihova": 9,
+  "godine": [
+    1883,
+    1922,
+    1894
+  ],
+  "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице",
+    "уклоњен наслов из првог реда"
+  ]
+}

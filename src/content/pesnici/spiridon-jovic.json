@@ -1,0 +1,23 @@
+{
+  "id": "spiridon-jovic",
+  "ime": "Спиридон Јовић",
+  "prezime_za_sortiranje": "Јовић",
+  "rodjen": {
+    "godina": 1801,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1836,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "petrinja",
+  "mesto_smrti": "bec",
+  "epoha": "klasicizam",
+  "biografija": "Српски књижевник, рођен у Петрињи. Умро је у Бечу.",
+  "portret": null,
+  "wikidata": "Q60815181",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q60815181",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%BF%D0%B8%D1%80%D0%B8%D0%B4%D0%BE%D0%BD_%D0%88%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

@@ -128,6 +128,12 @@ export const BEZ_CRKVE = new Set([
   'junije-palmotic',
   'matija-ban',
   'medo-pucic',
+  'omer-beg-sulejmanpasic',
+  'dzono-rastic',
+  'vlaho-skvadrovic',
+  'sibe-milicic',
+  'milo-jovovic',
+  'alfred-rozencvajg',
 ]);
 
 const LAT: [string, string][] = [

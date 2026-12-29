@@ -1,0 +1,23 @@
+{
+  "id": "bosko-st-petrovic",
+  "ime": "Бошко Ст. Петровић",
+  "prezime_za_sortiranje": "Петровић",
+  "rodjen": {
+    "godina": 1869,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1913,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "parage",
+  "mesto_smrti": "skoplje",
+  "epoha": "moderna",
+  "biografija": "Књижевник, професор гимназије и новинар. Рођен је у Парагама, а умро је у Скопљу.",
+  "portret": null,
+  "wikidata": "Q116607187",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q116607187",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%91%D0%BE%D1%88%D0%BA%D0%BE_%D0%A1%D1%82._%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

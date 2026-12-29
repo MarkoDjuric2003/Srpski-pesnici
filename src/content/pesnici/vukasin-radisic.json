@@ -1,0 +1,24 @@
+{
+  "id": "vukasin-radisic",
+  "ime": "Вукашин Радишић",
+  "prezime_za_sortiranje": "Радишић",
+  "rodjen": {
+    "godina": 1810,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1843,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "batajnica",
+  "mesto_smrti": "beograd",
+  "epoha": "klasicizam",
+  "biografija": "Класични филолог, професор грчког језика, песник и преводилац. Рођен је у Батајници, а био је и секретар српске Агенције у Цариграду.",
+  "portret": null,
+  "wikidata": "Q2535255",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q2535255",
+    "https://sr.wikipedia.org/wiki/%D0%92%D1%83%D0%BA%D0%B0%D1%88%D0%B8%D0%BD_%D0%A0%D0%B0%D0%B4%D0%B8%D1%88%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%92%D1%83%D0%BA%D0%B0%D1%88%D0%B8%D0%BD_%D0%A0%D0%B0%D0%B4%D0%B8%D1%88%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "sibe-milicic",
+  "ime": "Сибе Миличић",
+  "prezime_za_sortiranje": "Миличић",
+  "rodjen": {
+    "godina": 1886,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1944,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "hvar",
+  "mesto_smrti": "bari",
+  "epoha": "avangarda",
+  "biografija": "Српски и хрватски књижевник и критичар, рођен у Брусју на Хвару. Аутор је манифеста књижевног покрета космизам.",
+  "portret": null,
+  "wikidata": "Q12642069",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12642069",
+    "https://sr.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B1%D0%B5_%D0%9C%D0%B8%D0%BB%D0%B8%D1%87%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B8%D0%B1%D0%B5_%D0%9C%D0%B8%D0%BB%D0%B8%D1%87%D0%B8%D1%9B"
+  ]
+}

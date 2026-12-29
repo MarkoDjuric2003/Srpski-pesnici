@@ -1,0 +1,24 @@
+{
+  "id": "ranko-mladenovic",
+  "ime": "Ранко Младеновић",
+  "prezime_za_sortiranje": "Младеновић",
+  "rodjen": {
+    "godina": 1892,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1943,
+    "priblizno": false
+  },
+  "mesto_rodjenja": null,
+  "mesto_smrti": "beograd",
+  "epoha": "avangarda",
+  "biografija": "Српски авангардни песник, драмски писац, критичар и новинар. Умро је у Београду.",
+  "portret": null,
+  "wikidata": "Q16087833",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q16087833",
+    "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D0%BD%D0%BA%D0%BE_%D0%9C%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A0%D0%B0%D0%BD%D0%BA%D0%BE_%D0%9C%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

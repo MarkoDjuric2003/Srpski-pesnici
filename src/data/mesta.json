@@ -522,5 +522,348 @@
     "lat": 44.75583,
     "lon": 19.69389,
     "wikidata": "Q204472"
+  },
+  {
+    "id": "becej",
+    "naziv": "Бечеј",
+    "lat": 45.61667,
+    "lon": 20.03333,
+    "wikidata": "Q477142"
+  },
+  {
+    "id": "vukovar",
+    "naziv": "Вуковар",
+    "lat": 45.35,
+    "lon": 19.00333,
+    "wikidata": "Q5867"
+  },
+  {
+    "id": "svilajnac",
+    "naziv": "Свилајнац",
+    "lat": 44.23331,
+    "lon": 21.19473,
+    "wikidata": "Q670842"
+  },
+  {
+    "id": "parage",
+    "naziv": "Параге",
+    "lat": 45.41667,
+    "lon": 19.4,
+    "wikidata": "Q584514"
+  },
+  {
+    "id": "skoplje",
+    "naziv": "Скопље",
+    "lat": 41.99611,
+    "lon": 21.43167,
+    "wikidata": "Q384"
+  },
+  {
+    "id": "kanjiza",
+    "naziv": "Кањижа",
+    "lat": 46.06667,
+    "lon": 20.05,
+    "wikidata": "Q856309"
+  },
+  {
+    "id": "jagodina",
+    "naziv": "Јагодина",
+    "lat": 43.975,
+    "lon": 21.25639,
+    "wikidata": "Q390358"
+  },
+  {
+    "id": "irig",
+    "naziv": "Ириг",
+    "lat": 45.10111,
+    "lon": 19.85833,
+    "wikidata": "Q856450"
+  },
+  {
+    "id": "arad",
+    "naziv": "Арад",
+    "lat": 46.16667,
+    "lon": 21.31667,
+    "wikidata": "Q173591"
+  },
+  {
+    "id": "golubinci",
+    "naziv": "Голубинци",
+    "lat": 44.985,
+    "lon": 20.0689,
+    "wikidata": "Q1011675"
+  },
+  {
+    "id": "karlovac",
+    "naziv": "Карловац",
+    "lat": 45.49306,
+    "lon": 15.55583,
+    "wikidata": "Q3617"
+  },
+  {
+    "id": "mol",
+    "naziv": "Мол",
+    "lat": 45.7658,
+    "lon": 20.1311,
+    "wikidata": null
+  },
+  {
+    "id": "harkov",
+    "naziv": "Харков",
+    "lat": 49.9925,
+    "lon": 36.23111,
+    "wikidata": "Q42308"
+  },
+  {
+    "id": "sivac",
+    "naziv": "Сивац",
+    "lat": 45.7042,
+    "lon": 19.3797,
+    "wikidata": "Q550435"
+  },
+  {
+    "id": "sremski-karlovci",
+    "naziv": "Сремски Карловци",
+    "lat": 45.2,
+    "lon": 19.93333,
+    "wikidata": "Q271922"
+  },
+  {
+    "id": "sombor",
+    "naziv": "Сомбор",
+    "lat": 45.78,
+    "lon": 19.12,
+    "wikidata": "Q204475"
+  },
+  {
+    "id": "kulpin",
+    "naziv": "Кулпин",
+    "lat": 45.4008,
+    "lon": 19.5869,
+    "wikidata": "Q1075729"
+  },
+  {
+    "id": "temerin",
+    "naziv": "Темерин",
+    "lat": 45.40528,
+    "lon": 19.88694,
+    "wikidata": "Q579984"
+  },
+  {
+    "id": "ruma",
+    "naziv": "Рума",
+    "lat": 45.00306,
+    "lon": 19.82889,
+    "wikidata": "Q144973"
+  },
+  {
+    "id": "bar",
+    "naziv": "Бар",
+    "lat": 42.1,
+    "lon": 19.1,
+    "wikidata": "Q115276"
+  },
+  {
+    "id": "uzice",
+    "naziv": "Ужице",
+    "lat": 43.85,
+    "lon": 19.85,
+    "wikidata": "Q59473"
+  },
+  {
+    "id": "strpci",
+    "naziv": "Штрпци",
+    "lat": 43.6403,
+    "lon": 19.4808,
+    "wikidata": "Q1565107"
+  },
+  {
+    "id": "veles",
+    "naziv": "Велес",
+    "lat": 41.71528,
+    "lon": 21.77528,
+    "wikidata": "Q157050"
+  },
+  {
+    "id": "nemenikuce",
+    "naziv": "Неменикуће",
+    "lat": 44.4964,
+    "lon": 20.5964,
+    "wikidata": "Q2793610"
+  },
+  {
+    "id": "kistanje",
+    "naziv": "Кистање",
+    "lat": 43.9875,
+    "lon": 15.96083,
+    "wikidata": "Q1269951"
+  },
+  {
+    "id": "sibenik",
+    "naziv": "Шибеник",
+    "lat": 43.73389,
+    "lon": 15.89556,
+    "wikidata": "Q3549"
+  },
+  {
+    "id": "otocac",
+    "naziv": "Оточац",
+    "lat": 44.86972,
+    "lon": 15.23722,
+    "wikidata": "Q399109"
+  },
+  {
+    "id": "ostrozin",
+    "naziv": "Острожин",
+    "lat": 45.4289,
+    "lon": 15.8558,
+    "wikidata": "Q1951151"
+  },
+  {
+    "id": "velika-pisanica",
+    "naziv": "Велика Писаница",
+    "lat": 45.8,
+    "lon": 17.08333,
+    "wikidata": "Q1293874"
+  },
+  {
+    "id": "venecija",
+    "naziv": "Венеција",
+    "lat": 45.4397,
+    "lon": 12.3319,
+    "wikidata": "Q641"
+  },
+  {
+    "id": "stricici",
+    "naziv": "Стричићи",
+    "lat": 44.5775,
+    "lon": 17.0667,
+    "wikidata": "Q3115091"
+  },
+  {
+    "id": "ovsiste",
+    "naziv": "Овсиште",
+    "lat": 44.2,
+    "lon": 20.7333,
+    "wikidata": "Q3105514"
+  },
+  {
+    "id": "progonovici",
+    "naziv": "Прогоновићи",
+    "lat": 42.43083,
+    "lon": 19.06889,
+    "wikidata": "Q2397663"
+  },
+  {
+    "id": "berilje",
+    "naziv": "Бериље",
+    "lat": 43.2131,
+    "lon": 21.6244,
+    "wikidata": "Q2734606"
+  },
+  {
+    "id": "strezimirovci",
+    "naziv": "Стрезимировци",
+    "lat": 42.79923,
+    "lon": 22.45168,
+    "wikidata": "Q2468822"
+  },
+  {
+    "id": "sjenicak",
+    "naziv": "Сјеничак",
+    "lat": 45.44937,
+    "lon": 15.78418,
+    "wikidata": "Q3511786"
+  },
+  {
+    "id": "manastir-vrdnik",
+    "naziv": "Манастир Врдник",
+    "lat": 45.1284,
+    "lon": 19.7845,
+    "wikidata": "Q1288254"
+  },
+  {
+    "id": "hvar",
+    "naziv": "Хвар",
+    "lat": 43.17139,
+    "lon": 16.44194,
+    "wikidata": "Q6031"
+  },
+  {
+    "id": "bari",
+    "naziv": "Бари",
+    "lat": 41.12528,
+    "lon": 16.86667,
+    "wikidata": "Q3519"
+  },
+  {
+    "id": "tovarnik",
+    "naziv": "Товарник",
+    "lat": 45.16667,
+    "lon": 19.15,
+    "wikidata": "Q1277958"
+  },
+  {
+    "id": "petrinja",
+    "naziv": "Петриња",
+    "lat": 45.4375,
+    "lon": 16.29,
+    "wikidata": "Q396512"
+  },
+  {
+    "id": "sremska-mitrovica",
+    "naziv": "Сремска Митровица",
+    "lat": 44.97,
+    "lon": 19.6125,
+    "wikidata": "Q242733"
+  },
+  {
+    "id": "dolovo",
+    "naziv": "Долово",
+    "lat": 44.90056,
+    "lon": 20.87306,
+    "wikidata": "Q907991"
+  },
+  {
+    "id": "mosorin",
+    "naziv": "Мошорин",
+    "lat": 45.3025,
+    "lon": 20.1647,
+    "wikidata": "Q302541"
+  },
+  {
+    "id": "batajnica",
+    "naziv": "Батајница",
+    "lat": 44.90222,
+    "lon": 20.28139,
+    "wikidata": "Q791287"
+  },
+  {
+    "id": "bijelo-polje",
+    "naziv": "Бијело Поље",
+    "lat": 43.02917,
+    "lon": 19.74556,
+    "wikidata": "Q207470"
+  },
+  {
+    "id": "pocitelj",
+    "naziv": "Почитељ",
+    "lat": 44.45917,
+    "lon": 15.45694,
+    "wikidata": "Q3513133"
+  },
+  {
+    "id": "jasenovo",
+    "naziv": "Јасеново",
+    "lat": 44.93,
+    "lon": 21.3019,
+    "wikidata": null
+  },
+  {
+    "id": "knjazevac",
+    "naziv": "Књажевац",
+    "lat": 43.5663,
+    "lon": 22.257,
+    "wikidata": "Q1011275"
   }
 ]

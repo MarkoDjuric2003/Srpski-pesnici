@@ -1,0 +1,23 @@
+{
+  "id": "sava-d-mijalkovic",
+  "ime": "Сава Д. Мијалковић",
+  "prezime_za_sortiranje": "Мијалковић",
+  "rodjen": {
+    "godina": 1864,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1926,
+    "priblizno": false
+  },
+  "mesto_rodjenja": null,
+  "mesto_smrti": null,
+  "epoha": "realizam",
+  "biografija": "Српски песник и преводилац.",
+  "portret": null,
+  "wikidata": "Q113263169",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q113263169",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B0%D0%B2%D0%B0_%D0%94._%D0%9C%D0%B8%D1%98%D0%B0%D0%BB%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

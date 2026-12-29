@@ -1,0 +1,24 @@
+{
+  "id": "vojislav-v-rasic",
+  "ime": "Војислав В. Рашић",
+  "prezime_za_sortiranje": "Рашић",
+  "rodjen": {
+    "godina": 1869,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1943,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "jagodina",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "biografija": "Српски књижевник, преводилац, правник и дипломата, рођен у Јагодини. Био је један од првих вођа соколског покрета у Србији.",
+  "portret": null,
+  "wikidata": "Q16761248",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q16761248",
+    "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%A0%D0%B0%D1%88%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%92._%D0%A0%D0%B0%D1%88%D0%B8%D1%9B"
+  ]
+}

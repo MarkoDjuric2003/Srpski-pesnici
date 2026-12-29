@@ -1,0 +1,24 @@
+{
+  "id": "blagoje-brancic",
+  "ime": "Благоје Бранчић",
+  "prezime_za_sortiranje": "Бранчић",
+  "rodjen": {
+    "godina": 1860,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1915,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "becej",
+  "mesto_smrti": "novi-sad",
+  "epoha": "realizam",
+  "biografija": "Српски песник, преводилац и наставник. Рођен је у Бачком Петровом Селу, а умро је у Новом Саду.",
+  "portret": null,
+  "wikidata": "Q12749027",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12749027",
+    "https://sr.wikipedia.org/wiki/%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D1%98%D0%B5_%D0%91%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D1%98%D0%B5_%D0%91%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D1%9B"
+  ]
+}
