@@ -115,12 +115,9 @@ const crtez = {
           <div class="red">
             <dt>Врста</dt>
             <dd>
-              <a href={upit({ vrsta: [d.glavna_vrsta.id] })}><strong>{nVrsta.get(d.glavna_vrsta.id)?.naziv}</strong></a>
-              {d.sporedne_vrste.length > 0 && (
-                <span class="sporedne">
-                  (+&nbsp;{d.sporedne_vrste.map((v, i) => (<>{i > 0 && ', '}<a href={upit({ vrsta: [v.id] })}>{nVrsta.get(v.id)?.naziv}</a></>))})
-                </span>
-              )}
+              {[d.glavna_vrsta, ...d.sporedne_vrste].map((v, i) => (
+                <>{i > 0 && ', '}<a href={upit({ vrsta: [v.id] })}>{nVrsta.get(v.id)?.naziv}</a></>
+              ))}
             </dd>
           </div>
           <div class="red">
@@ -261,12 +258,6 @@ const crtez = {
   dd a:hover {
     color: var(--bordo);
     text-decoration: underline;
-  }
-  .sporedne {
-    color: var(--bordo);
-  }
-  .sporedne a {
-    color: var(--bordo);
   }
   .epohe {
     display: flex;
