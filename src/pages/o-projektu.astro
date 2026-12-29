@@ -97,7 +97,7 @@ const grupeIzb = [...new Set(izbaceni.map((p) => razlog(p.razlog)))]
         пренете. Чува се само ћирилица; латиница се прави аутоматски, а песме дубровачких песника приказане су изворном латиницом.
       </p>
       <p>
-        Сајт за сада преноси само песме објављене до 1928. године. {bezTeksta > 0 && `${bezTeksta} песама објављених касније приказано је без текста, са везом ка извору. `}
+        Преносе се песме аутора чија је заштита истекла (70 година после смрти). {bezTeksta > 0 && `${bezTeksta} песама приказано је без текста, са везом ка извору. `}
         За песнике за које на Викизворнику нема довољно песама дозвољене су и једна или две; {kp.pesnici.length - saPesmama} песника засад немају ниједну.
       </p>
     </section>
@@ -137,7 +137,7 @@ const grupeIzb = [...new Set(izbaceni.map((p) => razlog(p.razlog)))]
     <section>
       <h2>Извори и лиценце</h2>
       <ul class="izvori">
-        <li><strong>Текстови песама:</strong> <a href="https://sr.wikisource.org" rel="noopener">Викизворник</a>; песме објављене до 1928. и чији су аутори умрли пре више од 70 година у јавном су власништву.</li>
+        <li><strong>Текстови песама:</strong> <a href="https://sr.wikisource.org" rel="noopener">Викизворник</a>; песме аутора који су умрли пре више од 70 година у јавном су власништву.</li>
         <li><strong>Подаци о песницима:</strong> табела аутора; <a href="https://www.wikidata.org" rel="noopener">Википодаци</a> (CC0) за координате и проверу датума и места; кратке биографије на основу <a href="https://sr.wikipedia.org" rel="noopener">српске Википедије</a> (CC BY-SA 4.0).</li>
         <li><strong>Мапа:</strong> обале, реке, језера и границе из <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a> (јавно власништво), библиотека Leaflet (BSD-2).</li>
         <li><strong>Фонтови:</strong> EB Garamond, Caveat и Fira Sans (SIL Open Font License).</li>

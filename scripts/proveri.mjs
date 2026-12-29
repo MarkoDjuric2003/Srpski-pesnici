@@ -147,6 +147,7 @@ if (pesme.length > 0) {
     idMesta,
     rodVrste,
     rodovi,
+    smrtPesnika: new Map(pesnici.map(({ p }) => [p.id, p.umro?.godina])),
   });
 }
 

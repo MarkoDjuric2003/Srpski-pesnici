@@ -10,7 +10,7 @@ import { procitajPesmu } from './frontmatter.mjs';
 const SLUG = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 
 export function proveriPesme(k) {
-  const { pesme, KOREN, greska, upozori, idPesnika, idRodova, idVrsta, idTema, idRaspolozenja, idEpoha, idMesta, rodVrste, rodovi } = k;
+  const { pesme, KOREN, greska, upozori, idPesnika, idRodova, idVrsta, idTema, idRaspolozenja, idEpoha, idMesta, rodVrste, rodovi, smrtPesnika } = k;
   const poPesniku = new Map([...idPesnika].map((id) => [id, 0]));
   const uSajtu = new Set(rodovi.filter((r) => r.u_sajtu).map((r) => r.id));
   const vidjeno = new Set();
@@ -62,7 +62,9 @@ export function proveriPesme(k) {
     if (!p.obrazlozenje?.trim()) greska(`${ko}: нема образложења`);
     if (!p.bez_teksta && !telo.trim()) greska(`${ko}: нема текста песме`);
     if (p.bez_teksta && telo.trim()) greska(`${ko}: bez_teksta је true, а текст постоји`);
-    if (!p.bez_teksta && p.godina && p.godina >= 1929) greska(`${ko}: песма из ${p.godina}. не сме да има цео текст (bez_teksta)`);
+    // Zaštita traje 70 godina posle smrti autora i računa se od 1. januara naredne godine (ZASP, čl. 102 i 106).
+    const smrt = smrtPesnika?.get(p.pesnik);
+    if (!p.bez_teksta && smrt && new Date().getFullYear() <= smrt + 70) greska(`${ko}: аутор је умро ${smrt}, дело је заштићено до краја ${smrt + 70}. (bez_teksta)`);
   }
 
   for (const [pesnik, n] of poPesniku) {
