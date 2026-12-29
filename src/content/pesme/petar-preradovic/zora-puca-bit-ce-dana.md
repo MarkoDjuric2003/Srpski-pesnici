@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dalmacija"]
 izvor: {"naziv":"Викизворник (хрватски)","url":"https://hr.wikisource.org/wiki/Zora_puca","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Предосећање народног буђења; написано за први број „Зоре далматинске“."

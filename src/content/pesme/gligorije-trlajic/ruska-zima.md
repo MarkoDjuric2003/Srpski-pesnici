@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: ["misaona"]
 teme: ["priroda-i-godisnja-doba","dom-i-zavicaj"]
 raspolozenja: ["ironicno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A0%D1%83%D1%81%D0%BA%D0%B0_%D0%B7%D0%B8%D0%BC%D0%B0&oldid=115041","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Разговор са руском зимом у малој соби."

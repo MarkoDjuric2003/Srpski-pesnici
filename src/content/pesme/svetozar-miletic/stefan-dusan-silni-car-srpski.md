@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["svecano","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["avala","albanija","dunav","epir","tesalija","makedonija","prizren","rudnik","solun","carigrad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD_%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%A1%D0%B8%D0%BB%D0%BD%D0%B8%2C_%D1%86%D0%B0%D1%80_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%B8&oldid=149288","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Вила пева о цару Душану и његовој смрти."

@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%82_%D0%B2%E2%80%99%D1%98%D0%B5%D0%BA%D0%BE%D0%B2%D0%B0&oldid=73835","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Пет векова ропства и нада у узлет."

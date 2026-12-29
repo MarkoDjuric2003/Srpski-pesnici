@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["misaona"]
 teme: ["mladost-i-veselje","priroda-i-godisnja-doba"]
 raspolozenja: ["vedro","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["karpati"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D1%87%D0%B0%D1%80%D0%B4%D0%B8&oldid=47735","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Мађарска чарда и вино путника."

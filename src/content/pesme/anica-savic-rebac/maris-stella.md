@@ -11,7 +11,7 @@ glavna_vrsta: "religiozna"
 sporedne_vrste: ["misaona"]
 teme: ["bog-i-vera","umetnost-i-lepota","priroda-i-godisnja-doba"]
 raspolozenja: ["misticno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["venecija"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Maris_Stella&oldid=146601","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Звезда мора смирује грозничаве мисли."

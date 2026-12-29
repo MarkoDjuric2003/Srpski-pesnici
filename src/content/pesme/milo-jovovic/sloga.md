@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","drustvo-i-vlast"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BB%D0%BE%D0%B3%D0%B0&oldid=102558","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Само слога спасава народ."

@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","umetnost-i-lepota"]
 raspolozenja: ["svecano","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["crna-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%82%D1%80%D1%83_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B%D1%83_%D0%8A%D0%B5%D0%B3%D0%BE%D1%88%D1%83%2C_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%86%D0%B8_%D0%A6%D1%80%D0%BD%D0%BE%D0%B3%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%BC&oldid=43763","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Посвета књиге песама владици Његошу."

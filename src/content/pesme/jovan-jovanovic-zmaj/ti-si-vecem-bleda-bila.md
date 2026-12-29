@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","smrt-i-prolaznost"]
 raspolozenja: ["setno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_%D0%A3%D0%92%D0%95%D0%9E%D0%A6%D0%98_XIV&oldid=39558","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Последња шетња са болесном драгом."

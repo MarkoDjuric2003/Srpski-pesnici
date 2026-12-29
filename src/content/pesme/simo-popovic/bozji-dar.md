@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","drustvo-i-vlast"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["crna-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%B6%D1%98%D0%B8_%D0%B4%D0%B0%D1%80_%28%D0%92%D0%BE%D1%98%D0%B2%D0%BE%D0%B4%D0%B0_%D0%A1%D0%B8%D0%BC%D0%BE_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B%29&oldid=123418","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Радост због оздрављења кнегиње Милене."

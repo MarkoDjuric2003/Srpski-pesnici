@@ -11,7 +11,7 @@ glavna_vrsta: "socijalna"
 sporedne_vrste: ["misaona"]
 teme: ["drustvo-i-vlast","otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["buntovno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["atina","bec","rim","pariz"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%93%D0%BE%D0%B4%D0%B8%D0%BD%D0%B0_1848-%D0%B0&oldid=136774","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Бура револуције 1848. и опомена на човечност."

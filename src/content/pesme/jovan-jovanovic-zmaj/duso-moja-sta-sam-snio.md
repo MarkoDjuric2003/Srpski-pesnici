@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","ljubav","noc-san-i-secanje"]
 raspolozenja: ["misticno","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_XLIII&oldid=39445","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Сан о Косову и ружи."

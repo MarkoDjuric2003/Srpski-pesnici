@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija"]
 raspolozenja: ["buntovno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["banat","backa","vojvodina","srem"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B0%D1%98&oldid=149722","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Питања „Де је србска Војводина?” воде ка пркосном крају „Ево главе! не дам Војводине!”: родољубива песма."

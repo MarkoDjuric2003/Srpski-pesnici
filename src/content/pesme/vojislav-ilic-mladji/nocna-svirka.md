@@ -11,7 +11,7 @@ glavna_vrsta: "romansa"
 sporedne_vrste: ["ljubavna"]
 teme: ["ljubav","noc-san-i-secanje","umetnost-i-lepota"]
 raspolozenja: ["vedro","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["timok"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D1%9B%D0%BD%D0%B0_%D1%81%D0%B2%D0%B8%D1%80%D0%BA%D0%B0&oldid=113478","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ноћна виолина и госпа на прозору."

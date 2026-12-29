@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","umetnost-i-lepota"]
 raspolozenja: ["svecano","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kipar","moreja","kotor"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D1%81%D0%BE%D0%BD%D0%B5%D1%82%D0%B8%2F%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D1%81%D0%BE%D0%BD%D0%B5%D1%82%D0%B8%2F%D0%A6%D0%B0%D1%80%D0%B8%D1%86%D0%B0&oldid=144267","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Душанова царица у свечаној поворци."

@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["drustvo-i-vlast","otadzbina-i-istorija"]
 raspolozenja: ["ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["carigrad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%B4%D0%B0_%D1%81%D1%83%D0%BB%D1%82%D0%B0%D0%BD%D1%83_%D1%82%D1%83%D1%80%D1%81%D0%BA%D0%BE%D0%BC%D0%B5&oldid=141040","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Подругљива ода турском султану."

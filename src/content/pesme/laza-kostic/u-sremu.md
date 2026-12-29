@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["priroda-i-godisnja-doba","otadzbina-i-istorija"]
 raspolozenja: ["nezno","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["srem","fruska-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A3_%D0%A1%D1%80%D0%B5%D0%BC%D1%83&oldid=46379","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Похвала питомој Фрушкој гори и њеним манастирима."

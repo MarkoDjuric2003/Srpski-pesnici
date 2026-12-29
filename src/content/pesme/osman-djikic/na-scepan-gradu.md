@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["pejzazna"]
 teme: ["otadzbina-i-istorija","noc-san-i-secanje","smrt-i-prolaznost"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["buna","stjepan-grad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%A8%D1%9B%D0%B5%D0%BF%D0%B0%D0%BD-%D0%B3%D1%80%D0%B0%D0%B4%D1%83&oldid=56546","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Пусти зидови старог града."

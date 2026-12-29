@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: []
 teme: ["mladost-i-veselje","priroda-i-godisnja-doba","dom-i-zavicaj"]
 raspolozenja: ["vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["sarajevo","trebevic"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B0%D1%80%D0%B0%D1%98%D0%B5%D0%B2%D1%81%D0%BA%D0%B8_%D1%82%D0%B5%D1%84%D0%B5%D1%80%D0%B8%D1%87&oldid=3819","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Весели излет на Требевићу."

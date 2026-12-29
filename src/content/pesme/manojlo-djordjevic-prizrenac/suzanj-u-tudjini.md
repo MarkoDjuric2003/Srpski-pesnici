@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["misaona"]
 teme: ["otadzbina-i-istorija","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["drina","javor","prizren"]
 izvor: {"naziv":"Расен","url":"https://www.rasen.rs/manojlo-dj-prizrenac-suzanj-u-tudjini/","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Заточеник у туђини умире сањајући слободан Призрен."

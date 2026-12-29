@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["tuzno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%95%D1%98%2C_%D0%9A%D0%BE%D1%81%D0%BE%D0%B2%D0%BE%21&oldid=111813","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Косово тугује и чека слободу."

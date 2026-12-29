@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["rat-i-stradanje","dom-i-zavicaj","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["krivosije"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%82%D1%80%D0%B0%D0%B6%D0%B0&oldid=141723","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "У мртвој стражи препознају сопствену мајку."

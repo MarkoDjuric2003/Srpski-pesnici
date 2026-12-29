@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","smrt-i-prolaznost","priroda-i-godisnja-doba"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["toskana"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D0%BE%D1%81%D0%BA%D0%B0%D0%BD%D1%81%D0%BA%D0%B0_%D0%B5%D0%BB%D0%B5%D0%B3%D0%B8%D1%98%D0%B0&oldid=146602","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Успомена на песника Шелија крај мора."

@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["rat-i-stradanje","otadzbina-i-istorija"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje","prizren","prilep","jedrene"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%80%D0%BA%D0%BE&oldid=140302","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Марко дели мегдан под Прилепом."

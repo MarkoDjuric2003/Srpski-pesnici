@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","smisao-zivota-i-sudbina"]
 raspolozenja: ["setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["grgeteg","krusedol"]
 izvor: {"naziv":"Пјесник и пјесма, хрестоматија (прир. Душан Иванић)","url":"https://zuov.gov.rs/wp-content/uploads/2019/08/Pjesnik-i-Pjesma.pdf","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Песник, остављен сам у манастиру, теши се лиром."

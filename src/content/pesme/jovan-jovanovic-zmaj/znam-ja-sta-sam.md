@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosna"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%97%D0%BD%D0%B0%D0%BC_%D1%98%D0%B0_%D1%88%D1%82%D0%B0_%D1%81%D0%B0%D0%BC&oldid=60289","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Одговор онима који поричу порекло."

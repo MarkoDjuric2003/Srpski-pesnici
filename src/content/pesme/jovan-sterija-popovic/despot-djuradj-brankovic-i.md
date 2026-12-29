@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["misaona"]
 teme: ["otadzbina-i-istorija","drustvo-i-vlast","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B5%D1%81%D0%BF%D0%BE%D1%82_%D0%82%D1%83%D1%80%D0%B0%D1%92_%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_I&oldid=56461","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Судбина деспота Ђурђа и његове сујете."

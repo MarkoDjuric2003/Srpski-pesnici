@@ -79,7 +79,7 @@ function nacrtajGradove(mapa: L.Map) {
   const uskladi = () => {
     const z = mapa.getZoom();
     const nase = [
-      ...mapa.getContainer().querySelectorAll<HTMLElement>('.leaflet-marker-pane .mesto-ikona, .leaflet-tooltip-pane .mesto-oznaka, .leaflet-control'),
+      ...mapa.getContainer().querySelectorAll<HTMLElement>('.leaflet-marker-pane .mesto-ikona, .leaflet-tooltip-pane .mesto-oznaka:not(.skrivena), .leaflet-control'),
       ...document.querySelectorAll<HTMLElement>('#van-okvira > *'),
     ].map((e) => e.getBoundingClientRect());
     for (const g of oznake) {
@@ -152,3 +152,76 @@ export function rasporediOznake(mapa: L.Map, markeri: L.Marker[], slusaj = true)
   requestAnimationFrame(rasporedi);
   return rasporedi;
 }
+
+/**
+ * Za gusto naseljenu kartu: ime ide desno, levo, iznad ili ispod mrlje, gde ne prelazi preko drugog imena
+ * ili tuđe mrlje; ako mesta nema, sklanja se. Prednost imaju markeri sa početka spiska.
+ * Sklonjeno ime se pokaže prelaskom preko mrlje.
+ */
+export function prorediOznake(mapa: L.Map, markeri: L.Marker[]) {
+  requestAnimationFrame(() => {
+    const vel = mapa.getSize();
+    /** Leaflet-ov razmak između tačke i natpisa desno od nje. */
+    const RAZMAK = 6;
+    type Okvir = { x: number; y: number; s: number; v: number };
+    const sudar = (a: Okvir, b: Okvir) => a.x < b.x + b.s && b.x < a.x + a.s && a.y < b.y + b.v && b.y < a.y + a.v;
+    const stavke = markeri
+      .filter((mk) => mapa.hasLayer(mk))
+      .map((mk) => {
+        const t = mapa.latLngToContainerPoint(mk.getLatLng());
+        const k = mk.getElement()?.querySelector<HTMLElement>('.krug');
+        const s = k?.offsetWidth ?? 16;
+        const v = k?.offsetHeight ?? 14;
+        return { mk, t, krug: { x: t.x - s / 2 + 2, y: t.y - v / 2 + 2, s: s - 4, v: v - 4 }, r: s / 2, rv: v / 2 };
+      });
+    // Dugmad i natpisi preko karte već zauzimaju svoje mesto.
+    const k = mapa.getContainer().getBoundingClientRect();
+    const zauzeto: Okvir[] = [
+      ...mapa.getContainer().querySelectorAll('.leaflet-control'),
+      ...document.querySelectorAll('#van-okvira > *, .mapa__kartus'),
+    ].map((e) => {
+      const r = e.getBoundingClientRect();
+      return { x: r.left - k.left, y: r.top - k.top, s: r.width, v: r.height };
+    });
+    // Najpre se sve pročita, pa tek onda pomera, da pregledač ne računa raspored za svako ime posebno.
+    const oznake = stavke.map((st) => {
+      const tt = st.mk.isTooltipOpen() ? st.mk.getTooltip() : undefined;
+      const el = tt?.getElement();
+      return tt && el ? { st, tt, el, s: el.offsetWidth, v: el.offsetHeight } : null;
+    });
+    for (const o of oznake) {
+      if (!o) continue;
+      const { st, tt, el, s, v } = o;
+      const polozaji: [number, number][] = [
+        [st.r, 0],
+        [-st.r - s - 2 * RAZMAK, 0],
+        ...[0.5, 0.2, 0.8].map((u): [number, number] => [-s * u - RAZMAK, -st.rv - v / 2]),
+        ...[0.5, 0.2, 0.8].map((u): [number, number] => [-s * u - RAZMAK, st.rv + v / 2]),
+      ];
+      const staje = (tolerantno: boolean) => ([dx, dy]: [number, number]) => {
+        const m = { x: st.t.x + dx + RAZMAK, y: st.t.y + dy - v / 2 + 1, s, v: v - 2 };
+        if (m.x < 2 || m.y < 2 || m.x + m.s > vel.x - 2 || m.y + m.v > vel.y - 2) return false;
+        return !zauzeto.some((q) => sudar(m, q)) && !stavke.some((q) => q !== st && !(tolerantno && q.r < st.r * 0.55) && sudar(m, q.krug));
+      };
+      // Najvažnija mesta (Косово поље) dobijaju ime i kad ono dodirne neku mnogo manju mrlju.
+      const slobodno = polozaji.find(staje(false)) ?? (oznake.indexOf(o) < 6 ? polozaji.find(staje(true)) : undefined);
+      const [dx, dy] = slobodno ?? polozaji[0];
+      tt.options.offset = L.point(dx, dy);
+      tt.update();
+      el.classList.toggle('skrivena', !slobodno);
+      if (slobodno) zauzeto.push({ x: st.t.x + dx + RAZMAK, y: st.t.y + dy - v / 2, s, v });
+    }
+  });
+}
+
+/** Prelazak mišem (ili tastaturom) preko mrlje pokazuje i ime koje je sklonjeno zbog gužve. */
+export function pokaziPrelaskom(mk: L.Marker) {
+  const oznaci = (da: boolean) => () => mk.getTooltip()?.getElement()?.classList.toggle('pokazana', da);
+  mk.on('mouseover', oznaci(true)).on('mouseout', oznaci(false));
+  mk.getElement()?.addEventListener('focus', oznaci(true));
+  mk.getElement()?.addEventListener('blur', oznaci(false));
+}
+
+// Okvir „jezgra“ (Balkan i Panonija), osnovni pogled obe karte.
+export const JEZGRO = L.latLngBounds([41.2, 16.2], [46.4, 22.6]);
+export const uJezgru = (lat: number, lon: number) => JEZGRO.pad(0.12).contains([lat, lon]);

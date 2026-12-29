@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: []
 teme: ["priroda-i-godisnja-doba","ljubav","smrt-i-prolaznost"]
 raspolozenja: ["misticno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rajna","baharah"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%BE%D1%80%D0%B0_%D0%9B%D0%B0%D1%98&oldid=47801","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Предање о чаробници на Рајни."

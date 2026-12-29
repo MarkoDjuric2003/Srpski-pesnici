@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","umetnost-i-lepota"]
 raspolozenja: ["svecano","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["fruska-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D0%BD%D0%BA%D0%B8_%D0%9A%D0%B0%D1%80%D0%B0%D1%9F%D0%B8%D1%9B&oldid=56454","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Похвала Минки Караџић која чува име рода."

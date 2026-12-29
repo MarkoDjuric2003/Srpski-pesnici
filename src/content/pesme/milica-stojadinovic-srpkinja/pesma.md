@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["ljubav","otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%81%D0%BC%D0%B0_%28%D0%9C%D0%B8%D0%BB%D0%B8%D1%86%D0%B0_%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%B4%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B%29&oldid=140113","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Девојка и драги на растанку мисле на слободу."

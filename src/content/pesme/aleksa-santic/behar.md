@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","priroda-i-godisnja-doba"]
 raspolozenja: ["vedro","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["mostar"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B5%D1%85%D0%B0%D1%80&oldid=37202","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Булбул зове драгу у бехар."

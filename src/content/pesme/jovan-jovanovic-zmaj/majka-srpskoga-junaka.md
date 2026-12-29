@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["porodicna"]
 teme: ["rat-i-stradanje","dom-i-zavicaj","otadzbina-i-istorija"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%98%D0%BA%D0%B0_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE%D0%B3%D0%B0_%D1%98%D1%83%D0%BD%D0%B0%D0%BA%D0%B0&oldid=145530","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Мајка чека сина рањеног у боју."

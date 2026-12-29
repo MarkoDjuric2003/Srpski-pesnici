@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["ljubavna"]
 teme: ["ljubav","smrt-i-prolaznost","rat-i-stradanje"]
 raspolozenja: ["tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["timok"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%81%D0%BC%D0%B0%D0%BD-%D0%B0%D0%B3%D0%B0&oldid=20158","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Чучук-Стана чека Осман-агу који је већ мртав."

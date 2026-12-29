@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["drustvo-i-vlast"]
 raspolozenja: ["ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["budim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%28%D0%95%D1%82%D0%BE_%D0%BD%D0%B5%D1%88%D1%82%D0%BE_%D0%BA%D1%80%D0%B0%D1%98_%D0%B1%D0%B5%D0%BB%D0%B0_%D0%91%D1%83%D0%B4%D0%B8%D0%BC%D0%B0%29&oldid=43778","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Подругљива слика чудног брадатог створа."

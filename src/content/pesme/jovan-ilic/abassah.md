@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["ljubavna"]
 teme: ["ljubav","smrt-i-prolaznost","drustvo-i-vlast"]
 raspolozenja: ["tuzno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bagdad","damask"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%90%D0%B1%D0%B0%D1%81%D1%81%D0%B0%D1%85&oldid=128185","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Калиф суди сестри због љубави."

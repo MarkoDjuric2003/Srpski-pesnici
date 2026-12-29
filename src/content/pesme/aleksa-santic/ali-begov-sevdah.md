@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["romansa"]
 teme: ["ljubav"]
 raspolozenja: ["tuzno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["mostar","carigrad","damask","travnik"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%90%D0%BB%D0%B8-%D0%B1%D0%B5%D0%B3%D0%BE%D0%B2_%D1%81%D0%B5%D0%B2%D0%B4%D0%B0%D1%85&oldid=10736","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Севдах Али-бега."

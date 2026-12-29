@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["drustvo-i-vlast","umetnost-i-lepota"]
 raspolozenja: ["ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["beograd","pariz"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D0%B5%D0%BB%D0%B5%D0%B3%D1%80%D0%B0%D0%BC%D0%B8&oldid=47681","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Подсмех светској слави и учености."

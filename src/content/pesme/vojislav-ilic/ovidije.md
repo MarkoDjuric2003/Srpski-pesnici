@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","otadzbina-i-istorija","smisao-zivota-i-sudbina"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rim","tomi"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%B2%D0%B8%D0%B4%D0%B8%D1%98%D0%B5&oldid=47754","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Овидије у изгнанству на Понту."

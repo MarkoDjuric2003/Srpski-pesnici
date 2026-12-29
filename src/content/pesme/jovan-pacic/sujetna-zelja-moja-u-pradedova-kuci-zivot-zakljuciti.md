@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["porodicna"]
 teme: ["dom-i-zavicaj","smrt-i-prolaznost"]
 raspolozenja: ["setno","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav","baja"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%83%D1%98%D0%B5%D1%82%D0%BD%D0%B0_%D0%B6%D0%B5%D1%99%D0%B0_%D0%BC%D0%BE%D1%98%D0%B0_%D1%83_%D0%BF%D1%80%D0%B0%D0%B4%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0_%D0%BA%D1%83%D1%9B%D0%B8_%D0%B6%D0%B8%D0%B2%D0%BE%D1%82_%D0%B7%D0%B0%D0%BA%D1%99%D1%83%D1%87%D0%B8%D1%82%D0%B8&oldid=117422","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Жеља да се живот заврши у старој кући предака."

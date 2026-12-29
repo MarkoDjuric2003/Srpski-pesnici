@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["misaona"]
 teme: ["umetnost-i-lepota","noc-san-i-secanje","priroda-i-godisnja-doba"]
 raspolozenja: ["setno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["ada-kale"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D1%87%D0%B5_%D0%BD%D0%B0_%D0%B1%D1%80%D0%BE%D0%B4%D1%83&oldid=47691","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Дервишева песма на броду."

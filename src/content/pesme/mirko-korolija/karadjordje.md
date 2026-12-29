@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","noc-san-i-secanje"]
 raspolozenja: ["svecano","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%B0%D1%80%D0%B0%D1%92%D0%BE%D1%80%D1%92%D0%B5&oldid=150314","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Карађорђев лик као крило које удара по челу младића."

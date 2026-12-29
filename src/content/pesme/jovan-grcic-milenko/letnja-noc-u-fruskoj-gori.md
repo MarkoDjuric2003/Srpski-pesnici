@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["ljubavna"]
 teme: ["noc-san-i-secanje","priroda-i-godisnja-doba"]
 raspolozenja: ["nezno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["fruska-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%B5%D1%82%D1%9A%D0%B0_%D0%BD%D0%BE%D1%9B_%D1%83_%D0%A4%D1%80%D1%83%D1%88%D0%BA%D0%BE%D1%98_%D0%93%D0%BE%D1%80%D0%B8&oldid=115242","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Чари летње ноћи у Фрушкој гори."

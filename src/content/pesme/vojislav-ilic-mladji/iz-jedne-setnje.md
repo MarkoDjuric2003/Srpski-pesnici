@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["pejzazna"]
 teme: ["priroda-i-godisnja-doba","ljubav"]
 raspolozenja: ["nezno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["timok"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%98%D0%B7_%D1%98%D0%B5%D0%B4%D0%BD%D0%B5_%D1%88%D0%B5%D1%82%D1%9A%D0%B5&oldid=113479","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Шетња крај Тимока и нежан разговор."

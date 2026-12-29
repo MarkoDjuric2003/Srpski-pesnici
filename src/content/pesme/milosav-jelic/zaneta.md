@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","ljubav","mladost-i-veselje"]
 raspolozenja: ["nezno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["garona"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%96%D0%B0%D0%BD%D0%B5%D1%82%D0%B0&oldid=147144","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Младој Францускињи са Гароне."

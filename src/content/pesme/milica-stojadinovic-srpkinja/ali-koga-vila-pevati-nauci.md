@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","priroda-i-godisnja-doba"]
 raspolozenja: ["nezno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%90%D0%BB%D0%B8_%D0%BA%D0%BE%D0%B3%D0%B0_%D0%B2%D0%B8%D0%BB%D0%B0_%D0%BF%D0%B5%D0%B2%D0%B0%D1%82%D0%B8_%D0%BD%D0%B0%D1%83%D1%87%D0%B8&oldid=114820","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Песником постаје онај кога вила научи."

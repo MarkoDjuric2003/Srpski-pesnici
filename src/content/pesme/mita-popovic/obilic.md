@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","rat-i-stradanje","smrt-i-prolaznost"]
 raspolozenja: ["svecano","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%91%D0%98%D0%9B%D0%98%D0%8B&oldid=52698","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Милош Обилић и његова два друга."

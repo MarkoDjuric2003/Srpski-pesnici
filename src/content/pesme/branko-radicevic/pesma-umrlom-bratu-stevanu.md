@@ -11,7 +11,7 @@ glavna_vrsta: "porodicna"
 sporedne_vrste: []
 teme: ["smrt-i-prolaznost","dom-i-zavicaj"]
 raspolozenja: ["tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%81%D0%BC%D0%B0_%D1%83%D0%BC%D1%80%D0%BB%D0%BE%D0%BC_%D0%B1%D1%80%D0%B0%D1%82%D1%83_%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD%D1%83&oldid=43758","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Тужбалица за умрлим братом Стеваном."

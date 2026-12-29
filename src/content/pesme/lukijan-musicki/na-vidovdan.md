@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%92%D0%B8%D0%B4%D0%BE%D0%B2%D0%B4%D0%B0%D0%BD&oldid=115061","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Жалост над косовском вечером и Лазаревим избором."

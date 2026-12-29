@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","dom-i-zavicaj"]
 raspolozenja: ["svecano","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav","tisa"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B5_%D1%81%D1%82%D0%B0%D0%BD%D0%B0%D0%BA_%D0%BC%D0%BE%D1%98&oldid=46341","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Питање где је завичај и одговор да је код Срба."

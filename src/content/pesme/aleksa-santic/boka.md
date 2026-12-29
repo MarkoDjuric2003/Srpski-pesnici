@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["priroda-i-godisnja-doba","otadzbina-i-istorija"]
 raspolozenja: ["vedro","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["boka-kotorska","lovcen","jadransko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%BA%D0%B0&oldid=10644","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Похвала Боки, невести Јадрана."

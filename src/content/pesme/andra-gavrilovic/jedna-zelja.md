@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["ljubavna"]
 teme: ["ljubav","smrt-i-prolaznost","noc-san-i-secanje"]
 raspolozenja: ["misticno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav","rim","mlava"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D0%B4%D0%BD%D0%B0_%D0%B6%D0%B5%D1%99%D0%B0_%28%D0%90%D0%BD%D0%B4%D1%80%D0%B0_%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B%29&oldid=134008","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Тајанствена жалост једне душе у ноћи."

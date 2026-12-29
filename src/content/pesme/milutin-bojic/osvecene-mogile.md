@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","smrt-i-prolaznost"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%81%D0%B2%D0%B5%D1%9B%D0%B5%D0%BD%D0%B5_%D0%BC%D0%BE%D0%B3%D0%B8%D0%BB%D0%B5&oldid=127895","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Победоносна војска на Косову."

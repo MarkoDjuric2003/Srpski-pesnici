@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","smrt-i-prolaznost","rat-i-stradanje"]
 raspolozenja: ["svecano","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vardar","drava","kosovo-polje","miljacka","neretva"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B0_%D0%BA%D1%80%D0%B8%D0%BD%D0%BE%D0%BC_%D1%83_%D1%80%D1%83%D1%86%D0%B8&oldid=56750","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Завет поколења које ће лећи у ослобођену земљу."

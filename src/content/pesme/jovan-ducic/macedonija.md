@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","priroda-i-godisnja-doba"]
 raspolozenja: ["svecano","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["makedonija"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A6%D0%B0%D1%80%D1%81%D0%BA%D0%B8_%D1%81%D0%BE%D0%BD%D0%B5%D1%82%D0%B8%2F%D0%9C%D0%BE%D1%98%D0%B0_%D0%BE%D1%82%D0%B0%D1%9F%D0%B1%D0%B8%D0%BD%D0%B0%2F%D0%9C%D0%B0%D1%9B%D0%B5%D0%B4%D0%BE%D0%BD%D0%B8%D1%98%D0%B0&oldid=144172","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Македонија као земља краљева и вила."

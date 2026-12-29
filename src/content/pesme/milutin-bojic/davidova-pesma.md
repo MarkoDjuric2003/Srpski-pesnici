@@ -11,7 +11,7 @@ glavna_vrsta: "religiozna"
 sporedne_vrste: ["misaona"]
 teme: ["bog-i-vera","umetnost-i-lepota","smisao-zivota-i-sudbina"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["liban"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B0%D0%B2%D0%B8%D0%B4%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B5%D1%81%D0%BC%D0%B0&oldid=127954","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Остарели Давид пева крај мора."

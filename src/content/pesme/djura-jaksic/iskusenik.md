@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["religiozna"]
 teme: ["ljubav","bog-i-vera","priroda-i-godisnja-doba"]
 raspolozenja: ["tuzno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["krusedol","fruska-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%98%D1%81%D0%BA%D1%83%D1%88%D0%B5%D0%BD%D0%B8%D0%BA&oldid=20159","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Искушеник се одриче света и вољене."

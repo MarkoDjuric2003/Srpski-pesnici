@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["religiozna"]
 teme: ["ljubav","bog-i-vera"]
 raspolozenja: ["nezno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["pariz"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B8%D0%B7%D0%B8%D0%B2&oldid=114977","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Молба драгој да се за њега моли."

@@ -11,7 +11,7 @@ glavna_vrsta: "socijalna"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","drustvo-i-vlast"]
 raspolozenja: ["buntovno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["andaluzija","asturija"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B8%D1%81%D0%B0%D0%BC_%D1%81%D0%B0%D0%BC&oldid=145282","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Друговима из Шпаније о заједничкој борби."

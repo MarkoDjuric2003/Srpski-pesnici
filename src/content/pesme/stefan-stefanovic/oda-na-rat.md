@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["socijalna"]
 teme: ["rat-i-stradanje","drustvo-i-vlast","smrt-i-prolaznost"]
 raspolozenja: ["buntovno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["peking","troja"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%B4%D0%B0_%D0%BD%D0%B0_%D1%80%D0%B0%D1%82&oldid=117432","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Осуда рата и позив да се рађа човек."

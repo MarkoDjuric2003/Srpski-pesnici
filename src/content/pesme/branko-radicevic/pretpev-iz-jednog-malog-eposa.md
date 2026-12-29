@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%28%D0%9F%D1%80%D0%B5%D1%82%D0%BF%D0%B5%D0%B2_%D0%B8%D0%B7_%D1%98%D0%B5%D0%B4%D0%BD%D0%BE%D0%B3_%D0%BC%D0%B0%D0%BB%D0%BE%D0%B3_%D0%B5%D0%BF%D0%BE%D1%81%D0%B0%29&oldid=43753","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Увод о издаји на Косову и ропству."

@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["balkan","kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8_%28%D0%A1._%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D1%9B%29&oldid=150369","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Србија између старе славе и будуће слободе."

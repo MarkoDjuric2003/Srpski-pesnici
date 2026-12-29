@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["pejzazna"]
 teme: ["noc-san-i-secanje","ljubav","priroda-i-godisnja-doba"]
 raspolozenja: ["nezno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%28%D0%92%D0%B5%D1%87%D0%B5_%D1%98%D0%B5_%D0%BE%D0%B4%D0%B0%D0%B2%D0%BD%D0%BE_%D0%BF%D1%80%D0%BE%D1%88%D0%BB%D0%BE...%29&oldid=47656","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ноћ на реци и стидљив шапат."

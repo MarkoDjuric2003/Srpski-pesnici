@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["umetnost-i-lepota","otadzbina-i-istorija"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%B5%D0%B7%D0%B8%D1%98%D0%B0_%28%D0%88%D0%BE%D0%B2%D0%BE%D0%B2%D0%B8%D1%9B%29&oldid=102614","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Љубав према поезији и свом народу."

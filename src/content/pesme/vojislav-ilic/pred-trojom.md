@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["pejzazna"]
 teme: ["rat-i-stradanje","otadzbina-i-istorija"]
 raspolozenja: ["svecano","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["troja"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%B4_%D0%A2%D1%80%D0%BE%D1%98%D0%BE%D0%BC&oldid=47758","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Вече пред зидинама Троје."

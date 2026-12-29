@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["smisao-zivota-i-sudbina","smrt-i-prolaznost","mladost-i-veselje"]
 raspolozenja: ["buntovno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["beckerek","dunav","trakija","besarabija","struma","timbuktu","sar-planina"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%83%D1%82%D0%BD%D0%B8%D0%BA_%28%D0%A0%D0%B0%D1%81%D1%82%D0%BA%D0%BE_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B%29&oldid=115556","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Путник прижељкује смрт на друму."

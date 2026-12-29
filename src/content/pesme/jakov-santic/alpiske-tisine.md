@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["misaona"]
 teme: ["priroda-i-godisnja-doba","smisao-zivota-i-sudbina"]
 raspolozenja: ["setno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["alpi"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%90%D0%BB%D0%BF%D0%B8%D1%81%D0%BA%D0%B5_%D1%82%D0%B8%D1%88%D0%B8%D0%BD%D0%B5&oldid=52792","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Тишина борове шуме увећава тугу."

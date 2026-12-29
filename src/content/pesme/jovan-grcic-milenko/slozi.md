@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","mladost-i-veselje"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BB%D0%BE%D0%B7%D0%B8&oldid=41644","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Коло „косовских младих тића” у братском загрљају позив је на слогу („у слози наћи ћемо лека многом нашем болу”): родољубива песма."

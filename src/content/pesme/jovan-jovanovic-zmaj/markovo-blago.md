@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","drustvo-i-vlast"]
 raspolozenja: ["ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["prilep"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%BE_%D0%B1%D0%BB%D0%B0%D0%B3%D0%BE&oldid=145528","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Шта би се све купило Марковим благом."

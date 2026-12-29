@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["rat-i-stradanje","otadzbina-i-istorija"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["zeta","malesija","podgorica","spuz","pazici"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%98%D0%B5%D0%BA_%D1%98%D0%B0%D1%80%D0%BE%D1%81%D1%82%D0%B8_%D1%82%D1%83%D1%80%D1%81%D0%BA%D0%B5&oldid=141060","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Четобаше Видо и Мирчета лече турску јарост."

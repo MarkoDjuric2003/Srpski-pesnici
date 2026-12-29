@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: []
 teme: ["noc-san-i-secanje","umetnost-i-lepota","smisao-zivota-i-sudbina"]
 raspolozenja: ["misticno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B5%D1%92%D1%83_%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D0%B0%D0%BC%D0%B0&oldid=142938","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ноћни лет међу звезде и пад у тамницу."

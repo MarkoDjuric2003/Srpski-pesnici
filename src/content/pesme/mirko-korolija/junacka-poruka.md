@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","dom-i-zavicaj"]
 raspolozenja: ["buntovno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["ravni-kotari","jadransko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%88%D1%83%D0%BD%D0%B0%D1%87%D0%BA%D0%B0_%D0%BF%D0%BE%D1%80%D1%83%D0%BA%D0%B0&oldid=150312","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Истарска обала прети отимачима."

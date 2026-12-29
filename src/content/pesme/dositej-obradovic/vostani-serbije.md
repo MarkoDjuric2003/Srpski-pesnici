@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","bog-i-vera"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosna","vracar","hercegovina","crna-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%92%D0%BE%D1%81%D1%82%D0%B0%D0%BD%D0%B8_%D0%A1%D0%B5%D1%80%D0%B1%D0%B8%D1%98%D0%B5&oldid=146568","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Позив Србији да се пробуди („Востани, Сербије! … Давно си заспала”) и да отера „дивјег јаничара” у време устанка: родољубива песма химничког, свечаног тона."

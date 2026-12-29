@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["buntovno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bec","pesta"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83_%D1%98%D0%B5_%D0%B2%D0%B5%D1%9B_%D0%B7%D0%B5%D0%BC%D0%B0%D0%BD&oldid=56764","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Слутња нове невоље и бољих времена за народ."

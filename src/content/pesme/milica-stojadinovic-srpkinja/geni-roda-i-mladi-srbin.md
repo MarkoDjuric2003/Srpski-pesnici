@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["buntovno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosna"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%93%D0%B5%D0%BD%D0%B8_%D0%A0%D0%BE%D0%B4%D0%B0_%D0%B8_%D0%BC%D0%BB%D0%B0%D0%B4%D0%B8_%D0%A1%D1%80%D0%B1%D0%B8%D0%BD&oldid=150310","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Млади Србин и геније рода разговарају о ропству."

@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["pejzazna"]
 teme: ["ljubav","priroda-i-godisnja-doba"]
 raspolozenja: ["nezno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kalemegdan"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%9A%D0%B0%D0%BB%D0%B5%D0%BC%D0%B5%D0%B3%D0%B4%D0%B0%D0%BD%D1%83&oldid=50087","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Летње вече на Калемегдану и пролазак драге."

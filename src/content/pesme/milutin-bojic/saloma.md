@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["ljubavna"]
 teme: ["ljubav","bog-i-vera","smrt-i-prolaznost"]
 raspolozenja: ["misticno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["nil"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B0%D0%BB%D0%BE%D0%BC%D0%B0&oldid=127957","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Страсна и кобна Салома."

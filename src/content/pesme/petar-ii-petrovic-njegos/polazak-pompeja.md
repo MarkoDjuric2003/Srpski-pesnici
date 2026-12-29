@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["misaona"]
 teme: ["priroda-i-godisnja-doba","smrt-i-prolaznost","otadzbina-i-istorija"]
 raspolozenja: ["misticno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vezuv","napulj","pompeja"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BB%D0%B0%D0%B7%D0%B0%D0%BA_%D0%9F%D0%BE%D0%BC%D0%BF%D0%B5%D1%98%D0%B0&oldid=144524","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ерупција Везува и поглед на разорене Помпеје."

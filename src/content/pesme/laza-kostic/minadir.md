@@ -11,7 +11,7 @@ glavna_vrsta: "romansa"
 sporedne_vrste: ["satiricna"]
 teme: ["ljubav","drustvo-i-vlast"]
 raspolozenja: ["ironicno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["nil"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D0%BD%D0%B0%D0%B4%D0%B8%D1%80&oldid=46402","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Прича о благу и кћери краља Рамсенита."

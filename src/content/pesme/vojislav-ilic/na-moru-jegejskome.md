@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["misaona"]
 teme: ["priroda-i-godisnja-doba","otadzbina-i-istorija","smisao-zivota-i-sudbina"]
 raspolozenja: ["svecano","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["egejsko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%BC%D0%BE%D1%80%D1%83_%D0%88%D0%B5%D0%B3%D0%B5%D1%98%D1%81%D0%BA%D0%BE%D0%BC%D0%B5&oldid=47763","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Море као огледало прошлости и духа."

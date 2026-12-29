@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","umetnost-i-lepota","smrt-i-prolaznost"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dubrovnik"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%B3%D1%80%D0%BE%D0%B1%D1%83_%D0%8F%D0%B8%D0%B2%D0%B0_%D0%93%D1%83%D0%BD%D0%B4%D1%83%D0%BB%D0%B8%D1%9B%D0%B0&oldid=121761","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Хвала Гундулићевој успомени на његовом гробу."

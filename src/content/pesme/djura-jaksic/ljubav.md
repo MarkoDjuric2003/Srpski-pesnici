@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["ljubav","rat-i-stradanje","otadzbina-i-istorija"]
 raspolozenja: ["svecano","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["banat","dunav"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%89%D1%83%D0%B1%D0%B0%D0%B2_%28%D0%82%D1%83%D1%80%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B%29&oldid=145497","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Љубав према драгој и народу води у бој."

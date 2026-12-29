@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["ljubavna"]
 teme: ["noc-san-i-secanje","priroda-i-godisnja-doba","ljubav"]
 raspolozenja: ["misticno","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["gang"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%98%D1%81%D1%82%D0%BE%D0%BA&oldid=47660","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Позив на пут у далеки Исток."

@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["pejzazna"]
 teme: ["priroda-i-godisnja-doba","ljubav"]
 raspolozenja: ["vedro","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["atina","bosfor","dunav","smirna","egejsko-more","dardaneli"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B0%D1%98%D0%B4%D0%B5%D0%BC%D0%BE%21&oldid=102324","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Позив драгој на пут од снега до лотоса."

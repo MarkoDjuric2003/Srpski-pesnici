@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["misaona"]
 teme: ["priroda-i-godisnja-doba","umetnost-i-lepota","noc-san-i-secanje"]
 raspolozenja: ["setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["sumadija","jadransko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2%D1%83&oldid=10988","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Вече посвећено Војиславу Илићу."

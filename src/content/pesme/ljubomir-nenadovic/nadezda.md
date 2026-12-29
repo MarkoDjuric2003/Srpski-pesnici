@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["smisao-zivota-i-sudbina"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B4%D0%B5%D0%B6%D0%B4%D0%B0&oldid=140295","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Нада држи човека у животу."

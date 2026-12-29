@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","otadzbina-i-istorija"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["ankara","jedrene"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D1%98%D0%B0%D1%87%D0%B8&oldid=127892","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Сејачи који сију нова гробља."

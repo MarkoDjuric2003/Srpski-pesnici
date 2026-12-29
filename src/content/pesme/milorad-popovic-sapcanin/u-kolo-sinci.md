@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","otadzbina-i-istorija","smrt-i-prolaznost"]
 raspolozenja: ["buntovno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["cer"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A3_%D0%BA%D0%BE%D0%BB%D0%BE%2C_%D1%81%D0%B8%D0%BD%D1%86%D0%B8%21&oldid=128225","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Позив младима у бој уз причу старих јунака."

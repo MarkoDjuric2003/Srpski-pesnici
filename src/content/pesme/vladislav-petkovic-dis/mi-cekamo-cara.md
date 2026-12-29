@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","otadzbina-i-istorija","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bitolj","veles","debar","kosovo-polje","prilep","skoplje","jadransko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8_%D1%87%D0%B5%D0%BA%D0%B0%D0%BC%D0%BE_%D1%86%D0%B0%D1%80%D0%B0&oldid=56733","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Ратни поход до Јадрана и повлачење, а поента су гробови палих који „чекају цара крај пучине сиве”: родољубива песма тужно-свечаног тона."

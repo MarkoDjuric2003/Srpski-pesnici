@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D1%81%D0%BE%D0%B2%D0%BE&oldid=20154","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Косово као пусто и звучно гробље хиљада."

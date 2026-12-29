@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["pejzazna"]
 teme: ["priroda-i-godisnja-doba","ljubav","noc-san-i-secanje"]
 raspolozenja: ["nezno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["mostar"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%BE%D1%99%D0%B5%D1%9B%D0%B5_%281906%29&oldid=23706","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Пролећна ноћ позвана у љубав."

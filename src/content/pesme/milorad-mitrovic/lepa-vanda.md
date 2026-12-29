@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["ljubavna"]
 teme: ["ljubav","smrt-i-prolaznost"]
 raspolozenja: ["svecano","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["jerusalim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%B5%D0%BF%D0%B0_%D0%92%D0%B0%D0%BD%D0%B4%D0%B0&oldid=57351","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Кнегиња, витез и завет Богу."

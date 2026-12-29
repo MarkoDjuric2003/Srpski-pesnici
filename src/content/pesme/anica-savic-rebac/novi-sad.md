@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: []
 teme: ["priroda-i-godisnja-doba","dom-i-zavicaj","noc-san-i-secanje"]
 raspolozenja: ["nezno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["novi-sad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D0%B2%D0%B8_%D0%A1%D0%B0%D0%B4&oldid=147329","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Јесењи Нови Сад у коме куца срце пролећа."

@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","otadzbina-i-istorija","bog-i-vera"]
 raspolozenja: ["buntovno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav","kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D1%82%D0%BD%D0%B0_%D0%BF%D1%98%D0%B5%D1%81%D0%BC%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B2%D1%81%D0%BA%D0%B0&oldid=74757","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Позив на бој за крст и слободу."

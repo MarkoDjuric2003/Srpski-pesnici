@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["rat-i-stradanje","drustvo-i-vlast","otadzbina-i-istorija"]
 raspolozenja: ["ironicno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["moskva"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%E2%80%9E%D0%94%D1%83%D0%BD%D1%83_%D0%B2%D1%98%D0%B5%D1%82%D0%B0%D1%80_%D1%98%D0%B0%D0%BA%D0%B8_%D0%BF%D1%83%D1%82_%D0%A0%D1%83%D1%81%D0%B8%D1%98%D0%B5%E2%80%9C&oldid=141038","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Шала о петлу који је изазвао руског орла."

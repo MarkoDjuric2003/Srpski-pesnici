@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["misaona"]
 teme: ["umetnost-i-lepota","smrt-i-prolaznost"]
 raspolozenja: ["setno","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["budim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%A2%D0%90%D0%A0%D0%98_%D0%A6%D0%98%D0%93%D0%9E&oldid=52962","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Стари Циганин свира до последњег даха."

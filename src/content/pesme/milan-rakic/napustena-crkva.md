@@ -11,7 +11,7 @@ glavna_vrsta: "religiozna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["bog-i-vera","otadzbina-i-istorija"]
 raspolozenja: ["tuzno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["debar"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%BF%D1%83%D1%88%D1%82%D0%B5%D0%BD%D0%B0_%D1%86%D1%80%D0%BA%D0%B2%D0%B0&oldid=69259","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Христ у пустој цркви чека паству које нема."

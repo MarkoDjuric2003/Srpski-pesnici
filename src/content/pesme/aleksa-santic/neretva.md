@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: []
 teme: ["priroda-i-godisnja-doba","dom-i-zavicaj"]
 raspolozenja: ["vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["neretva"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B5%D1%80%D0%B5%D1%82%D0%B2%D0%B0&oldid=10380","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Летња слика Неретве."

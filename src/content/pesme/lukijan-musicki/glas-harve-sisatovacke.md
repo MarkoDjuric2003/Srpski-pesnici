@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["umetnost-i-lepota","otadzbina-i-istorija","mladost-i-veselje"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["sisatovac"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%93%D0%BB%D0%B0%D1%81_%D1%85%D0%B0%D1%80%D0%B2%D0%B5_%D1%88%D0%B8%D1%88%D0%B0%D1%82%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B5&oldid=115064","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Поука српској омладини о песништву и труду."

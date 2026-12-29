@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["misaona"]
 teme: ["umetnost-i-lepota","ljubav"]
 raspolozenja: ["vedro","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosfor","nis","carigrad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%B8%D1%80%D0%B8&oldid=122432","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Песма се шаље песникињи на Босфору."

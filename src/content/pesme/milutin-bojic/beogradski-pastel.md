@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","drustvo-i-vlast"]
 raspolozenja: ["ironicno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["beograd"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D0%BA%D0%B8_%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D0%BB&oldid=68800","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Пародија модерних градских стихова."

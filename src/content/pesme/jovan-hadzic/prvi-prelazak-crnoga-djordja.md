@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["svecano","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["avala","kosmaj","krusedol","nemenikuce","oplenac","topola","zabare","zagorica","jasenica","ostruznica","sava","srem","fruska-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B2%D0%B8_%D0%BF%D1%80%D0%B5%D0%BB%D0%B0%D0%B7%D0%B0%D0%BA_%D0%A6%D1%80%D0%BD%D0%BE%D0%B3%D0%B0_%D0%82%D0%BE%D1%80%D1%92%D0%B0&oldid=146896","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Карађорђе са породицом бежи из Србије преко Саве."

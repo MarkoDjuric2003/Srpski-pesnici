@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","smrt-i-prolaznost"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav","kosovo-polje","pristina","sitnica","jadransko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A8%D1%82%D0%BE_%D0%BB%27_%D0%A1%D0%B8%D1%82%D0%BD%D0%B8%D1%86%D0%B0_%D1%82%D0%B0%D0%BA%D0%BE_%D1%88%D1%83%D0%BC%D0%B8&oldid=62610","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ситница пева о изгубљеном борцу."

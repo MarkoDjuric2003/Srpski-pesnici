@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","drustvo-i-vlast"]
 raspolozenja: ["buntovno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["novi-sad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%B0%D0%B7%D0%B3%D0%BE%D0%B2%D0%BE%D1%80&oldid=46384","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Разговор са савијеном заставом у новосадском магистрату."

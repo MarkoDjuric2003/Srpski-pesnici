@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","ljubav"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosfor","golgota","rim","jerusalim","mrtvo-more"]
 izvor: {"naziv":"Ристо Ратковић, Сабрана поезија (Ратковићеве вечери поезије)","url":"https://ratkoviceve.bijelopolje.co.me/images/pdf/sabrana_poezija.pdf","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Отаџбина као жена, вила и лепотица."

@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["pejzazna"]
 teme: ["smrt-i-prolaznost","bog-i-vera","smisao-zivota-i-sudbina"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["delfi"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%96%D1%80%D1%82%D0%B2%D0%B0&oldid=38071","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Јагње на жртвенику у Делфима."

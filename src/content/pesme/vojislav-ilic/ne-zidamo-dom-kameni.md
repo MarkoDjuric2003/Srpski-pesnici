@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","otadzbina-i-istorija"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["balkan","drina","dunav","jadransko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%2A_%2A_%2A_%D0%9D%D0%B5_%D0%B7%D0%B8%D0%B4%D0%B0%D0%BC%D0%BE_%D0%B4%D0%BE%D0%BC_%D0%BA%D0%B0%D0%BC%D0%B5%D0%BD%D0%B8&oldid=47699","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Песма као храм славе."

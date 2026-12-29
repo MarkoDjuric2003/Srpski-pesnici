@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["grahovac","kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%93%D1%80%D0%B0%D0%BE%D0%B2_%D0%BB%D0%B0%D0%B7&oldid=142071","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Слава победе на Граховцу и кнеза Данила."

@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["misaona"]
 teme: ["otadzbina-i-istorija","smrt-i-prolaznost","priroda-i-godisnja-doba"]
 raspolozenja: ["setno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%9A%D0%B0%D0%BF%D0%B8%D1%82%D0%BE%D0%BB%D1%83&oldid=38460","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Подневни Рим притиснут вековном традицијом."

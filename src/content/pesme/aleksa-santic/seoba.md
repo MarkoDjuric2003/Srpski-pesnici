@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","drustvo-i-vlast","dom-i-zavicaj"]
 raspolozenja: ["tuzno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["nevesinje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B5%D0%BE%D0%B1%D0%B0&oldid=10727","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Народ се исељава из Невесиња."

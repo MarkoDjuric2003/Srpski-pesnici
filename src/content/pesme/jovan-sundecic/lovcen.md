@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["pejzazna"]
 teme: ["otadzbina-i-istorija","priroda-i-godisnja-doba","rat-i-stradanje"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bec","durmitor","zeta","komovi","lovcen","london","moraca","pariz","petrograd","rumija","cetinje","cevo"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%BE%D0%B2%D1%9B%D0%B5%D0%BD&oldid=56423","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ловћен као чувар слободе."

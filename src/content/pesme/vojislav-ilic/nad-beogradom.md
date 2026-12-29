@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["misaona"]
 teme: ["otadzbina-i-istorija","noc-san-i-secanje","rat-i-stradanje"]
 raspolozenja: ["svecano","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["beograd"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B4_%D0%91%D0%B5%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D0%BE%D0%BC&oldid=38008","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Београд као неми сведок прошлости."

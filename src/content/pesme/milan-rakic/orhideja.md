@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","priroda-i-godisnja-doba"]
 raspolozenja: ["setno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["sava"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%80%D1%85%D0%B8%D0%B4%D0%B5%D1%98%D0%B0&oldid=38467","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Црна орхидеја на шеширу као предзнак беде."

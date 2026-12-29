@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","otadzbina-i-istorija"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["beograd","kosovo-polje","slivnica"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=11._%D0%B0%D0%B2%D0%B3%D1%83%D1%81%D1%82_1913._%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B5&oldid=56763","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Дочек војника који се враћају из два рата."

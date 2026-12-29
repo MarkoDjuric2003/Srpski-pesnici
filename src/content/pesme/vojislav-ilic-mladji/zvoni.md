@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["socijalna"]
 teme: ["dom-i-zavicaj","smisao-zivota-i-sudbina","noc-san-i-secanje"]
 raspolozenja: ["setno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rtanj"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B2%D0%BE%D0%BD%D0%B8&oldid=113472","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Затвореник и чувар слушају далека звона."

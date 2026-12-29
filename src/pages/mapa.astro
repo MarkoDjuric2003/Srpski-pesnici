@@ -224,6 +224,13 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     align-items: flex-start;
     line-height: 1.35;
   }
+  .mesto-kartica :global(.pk-lista .pt-znaci) {
+    flex: none;
+  }
+  .mesto-kartica :global(.mk-sused) {
+    margin: 1rem 0 0.1rem;
+    font-size: 1.2rem;
+  }
   .prikaz__dugme[aria-checked='true'] {
     background: var(--pozadina-izabrano);
     color: #fffaf0;

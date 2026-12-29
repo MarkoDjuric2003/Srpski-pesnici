@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","priroda-i-godisnja-doba"]
 raspolozenja: ["buntovno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["sava","fruska-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D0%B0%D0%BC%D0%BE%2C_%D1%82%D0%B0%D0%BC%D0%BE_%E2%80%94_%D0%BF%D1%80%D0%B5%D0%BA%D0%BE_%D0%A1%D0%B0%D0%B2%D0%B5%21&oldid=115320","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Срце вуче омладинца преко Саве."

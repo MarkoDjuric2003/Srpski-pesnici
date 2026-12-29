@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["misaona"]
 teme: ["umetnost-i-lepota","otadzbina-i-istorija"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%93%D0%A3%D0%A1%D0%9B%D0%90%D0%A0%D0%A3&oldid=53001","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Стари гуслар на леденој киши."

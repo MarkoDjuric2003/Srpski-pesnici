@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["porodicna"]
 teme: ["otadzbina-i-istorija","rat-i-stradanje","dom-i-zavicaj"]
 raspolozenja: ["tuzno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bitolj","bregalnica","jadransko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%BE%D0%B1%D0%B0%D0%BB%D0%B0%D0%BC%D0%B0_%D0%88%D0%B0%D0%B4%D1%80%D0%B0%D0%BD%D0%B0&oldid=127910","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Мајка на обали Јадрана чека синове."

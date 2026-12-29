@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vardar","kosovo-polje","ohrid"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B2%D0%B0_%D0%BF%D0%B5%D1%81%D0%BC%D0%B0_%D1%81%D1%80%D0%B5%D1%9B%D0%B5&oldid=56735","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Радост због ослобођења после пет столећа."

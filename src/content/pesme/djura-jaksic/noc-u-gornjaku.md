@@ -11,7 +11,7 @@ glavna_vrsta: "religiozna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["noc-san-i-secanje","bog-i-vera","otadzbina-i-istorija"]
 raspolozenja: ["misticno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["gornjak","mlava"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D1%9B_%D1%83_%D0%93%D0%BE%D1%80%D1%9A%D0%B0%D0%BA%D1%83&oldid=20149","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Поноћна авет цара Лазара у Горњаку."
