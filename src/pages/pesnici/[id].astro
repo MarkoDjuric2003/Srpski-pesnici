@@ -48,15 +48,6 @@ const zenski = pol.zene.includes(p.id);
 dodajTacku(p.mestoRodjenja?.id, 'rodjenje', `рођ${zenski ? 'ена' : 'ен'} ${godinaTekst(p.rodjen)}`);
 for (const e of pesme) for (const m of e.data.mesta_u_pesmi) dodajTacku(m.id, 'pesma', `„${e.data.naslov}“`);
 dodajTacku(p.mestoSmrti?.id, 'smrt', `умр${zenski ? 'ла' : 'о'} ${godinaTekst(p.umro)}`);
-
-const nazivIzvora = (url: string) =>
-  url.includes('wikidata.org')
-    ? 'Википодаци'
-    : url.includes('wikipedia.org')
-      ? 'Википедија (српска)'
-      : url.includes('0352-78401501018S')
-        ? 'А. Стојановић, „Eugenics and racial hygiene…“, Acta historiae medicinae 34 (2015)'
-        : url;
 ---
 
 <Osnova
@@ -148,22 +139,6 @@ const nazivIzvora = (url: string) =>
         )
       }
     </section>
-
-    <footer class="pesnik__izvori">
-      <h2 class="nadnaslov">Извори</h2>
-      <ul>
-        {
-          p.izvori.map((url) => (
-            <li>
-              <a href={url} rel="noopener" target="_blank">
-                {nazivIzvora(url)}
-              </a>
-            </li>
-          ))
-        }
-        <li>Табела песника (аутор пројекта)</li>
-      </ul>
-    </footer>
   </article>
 </Osnova>
 
@@ -239,8 +214,7 @@ const nazivIzvora = (url: string) =>
   section {
     margin: 2rem 0;
   }
-  section h2,
-  .pesnik__izvori h2 {
+  section h2 {
     font-family: var(--font-ui);
     margin-bottom: 0.75rem;
   }
@@ -291,22 +265,6 @@ const nazivIzvora = (url: string) =>
   .napomena-faza {
     color: var(--priguseno);
     font-size: 0.9rem;
-  }
-  .pesnik__izvori {
-    border-top: 1px solid var(--linija);
-    padding-top: 1rem;
-    color: var(--priguseno);
-    font-size: 0.95rem;
-  }
-  .pesnik__izvori ul {
-    margin: 0;
-    padding-left: 1.1rem;
-  }
-  .pesnik__izvori a {
-    overflow-wrap: anywhere;
-    display: inline-flex;
-    align-items: center;
-    min-height: 36px;
   }
 
   @media (max-width: 767px) {
