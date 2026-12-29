@@ -176,7 +176,9 @@ function pokreni(koren: HTMLElement) {
       });
       const naziv = spojeno ? `${g.vodja.m.naziv} и још ${g.clanovi.length - 1}` : g.vodja.m.naziv;
       const mk = L.marker([g.vodja.m.lat, g.vodja.m.lon], { icon: ikona, keyboard: true, riseOnHover: true });
-      mk.bindTooltip(esc(prikaz === 'pesme' ? g.vodja.m.naziv : naziv), {
+      // Izabrano mesto se vidi po imenu i kad je spojeno sa većim.
+      const izabranClan = g.clanovi.find((c) => c.m.id === izabrano);
+      mk.bindTooltip(esc(prikaz === 'pesme' ? (izabranClan ?? g.vodja).m.naziv : naziv), {
         permanent: n >= 2 || izabran || mesta.length <= 12 || (prikaz === 'pesme' && (z >= 7 || mesta.length <= 60)),
         direction: 'right',
         offset: [r / 2, 0],

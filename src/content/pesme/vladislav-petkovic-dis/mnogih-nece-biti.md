@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["porodicna"]
 teme: ["rat-i-stradanje","smrt-i-prolaznost","dom-i-zavicaj"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: ["bitolj","bregalnica","velbuzd","elbasan","kosovo-polje","kumanovo","merdare","prilep","skadar","ljes","jadransko-more","jedrene"]
+mesta_u_pesmi: ["bitolj","bregalnica","velbuzd","elbasan","kosovo-polje","kumanovo","merdare","prilep","skadar","ljes","jadransko-more","jedrene","retke-bukve"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BD%D0%BE%D0%B3%D0%B8%D1%85_%D0%BD%D0%B5%D1%9B%D0%B5_%D0%B1%D0%B8%D1%82%D0%B8&oldid=56762","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Многи се синови неће вратити са бојишта."

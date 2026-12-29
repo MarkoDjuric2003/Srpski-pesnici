@@ -200,6 +200,15 @@
     "priblizno": true
   },
   {
+    "id": "bela-reka",
+    "naziv": "Бела река",
+    "odrednica": "притока Черне",
+    "lat": 44.93,
+    "lon": 22.36,
+    "wikidata": null,
+    "priblizno": true
+  },
+  {
     "id": "beograd",
     "naziv": "Београд",
     "lat": 44.81778,
@@ -818,6 +827,22 @@
     "priblizno": true
   },
   {
+    "id": "drama",
+    "naziv": "Драма",
+    "odrednica": "данас у Грчкој",
+    "lat": 41.15,
+    "lon": 24.15,
+    "wikidata": null
+  },
+  {
+    "id": "drenovo",
+    "naziv": "Дреново",
+    "odrednica": "село код Велеса",
+    "lat": 41.7286,
+    "lon": 21.5714,
+    "wikidata": "Q36436"
+  },
+  {
     "id": "drim",
     "naziv": "Дрим",
     "odrednica": "река",
@@ -1053,6 +1078,14 @@
     "wikidata": "Q396491"
   },
   {
+    "id": "jastreb",
+    "naziv": "Јаштреб",
+    "odrednica": "село код Даниловграда",
+    "lat": 42.5345,
+    "lon": 19.1343,
+    "wikidata": "Q3047477"
+  },
+  {
     "id": "jedrene",
     "naziv": "Једрене",
     "lat": 41.68,
@@ -1230,6 +1263,14 @@
     "wikidata": "Q1288526"
   },
   {
+    "id": "kosovi-lug",
+    "naziv": "Косови Луг",
+    "odrednica": "код Даниловграда",
+    "lat": 42.5344,
+    "lon": 19.1544,
+    "wikidata": "Q3199055"
+  },
+  {
     "id": "kosovo-polje",
     "naziv": "Косово поље",
     "odrednica": "поље код Приштине",
@@ -1254,6 +1295,14 @@
     "lon": 19.25,
     "wikidata": "Q6435875",
     "priblizno": true
+  },
+  {
+    "id": "krajova",
+    "naziv": "Крајова",
+    "odrednica": "у песми Краљево",
+    "lat": 44.3167,
+    "lon": 23.7999,
+    "wikidata": "Q168057"
   },
   {
     "id": "krivosije",
@@ -1341,6 +1390,14 @@
     "lon": 19.75,
     "wikidata": "Q167916",
     "priblizno": true
+  },
+  {
+    "id": "lipar",
+    "naziv": "Липар",
+    "odrednica": "код Крагујевца",
+    "lat": 43.9385,
+    "lon": 20.9708,
+    "wikidata": null
   },
   {
     "id": "lipova",
@@ -1956,6 +2013,15 @@
     "priblizno": true
   },
   {
+    "id": "retke-bukve",
+    "naziv": "Ретке Букве",
+    "odrednica": "положај на Осоговској планини, 1913.",
+    "lat": 42.126,
+    "lon": 22.452,
+    "wikidata": null,
+    "priblizno": true
+  },
+  {
     "id": "rila",
     "naziv": "Рила",
     "odrednica": "планина",
@@ -2025,6 +2091,14 @@
     "lat": 40.97,
     "lon": -5.66,
     "wikidata": "Q15695"
+  },
+  {
+    "id": "salas-crnobarski",
+    "naziv": "Салаш",
+    "odrednica": "Салаш Црнобарски у Мачви",
+    "lat": 44.8223,
+    "lon": 19.3887,
+    "wikidata": "Q2722600"
   },
   {
     "id": "santa-maria-della-salute",
@@ -2124,6 +2198,13 @@
     "lon": 20.98,
     "wikidata": "Q1066857",
     "priblizno": true
+  },
+  {
+    "id": "sjenica",
+    "naziv": "Сјеница",
+    "lat": 43.2719,
+    "lon": 19.9985,
+    "wikidata": "Q994217"
   },
   {
     "id": "sjenicak",
@@ -2280,6 +2361,14 @@
     "wikidata": "Q545680"
   },
   {
+    "id": "stancilovo",
+    "naziv": "Станчилово",
+    "odrednica": "село у румунском Банату",
+    "lat": 44.8162,
+    "lon": 21.8128,
+    "wikidata": "Q957707"
+  },
+  {
     "id": "stjepan-grad",
     "naziv": "Стјепан-град",
     "odrednica": "код Благаја",
@@ -2325,6 +2414,15 @@
     "lat": 43.486,
     "lon": 20.532,
     "wikidata": "Q143042"
+  },
+  {
+    "id": "suvodol",
+    "naziv": "Суводол",
+    "odrednica": "бојиште код Сјенице, 1809.",
+    "lat": 43.2,
+    "lon": 20.05,
+    "wikidata": null,
+    "priblizno": true
   },
   {
     "id": "sutorman",
@@ -2397,6 +2495,15 @@
     "lat": 45.7318,
     "lon": 20.1334,
     "wikidata": "Q134350",
+    "priblizno": true
+  },
+  {
+    "id": "ticar",
+    "naziv": "Тичар",
+    "odrednica": "поље код Лознице",
+    "lat": 44.55,
+    "lon": 19.18,
+    "wikidata": null,
     "priblizno": true
   },
   {
@@ -2678,6 +2785,14 @@
     "lon": 22.39,
     "wikidata": null,
     "priblizno": true
+  },
+  {
+    "id": "cernjec",
+    "naziv": "Черњец",
+    "odrednica": "код Турну Северина",
+    "lat": 44.6348,
+    "lon": 22.7093,
+    "wikidata": "Q12169894"
   },
   {
     "id": "cucuge",

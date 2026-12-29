@@ -229,5 +229,19 @@
   {"id": "ljum-kula", "naziv": "Љум-Кула", "odrednica": "код Кукеса", "lat": 42.07, "lon": 20.42, "wikidata": "Q210197"},
   {"id": "kucista-velika", "naziv": "Велико Село", "odrednica": "код Петровца на Млави", "lat": 44.5, "lon": 21.3, "wikidata": "Q3176731"},
   {"id": "pazici", "naziv": "Пажићи", "odrednica": "код Даниловграда", "lat": 42.53, "lon": 19.1, "wikidata": null, "priblizno": true},
-  {"id": "djerdap", "naziv": "Ђердап", "odrednica": "клисура на Дунаву", "lat": 44.67, "lon": 22.53, "wikidata": null, "priblizno": true}
+  {"id": "djerdap", "naziv": "Ђердап", "odrednica": "клисура на Дунаву", "lat": 44.67, "lon": 22.53, "wikidata": null, "priblizno": true},
+  {"id": "drenovo", "naziv": "Дреново", "odrednica": "село код Велеса", "lat": 41.7286, "lon": 21.5714, "wikidata": "Q36436"},
+  {"id": "lipar", "naziv": "Липар", "odrednica": "код Крагујевца", "lat": 43.9385, "lon": 20.9708, "wikidata": null},
+  {"id": "ticar", "naziv": "Тичар", "odrednica": "поље код Лознице", "lat": 44.55, "lon": 19.18, "wikidata": null, "priblizno": true},
+  {"id": "jastreb", "naziv": "Јаштреб", "odrednica": "село код Даниловграда", "lat": 42.5345, "lon": 19.1343, "wikidata": "Q3047477"},
+  {"id": "kosovi-lug", "naziv": "Косови Луг", "odrednica": "код Даниловграда", "lat": 42.5344, "lon": 19.1544, "wikidata": "Q3199055"},
+  {"id": "retke-bukve", "naziv": "Ретке Букве", "odrednica": "положај на Осоговској планини, 1913.", "lat": 42.126, "lon": 22.452, "wikidata": null, "priblizno": true},
+  {"id": "sjenica", "naziv": "Сјеница", "lat": 43.2719, "lon": 19.9985, "wikidata": "Q994217"},
+  {"id": "suvodol", "naziv": "Суводол", "odrednica": "бојиште код Сјенице, 1809.", "lat": 43.2, "lon": 20.05, "wikidata": null, "priblizno": true},
+  {"id": "salas-crnobarski", "naziv": "Салаш", "odrednica": "Салаш Црнобарски у Мачви", "lat": 44.8223, "lon": 19.3887, "wikidata": "Q2722600"},
+  {"id": "cernjec", "naziv": "Черњец", "odrednica": "код Турну Северина", "lat": 44.6348, "lon": 22.7093, "wikidata": "Q12169894"},
+  {"id": "stancilovo", "naziv": "Станчилово", "odrednica": "село у румунском Банату", "lat": 44.8162, "lon": 21.8128, "wikidata": "Q957707"},
+  {"id": "krajova", "naziv": "Крајова", "odrednica": "у песми Краљево", "lat": 44.3167, "lon": 23.7999, "wikidata": "Q168057"},
+  {"id": "bela-reka", "naziv": "Бела река", "odrednica": "притока Черне", "lat": 44.93, "lon": 22.36, "wikidata": null, "priblizno": true},
+  {"id": "drama", "naziv": "Драма", "odrednica": "данас у Грчкој", "lat": 41.15, "lon": 24.15, "wikidata": null}
 ]
