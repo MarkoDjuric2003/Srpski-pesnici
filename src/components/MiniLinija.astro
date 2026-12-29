@@ -1,7 +1,7 @@
 ---
 /**
  * „У свом времену“: pesnikov život u sredini, iznad stariji i ispod mlađi savremenici,
- * isti crtež kao na vremenskoj liniji. Bez JavaScript-a ostaje spisak savremenika.
+ * isti crtež kao na vremenskoj liniji.
  */
 import '../styles/zivoti.css';
 import type { Pesnik } from '../lib/podaci';
@@ -32,30 +32,12 @@ const ja = svi.find((p) => p.id === izabran)!;
 const savremenici = najbliziSavremenici(ja, svi);
 const koriscene = new Set([ja, ...savremenici].map((p) => p.e));
 const epohe = [...new Map(pesnici.map((p) => [p.epohaId, { id: p.epohaId, ...p.epohaPodaci }])).values()].filter((e) => koriscene.has(e.id));
-const poGodini = [...savremenici].sort((a, b) => a.od - b.od);
 ---
 
 <figure class="mini-linija">
   <div class="mini-linija__crtez"></div>
   <button type="button" class="dugme mini-linija__jos" hidden></button>
-  {
-    savremenici.length > 0 ? (
-      <figcaption>
-        <details>
-          <summary>Списак савременика ({savremenici.length})</summary>
-          <ul>
-            {poGodini.map((s) => (
-              <li>
-                <a href={s.href}>{s.ime}</a> <span class="godine">{s.z}</span>
-              </li>
-            ))}
-          </ul>
-        </details>
-      </figcaption>
-    ) : (
-      <figcaption>На сајту нема песника који су живели у исто време.</figcaption>
-    )
-  }
+  {savremenici.length === 0 && <figcaption>На сајту нема песника који су живели у исто време.</figcaption>}
   <script type="application/json" class="mini-linija__podaci" set:html={jsonZaSkriptu({ ja, savremenici, epohe })} />
 </figure>
 
@@ -71,30 +53,5 @@ const poGodini = [...savremenici].sort((a, b) => a.od - b.od);
   .mini-linija__jos {
     margin-top: 0.8rem;
     cursor: pointer;
-  }
-  details {
-    margin-top: 0.5rem;
-  }
-  summary {
-    display: inline-flex;
-    align-items: center;
-    min-height: var(--meta-dodir);
-    color: var(--bordo);
-    font-weight: 500;
-    cursor: pointer;
-  }
-  ul {
-    columns: 2 14rem;
-    margin: 0.25rem 0 0;
-    padding: 0;
-    list-style: none;
-  }
-  li {
-    padding: 0.15rem 0;
-    break-inside: avoid;
-  }
-  .godine {
-    color: var(--priguseno);
-    font-size: 0.95rem;
   }
 </style>
