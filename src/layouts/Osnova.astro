@@ -272,10 +272,17 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
     align-items: center;
     gap: 0.25rem;
     min-height: var(--meta-dodir);
-    margin-bottom: 0.25rem;
-    color: var(--bordo);
-    font-size: 1.05rem;
+    margin-bottom: 0.6rem;
+    padding: 0 1rem 0 0.6rem;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
+    color: var(--mastilo);
+    font: 600 1.35rem/1 var(--font-rukopis);
     text-decoration: none;
+  }
+  .nazad:hover {
+    background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 22%, transparent);
+    color: var(--mastilo);
   }
   .plutajuci-prekidac {
     position: fixed;
