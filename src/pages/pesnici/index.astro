@@ -34,7 +34,7 @@ const grupe = redEpoha
           {g.lista.map((p) => (
             <li>
               <a class="pesnik kartica" href={u(`/pesnici/${p.id}/`)}>
-                <Portret ime={p.ime} boja={p.epohaPodaci.boja} portret={p.portret} velicina="mala" />
+                {p.portret && <Portret ime={p.ime} boja={p.epohaPodaci.boja} portret={p.portret} velicina="mala" />}
                 <span class="pesnik__tekst">
                   <span class="pesnik__ime">{p.ime}</span>
                   <span class="pesnik__podaci">
