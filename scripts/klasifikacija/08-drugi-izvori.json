@@ -1941,5 +1941,48 @@
    "svecano"
   ],
   "obrazlozenje": "Отаџбина као жена, вила и лепотица."
+ },
+ {
+  "pesnik": "manojlo-djordjevic-prizrenac",
+  "id": "dizmo-braco-djecu-nasu",
+  "naslov": "Диж’мо, браћо, дјецу нашу!",
+  "godina": 1886,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "mladost-i-veselje"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Позив да се деца уче и васпитају за слободу свог народа."
+ },
+ {
+  "pesnik": "manojlo-djordjevic-prizrenac",
+  "id": "suzanj-u-tudjini",
+  "naslov": "Сужањ у туђини",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "otadzbina-i-istorija",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "svecano"
+  ],
+  "obrazlozenje": "Заточеник у туђини умире сањајући слободан Призрен."
  }
 ]

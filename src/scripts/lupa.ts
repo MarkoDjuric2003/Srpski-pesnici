@@ -60,14 +60,16 @@ function pokreni(koren: HTMLElement) {
 
   /** Brda: koliko je pesnika živo svake godine; samo izabrane epohe, sa prekidima umesto praznog vremena. */
   function nacrtajTraku() {
-    const po = (izbor.length ? izbor : redosled).map((id) => poId.get(id)!);
     const gustina = (id: string, g: number) => vidljivi.reduce((s, p) => (p.e === id ? s + 1 / (1 + Math.exp((p.od - g) / 2)) - 1 / (1 + Math.exp((p.do - g) / 2)) : s), 0);
     const godine = (d: { od: number; do: number }) => Array.from({ length: d.do - d.od + 1 }, (_, i) => d.od + i);
-    const vrh = Math.max(...po.flatMap((e) => skala.delovi.flatMap((d) => godine(d).map((g) => gustina(e.id, g)))));
+    const najvise = (id: string) => Math.max(...skala.delovi.flatMap((d) => godine(d).map((g) => gustina(id, g))));
+    // Najviše brdo ide pozadi, da se male epohe ne sakriju iza velikih; visina po korenu, da se i one vide.
+    const po = (izbor.length ? izbor : redosled).map((id) => ({ ...poId.get(id)!, visina: najvise(id) })).sort((x, y) => y.visina - x.visina);
+    const vrh = po[0]!.visina;
     let svg = '';
     for (const e of po)
       for (const d of skala.delovi) {
-        const tacke = godine(d).map((g) => [skala.uX(g) * 1000, 100 - (gustina(e.id, g) / vrh) * 90]);
+        const tacke = godine(d).map((g) => [skala.uX(g) * 1000, 100 - Math.sqrt(Math.max(0, gustina(e.id, g)) / vrh) * 90]);
         if (tacke.every(([, y]) => y! > 99)) continue;
         const t = tacke.map(([x, y]) => `${x!.toFixed(1)} ${y!.toFixed(1)}`).join(' L');
         svg += `<path d="M${tacke[0]![0]!.toFixed(1)} 100 L${t} L${tacke.at(-1)![0]!.toFixed(1)} 100Z" fill="${e.boja}"/>`;
