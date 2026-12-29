@@ -13,6 +13,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { procitajPesmu, napisiPesmu } from './lib/frontmatter.mjs';
+import { uCirilicu } from './lib/cirilica.mjs';
 
 const KOREN = new URL('..', import.meta.url).pathname;
 const prepisi = process.argv.includes('--prepisi');
@@ -132,7 +133,8 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
       if (d.datum) beleske.push(`Испод песме у извору: „${d.datum}“.`);
     }
     if (z.napomena) beleske.unshift(z.napomena);
-    const imaCirilice = /[Ѐ-ӿ]/.test(tekst);
+    // Izvor samo latinicom (dubrovački barok): na sajtu ćirilicom; `strano` su delovi koji ostaju latinicom.
+    if (tekst && !/[Ѐ-ӿ]/.test(tekst)) tekst = uCirilicu(tekst, z.strano);
     const podaci = {
       id: z.id,
       naslov: z.naslov,
@@ -156,7 +158,7 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
       status: 'predlog',
       obrazlozenje: z.obrazlozenje,
       ...(beleske.length ? { napomena: beleske.join(' ') } : {}),
-      pismo: tekst && !imaCirilice ? 'lat' : 'cir',
+      pismo: 'cir',
       bez_teksta: !!z.bez_teksta,
     };
     mkdirSync(ciljFolder, { recursive: true });

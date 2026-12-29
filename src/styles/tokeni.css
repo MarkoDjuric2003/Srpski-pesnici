@@ -1,3 +1,11 @@
+/* Ћирилична слова са капицом (а̂, о̂) из дубровачких песама: нема их у ћириличном делу фонта са @fontsource. */
+@font-face {
+  font-family: 'EB Garamond kapica';
+  src: url('../fontovi/garamond-kapica.woff2') format('woff2');
+  font-display: swap;
+  unicode-range: U+0302, U+0430, U+0435, U+0438, U+043E, U+0440, U+0443;
+}
+
 /* Dizajn tokeni: „pero, mastilo i akvarel“ (pravac E sa table stilova, decembar 2026). */
 :root {
   /* Površine */
@@ -33,7 +41,7 @@
   --epoha-avangarda: #8a74ad;
 
   /* Tipografija */
-  --font-tekst: 'EB Garamond', Georgia, 'Times New Roman', serif;
+  --font-tekst: 'EB Garamond', 'EB Garamond kapica', Georgia, 'Times New Roman', serif;
   --font-ui: 'EB Garamond', Georgia, 'Times New Roman', serif;
   --font-rukopis: 'Caveat', 'Segoe Print', cursive;
   /* Sitni natpisi u grafikonima (linija, mapa) ostaju u jasnom sans fontu. */

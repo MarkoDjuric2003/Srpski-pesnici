@@ -1,6 +1,6 @@
 ---
 id: "usred-poludna"
-naslov: "Usred poludna"
+naslov: "Усред полудна"
 pesnik: "ivan-bunic-vucic"
 godina: null
 priblizno: false
@@ -14,38 +14,38 @@ raspolozenja: ["nezno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Usred_poludna&oldid=42068","pristupljeno":"2026-12-14"}
 status: "predlog"
-obrazlozenje: "Пастирски призор у подне („k bistrom kladencu … u sjencu”) у коме Ракле дозива драгог Љубмира („Hod' na razblude”): љубавна песма нежног тона."
-pismo: "lat"
+obrazlozenje: "Пастирски призор у подне („к бистром кладенцу … у сјенцу”) у коме Ракле дозива драгог Љубмира („Ход' на разблуде”): љубавна песма нежног тона."
+pismo: "cir"
 bez_teksta: false
 ---
-Usred poludna
-Rakle razbludna
-k bistrom kladencu
-zvaše u sjencu
-draga Ljubmira
-za kijem umira,
-ter mu veljaše,
+Усред полудна
+Ракле разблудна
+к бистром кладенцу
+зваше у сјенцу
+драга Љубмира
+за кијем умира,
+тер му вељаше,
 
-ter mu veljaše:
-"Dobro najdraže,
-pastiru ljubljeni,
-potež' se k meni!
-Hod' na pokoje,
-sve dobro moje,
-hod' na razblude!
+тер му вељаше:
+"Добро најдраже,
+пастиру љубљени,
+потеж' се к мени!
+Ход' на покоје,
+све добро моје,
+ход' на разблуде!
 
-Hod' na razblude
-pokojiti trude
-uz dragu i milu
-željnom u krilu!
-Dočim zrak mine
-danje pučine,
-meni se udili!
+Ход' на разблуде
+покојити труде
+уз драгу и милу
+жељном у крилу!
+Дочим зрак мине
+дање пучине,
+мени се удили!
 
-Meni se udili,
-pastiru mali,
-mlađahan pohrli
-ter me zagrli!
-Čin' da se smire
-slatki Ljubmire,
-sve želje moje!"
+Мени се удили,
+пастиру мали,
+млађахан похрли
+тер ме загрли!
+Чин' да се смире
+слатки Љубмире,
+све жеље моје!"

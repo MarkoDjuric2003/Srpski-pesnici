@@ -119,7 +119,7 @@ const pesme = defineCollection({
     status: z.enum(['predlog', 'provereno']),
     obrazlozenje: z.string().min(1),
     napomena: z.string().optional(),
-    /** Pismo izvornog teksta: „lat“ za pesme koje postoje samo latinicom (ne preslovljavaju se). */
+    /** Pismo teksta na sajtu: „lat“ samo ako tekst na sajtu nije ćirilicom (trenutno nijedna). */
     pismo: z.enum(['cir', 'lat']).default('cir'),
     /** Pesma objavljena 1929. ili kasnije: na sajtu bez celog teksta, samo kartica i veza ka izvoru. */
     bez_teksta: z.boolean().default(false),

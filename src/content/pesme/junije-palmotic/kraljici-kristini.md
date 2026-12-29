@@ -1,6 +1,6 @@
 ---
 id: "kraljici-kristini"
-naslov: "Kraljici Kristini"
+naslov: "Краљици Кристини"
 pesnik: "junije-palmotic"
 godina: null
 priblizno: false
@@ -14,51 +14,51 @@ raspolozenja: ["svecano"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Kraljici_Kristini&oldid=44084","pristupljeno":"2026-12-14"}
 status: "predlog"
-obrazlozenje: "Посвета шведској краљици Кристини која је „bez kraljevstva bit kraljica” изабрала веру; песник јој поклања песме о Христовом животу. Хвала вери изнад власти даје религиозну поенту и свечан тон."
-pismo: "lat"
+obrazlozenje: "Посвета шведској краљици Кристини која је „без краљевства бит краљица” изабрала веру; песник јој поклања песме о Христовом животу. Хвала вери изнад власти даје религиозну поенту и свечан тон."
+pismo: "cir"
 bez_teksta: false
 ---
-O Kristina, ke svud pjeva
-primjena se nebu vjera,
-vječna časti svijeh kraljeva,
-nova zvijezdo od sjevera!
-Isukrstu, Božjem sinu,
-ti po imenu srećno slična,
-nad kraljevsku veličinu
-kijem si svuda slavna i dična,
-zraku imena svjetla tvoga
-da odgovore svjetlja dila,
-kraljevstva si sjevernoga
-silnu krunu pogrdila,
-a to er videć da u sjeveru,
-u komu si porođena,
-kroz neugodnu poluvjeru
-gospoduje noć pakljena,
-voljela si sama sebi
-bez kraljevstva bit kraljica
-neg visokom kralju od nebi
-kraljujući nevjernica.
-Namjesnika tim Božjega
-cijeć podane s neba oblasti
-vrh svijeh ljudi najvišega
-nebo i zemlja koga časti,
-s poklonom si srce verna
-prid čestite noge pala
-i gospostva tva sjeverna
-i raskoše njih puštala,
-ter s pogrdom plemenitom
-izgled dala vjekoviti
-da je taština vladat svitom,
-a protivna Bogu biti.
-S hrabrenosti tač velike,
-s ke dostojna poprav jesi
-u najslađe da jezike
-klikuju se tvoji tvoji uresi,
-ja poklanjam na čâs tvoju
-slovinske ove moje pjesni
-Isukrstov koje poju
-čudni život i uresni.
-Tijem, kraljevska djevojčice
-na dar moje trude primi
-i gosposko tvoje lice
-vedro i blago svrni k njimi.
+О Кристина, ке свуд пјева
+примјена се небу вјера,
+вјечна части свијех краљева,
+нова звијездо од сјевера!
+Исукрсту, Божјем сину,
+ти по имену срећно слична,
+над краљевску величину
+кијем си свуда славна и дична,
+зраку имена свјетла твога
+да одговоре свјетља дила,
+краљевства си сјевернога
+силну круну погрдила,
+а то ер видећ да у сјеверу,
+у кому си порођена,
+кроз неугодну полувјеру
+господује ноћ пакљена,
+вољела си сама себи
+без краљевства бит краљица
+нег високом краљу од неби
+краљујући невјерница.
+Намјесника тим Божјега
+цијећ подане с неба области
+врх свијех људи највишега
+небо и земља кога части,
+с поклоном си срце верна
+прид честите ноге пала
+и госпоства тва сјеверна
+и раскоше њих пуштала,
+тер с погрдом племенитом
+изглед дала вјековити
+да је таштина владат свитом,
+а противна Богу бити.
+С храбрености тач велике,
+с ке достојна поправ јеси
+у најслађе да језике
+кликују се твоји твоји уреси,
+ја поклањам на ча̂с твоју
+словинске ове моје пјесни
+Исукрстов које поју
+чудни живот и уресни.
+Тијем, краљевска дјевојчице
+на дар моје труде прими
+и госпоско твоје лице
+ведро и благо сврни к њими.

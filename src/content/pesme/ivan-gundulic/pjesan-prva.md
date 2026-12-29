@@ -1,10 +1,10 @@
 ---
 id: "pjesan-prva"
-naslov: "Pjesan prva (Psalm 6)"
+naslov: "Пјесан прва (Псалам 6)"
 pesnik: "ivan-gundulic"
 godina: 1621
 priblizno: false
-zbirka: "Pjesni pokorne kralja Davida"
+zbirka: "Пјесни покорне краља Давида"
 ciklus: null
 rod: "lirska"
 glavna_vrsta: "religiozna"
@@ -14,58 +14,58 @@ raspolozenja: ["svecano","tuzno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Pjesni_pokorne_kralja_Davida%2FPjesan_prva&oldid=41504","pristupljeno":"2026-12-14"}
 status: "predlog"
-obrazlozenje: "Покајничка молитва („Gospodine, ne udaraj u tvom gnjivu”) препевана по 6. псалму, са сликама смрти („među mrtvijem”); после уверења да је молитва услишена завршава се доксологијом („Slava Ocu”)."
+obrazlozenje: "Покајничка молитва („Господине, не ударај у твом гњиву”) препевана по 6. псалму, са сликама смрти („међу мртвијем”); после уверења да је молитва услишена завршава се доксологијом („Слава Оцу”)."
 napomena: "Година збирке према Викизворнику."
-pismo: "lat"
+pismo: "cir"
 bez_teksta: false
 ---
-"Domine ne in furore". Psal. 6.
+"Domine ne in furore". Псал. 6.
 
-Gospodine, ne udaraj
-u tvom gnjivu sad na mene:
-ni me zloće neizrečene
-u rasrdžbi tvojoj karaj!
-Vrh sluge se smiluj tvoje,
-u bolesti zašto gine;
-ozdravi me, Gospodine,
-jer su u smeći kosti moje.
-I mâ duša u svom stanju
-smućena je veomi priko;
-nu ti Bože, dokoliko
-smilovat se imaš na nju?
-Pogled oka milosnoga
-svrni i dušu slobodi mi;
-čin', da zdravje rob tvoj primi
-milosrdja cića tvoga.
-Zašto među mrtvijem nije,
-da se od tebe tko spomene,
-iz propasti zle pakljene
-tko da slave tve spovije?
-Dosle cvileć u dreselju
-moć sam trgô moje snage:
-odsad sve me noći drage
-umivaću mu postelju,
-ter ću od suza groznijeh vire
-za nepravdu, kâ me trudi,
-oko mene ljevat svudi
-i bez svrhe i bez mire.
-S gnjiva, u komu za grih stojim,
-smućeno oko mâ put ima,
-jer se ustarah među svima
-nepri'ateljim hudim mojim.
-Odstupite svi od mene,
-nepravedni ki ste u sebi;
-zašto usliša višnji s nebi
-glas me molbe ucviljene.
-Bog dobrostiv, blag i mio
-me moljenje uslišô je;
-Gospodin je duše moje
-sad molitvu mu primio.
-Svi će sramni i smućeni
-nepri'atelji moji biti,
-natrag će se tim vratiti
-veoma i naglo zažareni.
-Slava Ocu, Sinu dika,
-čâs svetomu Duhu budi,
-kô je odprije bilo svudi,
-sad i vazda i u vik vika!
+Господине, не ударај
+у твом гњиву сад на мене:
+ни ме злоће неизречене
+у расрџби твојој карај!
+Врх слуге се смилуј твоје,
+у болести зашто гине;
+оздрави ме, Господине,
+јер су у смећи кости моје.
+И ма̂ душа у свом стању
+смућена је веоми прико;
+ну ти Боже, доколико
+смиловат се имаш на њу?
+Поглед ока милоснога
+сврни и душу слободи ми;
+чин', да здравје роб твој прими
+милосрдја цића твога.
+Зашто међу мртвијем није,
+да се од тебе тко спомене,
+из пропасти зле пакљене
+тко да славе тве сповије?
+Досле цвилећ у дресељу
+моћ сам трго̂ моје снаге:
+одсад све ме ноћи драге
+умиваћу му постељу,
+тер ћу од суза грознијех вире
+за неправду, ка̂ ме труди,
+око мене љеват свуди
+и без сврхе и без мире.
+С гњива, у кому за грих стојим,
+смућено око ма̂ пут има,
+јер се устарах међу свима
+непри'атељим худим мојим.
+Одступите сви од мене,
+неправедни ки сте у себи;
+зашто услиша вишњи с неби
+глас ме молбе уцвиљене.
+Бог добростив, благ и мио
+ме мољење услишо̂ је;
+Господин је душе моје
+сад молитву му примио.
+Сви ће срамни и смућени
+непри'атељи моји бити,
+натраг ће се тим вратити
+веома и нагло зажарени.
+Слава Оцу, Сину дика,
+ча̂с светому Духу буди,
+ко̂ је одприје било свуди,
+сад и вазда и у вик вика!

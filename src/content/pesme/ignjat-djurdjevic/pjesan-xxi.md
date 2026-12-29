@@ -1,6 +1,6 @@
 ---
 id: "pjesan-xxi"
-naslov: "Pjesan XXI"
+naslov: "Пјесан XXI"
 pesnik: "ignjat-djurdjevic"
 godina: null
 priblizno: false
@@ -14,23 +14,23 @@ raspolozenja: ["ironicno"]
 mesta_u_pesmi: []
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=Pjesan_XXI&oldid=43092","pristupljeno":"2026-12-14"}
 status: "predlog"
-obrazlozenje: "Поука како поднети „gradsku zlobu” и клевету: највећа хвала је „bit mrzeć zloj čeljadi”. Мисаона песма са подсмехом злобницима („smijej se ostale”)."
-pismo: "lat"
+obrazlozenje: "Поука како поднети „градску злобу” и клевету: највећа хвала је „бит мрзећ злој чељади”. Мисаона песма са подсмехом злобницима („смијеј се остале”)."
+pismo: "cir"
 bez_teksta: false
 ---
-Kad što o tebi progovori
-gradska zloba, ter te uvrijedi;
-i u djelu i u besjedi
-skočiš jakno zmaj u gori.
-Nu tijem ne greš kud hoditi
-mudroj svijesti običaj je,
-er osveta najveća je
-zlobne riječi pogrditi.
-Ne da' uzroka, pak se diči
-da imaš vele zlohotnika,
-er je mudru čâs velika
-da se od zlobnijeh zloban liči.
-U kreposti živjet rádi,
-a na stvari smijej se ostale
-nije pod suncem veće hvale
-neg bit mrzeć zloj čeljadi.
+Кад што о теби проговори
+градска злоба, тер те увриједи;
+и у дјелу и у бесједи
+скочиш јакно змај у гори.
+Ну тијем не греш куд ходити
+мудрој свијести обичај је,
+ер освета највећа је
+злобне ријечи погрдити.
+Не да' узрока, пак се дичи
+да имаш веле злохотника,
+ер је мудру ча̂с велика
+да се од злобнијех злобан личи.
+У крепости живјет ра́ди,
+а на ствари смијеј се остале
+није под сунцем веће хвале
+нег бит мрзећ злој чељади.

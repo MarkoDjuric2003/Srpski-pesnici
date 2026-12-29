@@ -23,10 +23,11 @@
  {
   "pesnik": "ivan-gundulic",
   "id": "pjesan-prva",
+  "strano": ["Domine ne in furore"],
   "tekst_iz": "pjesni-pokorne-kralja-davida-pjesan-prva",
-  "naslov": "Pjesan prva (Psalm 6)",
+  "naslov": "Пјесан прва (Псалам 6)",
   "godina": 1621,
-  "zbirka": "Pjesni pokorne kralja Davida",
+  "zbirka": "Пјесни покорне краља Давида",
   "rod": "lirska",
   "glavna_vrsta": "religiozna",
   "sporedne_vrste": [],
@@ -38,16 +39,17 @@
    "svecano",
    "tuzno"
   ],
-  "obrazlozenje": "Покајничка молитва („Gospodine, ne udaraj u tvom gnjivu”) препевана по 6. псалму, са сликама смрти („među mrtvijem”); после уверења да је молитва услишена завршава се доксологијом („Slava Ocu”).",
+  "obrazlozenje": "Покајничка молитва („Господине, не ударај у твом гњиву”) препевана по 6. псалму, са сликама смрти („међу мртвијем”); после уверења да је молитва услишена завршава се доксологијом („Слава Оцу”).",
   "napomena": "Година збирке према Викизворнику."
  },
  {
   "pesnik": "ivan-gundulic",
   "id": "pjesan-sesta",
+  "strano": ["De profundis clamavi ad te domine"],
   "tekst_iz": "pjesni-pokorne-kralja-davida-pjesan-sesta",
-  "naslov": "Pjesan šesta (De profundis)",
+  "naslov": "Пјесан шеста (De profundis)",
   "godina": 1621,
-  "zbirka": "Pjesni pokorne kralja Davida",
+  "zbirka": "Пјесни покорне краља Давида",
   "rod": "lirska",
   "glavna_vrsta": "religiozna",
   "sporedne_vrste": [],
@@ -58,14 +60,14 @@
    "svecano",
    "tuzno"
   ],
-  "obrazlozenje": "Вапај „iz dubinâ srca” и нада у Божје милосрђе (препев 129. псалма) чине религиозну песму; почиње плачем, а завршава се свечаном доксологијом.",
+  "obrazlozenje": "Вапај „из дубина̂ срца” и нада у Божје милосрђе (препев 129. псалма) чине религиозну песму; почиње плачем, а завршава се свечаном доксологијом.",
   "napomena": "Година збирке према Викизворнику."
  },
  {
   "pesnik": "ivan-bunic-vucic",
   "id": "cim-ljepir-doleti",
   "tekst_iz": "cim-ljepir-doleti-na-plamen-od-svijece",
-  "naslov": "Čim ljepir doleti na plamen od svijeće",
+  "naslov": "Чим љепир долети на пламен од свијеће",
   "godina": null,
   "rod": "lirska",
   "glavna_vrsta": "ljubavna",
@@ -77,12 +79,12 @@
   "raspolozenja": [
    "setno"
   ],
-  "obrazlozenje": "Барокна слика лептира који гине у пламену („dvije oči, dvije dzore ljuvene”) поређена је са заљубљеним песником („Kô li si gineći priličan, vaj, meni”): љубавна песма о смрти из љубави."
+  "obrazlozenje": "Барокна слика лептира који гине у пламену („двије очи, двије дзоре љувене”) поређена је са заљубљеним песником („Ко̂ ли си гинећи приличан, вај, мени”): љубавна песма о смрти из љубави."
  },
  {
   "pesnik": "ivan-bunic-vucic",
   "id": "pjesnik-pjesnima",
-  "naslov": "Pjesnik pjesnima",
+  "naslov": "Пјесник пјеснима",
   "godina": null,
   "rod": "lirska",
   "glavna_vrsta": "misaona",
@@ -95,13 +97,13 @@
    "tuzno",
    "ironicno"
   ],
-  "obrazlozenje": "Песник се обраћа својим „ispraznim” љубавним песмама и каје се за изгубљену младост; поента је ваниталска („ljepos … nije neg zemlja i gnjila”), па је песма мисаона. Почиње подсмехом самом себи, а завршава се мрачно.",
+  "obrazlozenje": "Песник се обраћа својим „испразним” љубавним песмама и каје се за изгубљену младост; поента је ваниталска („љепос … није нег земља и гњила”), па је песма мисаона. Почиње подсмехом самом себи, а завршава се мрачно.",
   "ukloni_pocetak": 1
  },
  {
   "pesnik": "ivan-bunic-vucic",
   "id": "usred-poludna",
-  "naslov": "Usred poludna",
+  "naslov": "Усред полудна",
   "godina": null,
   "rod": "lirska",
   "glavna_vrsta": "ljubavna",
@@ -113,12 +115,12 @@
   "raspolozenja": [
    "nezno"
   ],
-  "obrazlozenje": "Пастирски призор у подне („k bistrom kladencu … u sjencu”) у коме Ракле дозива драгог Љубмира („Hod' na razblude”): љубавна песма нежног тона."
+  "obrazlozenje": "Пастирски призор у подне („к бистром кладенцу … у сјенцу”) у коме Ракле дозива драгог Љубмира („Ход' на разблуде”): љубавна песма нежног тона."
  },
  {
   "pesnik": "junije-palmotic",
   "id": "o-rijeko-ka-tvorec",
-  "naslov": "O rijeko, ka tvoreć",
+  "naslov": "О ријеко, ка творећ",
   "godina": null,
   "rod": "lirska",
   "glavna_vrsta": "ljubavna",
@@ -129,13 +131,13 @@
   "raspolozenja": [
    "tuzno"
   ],
-  "obrazlozenje": "Тужба „žestokoj Ljubavi” што је драгу дала па одузела; поента („dobro sve vidit u rukah u tuđih”) је љубавни бол, па је тон тужан.",
-  "napomena": "Наслов странице на Викизворнику се не поклапа са првим стихом („O vrla, nemila, žestoka Ljubavi”)."
+  "obrazlozenje": "Тужба „жестокој Љубави” што је драгу дала па одузела; поента („добро све видит у руках у туђих”) је љубавни бол, па је тон тужан.",
+  "napomena": "Наслов странице на Викизворнику се не поклапа са првим стихом („О врла, немила, жестока Љубави”)."
  },
  {
   "pesnik": "junije-palmotic",
   "id": "kraljici-kristini",
-  "naslov": "Kraljici Kristini",
+  "naslov": "Краљици Кристини",
   "godina": null,
   "rod": "lirska",
   "glavna_vrsta": "religiozna",
@@ -148,12 +150,12 @@
   "raspolozenja": [
    "svecano"
   ],
-  "obrazlozenje": "Посвета шведској краљици Кристини која је „bez kraljevstva bit kraljica” изабрала веру; песник јој поклања песме о Христовом животу. Хвала вери изнад власти даје религиозну поенту и свечан тон."
+  "obrazlozenje": "Посвета шведској краљици Кристини која је „без краљевства бит краљица” изабрала веру; песник јој поклања песме о Христовом животу. Хвала вери изнад власти даје религиозну поенту и свечан тон."
  },
  {
   "pesnik": "ignjat-djurdjevic",
   "id": "pjesan-xxi",
-  "naslov": "Pjesan XXI",
+  "naslov": "Пјесан XXI",
   "godina": null,
   "rod": "lirska",
   "glavna_vrsta": "misaona",
@@ -165,12 +167,12 @@
   "raspolozenja": [
    "ironicno"
   ],
-  "obrazlozenje": "Поука како поднети „gradsku zlobu” и клевету: највећа хвала је „bit mrzeć zloj čeljadi”. Мисаона песма са подсмехом злобницима („smijej se ostale”)."
+  "obrazlozenje": "Поука како поднети „градску злобу” и клевету: највећа хвала је „бит мрзећ злој чељади”. Мисаона песма са подсмехом злобницима („смијеј се остале”)."
  },
  {
   "pesnik": "ignjat-djurdjevic",
   "id": "pjesan-xxii",
-  "naslov": "Pjesan XXII",
+  "naslov": "Пјесан XXII",
   "godina": null,
   "rod": "lirska",
   "glavna_vrsta": "ljubavna",
@@ -182,12 +184,12 @@
   "raspolozenja": [
    "nezno"
   ],
-  "obrazlozenje": "Цвет који је госпа послала поређен је с њеном лепотом („kô tvojemu slična uresu, o gospoje”); песник јој узвраћа жељом за вечним пролећем на њеном лицу: нежна љубавна песма."
+  "obrazlozenje": "Цвет који је госпа послала поређен је с њеном лепотом („ко̂ твојему слична уресу, о госпоје”); песник јој узвраћа жељом за вечним пролећем на њеном лицу: нежна љубавна песма."
  },
  {
   "pesnik": "ignjat-djurdjevic",
   "id": "pjesan-xxiii",
-  "naslov": "Pjesan XXIII",
+  "naslov": "Пјесан XXIII",
   "godina": null,
   "rod": "lirska",
   "glavna_vrsta": "ljubavna",
@@ -200,7 +202,7 @@
    "setno",
    "vedro"
   ],
-  "obrazlozenje": "У ведро јутро песник мисли да види драгу, а то је сунце „slično tebi”: љубавна песма о привиду. Почетак је ведар, а крај сетан јер се „ne ispuni … požuda”."
+  "obrazlozenje": "У ведро јутро песник мисли да види драгу, а то је сунце „слично теби”: љубавна песма о привиду. Почетак је ведар, а крај сетан јер се „не испуни … пожуда”."
  },
  {
   "pesnik": "gavril-stefanovic-venclovic",

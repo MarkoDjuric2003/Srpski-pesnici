@@ -53,9 +53,10 @@ npm run build      # gotov sajt u folderu dist/
 ## Pismo
 
 Sve se čuva **ćirilicom**. Latinica se pravi pri prikazu funkcijom `uLatinicu` u `src/lib/pismo.ts`
-(Љ → Lj ispred malog slova, LJ u reči pisanoj velikim slovima). Latinica → ćirilica se namerno ne radi
+(Љ → Lj ispred malog slova, LJ u reči pisanoj velikim slovima). Latinica → ćirilica se na sajtu namerno ne radi
 („nadživeti“ ≠ „наџивети“). Za pretragu se i upit i podaci svode na latinicu bez dijakritika (`normalizuj`).
-Izuzetak: pesme čiji tekst postoji samo latinicom (npr. dubrovački barok) čuvaju se kako su u izvoru i označene su kao latinični original.
+Pesme čiji izvor postoji samo latinicom (dubrovački barok) `scripts/napravi-pesme.mjs` preslovljava u ćirilicu (`scripts/lib/cirilica.mjs`),
+a test proverava da vraćene u latinicu daju tačno tekst iz izvora.
 
 ## Struktura
 
