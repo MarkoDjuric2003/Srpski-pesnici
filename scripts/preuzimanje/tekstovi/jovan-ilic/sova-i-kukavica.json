@@ -1,0 +1,21 @@
+{
+  "pesnik": "jovan-ilic",
+  "id": "sova-i-kukavica",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Сова и кукавица",
+  "revid": 128145,
+  "url": "https://sr.wikisource.org/wiki/%D0%A1%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BA%D1%83%D0%BA%D0%B0%D0%B2%D0%B8%D1%86%D0%B0",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BE%D0%B2%D0%B0_%D0%B8_%D0%BA%D1%83%D0%BA%D0%B0%D0%B2%D0%B8%D1%86%D0%B0&oldid=128145",
+  "preuzeto": "2026-12-29",
+  "izvor_teksta": "telo",
+  "stihova": 8,
+  "godine": [
+    1858,
+    1901
+  ],
+  "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице",
+    "уклоњен наслов из првог реда"
+  ]
+}

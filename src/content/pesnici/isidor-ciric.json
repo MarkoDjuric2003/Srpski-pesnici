@@ -1,0 +1,24 @@
+{
+  "id": "isidor-ciric",
+  "ime": "Исидор Ћирић",
+  "prezime_za_sortiranje": "Ћирић",
+  "rodjen": {
+    "godina": 1844,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1893,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "sivac",
+  "mesto_smrti": "sremski-karlovci",
+  "epoha": "romantizam",
+  "biografija": "Српски правник, књижевник и политичар. Био је народно-црквени и патријаршијски секретар у Сремским Карловцима.",
+  "portret": null,
+  "wikidata": "Q85994940",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q85994940",
+    "https://sr.wikipedia.org/wiki/%D0%98%D1%81%D0%B8%D0%B4%D0%BE%D1%80_%D0%8B%D0%B8%D1%80%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%98%D1%81%D0%B8%D0%B4%D0%BE%D1%80_%D0%8B%D0%B8%D1%80%D0%B8%D1%9B"
+  ]
+}

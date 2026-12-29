@@ -1,0 +1,24 @@
+{
+  "id": "gligorije-trlajic",
+  "ime": "Глигорије Трлајић",
+  "prezime_za_sortiranje": "Трлајић",
+  "rodjen": {
+    "godina": 1766,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1811,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "mol",
+  "mesto_smrti": "harkov",
+  "epoha": "klasicizam",
+  "biografija": "Српски књижевник, филозоф и правник, рођен у Молу. Живео је и радио у Русији, а сматра се првим српским професором права.",
+  "portret": null,
+  "wikidata": "Q5569615",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q5569615",
+    "https://sr.wikipedia.org/wiki/%D0%93%D0%BB%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D1%98%D0%B5_%D0%A2%D1%80%D0%BB%D0%B0%D1%98%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%93%D0%BB%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D1%98%D0%B5_%D0%A2%D1%80%D0%BB%D0%B0%D1%98%D0%B8%D1%9B"
+  ]
+}

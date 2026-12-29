@@ -1,0 +1,23 @@
+{
+  "id": "dimitrije-gligoric-sokoljanin",
+  "ime": "Димитрије Глигорић Сокољанин",
+  "prezime_za_sortiranje": "Глигорић",
+  "rodjen": {
+    "godina": 1869,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1913,
+    "priblizno": false
+  },
+  "mesto_rodjenja": null,
+  "mesto_smrti": null,
+  "epoha": "moderna",
+  "biografija": "Српски учитељ, књижевник и преводилац. Песме је потписивао са додатком Сокољанин.",
+  "portret": null,
+  "wikidata": "Q112664187",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q112664187",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5_%D0%93%D0%BB%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D1%9B_%D0%A1%D0%BE%D0%BA%D0%BE%D1%99%D0%B0%D0%BD%D0%B8%D0%BD"
+  ]
+}

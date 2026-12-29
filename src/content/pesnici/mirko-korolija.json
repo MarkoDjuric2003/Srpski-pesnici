@@ -1,0 +1,23 @@
+{
+  "id": "mirko-korolija",
+  "ime": "Мирко Королија",
+  "prezime_za_sortiranje": "Королија",
+  "rodjen": {
+    "godina": 1886,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1934,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "kistanje",
+  "mesto_smrti": "sibenik",
+  "epoha": "moderna",
+  "biografija": "Српски књижевник и политичар, рођен у Кистању. У песмама је често описивао Далмацију и море.",
+  "portret": null,
+  "wikidata": "Q471638",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q471638",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D1%80%D0%BA%D0%BE_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B8%D1%98%D0%B0"
+  ]
+}

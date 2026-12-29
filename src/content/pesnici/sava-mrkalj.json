@@ -1,0 +1,24 @@
+{
+  "id": "sava-mrkalj",
+  "ime": "Сава Мркаљ",
+  "prezime_za_sortiranje": "Мркаљ",
+  "rodjen": {
+    "godina": 1783,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1833,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "sjenicak",
+  "mesto_smrti": "bec",
+  "epoha": "klasicizam",
+  "biografija": "Српски учитељ, монах и филолог, рођен у Сјеничаку. Његова књижица „Сало дебелог јера“ из 1810. године утицала је на Вукову реформу писма.",
+  "portret": null,
+  "wikidata": "Q3435493",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q3435493",
+    "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B2%D0%B0_%D0%9C%D1%80%D0%BA%D0%B0%D1%99",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B0%D0%B2%D0%B0_%D0%9C%D1%80%D0%BA%D0%B0%D1%99"
+  ]
+}

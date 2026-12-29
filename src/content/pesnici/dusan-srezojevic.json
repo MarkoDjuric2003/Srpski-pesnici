@@ -1,0 +1,24 @@
+{
+  "id": "dusan-srezojevic",
+  "ime": "Душан Срезојевић",
+  "prezime_za_sortiranje": "Срезојевић",
+  "rodjen": {
+    "godina": 1886,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1916,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "jagodina",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "biografija": "Српски песник, приповедач и полемичар, рођен у Јагодини. Умро је у Београду у тридесетој години, а критика га види као претечу авангарде.",
+  "portret": null,
+  "wikidata": "Q12751364",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12751364",
+    "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%A1%D1%80%D0%B5%D0%B7%D0%BE%D1%98%D0%B5%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%A1%D1%80%D0%B5%D0%B7%D0%BE%D1%98%D0%B5%D0%B2%D0%B8%D1%9B"
+  ]
+}

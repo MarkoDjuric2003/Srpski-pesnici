@@ -1,0 +1,23 @@
+{
+  "id": "pavle-popovic-cupic",
+  "ime": "Павле Поповић Чупић",
+  "prezime_za_sortiranje": "Поповић",
+  "rodjen": {
+    "godina": 1859,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1902,
+    "priblizno": false
+  },
+  "mesto_rodjenja": null,
+  "mesto_smrti": "beograd",
+  "epoha": "realizam",
+  "biografija": "Књижевник и професор у Црној Гори, потписиван и као Црногорац. Рођен је у Загарачу, а умро је у Београду.",
+  "portret": null,
+  "wikidata": "Q113136885",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q113136885",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A7%D1%83%D0%BF%D0%B8%D1%9B"
+  ]
+}

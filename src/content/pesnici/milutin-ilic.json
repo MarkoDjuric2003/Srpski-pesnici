@@ -1,0 +1,24 @@
+{
+  "id": "milutin-ilic",
+  "ime": "Милутин Илић",
+  "prezime_za_sortiranje": "Илић",
+  "rodjen": {
+    "godina": 1856,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1892,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "sabac",
+  "mesto_smrti": "knjazevac",
+  "epoha": "realizam",
+  "biografija": "Песник из породице Илић, најстарији син Јована Илића и брат Драгутина, Војислава и Жарка. Рођен је у Шапцу, а умро је у Књажевцу.",
+  "portret": null,
+  "wikidata": "Q112930641",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q112930641",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B",
+    "https://zuov.gov.rs/wp-content/uploads/2019/08/Pjesnik-i-Pjesma.pdf"
+  ]
+}

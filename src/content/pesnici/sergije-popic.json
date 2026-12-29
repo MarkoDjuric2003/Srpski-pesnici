@@ -1,0 +1,24 @@
+{
+  "id": "sergije-popic",
+  "ime": "Сергије Попић",
+  "prezime_za_sortiranje": "Попић",
+  "rodjen": {
+    "godina": 1845,
+    "priblizno": true,
+    "tekst": "непознато"
+  },
+  "umro": {
+    "godina": 1913,
+    "priblizno": false
+  },
+  "mesto_rodjenja": null,
+  "mesto_smrti": "manastir-vrdnik",
+  "epoha": "realizam",
+  "biografija": "Српски књижевник и игуман манастира Врдник. Година рођења није позната.",
+  "portret": null,
+  "wikidata": "Q116778761",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q116778761",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D1%98%D0%B5_%D0%9F%D0%BE%D0%BF%D0%B8%D1%9B"
+  ]
+}

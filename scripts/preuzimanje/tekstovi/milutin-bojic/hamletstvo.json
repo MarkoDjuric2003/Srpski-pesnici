@@ -1,0 +1,21 @@
+{
+  "pesnik": "milutin-bojic",
+  "id": "hamletstvo",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Хамлетство",
+  "revid": 37710,
+  "url": "https://sr.wikisource.org/wiki/%D0%A5%D0%B0%D0%BC%D0%BB%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%BE",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B0%D0%BC%D0%BB%D0%B5%D1%82%D1%81%D1%82%D0%B2%D0%BE&oldid=37710",
+  "preuzeto": "2026-12-29",
+  "izvor_teksta": "telo",
+  "stihova": 10,
+  "godine": [
+    1909,
+    1917
+  ],
+  "upozorenja": [
+    "стихови су у извору били раздвојени празним редом (сабијено)",
+    "нема <poem>: узето тело странице",
+    "уклоњен наслов из првог реда"
+  ]
+}

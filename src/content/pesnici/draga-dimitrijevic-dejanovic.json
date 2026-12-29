@@ -1,0 +1,24 @@
+{
+  "id": "draga-dimitrijevic-dejanovic",
+  "ime": "Драга Дејановић",
+  "prezime_za_sortiranje": "Дејановић",
+  "rodjen": {
+    "godina": 1840,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1871,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "kanjiza",
+  "mesto_smrti": "becej",
+  "epoha": "romantizam",
+  "biografija": "Српска песникиња, глумица, учитељица и публицисткиња. Због ставова о положају жена називана је првом српском феминисткињом.",
+  "portret": null,
+  "wikidata": "Q19629438",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q19629438",
+    "https://sr.wikipedia.org/wiki/%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5%D0%B2%D0%B8%D1%9B_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D1%80%D0%B0%D0%B3%D0%B0_%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5%D0%B2%D0%B8%D1%9B_%D0%94%D0%B5%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

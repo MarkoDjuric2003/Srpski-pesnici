@@ -1,0 +1,20 @@
+{
+  "pesnik": "petar-kocic",
+  "id": "potocic",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Поточић",
+  "revid": 57412,
+  "url": "https://sr.wikisource.org/wiki/%D0%9F%D0%BE%D1%82%D0%BE%D1%87%D0%B8%D1%9B",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%82%D0%BE%D1%87%D0%B8%D1%9B&oldid=57412",
+  "preuzeto": "2026-12-29",
+  "izvor_teksta": "poem",
+  "stihova": 28,
+  "godine": [
+    1900,
+    1901,
+    1916
+  ],
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

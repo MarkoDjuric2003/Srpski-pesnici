@@ -1,0 +1,24 @@
+{
+  "id": "jovan-hadzic",
+  "ime": "Јован Хаџић",
+  "prezime_za_sortiranje": "Хаџић",
+  "rodjen": {
+    "godina": 1799,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1869,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "sombor",
+  "mesto_smrti": "novi-sad",
+  "epoha": "klasicizam",
+  "biografija": "Српски књижевник, познат и по псеудониму Милош Светић. Био је оснивач и први председник Матице српске и противник Вукове реформе језика.",
+  "portret": null,
+  "wikidata": "Q1101697",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1101697",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A5%D0%B0%D1%9F%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A5%D0%B0%D1%9F%D0%B8%D1%9B"
+  ]
+}

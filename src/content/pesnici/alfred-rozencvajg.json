@@ -1,0 +1,24 @@
+{
+  "id": "alfred-rozencvajg",
+  "ime": "Алфред Розенцвајг",
+  "prezime_za_sortiranje": "Розенцвајг",
+  "rodjen": {
+    "godina": 1896,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1941,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "vukovar",
+  "mesto_smrti": "novi-sad",
+  "epoha": "avangarda",
+  "biografija": "Српски песник јеврејског порекла, познат по псеудониму Ненад Митров. Рођен је у Вуковару, а умро је у Новом Саду 1941. године.",
+  "portret": null,
+  "wikidata": "Q20436074",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q20436074",
+    "https://sr.wikipedia.org/wiki/%D0%90%D0%BB%D1%84%D1%80%D0%B5%D0%B4_%D0%A0%D0%BE%D0%B7%D0%B5%D0%BD%D1%86%D0%B2%D0%B0%D1%98%D0%B3",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%90%D0%BB%D1%84%D1%80%D0%B5%D0%B4_%D0%A0%D0%BE%D0%B7%D0%B5%D0%BD%D1%86%D0%B2%D0%B0%D1%98%D0%B3"
+  ]
+}

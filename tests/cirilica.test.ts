@@ -28,9 +28,12 @@ test('ćirilične pesme iz latiničnih izvora odgovaraju izvoru stih po stih', (
       if (/[Ѐ-ӿ]/.test(izvor)) continue;
       const { telo } = procitajPesmu(readFileSync(new URL(`../src/content/pesme/${z.pesnik}/${z.id}.md`, import.meta.url), 'utf8'));
       assert.ok(/[Ѐ-ӿ]/.test(telo), `${z.id} nije ćirilicom`);
-      assert.ok(izvor.normalize('NFC').trim().endsWith(uLatinicu(telo).normalize('NFC').trim()), z.id);
+      const a = izvor.normalize('NFC').replace(/[`´]/g, '’').replace(/\s+/g, ' ').trim();
+      const b = uLatinicu(telo).normalize('NFC').replace(/\s+/g, ' ').trim();
+      // Velika dopuna: ispod i iznad pesme u izvoru mogu da stoje naslov, datum ili napomena.
+      assert.ok(z.ukloni_kraj === undefined ? a.endsWith(b) : a.includes(b), z.id);
       broj++;
     }
   }
-  assert.equal(broj, 10);
+  assert.ok(broj >= 10);
 });

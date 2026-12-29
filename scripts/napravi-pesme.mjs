@@ -92,8 +92,14 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
       // Naslov ponovljen kao prvi red, a posle njega prazan red: to je naslov, ne stih.
       const r = tekst.split('\n');
       const cist = (x) => x.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
-      if (r.length > 2 && r[1].trim() === '' && (cist(r[0]) === cist(z.naslov) || cist(r[0]) === cist(meta.stranica.replace(/\s*\(.*\)\s*$/, '')))) {
+      if (z.ukloni_kraj === undefined && r.length > 2 && r[1].trim() === '' && (cist(r[0]) === cist(z.naslov) || cist(r[0]) === cist(meta.stranica.replace(/\s*\(.*\)\s*$/, '')))) {
         tekst = r.slice(2).join('\n');
+      }
+      if (z.ukloni_kraj !== undefined) {
+        // Velika dopuna: broj redova na početku (naslov, redni broj) i na kraju (datum, potpis, napomena) koji nisu stihovi.
+        const kraj = r.slice(r.length - z.ukloni_kraj).filter((x) => x.trim() && x.trim() !== '-');
+        tekst = r.slice(z.ukloni_pocetak, r.length - z.ukloni_kraj).join('\n').trim();
+        if (z.ukloni_kraj && kraj.length) beleske.push(`Испод песме у извору: „${kraj.join(' ').replace(/=+/g, '').replace(/\s+/g, ' ').trim()}“.`);
       }
       if (z.izvod) {
         // Samo deo teksta iz izvora (npr. strofa navedena u predgovoru): od reda koji počinje sa `od` do reda koji sadrži `do`.
@@ -115,7 +121,25 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
         tekst = tekst.replace(/([!.,;:?»“”\p{L}])\d$/gmu, '$1');
         if (pre !== tekst) beleske.push('Изостављени бројеви фуснота на крају стихова.');
       }
-      if (z.ukloni_pocetak) {
+      for (const i of z.ispravke ?? []) {
+        const pre = tekst;
+        tekst = tekst.replace(new RegExp(i.od.replace('\\A', '^'), i.od.startsWith('\\A') ? 'u' : 'gmu'), i.u);
+        if (pre === tekst) throw new Error(`${z.pesnik}/${z.id}: исправка „${i.od}“ није примењена`);
+        beleske.push('Изостављене ознаке фуснота или исправљена грешка у преписивању.');
+      }
+      // Ostaci viki zapisa i pogrešni znaci umesto apostrofa i slova ћ.
+      const preViki = tekst;
+      tekst = tekst
+        .replace(/^<nowiki>([*\s]+)<\/nowiki>$/gmu, '$1')
+        .replace(/^<nowiki>[*\s]+<\/nowiki>(?=\S)/gmu, '\n')
+        .replace(/[`´]/g, '’')
+        .replace(/˝/g, '"')
+        .replace(/һ/g, 'ћ')
+        .replace(/ү/g, 'у')
+        .replace(/∗/g, '*')
+        .replace(/\n{3,}/g, '\n\n');
+      if (z.ukloni_kraj !== undefined && preViki !== tekst) beleske.push('Технички исправљени знакови из извора.');
+      if (z.ukloni_pocetak && z.ukloni_kraj === undefined) {
         const r2 = tekst.split('\n');
         beleske.push(`${z.pocetak_opis || 'Изостављен ' + (z.pocetak_je || 'наслов')} на почетку текста у извору („${r2.slice(0, z.ukloni_pocetak).filter(Boolean).join(' ')}“).`);
         tekst = r2.slice(z.ukloni_pocetak).join('\n').replace(/^\n+/, '');
@@ -134,6 +158,13 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
     }
     if (z.napomena) beleske.unshift(z.napomena);
     // Izvor samo latinicom (dubrovački barok): na sajtu ćirilicom; `strano` su delovi koji ostaju latinicom.
+    const brCir = (tekst.match(/[Ѐ-ӿ]/g) ?? []).length;
+    if (brCir && brCir <= 5 && brCir * 50 < tekst.length) {
+      // Latiničan izvor sa pokojim ćiriličnim slovom iste slike (o, k): prvo se vraća latinično slovo.
+      const NAZAD = { а: 'a', е: 'e', о: 'o', к: 'k', р: 'p', с: 'c', ј: 'j', О: 'O', К: 'K' };
+      const lat = tekst.replace(/[Ѐ-ӿ]/g, (c) => NAZAD[c] ?? c);
+      if (!/[Ѐ-ӿ]/.test(lat)) tekst = lat;
+    }
     if (tekst && !/[Ѐ-ӿ]/.test(tekst)) tekst = uCirilicu(tekst, z.strano);
     const podaci = {
       id: z.id,

@@ -1,0 +1,23 @@
+{
+  "id": "risto-ratkovic",
+  "ime": "Ристо Ратковић",
+  "prezime_za_sortiranje": "Ратковић",
+  "rodjen": {
+    "godina": 1903,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1954,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "bijelo-polje",
+  "mesto_smrti": "beograd",
+  "epoha": "avangarda",
+  "biografija": "Српски авангардни песник и дипломата, рођен у Бијелом Пољу. Прву збирку „Мртве рукавице“ објавио је 1927. године, а за време Другог светског рата био је у Египту.",
+  "portret": null,
+  "wikidata": "Q12641264",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12641264",
+    "https://sr.wikipedia.org/wiki/%D0%A0%D0%B8%D1%81%D1%82%D0%BE_%D0%A0%D0%B0%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

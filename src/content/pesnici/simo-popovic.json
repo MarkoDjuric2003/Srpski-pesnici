@@ -1,0 +1,24 @@
+{
+  "id": "simo-popovic",
+  "ime": "Симо Поповић",
+  "prezime_za_sortiranje": "Поповић",
+  "rodjen": {
+    "godina": 1846,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1921,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "tovarnik",
+  "mesto_smrti": "cetinje",
+  "epoha": "romantizam",
+  "biografija": "Књижевник и политичар, рођен у Товарнику. Био је секретар књаза Николе, који му је доделио титулу војводе.",
+  "portret": null,
+  "wikidata": "Q16085582",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q16085582",
+    "https://sr.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%BE_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B8%D0%BC%D0%BE_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

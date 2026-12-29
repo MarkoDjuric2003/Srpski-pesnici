@@ -1,0 +1,24 @@
+{
+  "id": "radoje-domanovic",
+  "ime": "Радоје Домановић",
+  "prezime_za_sortiranje": "Домановић",
+  "rodjen": {
+    "godina": 1873,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1908,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "ovsiste",
+  "mesto_smrti": "beograd",
+  "epoha": "realizam",
+  "biografija": "Српски писац, новинар и учитељ, рођен у Овсишту. Најпознатији је по сатиричним причама.",
+  "portret": null,
+  "wikidata": "Q1280278",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1280278",
+    "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%BE%D1%98%D0%B5_%D0%94%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A0%D0%B0%D0%B4%D0%BE%D1%98%D0%B5_%D0%94%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "milos-perovic",
+  "ime": "Милош Перовић",
+  "prezime_za_sortiranje": "Перовић",
+  "rodjen": {
+    "godina": 1874,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1918,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "uzice",
+  "mesto_smrti": "pariz",
+  "epoha": "moderna",
+  "biografija": "Српски књижевник, рођен у Ужицу. Умро је у Паризу 1918. године.",
+  "portret": null,
+  "wikidata": "Q3314481",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q3314481",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D0%BB%D0%BE%D1%88_%D0%9F%D0%B5%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

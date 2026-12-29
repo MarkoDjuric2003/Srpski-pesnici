@@ -1,0 +1,24 @@
+{
+  "id": "svetozar-corovic",
+  "ime": "Светозар Ћоровић",
+  "prezime_za_sortiranje": "Ћоровић",
+  "rodjen": {
+    "godina": 1875,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1919,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "mostar",
+  "mesto_smrti": "mostar",
+  "epoha": "moderna",
+  "biografija": "Српски приповедач из Мостара, један од оснивача часописа „Зора“. Познат је по причама и романима из живота Херцеговине.",
+  "portret": null,
+  "wikidata": "Q1393103",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1393103",
+    "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%8B%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%8B%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

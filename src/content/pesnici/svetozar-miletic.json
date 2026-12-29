@@ -1,0 +1,24 @@
+{
+  "id": "svetozar-miletic",
+  "ime": "Светозар Милетић",
+  "prezime_za_sortiranje": "Милетић",
+  "rodjen": {
+    "godina": 1826,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1901,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "mosorin",
+  "mesto_smrti": "vrsac",
+  "epoha": "romantizam",
+  "biografija": "Српски адвокат и политичар, градоначелник Новог Сада. Био је вођа Срба у Угарској, а песме је писао у младости.",
+  "portret": null,
+  "wikidata": "Q1255113",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q1255113",
+    "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D1%9B"
+  ]
+}

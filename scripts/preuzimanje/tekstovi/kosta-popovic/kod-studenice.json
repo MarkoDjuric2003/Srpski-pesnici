@@ -1,0 +1,19 @@
+{
+  "pesnik": "kosta-popovic",
+  "id": "kod-studenice",
+  "sajt": "sr.wikisource.org",
+  "stranica": "Код Студенице",
+  "revid": 123409,
+  "url": "https://sr.wikisource.org/wiki/%D0%9A%D0%BE%D0%B4_%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D0%B8%D1%86%D0%B5",
+  "trajna_veza": "https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D0%B4_%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D0%B8%D1%86%D0%B5&oldid=123409",
+  "preuzeto": "2026-12-29",
+  "izvor_teksta": "poem",
+  "stihova": 20,
+  "godine": [
+    1865,
+    1864
+  ],
+  "upozorenja": [
+    "има текста ван <poem> (наслови делова, напомене?)"
+  ]
+}

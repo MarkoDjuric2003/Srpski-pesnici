@@ -1,0 +1,24 @@
+{
+  "id": "milovan-vidakovic",
+  "ime": "Милован Видаковић",
+  "prezime_za_sortiranje": "Видаковић",
+  "rodjen": {
+    "godina": 1780,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1841,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "nemenikuce",
+  "mesto_smrti": "pesta",
+  "epoha": "klasicizam",
+  "biografija": "Српски писац, један од најчитанијих у своје време. Сматра се зачетником српског романа, а био је противник Вукове реформе.",
+  "portret": null,
+  "wikidata": "Q3437197",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q3437197",
+    "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D0%BD_%D0%92%D0%B8%D0%B4%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D0%BD_%D0%92%D0%B8%D0%B4%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

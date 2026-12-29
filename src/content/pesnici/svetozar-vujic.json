@@ -1,0 +1,22 @@
+{
+  "id": "svetozar-vujic",
+  "ime": "Светозар Вујић",
+  "prezime_za_sortiranje": "Вујић",
+  "rodjen": {
+    "godina": 1819,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1883,
+    "priblizno": false
+  },
+  "mesto_rodjenja": null,
+  "mesto_smrti": null,
+  "epoha": "klasicizam",
+  "biografija": "Српски песник XIX века. Познат је по песми „Меланхолија“, која је ушла у антологије српског песништва.",
+  "portret": null,
+  "wikidata": null,
+  "izvori": [
+    "https://www.rastko.rs/knjizevnost/umetnicka/poezija/antologija_sp/asp_02.html"
+  ]
+}
