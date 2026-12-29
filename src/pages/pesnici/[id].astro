@@ -59,7 +59,7 @@ dodajTacku(p.mestoSmrti?.id, 'smrt', `умр${zenski ? 'ла' : 'о'} ${godinaTe
 >
   <article class="pesnik">
     <header class="pesnik__glava">
-      <Portret ime={p.ime} boja={p.epohaPodaci.boja} portret={p.portret} />
+      {p.portret && <Portret ime={p.ime} boja={p.epohaPodaci.boja} portret={p.portret} />}
       <div class="pesnik__naslov">
         <h1>{p.ime}</h1>
         <dl class="pesnik__zivot">
