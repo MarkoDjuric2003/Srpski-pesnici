@@ -132,7 +132,7 @@ dodajTacku(p.mestoSmrti?.id, 'smrt', `умр${zenski ? 'ла' : 'о'} ${godinaTe
           <>
             <div class="mini-mapa" data-tacke={JSON.stringify([...tacke.values()])} data-rodjenje={p.mestoRodjenja?.id ? mestoPo.get(p.mestoRodjenja.id)?.naziv : ''} data-smrt={p.mestoSmrti?.id ? mestoPo.get(p.mestoSmrti.id)?.naziv : ''} style={`--boja-epohe: ${p.epohaPodaci.boja}`} role="region" aria-label="Мала мапа места" />
             <p class="sr-only">Места: {[...tacke.values()].map((t) => `${t.naziv} (${t.opis.join(', ')})`).join('; ')}.</p>
-            <p class="mini-mapa__veza"><a href={u('/mapa/') + `?pesnik=${p.id}`}>Отвори на великој мапи</a></p>
+            <p class="mini-mapa__veza"><a class="dugme" href={u('/mapa/') + `?pesnik=${p.id}`}>Отвори на великој мапи</a></p>
           </>
         ) : (
           <p class="bez-pesama">Места рођења и смрти нису позната.</p>
@@ -161,7 +161,7 @@ dodajTacku(p.mestoSmrti?.id, 'smrt', `умр${zenski ? 'ла' : 'о'} ${godinaTe
     font-weight: 400;
   }
   .mini-mapa__veza {
-    margin-top: 0.5rem;
+    margin-top: 0.9rem;
   }
   .pesnik {
     max-width: 52rem;
@@ -241,7 +241,8 @@ dodajTacku(p.mestoSmrti?.id, 'smrt', `умр${zenski ? 'ла' : 'о'} ${godinaTe
     align-items: center;
   }
   .pesma__naslov:hover {
-    color: var(--bordo);
+    color: var(--mastilo);
+    text-decoration: underline;
   }
   .pesma__godina {
     color: var(--priguseno);

@@ -67,7 +67,7 @@
   z-index: 3;
 }
 .zivot:hover .zivot__ime {
-  color: var(--bordo);
+  text-decoration: underline;
 }
 .zivot:hover i {
   height: 7px;
