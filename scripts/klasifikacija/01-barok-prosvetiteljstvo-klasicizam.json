@@ -1,5 +1,62 @@
 [
  {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "crni-bivo-u-srcu",
+  "naslov": "Црни биво у срцу",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "„Велики ђаво … као црни биво у срдцу” и људска „зла ћуд” јача од „божија закона” чине религиозну поенту о греху, са мрачним завршетком („ни саме вечне муке”).",
+  "ukloni_pocetak": 1
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "hvatanje-senke",
+  "naslov": "Хватање сенке",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Земаљско благо је „прах и дим у маглу”, као сенка коју човек хвата руком; поента „Нити је што тврдо ни стојеће!” је мисао о пролазности.",
+  "ukloni_pocetak": 1
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "rosa",
+  "naslov": "Роса",
+  "godina": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "religiozna"
+  ],
+  "teme": [
+   "smrt-i-prolaznost",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Роса коју сунце исуши слика је младости која „брзо гине”; поента је опомена да се не зна час када ће „доћи ангел”, што даје слутњу и религиозну споредну врсту."
+ },
+ {
   "pesnik": "dositej-obradovic",
   "id": "vostani-serbije",
   "naslov": "Востани, Сербије",

@@ -2767,29 +2767,6 @@
   "obrazlozenje": "Борба чете Јована Бабунског у селу Дренову."
  },
  {
-  "pesnik": "gavrilo-princip",
-  "id": "umiranje",
-  "naslov": "Умирање",
-  "godina": 1914,
-  "priblizno": false,
-  "zbirka": null,
-  "ciklus": null,
-  "rod": "lirska",
-  "glavna_vrsta": "misaona",
-  "sporedne_vrste": [
-   "rodoljubiva"
-  ],
-  "teme": [
-   "rat-i-stradanje",
-   "smrt-i-prolaznost"
-  ],
-  "raspolozenja": [
-   "buntovno",
-   "tuzno"
-  ],
-  "obrazlozenje": "Песма настала у затвору за време истраге у Сарајеву."
- },
- {
   "pesnik": "jeftan-santic",
   "id": "david",
   "naslov": "Давид",
@@ -3312,5 +3289,51 @@
    "svecano"
   ],
   "obrazlozenje": "Захвалност душе Богу, у облику сонета."
+ },
+ {
+  "pesnik": "gavrilo-princip",
+  "id": "umiranje",
+  "naslov": "Умирање",
+  "godina": 1914,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "rat-i-stradanje",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "tuzno"
+  ],
+  "obrazlozenje": "Песма настала у затвору за време истраге у Сарајеву."
+ },
+ {
+  "pesnik": "vladimir-gacinovic",
+  "id": "drugarici",
+  "naslov": "Другарици",
+  "godina": 1916,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "socijalna"
+  ],
+  "teme": [
+   "drustvo-i-vlast",
+   "rat-i-stradanje"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "buntovno"
+  ],
+  "obrazlozenje": "Песма у прози посвећена руској револуционарки."
  }
 ]

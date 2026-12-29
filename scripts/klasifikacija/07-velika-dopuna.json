@@ -1,5 +1,416 @@
 [
  {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "more",
+  "naslov": "Море",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "setno"
+  ],
+  "obrazlozenje": "Зло се диже и ломи као море.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "svojoj-dusi",
+  "naslov": "Својој души",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "setno"
+  ],
+  "obrazlozenje": "Прекор сопственој души.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "sejaci",
+  "naslov": "Сејачи",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Свако сеје какве је ћуди.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "molitva-za-duzi-zivot",
+  "naslov": "Молитва за дужи живот",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "nezno"
+  ],
+  "obrazlozenje": "Молитва за још коју годину живота.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "dobra-loza",
+  "naslov": "Добра лоза",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "setno"
+  ],
+  "obrazlozenje": "Добра лоза не вене ни кад је ломе.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "pohvala-zeni",
+  "naslov": "Похвала жени",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "dom-i-zavicaj",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "nezno"
+  ],
+  "obrazlozenje": "Похвала доброј жени и домаћици.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "vino-i-zena",
+  "naslov": "Вино и жена",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "mladost-i-veselje",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "vedro",
+   "ironicno"
+  ],
+  "obrazlozenje": "Вино и жена терају тугу из срца.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "dokle-na-tihu-vremenu-plavas",
+  "naslov": "Докле на тиху времену плаваш…",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Чувај лађу док је мирно време.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "nase-misli",
+  "naslov": "Наше мисли",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "religiozna"
+  ],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "setno",
+   "nezno"
+  ],
+  "obrazlozenje": "Мисли лете као мале птице.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "prosjacki-zamak-u-srcu",
+  "naslov": "Просјачки замак у срцу",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno",
+   "nezno"
+  ],
+  "obrazlozenje": "Молба да се у срцу нађе место за Бога.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "srce-zaraslo-trnjem",
+  "naslov": "Срце зарасло трњем",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno",
+   "buntovno"
+  ],
+  "obrazlozenje": "Срце као виноград зарастао у трње.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "ptica-straha-proroka-danila",
+  "naslov": "Птица страха пророка Данила",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "religiozna"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Птица у соби као слика страха.",
+  "ukloni_pocetak": 0,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "bog-smrti",
+  "naslov": "Бог смрти",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "smrt-i-prolaznost",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "tuzno"
+  ],
+  "obrazlozenje": "Слика Бога смрти са мачем и луком.",
+  "ukloni_pocetak": 0,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "za-dobru-besedu-molitva",
+  "naslov": "За добру беседу молитва",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Молитва да реч потече у кротости.",
+  "ukloni_pocetak": 1,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "molitva-za-srpsku-zemlju",
+  "naslov": "Молитва за српску земљу",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "rat-i-stradanje",
+   "otadzbina-i-istorija",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "svecano"
+  ],
+  "obrazlozenje": "Молитва за земљу у ратним временима.",
+  "ukloni_pocetak": 0,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "krinovi",
+  "naslov": "Кринови",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "pejzazna"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "vedro"
+  ],
+  "obrazlozenje": "Кринови лепши од царског руха.",
+  "ukloni_pocetak": 0,
+  "ukloni_kraj": 0
+ },
+ {
+  "pesnik": "gavril-stefanovic-venclovic",
+  "id": "setnja-po-groblju",
+  "naslov": "Шетња по гробљу",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "religiozna"
+  ],
+  "teme": [
+   "smrt-i-prolaznost",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "setno",
+   "misticno"
+  ],
+  "obrazlozenje": "Шетња по гробљу и једнакост у праху.",
+  "ukloni_pocetak": 0,
+  "ukloni_kraj": 0
+ },
+ {
   "pesnik": "aleksa-santic",
   "id": "beli-zeka",
   "naslov": "Бели зека",

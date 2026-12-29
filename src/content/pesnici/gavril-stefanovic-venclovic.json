@@ -1,0 +1,26 @@
+{
+  "id": "gavril-stefanovic-venclovic",
+  "ime": "Гаврил Стефановић Венцловић",
+  "prezime_za_sortiranje": "Венцловић",
+  "rodjen": {
+    "godina": 1680,
+    "priblizno": true,
+    "tekst": "око 1680"
+  },
+  "umro": {
+    "godina": 1749,
+    "priblizno": true,
+    "tekst": "после 1749"
+  },
+  "mesto_rodjenja": null,
+  "mesto_smrti": null,
+  "epoha": "barok",
+  "napomena": "пише народним језиком; тачне године непознате",
+  "biografija": "Српски свештеник, илуминатор, иконописац, преводилац и песник, један од првих и најзначајнијих представника српске барокне књижевности. Највише је допринео развоју народног језика у књижевности, а био је ученик Кипријана Рачанина.",
+  "portret": null,
+  "wikidata": "Q5528390",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q5528390",
+    "https://sr.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB_%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%92%D0%B5%D0%BD%D1%86%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

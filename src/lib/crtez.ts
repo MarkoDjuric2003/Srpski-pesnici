@@ -104,6 +104,7 @@ const RUCNO: Record<string, Motiv> = {
   'svetislav-stefanovic/kroz-vardarsku-klisuru': 'reka',
   'svetislav-stefanovic/trijumf-venere': 'ruza',
   'vasilije-zivkovic/cvet': 'krin',
+  'vladimir-gacinovic/drugarici': 'klasje',
   'vasilije-zivkovic/u-noci': 'prozor',
   'vladislav-petkovic-dis/mozda-spava': 'prozor',
   'vojislav-ilic/sivo-sumorno-nebo': 'oblak',
@@ -190,6 +191,8 @@ const PO_RASPOLOZENJU: Record<string, { boja: string; jacina: number; drhtaj: Dr
 const MRACNE = new Set([
   'djura-jaksic/ponoc',
   'dragutin-ilic/dockan',
+  'gavril-stefanovic-venclovic/crni-bivo-u-srcu',
+  'gavril-stefanovic-venclovic/hvatanje-senke',
   'jovan-pacic/pri-koncu-leta-1825',
   'jovan-sterija-popovic/groblje',
   'milan-rakic/ocajna-pesma',

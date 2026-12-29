@@ -950,5 +950,20 @@
     "lat": 45.67167,
     "lon": 15.65079,
     "wikidata": "Q396491"
+  },
+  {
+    "id": "kacanj",
+    "naziv": "Качањ",
+    "lat": 43.02,
+    "lon": 18.37,
+    "wikidata": "Q3035483"
+  },
+  {
+    "id": "fribur",
+    "naziv": "Фрибур",
+    "odrednica": "Швајцарска",
+    "lat": 46.8,
+    "lon": 7.15,
+    "wikidata": "Q36378"
   }
 ]
