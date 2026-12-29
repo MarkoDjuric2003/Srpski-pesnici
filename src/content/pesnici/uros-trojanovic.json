@@ -1,0 +1,23 @@
+{
+  "id": "uros-trojanovic",
+  "ime": "Урош Тројановић",
+  "prezime_za_sortiranje": "Тројановић",
+  "rodjen": {
+    "godina": 1882,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1903,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "rose",
+  "mesto_smrti": "dubrovnik",
+  "epoha": "moderna",
+  "biografija": "Песник и новинар из Боке, рођен у Росама на Луштици. Умро је у Дубровнику у двадесет првој години.",
+  "portret": null,
+  "wikidata": "Q20437971",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q20437971",
+    "https://sr.wikipedia.org/wiki/%D0%A3%D1%80%D0%BE%D1%88_%D0%A2%D1%80%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

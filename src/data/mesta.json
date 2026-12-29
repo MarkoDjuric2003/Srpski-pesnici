@@ -865,5 +865,105 @@
     "lat": 43.5663,
     "lon": 22.257,
     "wikidata": "Q1011275"
+  },
+  {
+    "id": "orahovac",
+    "naziv": "Ораховац",
+    "lat": 42.3994,
+    "lon": 20.6547,
+    "wikidata": "Q733155"
+  },
+  {
+    "id": "mlado-nagoricane",
+    "naziv": "Младо Нагоричане",
+    "lat": 42.1703,
+    "lon": 21.8017,
+    "wikidata": "Q3133691"
+  },
+  {
+    "id": "grabrovnica",
+    "naziv": "Грабровница",
+    "lat": 45.93412,
+    "lon": 17.17361,
+    "wikidata": "Q3134802"
+  },
+  {
+    "id": "poplat",
+    "naziv": "Поплат",
+    "lat": 43.03,
+    "lon": 18.06,
+    "wikidata": "Q20656673"
+  },
+  {
+    "id": "brcko",
+    "naziv": "Брчко",
+    "lat": 44.87671,
+    "lon": 18.81004,
+    "wikidata": "Q322828"
+  },
+  {
+    "id": "obljaj",
+    "naziv": "Обљај",
+    "lat": 44.17774,
+    "lon": 16.39041,
+    "wikidata": "Q3115405"
+  },
+  {
+    "id": "terezin",
+    "naziv": "Терезин",
+    "odrednica": "Чешка",
+    "lat": 50.51,
+    "lon": 14.15,
+    "wikidata": "Q523489"
+  },
+  {
+    "id": "celobrdo",
+    "naziv": "Челобрдо",
+    "lat": 42.26833,
+    "lon": 18.90833,
+    "wikidata": "Q2423772"
+  },
+  {
+    "id": "brsecine",
+    "naziv": "Брсечине",
+    "lat": 42.73074,
+    "lon": 17.95979,
+    "wikidata": "Q3505228"
+  },
+  {
+    "id": "rose",
+    "naziv": "Росе",
+    "lat": 42.42,
+    "lon": 18.56,
+    "wikidata": "Q16085484"
+  },
+  {
+    "id": "sosice",
+    "naziv": "Сошице",
+    "lat": 45.75102,
+    "lon": 15.38091,
+    "wikidata": "Q850610"
+  },
+  {
+    "id": "jastrebarsko",
+    "naziv": "Јастребарско",
+    "lat": 45.67167,
+    "lon": 15.65079,
+    "wikidata": "Q396491"
+  },
+  {
+    "id": "kacanj",
+    "naziv": "Качањ",
+    "lat": 43.02,
+    "lon": 18.37,
+    "wikidata": "Q3035483"
+  },
+  {
+    "id": "fribur",
+    "naziv": "Фрибур",
+    "odrednica": "Швајцарска",
+    "lat": 46.8,
+    "lon": 7.15,
+    "wikidata": "Q36378"
   }
 ]

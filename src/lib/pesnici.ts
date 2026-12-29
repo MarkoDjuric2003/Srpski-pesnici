@@ -50,7 +50,6 @@ export function kratkaImena(imena: { id: string; ime: string }[]): Map<string, s
 
 /** Gde je poslednja reč imena nejasna sama za sebe. */
 const JASNIJE: Record<string, string> = {
-  'ivan-bunic-vucic': 'Бунић Вучић',
   'rastko-petrovic': 'Растко Петровић',
   'jovan-grcic-milenko': 'Грчић Миленко',
   'vojislav-ilic-mladji': 'В. Илић Млађи',

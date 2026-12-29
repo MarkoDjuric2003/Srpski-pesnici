@@ -1,0 +1,24 @@
+{
+  "id": "jovan-grkovic-gapon",
+  "ime": "Јован Грковић Гапон",
+  "prezime_za_sortiranje": "Грковић",
+  "rodjen": {
+    "godina": 1879,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1912,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "orahovac",
+  "mesto_smrti": "mlado-nagoricane",
+  "epoha": "moderna",
+  "biografija": "Монах манастира Дечани, рођен у Ораховцу. Од 1905. године био је четник у Старој Србији и Македонији, учествовао у борби у Дренову 1907. и погинуо у Кумановској бици.",
+  "portret": null,
+  "wikidata": "Q3657428",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q3657428",
+    "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%93%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_%D0%93%D0%B0%D0%BF%D0%BE%D0%BD",
+    "https://borbazaistinu.rs/kako-je-nastala-najpoznatija-cetnicka-pesma/"
+  ]
+}

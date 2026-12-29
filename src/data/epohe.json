@@ -1,5 +1,5 @@
 [
-  { "id": "barok", "naziv": "Барок", "boja": "#5F86B3", "od": 1600, "do": 1780 },
+  { "id": "barok", "naziv": "Барок", "boja": "#5F86B3", "od": 1680, "do": 1780 },
   { "id": "prosvetiteljstvo", "naziv": "Просветитељство", "boja": "#C4835A", "od": 1780, "do": 1830 },
   { "id": "klasicizam", "naziv": "Класицизам", "boja": "#5E9A84", "od": 1800, "do": 1848 },
   { "id": "romantizam", "naziv": "Романтизам", "boja": "#C4A04E", "od": 1840, "do": 1880 },

@@ -1,0 +1,22 @@
+{
+  "id": "vlado-vlaisavljevic",
+  "ime": "Владо Влаисављевић",
+  "prezime_za_sortiranje": "Влаисављевић",
+  "rodjen": {
+    "godina": 1901,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1943,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "jastrebarsko",
+  "mesto_smrti": "jastrebarsko",
+  "epoha": "avangarda",
+  "biografija": "Песник из Јастребарског. Песме је између два рата објављивао у београдској „Правди“.",
+  "portret": null,
+  "wikidata": null,
+  "izvori": [
+    "https://pretraziva.rs/prikaz/pravda/1934-04-07/6"
+  ]
+}
