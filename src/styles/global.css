@@ -79,11 +79,12 @@ p {
 }
 
 a {
-  color: var(--bordo);
+  color: var(--mastilo);
   text-underline-offset: 0.18em;
 }
 a:hover {
-  color: var(--bordo-tamna);
+  color: var(--sepija);
+  text-decoration-thickness: 2px;
 }
 
 img,
