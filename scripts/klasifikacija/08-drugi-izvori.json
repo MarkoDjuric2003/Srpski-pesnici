@@ -1984,5 +1984,1333 @@
    "svecano"
   ],
   "obrazlozenje": "Заточеник у туђини умире сањајући слободан Призрен."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "jesen",
+  "naslov": "Јесен",
+  "godina": 1898,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Опис јесење пустоши."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "lisce-je-sustalo",
+  "naslov": "Лишће је шуштало...",
+  "godina": 1901,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "smrt-i-prolaznost",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno",
+   "tuzno"
+  ],
+  "obrazlozenje": "Сећање на умрлу драгу у јесењој ноћи."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "pobratimu-bogdanu-r-milanovicu",
+  "naslov": "Побратиму Богдану Р. Милановићу",
+  "godina": 1902,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Кратка тужбалица за умрлим пријатељем песником."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "aleksandru-hadziji",
+  "naslov": "Александру Хаџији",
+  "godina": 1903,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Песма умрлом пријатељу, младом правнику."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "prolece-je",
+  "naslov": "Пролеће је...",
+  "godina": 1905,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "mladost-i-veselje"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Радост због буђења природе."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "jesen-ide",
+  "naslov": "Јесен иде...",
+  "godina": 1905,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [
+   "ljubavna"
+  ],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Славонска јесен, берба и сватови."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "da-ti-mene",
+  "naslov": "Да ти мене...",
+  "godina": 1905,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "vedro",
+   "nezno"
+  ],
+  "obrazlozenje": "Разиграна љубавна песма у народном тону."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "ruzu-sadim",
+  "naslov": "Ружу садим...",
+  "godina": 1905,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Девојка сади руже и чека драгога."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "nijao-se",
+  "naslov": "Нијао се...",
+  "godina": 1905,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "vedro"
+  ],
+  "obrazlozenje": "Девојка упоређена са пупољком на ружи."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "kako-divno-mjesecina-sija",
+  "naslov": "Како дивно мјесечина сија",
+  "godina": 1905,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "noc-san-i-secanje",
+   "dom-i-zavicaj"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Ноћни стражар и уснуло село на месечини."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "u-album",
+  "naslov": "У албум",
+  "godina": 1905,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Стихови уписани у споменар госпођице Анђелке Цветковић."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "nesta-slavuja",
+  "naslov": "Неста славуја...",
+  "godina": 1905,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "mladost-i-veselje",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Пролазност младости и нада у подмладак."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "sto-nisam-kamen",
+  "naslov": "Што нисам камен?",
+  "godina": 1906,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Осетљив младић жели да буде камен да не би осећао злобу света."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "urodile",
+  "naslov": "Уродиле",
+  "godina": 1907,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "mladost-i-veselje"
+  ],
+  "raspolozenja": [
+   "vedro"
+  ],
+  "obrazlozenje": "Шаљива љубавна песма из циклуса „Посавкиње“."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "dodji-dragi",
+  "naslov": "Дођи драги!",
+  "godina": 1908,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Девојка у поноћ позива драгога."
+ },
+ {
+  "pesnik": "uros-trojanovic",
+  "id": "sanak",
+  "naslov": "Санак!",
+  "godina": 1897,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "setno"
+  ],
+  "obrazlozenje": "Сан о драгој који јутро прекида."
+ },
+ {
+  "pesnik": "dimitrije-mitrinovic",
+  "id": "u-novo-prolece",
+  "naslov": "У ново пролеће",
+  "godina": 1911,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "nezno"
+  ],
+  "obrazlozenje": "Љубав као искупљење и ново пролеће душе."
+ },
+ {
+  "pesnik": "dimitrije-mitrinovic",
+  "id": "sramna-ljubav",
+  "naslov": "Срамна љубав",
+  "godina": 1911,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Болесник у болничкој ноћи признаје да љуби жалост; прва од „Пјесама срамне жалости“."
+ },
+ {
+  "pesnik": "dimitrije-mitrinovic",
+  "id": "sramna-molitva",
+  "naslov": "Срамна молитва",
+  "godina": 1911,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "religiozna"
+  ],
+  "teme": [
+   "smrt-i-prolaznost",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Молитва болесника за вечни покој; друга од „Пјесама срамне жалости“."
+ },
+ {
+  "pesnik": "dimitrije-mitrinovic",
+  "id": "sramno-drustvo",
+  "naslov": "Срамно друштво",
+  "godina": 1911,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "noc-san-i-secanje",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "misticno"
+  ],
+  "obrazlozenje": "Грижа савести у ноћи; трећа од „Пјесама срамне жалости“."
+ },
+ {
+  "pesnik": "dusan-jerkovic",
+  "id": "u-rukama-ponoc",
+  "naslov": "У рукама Поноћ",
+  "godina": 1926,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Надреалистички низ слика поноћи и грознице."
+ },
+ {
+  "pesnik": "dusan-jerkovic",
+  "id": "7-legitimacija",
+  "naslov": "7 легитимација",
+  "godina": 1926,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Седам кратких слика модерног града, посвећено Монију де Булију."
+ },
+ {
+  "pesnik": "dusan-jerkovic",
+  "id": "hej-srce",
+  "naslov": "Хеј, срце!",
+  "godina": 1926,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "setno",
+   "misticno"
+  ],
+  "obrazlozenje": "Авангардна љубавна песма посвећена Милици Зорићевој."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "bekstvo-u-jagodnjak",
+  "naslov": "Бекство у јагодњак",
+  "godina": 1934,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "vedro",
+   "nezno"
+  ],
+  "obrazlozenje": "Предавање шуми и тишини; из циклуса „Драге тишине“."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "mrtvoj-devojci",
+  "naslov": "Мртвој девојци",
+  "godina": 1939,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "ljubavna"
+  ],
+  "teme": [
+   "smrt-i-prolaznost",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "nezno"
+  ],
+  "obrazlozenje": "Низ слика којима се песник обраћа умрлој девојци."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "tihi-dani",
+  "naslov": "Тихи дани",
+  "godina": 1939,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "misticno",
+   "setno"
+  ],
+  "obrazlozenje": "Душе умрлих у јесењој шуми, које види само дете."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "cvetnjaci",
+  "naslov": "Цветњаци",
+  "godina": 1939,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "vedro",
+   "nezno"
+  ],
+  "obrazlozenje": "Похвала цветним баштама."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "odakle",
+  "naslov": "Одакле",
+  "godina": 1939,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Два друга уз вино, пред сутоном и сном."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "bolestan-otac",
+  "naslov": "Болестан отац",
+  "godina": 1939,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno",
+   "tuzno"
+  ],
+  "obrazlozenje": "Отац се у пролећном дворишту опрашта од воћака и деце."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "lovac",
+  "naslov": "Ловац",
+  "godina": 1939,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Смрт голуба устрељеног у сутон."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "vecernje-zvono-moru",
+  "naslov": "Вечерње звоно мору",
+  "godina": 1940,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "noc-san-i-secanje",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "setno",
+   "misticno"
+  ],
+  "obrazlozenje": "Ноћ на мору уз глас вечерњег звона."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "vecno-osamljen",
+  "naslov": "Вечно осамљен",
+  "godina": 1940,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "religiozna"
+  ],
+  "teme": [
+   "smisao-zivota-i-sudbina",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "misticno"
+  ],
+  "obrazlozenje": "Усамљени путник у снегу среће распетог Христа."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "tisina",
+  "naslov": "Тишина",
+  "godina": 1940,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "misticno"
+  ],
+  "obrazlozenje": "Обраћање тишини мора и вечери."
+ },
+ {
+  "pesnik": "vlado-vlaisavljevic",
+  "id": "pokojni-otac",
+  "naslov": "Покојни отац",
+  "godina": 1940,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "dom-i-zavicaj"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Сећање на умрлог оца и тишину у кући после њега."
+ },
+ {
+  "pesnik": "branko-ve-poljanski",
+  "id": "eros",
+  "naslov": "Ерос",
+  "godina": 1924,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "drustvo-i-vlast",
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "ironicno"
+  ],
+  "obrazlozenje": "Зенитистичка песма о пролећној ноћи, граду и побуни."
+ },
+ {
+  "pesnik": "branko-ve-poljanski",
+  "id": "svako-jutro-sviram",
+  "naslov": "Свако јутро свирам",
+  "godina": 1925,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "drustvo-i-vlast",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "buntovno"
+  ],
+  "obrazlozenje": "Обраћање света удаљеним друговима и поруга историји."
+ },
+ {
+  "pesnik": "branko-ve-poljanski",
+  "id": "u-tebe-su-divne-oci-lucija",
+  "naslov": "У тебе су дивне очи Луција",
+  "godina": 1926,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "socijalna"
+  ],
+  "teme": [
+   "ljubav",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "buntovno"
+  ],
+  "obrazlozenje": "Љубав и револуција у зенитистичком кључу."
+ },
+ {
+  "pesnik": "jovan-grkovic-gapon",
+  "id": "spremte-se-spremte-cetnici",
+  "naslov": "Спрем’те се, спрем’те, четници",
+  "godina": 1908,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "rat-i-stradanje",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "buntovno"
+  ],
+  "obrazlozenje": "Борба чете Јована Бабунског у селу Дренову."
+ },
+ {
+  "pesnik": "gavrilo-princip",
+  "id": "umiranje",
+  "naslov": "Умирање",
+  "godina": 1914,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "rat-i-stradanje",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "buntovno",
+   "tuzno"
+  ],
+  "obrazlozenje": "Песма настала у затвору за време истраге у Сарајеву."
+ },
+ {
+  "pesnik": "jeftan-santic",
+  "id": "david",
+  "naslov": "Давид",
+  "godina": 1896,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "ljubav",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno",
+   "tuzno"
+  ],
+  "obrazlozenje": "Угашена љубав и пепео на олтару срца."
+ },
+ {
+  "pesnik": "jeftan-santic",
+  "id": "jad-i-cemer",
+  "naslov": "Јад и чемер",
+  "godina": 1896,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno"
+  ],
+  "obrazlozenje": "Четири кратке песме о несрећној љубави."
+ },
+ {
+  "pesnik": "dionisije-mikovic",
+  "id": "svome-srcu",
+  "naslov": "Своме срцу",
+  "godina": 1893,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "religiozna"
+  ],
+  "teme": [
+   "otadzbina-i-istorija",
+   "bog-i-vera"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Радост што је поново зазвонило звоно у Ђурђевим Стубовима."
+ },
+ {
+  "pesnik": "dionisije-mikovic",
+  "id": "jedina-nada",
+  "naslov": "Једина нада",
+  "godina": 1895,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "setno"
+  ],
+  "obrazlozenje": "Нада у Српство усред зиме и олује."
+ },
+ {
+  "pesnik": "isaije-mitrovic",
+  "id": "sretni-dani",
+  "naslov": "Сретни дани",
+  "godina": 1902,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "mladost-i-veselje",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Кратка песма о пролазности младости."
+ },
+ {
+  "pesnik": "vid-vuletic-vukasovic",
+  "id": "ruza",
+  "naslov": "Ружа",
+  "godina": 1879,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Ружа као гласник љубави."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "zora-puca-bit-ce-dana",
+  "naslov": "Зора пуца, бит ће дана",
+  "godina": 1844,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "vedro"
+  ],
+  "obrazlozenje": "Предосећање народног буђења; написано за први број „Зоре далматинске“."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "putnik",
+  "naslov": "Путник",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "otadzbina-i-istorija",
+   "dom-i-zavicaj"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "setno"
+  ],
+  "obrazlozenje": "Залутали путник у туђини чезне за мајком и домовином."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "cetiri-vrela",
+  "naslov": "Четири врела",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Четири извора на Косову пољу говоре путнику шта треба народу."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "pjesma-suncu",
+  "naslov": "Пјесма сунцу",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "drustvo-i-vlast"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Молба сунцу да просветли и сједини браћу."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "majka-kod-kolijevke",
+  "naslov": "Мајка код колијевке",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "porodicna",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "dom-i-zavicaj",
+   "otadzbina-i-istorija"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "svecano"
+  ],
+  "obrazlozenje": "Мајка над колевком жели да син служи своме роду."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "primorske-pjesmice",
+  "naslov": "Приморске пјесмице",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "romansa"
+  ],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "vedro"
+  ],
+  "obrazlozenje": "Седам песмица о мору и љубави у народном тону."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "sto-je-ljubav",
+  "naslov": "Што је љубав?",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "ljubav",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "svecano",
+   "nezno"
+  ],
+  "obrazlozenje": "Сонет који љубав објашњава као тајну и дугу."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "pocetak-ljubavi",
+  "naslov": "Почетак љубави",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Сонет о часу у коме љубав почиње, а нико га не памти."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "jedinica",
+  "naslov": "Јединица",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "nezno",
+   "setno"
+  ],
+  "obrazlozenje": "Песник свуда види само једну жену."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "cvijece",
+  "naslov": "Цвијеће",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "ljubav",
+   "umetnost-i-lepota"
+  ],
+  "raspolozenja": [
+   "setno",
+   "nezno"
+  ],
+  "obrazlozenje": "Песме као цвеће које ће никнути из песниковог гроба."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "miruj-miruj-srce-moje",
+  "naslov": "Мируј, мируј, срце моје",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "setno",
+   "tuzno"
+  ],
+  "obrazlozenje": "Песник смирује срце после изгубљене љубави."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "cvijetak-k-suncu-srce-k-tebi",
+  "naslov": "Цвијетак к сунцу, срце к теби",
+  "godina": 1846,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "priroda-i-godisnja-doba"
+  ],
+  "raspolozenja": [
+   "nezno"
+  ],
+  "obrazlozenje": "Срце се окреће драгој као цвет сунцу."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "pitanje",
+  "naslov": "Питање",
+  "godina": 1851,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Лист који је ветар донео на избрисану реч љубав."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "ljudsko-srce",
+  "naslov": "Људско срце",
+  "godina": 1851,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Сонет о незаситој жељи људског срца."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "rodu-o-jeziku",
+  "naslov": "Роду о језику",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "rodoljubiva",
+  "sporedne_vrste": [],
+  "teme": [
+   "otadzbina-i-istorija",
+   "dom-i-zavicaj"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Похвала матерњем језику."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "mrtva-ljubav",
+  "naslov": "Мртва љубав",
+  "godina": 1851,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "ljubavna",
+  "sporedne_vrste": [],
+  "teme": [
+   "ljubav",
+   "smrt-i-prolaznost"
+  ],
+  "raspolozenja": [
+   "tuzno",
+   "nezno"
+  ],
+  "obrazlozenje": "Песник тражи где да сахрани умрлу љубав."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "laku-noc",
+  "naslov": "Лаку ноћ",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smrt-i-prolaznost",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "setno"
+  ],
+  "obrazlozenje": "Дани пролазе један за другим до последње лаку ноћ."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "moja-ladja",
+  "naslov": "Моја лађа",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "misaona",
+  "sporedne_vrste": [],
+  "teme": [
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "vedro",
+   "svecano"
+  ],
+  "obrazlozenje": "Живот као лађа која плови ка бољој будућности."
+ },
+ {
+  "pesnik": "petar-preradovic",
+  "id": "priznanje",
+  "naslov": "Признање",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "misaona"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "smisao-zivota-i-sudbina"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Захвалност душе Богу, у облику сонета."
  }
 ]

@@ -1,0 +1,24 @@
+{
+  "id": "dimitrije-mitrinovic",
+  "ime": "Димитрије Митриновић",
+  "prezime_za_sortiranje": "Митриновић",
+  "rodjen": {
+    "godina": 1887,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1953,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "poplat",
+  "mesto_smrti": null,
+  "epoha": "moderna",
+  "epoha2": "avangarda",
+  "biografija": "Песник, критичар и филозоф из Херцеговине, један од вођа Младе Босне и уредник „Босанске виле“. Од 1914. године живео је у Лондону.",
+  "portret": null,
+  "wikidata": "Q5277559",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q5277559",
+    "https://sr.wikipedia.org/wiki/%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D1%82%D1%80%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "id": "vid-vuletic-vukasovic",
+  "ime": "Вид Вулетић Вукасовић",
+  "prezime_za_sortiranje": "Вулетић Вукасовић",
+  "rodjen": {
+    "godina": 1853,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1933,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "brsecine",
+  "mesto_smrti": "dubrovnik",
+  "epoha": "realizam",
+  "biografija": "Писац, етнограф и учитељ, Србин католик из околине Дубровника. Био је сарадник „Словинца“ и дописни члан Српске краљевске академије.",
+  "portret": null,
+  "wikidata": "Q7927613",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q7927613",
+    "https://sr.wikipedia.org/wiki/%D0%92%D0%B8%D0%B4_%D0%92%D1%83%D0%BA%D0%B0%D1%81%D0%BE%D0%B2%D0%B8%D1%9B_%D0%92%D1%83%D0%BB%D0%B5%D1%82%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80%3A%D0%92%D0%B8%D0%B4_%D0%92%D1%83%D0%BB%D0%B5%D1%82%D0%B8%D1%9B_%D0%92%D1%83%D0%BA%D0%B0%D1%81%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "dusan-jerkovic",
+  "ime": "Душан Јерковић",
+  "prezime_za_sortiranje": "Јерковић",
+  "rodjen": {
+    "godina": 1903,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1942,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "petrinja",
+  "mesto_smrti": null,
+  "epoha": "avangarda",
+  "biografija": "Новинар и авангардни песник из Петриње, сарадник београдске „Вечности“ Мони де Булија и Риста Ратковића. Страдао је у логору у Норвешкој.",
+  "portret": null,
+  "wikidata": null,
+  "izvori": [
+    "https://pretraziva.rs/prikaz/vecnost/1926-04-01/1"
+  ]
+}

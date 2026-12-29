@@ -1,0 +1,23 @@
+{
+  "id": "jeftan-santic",
+  "ime": "Јефтан Шантић",
+  "prezime_za_sortiranje": "Шантић",
+  "rodjen": {
+    "godina": 1876,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1896,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "mostar",
+  "mesto_smrti": "mostar",
+  "epoha": "moderna",
+  "biografija": "Песник из Мостара, брат Алексе Шантића. Учио је српску гимназију у Новом Саду и умро са двадесет година.",
+  "portret": null,
+  "wikidata": null,
+  "izvori": [
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80%3A%D0%88%D0%B5%D1%84%D1%82%D0%B0%D0%BD_%D0%A8%D0%B0%D0%BD%D1%82%D0%B8%D1%9B",
+    "https://pretraziva.rs/prikaz/brankovo-kolo/1896-07-11/16"
+  ]
+}

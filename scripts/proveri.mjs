@@ -73,7 +73,7 @@ for (const f of [...fajlovi('src/data', '.json'), ...fajlovi('src/content', '.js
 // ── Epohe, mesta, rečnici ──────────────────────────────────────────
 const epohe = lista('src/data/epohe.json');
 const idEpoha = jedinstveni(epohe, 'епохе');
-if (epohe.length !== 7) greska(`епоха треба да буде 7, а има ${epohe.length}`);
+if (epohe.length !== 6) greska(`епоха треба да буде 6, а има ${epohe.length}`);
 for (const e of epohe) if (e.od >= e.do) greska(`епоха ${e.id}: „од“ мора бити пре „до“`);
 
 const mesta = lista('src/data/mesta.json');

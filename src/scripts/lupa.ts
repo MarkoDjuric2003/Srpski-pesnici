@@ -1,7 +1,7 @@
 /**
  * Vremenska linija „Lupa“: čitalac bira koje epohe gleda (ostale nestaju) i koji komad vremena,
  * a svaki pesnik je linija svog života, od rođenja do smrti.
- * Stanje je u URL-u: ?epoha=barok,romantizam&od=1600&do=1850.
+ * Stanje je u URL-u: ?epoha=klasicizam,romantizam&od=1780&do=1850.
  */
 import { napraviSkalu, promeniIzbor, type Skala } from '../lib/lupa.ts';
 import { godineZivota } from '../lib/zivoti.ts';

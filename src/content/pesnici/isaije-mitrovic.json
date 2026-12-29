@@ -1,0 +1,23 @@
+{
+  "id": "isaije-mitrovic",
+  "ime": "Исаије Митровић",
+  "prezime_za_sortiranje": "Митровић",
+  "rodjen": {
+    "godina": 1880,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1949,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "brcko",
+  "mesto_smrti": "beograd",
+  "epoha": "moderna",
+  "biografija": "Песник и учитељ из Брчког. Песме је као ђак учитељске школе у Пакрацу почео да објављује у „Женском свету“, а радио је у Бихаћу, Гламочу, Приједору и Бањој Луци.",
+  "portret": null,
+  "wikidata": "Q109916711",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q109916711",
+    "https://sr.wikipedia.org/wiki/%D0%98%D1%81%D0%B0%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}

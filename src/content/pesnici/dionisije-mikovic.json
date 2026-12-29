@@ -1,0 +1,24 @@
+{
+  "id": "dionisije-mikovic",
+  "ime": "Дионисије Миковић",
+  "prezime_za_sortiranje": "Миковић",
+  "rodjen": {
+    "godina": 1861,
+    "priblizno": false
+  },
+  "umro": {
+    "godina": 1942,
+    "priblizno": false
+  },
+  "mesto_rodjenja": "celobrdo",
+  "mesto_smrti": null,
+  "epoha": "realizam",
+  "biografija": "Игуман манастира Бања код Рисна, песник и етнограф из Паштровића. Објављивао је у „Босанској вили“, „Јавору“ и „Лучи“.",
+  "portret": null,
+  "wikidata": "Q12750915",
+  "izvori": [
+    "https://www.wikidata.org/wiki/Q12750915",
+    "https://sr.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B",
+    "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80%3A%D0%94%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+  ]
+}
