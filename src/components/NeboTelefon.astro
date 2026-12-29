@@ -77,16 +77,24 @@ function rasporedi(z: Zvezda[], kljuc: string) {
   return z.map((s, i) => ({ ...s, ...najbolji[i] }));
 }
 
-const strane = epohe.map((e) => {
-  const t = rasporedi(
-    zvezde.filter((s) => s.p.e === e.id).sort((a, b) => a.p.od - b.p.od || a.p.id.localeCompare(b.p.id)),
-    e.id,
-  );
+/** Više od ovoliko imena ne staje na ekran bez preklapanja; takva epoha ide na dva ekrana, stariji pa mlađi. */
+const NAJVISE = 28;
+const ekrani = epohe.flatMap((e) => {
+  const z = zvezde.filter((s) => s.p.e === e.id).sort((a, b) => a.p.od - b.p.od || a.p.id.localeCompare(b.p.id));
+  if (z.length <= NAJVISE) return [{ e, z, kljuc: e.id, naziv: e.naziv }];
+  const pola = Math.ceil(z.length / 2);
+  return [
+    { e, z: z.slice(0, pola), kljuc: `${e.id}-1`, naziv: `${e.naziv}, старији` },
+    { e, z: z.slice(pola), kljuc: `${e.id}-2`, naziv: `${e.naziv}, млађи` },
+  ];
+});
+const strane = ekrani.map(({ e, z, kljuc, naziv }) => {
+  const t = rasporedi(z, kljuc);
   const prasina = Array.from({ length: 34 }, (_, i) => {
-    const h = hes(e.id + i);
+    const h = hes(kljuc + i);
     return { x: h % SIRINA, y: (h >>> 11) % VISINA, r: 0.6 + ((h >>> 3) % 10) / 12, o: 0.25 + ((h >>> 7) % 50) / 100 };
   });
-  return { e, z: t, veze: sazvezdje(t), prasina };
+  return { e, naziv, z: t, veze: sazvezdje(t), prasina };
 });
 ---
 
@@ -94,9 +102,9 @@ const strane = epohe.map((e) => {
   <div class="nt__traka">
     {
       strane.map((s) => (
-        <section class="nt__strana" data-epoha={s.e.id} aria-label={s.e.naziv} style={`--boja-epohe: ${s.e.boja}`}>
-          <h2 class="nt__epoha bez-crte">{s.e.naziv}</h2>
-          <svg class="nt__platno" viewBox={`0 0 ${SIRINA} ${VISINA}`} role="group" aria-label={`Песници: ${s.e.naziv}`}>
+        <section class="nt__strana" data-epoha={s.e.id} aria-label={s.naziv} style={`--boja-epohe: ${s.e.boja}`}>
+          <h2 class="nt__epoha bez-crte">{s.naziv}</h2>
+          <svg class="nt__platno" viewBox={`0 0 ${SIRINA} ${VISINA}`} role="group" aria-label={`Песници: ${s.naziv}`}>
             <g class="nt__prasina" aria-hidden="true">
               {s.prasina.map((z) => <circle cx={z.x} cy={z.y} r={z.r} style={`opacity: ${z.o}`} />)}
             </g>
@@ -137,7 +145,7 @@ const strane = epohe.map((e) => {
     <div class="nt__tacke">
       {
         strane.map((s) => (
-          <button type="button" data-na={s.e.id} aria-label={s.e.naziv} style={`--boja-epohe: ${s.e.boja}`}>
+          <button type="button" data-na={s.e.id} aria-label={s.naziv} style={`--boja-epohe: ${s.e.boja}`}>
             <svg viewBox="-14 -14 28 28" aria-hidden="true">
               <path d={zraci(4.6, hes(s.e.id))} class="nt__zraci" />
               <path d={kapljica(5, hes(s.e.id))} class="nt__kap" />
