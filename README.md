@@ -66,11 +66,11 @@ src/
                   kviz, o-projektu, provera, van-mreze; podaci/ (stihovi.json, kviz.json)
   layouts/        Osnova.astro: zaglavlje za računar, donja traka za telefon, prekidač ЋИР/LAT, PWA
   components/     delovi interfejsa
-  lib/            pismo.ts (transliteracija), filteri.ts (filteri, URL, pretraga), kviz.ts (pitanja),
+  lib/            pismo.ts (transliteracija), filteri.ts (filteri, URL, pretraga), kviz/ (priprema podataka i pravila igara),
                   pesma-dana.ts, klijent-podaci.ts (podaci za ostrva), podaci.ts, url.ts
   scripts/        kod koji radi u pregledaču: pretraga, linija, mapa, mini-mapa, kviz, prekidač pisma, pwa
   styles/         tokeni.css (boje, fontovi, razmaci), global.css
-  data/           epohe, mesta, rečnici, pol.json, kviz-rucna.json, izbaceni.json
+  data/           epohe, mesta, rečnici, pol.json, kviz/ (poznati pesnici, asocijacije, pesme za napamet), izbaceni.json
   content/        pesnici (JSON) i pesme (Markdown, jedan fajl po pesmi)
 scripts/          uvoz iz tabele, Wikidata, preuzimanje sa Vikizvornika, pravljenje pesama, provera, Lighthouse
 tests/            testovi (node --test)
@@ -88,7 +88,7 @@ Ulazni fajlovi (seminarski, tabela pesnika, klasifikacija) se ne objavljuju; nal
   (ili se u fajlu pesme ručno promeni `status: "provereno"`).
 - **Nova pesma**: dopiše se u `scripts/preuzimanje/zahtev.json`; GitHub Actions (`preuzmi.yml`) je doslovno preuzme
   sa Vikizvornika i upiše u `scripts/preuzimanje/tekstovi/`. Tekst pesme se nikad ne kuca ručno.
-- **Ručna pitanja za kviz**: `src/data/kviz-rucna.json` (oblik je opisan u `izvestaji/2026-12-14-faza5.md`).
+- **Igre u kvizu**: poznati pesnici i njihove najpoznatije pesme `src/data/kviz/poznati.json`, asocijacije `asocijacije.json`, pesme za učenje `napamet.json`. Igre su u `src/scripts/kviz/`.
 
 ## PWA i rad bez interneta
 
