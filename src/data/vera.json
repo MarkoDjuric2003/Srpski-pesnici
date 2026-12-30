@@ -1,0 +1,407 @@
+{
+ "alfred-rozencvajg": {
+  "vera": "jevrejska",
+  "dokaz": "sporan",
+  "osnov": "извори пишу само о јеврејском пореклу, о вери не",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D0%BB%D1%84%D1%80%D0%B5%D0%B4_%D0%A0%D0%BE%D0%B7%D0%B5%D0%BD%D1%86%D0%B2%D0%B0%D1%98%D0%B3"
+ },
+ "avdo-karabegovic-halidbegov": {
+  "vera": "muslimanska",
+  "dokaz": "izricit",
+  "osnov": "Србин муслиман, учио мектеб",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D0%B2%D0%B4%D0%BE_%D0%9A%D0%B0%D1%80%D0%B0%D0%B1%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A5%D0%B0%D0%BB%D0%B8%D0%B4%D0%B1%D0%B5%D0%B3%D0%BE%D0%B2"
+ },
+ "avdo-karabegovic-hasanbegov": {
+  "vera": "muslimanska",
+  "dokaz": "izricit",
+  "osnov": "Србин муслиман",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D0%B2%D0%B4%D0%BE_%D0%9A%D0%B0%D1%80%D0%B0%D0%B1%D0%B5%D0%B3%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A5%D0%B0%D1%81%D0%B0%D0%BD%D0%B1%D0%B5%D0%B3%D0%BE%D0%B2"
+ },
+ "blagoje-brancic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "сахрањен на Успенском гробљу у Новом Саду",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D1%98%D0%B5_%D0%91%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D1%9B"
+ },
+ "branko-radicevic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "опојан у грчкој (православној) цркви у Бечу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE_%D0%A0%D0%B0%D0%B4%D0%B8%D1%87%D0%B5%D0%B2%D0%B8%D1%9B"
+ },
+ "dionisije-mikovic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "игуман, православни свештеник",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "djordje-rajkovic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "сахрањен на Успенском гробљу у Новом Саду",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%82%D0%BE%D1%80%D1%92%D0%B5_%D0%A0%D0%B0%D1%98%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "djura-jaksic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "син православног свештеника",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%82%D1%83%D1%80%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B"
+ },
+ "dositej-obradovic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни монах, касније напустио манастир",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%BE%D1%81%D0%B8%D1%82%D0%B5%D1%98_%D0%9E%D0%B1%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "draga-dimitrijevic-dejanovic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "Википодаци: православље",
+  "izvor": "https://www.wikidata.org/wiki/Q19629438"
+ },
+ "eustahija-arsic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "оставила имовину српским црквама",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%95%D0%B2%D1%81%D1%82%D0%B0%D1%85%D0%B8%D1%98%D0%B0_%D0%90%D1%80%D1%81%D0%B8%D1%9B"
+ },
+ "evgenije-jovanovic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "епископ Српске православне цркве",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%95%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF_%D0%B3%D0%BE%D1%80%D1%9A%D0%BE%D0%BA%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%95%D0%B2%D0%B3%D0%B5%D0%BD%D0%B8%D1%98%D0%B5"
+ },
+ "gavril-stefanovic-venclovic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни свештеник",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB_%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%92%D0%B5%D0%BD%D1%86%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "gavrilo-princip": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "из православне породице; Википодаци: Српска православна црква",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB%D0%BE_%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF"
+ },
+ "isidor-ciric": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "опело служио патријарх",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%98%D1%81%D0%B8%D0%B4%D0%BE%D1%80_%D0%8B%D0%B8%D1%80%D0%B8%D1%9B"
+ },
+ "janko-tufegdzic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "син свештеника",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD%D0%BA%D0%BE_%D0%A2%D1%83%D1%84%D0%B5%D0%B3%D1%9F%D0%B8%D1%9B"
+ },
+ "jovan-dosenovic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "Википодаци: православље; син протојереја",
+  "izvor": "https://www.wikidata.org/wiki/Q368697"
+ },
+ "jovan-dragasevic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "опело у Саборној цркви",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%94%D1%80%D0%B0%D0%B3%D0%B0%D1%88%D0%B5%D0%B2%D0%B8%D1%9B"
+ },
+ "jovan-ducic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "наведен као православни хришћанин",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%94%D1%83%D1%87%D0%B8%D1%9B"
+ },
+ "jovan-grcic-milenko": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "сахрањен уз манастирску цркву у Беочину",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%93%D1%80%D1%87%D0%B8%D1%9B_%D0%9C%D0%B8%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE"
+ },
+ "jovan-grkovic-gapon": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "монах Српске православне цркве, касније напустио манастир",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%93%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_%D0%93%D0%B0%D0%BF%D0%BE%D0%BD"
+ },
+ "jovan-hadzic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "сестрић владике; сахрањен у порти храма",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A5%D0%B0%D1%9F%D0%B8%D1%9B"
+ },
+ "jovan-jovanovic-zmaj": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "посланик српског црквено-народног сабора",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%97%D0%BC%D0%B0%D1%98"
+ },
+ "jovan-pacic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "сахрањен на српском гробљу у Будиму",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%9F%D0%B0%D1%87%D0%B8%D1%9B"
+ },
+ "jovan-rajic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни монах, архимандрит",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D0%BC%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%82_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%28%D0%A0%D0%B0%D1%98%D0%B8%D1%9B%29"
+ },
+ "jovan-subotic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "син православног свештеника",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A1%D1%83%D0%B1%D0%B1%D0%BE%D1%82%D0%B8%D1%9B"
+ },
+ "jovan-sundecic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "свештеник Српске православне цркве",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A1%D1%83%D0%BD%D0%B4%D0%B5%D1%87%D0%B8%D1%9B"
+ },
+ "laza-kostic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "сахрањен на Великом православном гробљу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B0_%D0%9A%D0%BE%D1%81%D1%82%D0%B8%D1%9B"
+ },
+ "ljubomir-nenadovic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "син проте Матије Ненадовића",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9D%D0%B5%D0%BD%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "lukijan-musicki": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни владика",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%95%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF_%D0%B3%D0%BE%D1%80%D1%9A%D0%BE%D0%BA%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%9B%D1%83%D0%BA%D0%B8%D1%98%D0%B0%D0%BD_%28%D0%9C%D1%83%D1%88%D0%B8%D1%86%D0%BA%D0%B8%29"
+ },
+ "matija-ban": {
+  "vera": "katolicka",
+  "dokaz": "izricit",
+  "osnov": "Србин католик",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B0%D1%82%D0%B8%D1%98%D0%B0_%D0%91%D0%B0%D0%BD"
+ },
+ "medo-pucic": {
+  "vera": "katolicka",
+  "dokaz": "izricit",
+  "osnov": "Србин католик",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B5%D0%B4%D0%BE_%D0%9F%D1%83%D1%86%D0%B8%D1%9B"
+ },
+ "mihailo-vitkovic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "син пароха српске цркве",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%D0%BE_%D0%92%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "milan-djordjevic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "посланик народно-црквеног сабора",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%82%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B_%28%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0%D1%80%29"
+ },
+ "mileta-jaksic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни свештеник",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B"
+ },
+ "milica-stojadinovic-srpkinja": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "кћи свештеника; почива у порти манастира",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B8%D1%86%D0%B0_%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%B4%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A1%D1%80%D0%BF%D0%BA%D0%B8%D1%9A%D0%B0"
+ },
+ "milo-jovovic": {
+  "vera": "katolicka",
+  "dokaz": "izricit",
+  "osnov": "римокатоличке вере",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE_%D0%88%D0%BE%D0%B2%D0%BE%D0%B2%D0%B8%D1%9B_%28%D0%BF%D1%98%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%29"
+ },
+ "milorad-popovic-sapcanin": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "завршио Богословију",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A8%D0%B0%D0%BF%D1%87%D0%B0%D0%BD%D0%B8%D0%BD"
+ },
+ "milovan-vidakovic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "сахрањен на српском гробљу у Пешти",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D0%BD_%D0%92%D0%B8%D0%B4%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "nikanor-grujic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни епископ",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%95%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF_%D0%BF%D0%B0%D0%BA%D1%80%D0%B0%D1%87%D0%BA%D0%B8_%D0%9D%D0%B8%D0%BA%D0%B0%D0%BD%D0%BE%D1%80"
+ },
+ "nikola-i-petrovic-njegos": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни владар; сахрањен у православној цркви",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_I_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_%D0%8A%D0%B5%D0%B3%D0%BE%D1%88"
+ },
+ "ognjeslav-utjesenovic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "наведен као православац",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9E%D0%B3%D1%9A%D0%B5%D1%81%D0%BB%D0%B0%D0%B2_%D0%A3%D1%82%D1%98%D0%B5%D1%88%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%9E%D1%81%D1%82%D1%80%D0%BE%D0%B6%D0%B8%D0%BD%D1%81%D0%BA%D0%B8"
+ },
+ "omer-beg-sulejmanpasic": {
+  "vera": "muslimanska",
+  "dokaz": "izricit",
+  "osnov": "Србин муслиман",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9E%D0%BC%D0%B5%D1%80-%D0%B1%D0%B5%D0%B3_%D0%A1%D1%83%D0%BB%D0%B5%D1%98%D0%BC%D0%B0%D0%BD%D0%BF%D0%B0%D1%88%D0%B8%D1%9B"
+ },
+ "osman-djikic": {
+  "vera": "muslimanska",
+  "dokaz": "izricit",
+  "osnov": "Србин муслиман",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9E%D1%81%D0%BC%D0%B0%D0%BD_%D0%82%D0%B8%D0%BA%D0%B8%D1%9B"
+ },
+ "pavle-solaric": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "из свештеничке породице",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5_%D0%A1%D0%BE%D0%BB%D0%B0%D1%80%D0%B8%D1%9B"
+ },
+ "petar-ii-petrovic-njegos": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни владика",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_II_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_%D0%8A%D0%B5%D0%B3%D0%BE%D1%88"
+ },
+ "petar-kocic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "наведен као православни хришћанин",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%9A%D0%BE%D1%87%D0%B8%D1%9B"
+ },
+ "petar-preradovic": {
+  "vera": "katolicka",
+  "dokaz": "sporan",
+  "osnov": "рођен у православној породици, у војној академији прешао у католичанство",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%9F%D1%80%D0%B5%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B",
+  "izvor2": "https://en.wikipedia.org/wiki/Petar_Preradovi%C4%87"
+ },
+ "rastko-petrovic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "крштен у храму Светог Марка у Београду",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%82%D0%BA%D0%BE_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "sava-mrkalj": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни монах, касније напустио манастир",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B2%D0%B0_%D0%9C%D1%80%D0%BA%D0%B0%D1%99"
+ },
+ "sibe-milicic": {
+  "vera": null,
+  "dokaz": "sporan",
+  "osnov": "са Хвара; нађено само језуитско васпитање, о вери нема јасног података",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B8%D0%B1%D0%B5_%D0%9C%D0%B8%D0%BB%D0%B8%D1%87%D0%B8%D1%9B",
+  "izvor2": "https://www.vreme.com/kultura/senka-zaborava/"
+ },
+ "sima-milutinovic-sarajlija": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "из православне породице",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%B0_%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A1%D0%B0%D1%80%D0%B0%D1%98%D0%BB%D0%B8%D1%98%D0%B0"
+ },
+ "simo-popovic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "гроб уз цркву Св. Николе у Улцињу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%BE_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "stanislav-vinaver": {
+  "vera": null,
+  "dokaz": "sporan",
+  "osnov": "из јеврејске породице; енглеска Википедија тврди да је прешао у православље, друга потврда није нађена",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B0%D0%BD%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%92%D0%B8%D0%BD%D0%B0%D0%B2%D0%B5%D1%80",
+  "izvor2": "https://en.wikipedia.org/wiki/Stanislav_Vinaver"
+ },
+ "stefan-stefanovic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "сахрањен уз Успенску цркву у Новом Саду",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D1%84%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "stevan-besevic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "из православне свештеничке породице",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%91%D0%B5%D1%88%D0%B5%D0%B2%D0%B8%D1%9B"
+ },
+ "stevan-vladislav-kacanski": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "синовац православног владике",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9A%D0%B0%D1%9B%D0%B0%D0%BD%D1%81%D0%BA%D0%B8"
+ },
+ "svetozar-miletic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "наведен као православни хришћанин",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D1%9B"
+ },
+ "vasilije-subotic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "свештеник (наша биографија, извор ЗУОВ)",
+  "izvor": "https://zuov.gov.rs/wp-content/uploads/2019/08/Pjesnik-i-Pjesma.pdf"
+ },
+ "vasilije-zivkovic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни свештеник",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B0_%D0%96%D0%B8%D0%B2%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "vid-vuletic-vukasovic": {
+  "vera": "katolicka",
+  "dokaz": "izricit",
+  "osnov": "крштен у римокатоличкој цркви",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B8%D0%B4_%D0%92%D1%83%D0%BA%D0%B0%D1%81%D0%BE%D0%B2%D0%B8%D1%9B_%D0%92%D1%83%D0%BB%D0%B5%D1%82%D0%B8%D1%9B"
+ },
+ "vladimir-gacinovic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "из српске свештеничке породице",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%93%D0%B0%D1%9B%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "vladimir-vasic": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "сахрањен код лозничке цркве",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80_%D0%92%D0%B0%D1%81%D0%B8%D1%9B"
+ },
+ "vladislav-petkovic-dis": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "венчан у Марковој цркви у Београду",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_%D0%94%D0%B8%D1%81"
+ },
+ "vojislav-ilic-mladji": {
+  "vera": "pravoslavna",
+  "dokaz": "posredan",
+  "osnov": "син београдског пароха и дворског свештеника",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B_%D0%9C%D0%BB%D0%B0%D1%92%D0%B8"
+ },
+ "vojislav-v-rasic": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "наведена православна вероисповест",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%A0%D0%B0%D1%88%D0%B8%D1%9B"
+ },
+ "zaharije-orfelin": {
+  "vera": "pravoslavna",
+  "dokaz": "izricit",
+  "osnov": "православни теолог",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%B8%D1%98%D0%B5_%D0%9E%D1%80%D1%84%D0%B5%D0%BB%D0%B8%D0%BD"
+ }
+}
