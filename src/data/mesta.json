@@ -1246,6 +1246,15 @@
     "wikidata": "Q3834"
   },
   {
+    "id": "kordun",
+    "naziv": "Кордун",
+    "odrednica": "област",
+    "lat": 45.22,
+    "lon": 15.7,
+    "wikidata": null,
+    "priblizno": true
+  },
+  {
     "id": "korcula",
     "naziv": "Корчула",
     "odrednica": "острво",

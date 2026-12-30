@@ -201,6 +201,7 @@
   {"id": "farsala", "naziv": "Фарсала", "odrednica": "бојиште", "lat": 39.3, "lon": 22.38, "wikidata": "Q985596"},
   {"id": "tapsus", "naziv": "Тапс", "odrednica": "бојиште", "lat": 35.62, "lon": 11.05, "wikidata": null},
   {"id": "herceg-novi", "naziv": "Херцег Нови", "lat": 42.45, "lon": 18.54, "wikidata": "Q193103"},
+  {"id": "kordun", "naziv": "Кордун", "odrednica": "област", "lat": 45.22, "lon": 15.7, "wikidata": null, "priblizno": true},
   {"id": "hercegovina", "naziv": "Херцеговина", "odrednica": "област", "lat": 43.15, "lon": 18.2, "wikidata": "Q189863", "priblizno": true},
   {"id": "stjepan-grad", "naziv": "Стјепан-град", "odrednica": "код Благаја", "lat": 43.258, "lon": 17.89, "wikidata": null, "priblizno": true},
   {"id": "himalaji", "naziv": "Хималаји", "odrednica": "планине", "lat": 28.5, "lon": 84.5, "wikidata": "Q5451", "priblizno": true},

@@ -9969,6 +9969,29 @@
   "ukloni_kraj": 0
  },
  {
+  "pesnik": "dusan-vasiljev",
+  "id": "na-kordunu",
+  "naslov": "На Кордуну",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": "Илустрације",
+  "rod": "lirska",
+  "glavna_vrsta": "pejzazna",
+  "sporedne_vrste": [],
+  "teme": [
+   "priroda-i-godisnja-doba",
+   "noc-san-i-secanje"
+  ],
+  "raspolozenja": [
+   "setno",
+   "misticno"
+  ],
+  "obrazlozenje": "Вечерњи пејзаж са славујем и три људске прилике у црвеним тогама.",
+  "ukloni_pocetak": 2,
+  "ukloni_kraj": 0
+ },
+ {
   "pesnik": "eustahija-arsic",
   "id": "slovo-nadgrobnoje",
   "naslov": "Слово надгробноје",

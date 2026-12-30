@@ -9,6 +9,7 @@ import { podaci, uKlijent, esc } from './podaci';
 import { normalizuj } from '../lib/pismo';
 import { izParametara, uParametre, pesnikUEpohama } from '../lib/filteri';
 import type { KMesto } from '../lib/tipovi';
+import { kartaPesnika } from './pesnik-na-mapi';
 import { JEZGRO, oblikMrlje, mrezaStareKarte, podlogaStareKarte, pokaziPrelaskom, prorediOznake, rasporediOznake, uJezgru, ZNAK } from './stara-karta';
 
 type Prikaz = 'rodjenje' | 'smrt' | 'pesme';
@@ -67,7 +68,7 @@ function pokreni(koren: HTMLElement) {
 
   const mapa = L.map(kontejner, {
     zoomControl: true,
-    minZoom: 3,
+    minZoom: matchMedia('(max-width: 767px)').matches ? 2 : 3,
     maxZoom: 10,
     worldCopyJump: true,
     zoomSnap: 0.25,
@@ -199,35 +200,60 @@ function pokreni(koren: HTMLElement) {
     rasporedi();
   }
 
-  /** Mesta iz pesama i pesnik sa mnogo mesta: sklanjaju se imena koja se sudaraju; inače se razmiču. */
+  /** Mesta iz pesama: sklanjaju se imena koja se sudaraju; inače se razmiču. */
   function rasporedi() {
     // Izabrano mesto ide prvo, da njegovo ime uvek nađe mesta.
     const redom = [...mesta].sort((a, b) => Number(b.m.id === izabrano) - Number(a.m.id === izabrano));
     const svi = [...new Set(redom.map((x) => markeri.get(x.m.id)!))].filter(Boolean);
-    if (prikaz === 'pesme' || (pesnik && svi.length > 6)) prorediOznake(mapa, svi);
+    if (prikaz === 'pesme') prorediOznake(mapa, svi);
     else rasporediOznake(mapa, svi, false);
   }
 
   /** Mesta tako blizu da se ni na najvećem uvećanju ne razdvajaju (npr. Београд, Калемегдан, Скадарлија). */
   function susedna(x: MestoNaMapi): MestoNaMapi[] {
-    if (prikaz !== 'pesme' || pesnik) return [];
+    if (prikaz !== 'pesme') return [];
     const t = mapa.project([x.m.lat, x.m.lon], 10);
     return mesta.filter((y) => y !== x && mapa.project([y.m.lat, y.m.lon], 10).distanceTo(t) < SPAJANJE);
   }
   mapa.on('zoomend', () => {
     if (!pesnik) nacrtajMarkere();
-    else rasporedi();
   });
 
   /* ---------- Jedan pesnik: rođenje, smrt i mesta iz pesama ---------- */
 
-  const putevi = L.layerGroup().addTo(mapa);
+  const telefon = matchMedia('(max-width: 767px)');
+  /** Deo karte koji kartica pesnika ne pokriva. */
+  function slobodno() {
+    const vel = mapa.getSize();
+    if (kartica.hidden) return { x0: 0, y0: 0, x1: vel.x, y1: vel.y };
+    return telefon.matches ? { x0: 0, y0: 0, x1: vel.x, y1: kartica.offsetTop - 9 } : { x0: 0, y0: 0, x1: kartica.offsetLeft - 9, y1: vel.y };
+  }
+  const karta = kartaPesnika(mapa, {
+    slobodno,
+    naKlik: (id) => {
+      otvoriKarticu(true);
+      oznaciVanOkvira();
+      karta.istakni(id);
+      oznaciUKartici(id);
+    },
+  });
+  /** Na telefonu je kartica pesnika skupljena (ime i godine), da karta ostane vidljiva. */
+  function otvoriKarticu(da: boolean) {
+    kartica.classList.toggle('skupljena', !da);
+    kartica.querySelector('[data-mesta]')?.setAttribute('aria-expanded', String(da));
+  }
+  function oznaciUKartici(id: string) {
+    kartica.querySelectorAll<HTMLElement>('.pk-lista > li').forEach((li) => {
+      const isti = li.dataset.id === id;
+      li.classList.toggle('istaknuto', isti);
+      if (isti) kartica.scrollTo({ top: li.offsetTop - 70, behavior: 'smooth' });
+    });
+  }
 
   function crtajPesnika(prilagodi: boolean) {
     const p = d.pesnikPo.get(pesnik!)!;
     const boja = d.epohaPo.get(p.e)?.boja ?? '#c4a04e';
     sloj.clearLayers();
-    putevi.clearLayers();
     markeri.clear();
     type Tacka = { m: KMesto; vrste: Set<'rodjenje' | 'smrt' | 'pesma'>; pesme: { n: string; href: string; g: number | null }[]; red: number };
     const tacke = new Map<string, Tacka>();
@@ -246,40 +272,20 @@ function pokreni(koren: HTMLElement) {
     const lista = [...tacke.values()].sort((a, b) => a.red - b.red);
     mesta = lista.map((t) => ({ m: t.m, stavke: [] }));
 
-    const opis = (t: Tacka) =>
-      [t.vrste.has('rodjenje') ? `рођ${p.z ? 'ена' : 'ен'} ${p.odT}` : '', t.vrste.has('smrt') ? `умр${p.z ? 'ла' : 'о'} ${p.doT}` : '', t.pesme.length ? `у ${t.pesme.length === 1 ? '' : t.pesme.length + ' '}${oblikPesme(t.pesme.length, 'песми')}` : '']
-        .filter(Boolean)
-        .join(', ');
-    lista.forEach((t) => {
-      const glavno = t.vrste.has('rodjenje') || t.vrste.has('smrt');
-      const r = glavno ? 34 : 24;
-      const znaci = [...t.vrste].map((v) => `<span class="pz pz-${v}">${ZNAK[v]}</span>`).join('');
-      const ikona = L.divIcon({
-        className: 'mesto-ikona',
-        html: `<span class="krug pesnik-tacka${glavno ? ' glavno' : ''}" style="--boja-epohe:${boja};--oblik:${oblikMrlje(t.m.id)};width:${r}px;height:${Math.round(r * 0.86)}px"><span class="pt-znaci">${znaci}</span></span>`,
-        iconSize: [Math.max(r, 30), Math.max(r, 30)],
-        iconAnchor: [Math.max(r, 30) / 2, Math.max(r, 30) / 2],
-      });
-      const mk = L.marker([t.m.lat, t.m.lon], { icon: ikona, keyboard: true });
-      mk.bindTooltip(esc(t.m.naziv) + (glavno || lista.length <= 6 ? ` <span class="vrsta">· ${esc(opis(t))}</span>` : ''), { permanent: true, direction: 'right', offset: [r / 2, 0], className: 'mesto-oznaka' });
-      mk.addTo(sloj);
-      pokaziPrelaskom(mk);
-      mk.getElement()?.setAttribute('aria-label', `${t.m.naziv}: ${opis(t)}`);
-      markeri.set(t.m.id, mk);
-    });
-    const rod = p.mr ? tacke.get(p.mr) : undefined;
-    const sm = p.ms ? tacke.get(p.ms) : undefined;
-    // Put života: isprekidana linija od mesta rođenja do mesta smrti.
-    if (rod && sm && rod !== sm) L.polyline([[rod.m.lat, rod.m.lon], [sm.m.lat, sm.m.lon]], { className: 'put', interactive: false }).addTo(putevi);
+    const zivot = (t: Tacka) =>
+      [t.vrste.has('rodjenje') ? `рођ${p.z ? 'ена' : 'ен'} ${p.odT}` : '', t.vrste.has('smrt') ? `умр${p.z ? 'ла' : 'о'} ${p.doT}` : ''].filter(Boolean).join(', ');
+    const uPesmama = (t: Tacka) => (t.pesme.length ? `у ${t.pesme.length === 1 ? '' : t.pesme.length + ' '}${oblikPesme(t.pesme.length, 'песми')}` : '');
+    const opis = (t: Tacka) => [zivot(t), uPesmama(t)].filter(Boolean).join(', ');
     // Kartica sa hronikom pesnika
     kartica.innerHTML = `
       <button type="button" class="mk-zatvori" data-ukloni-pesnika aria-label="Затвори">×</button>
       <h2>${esc(p.ime)}</h2>
       <p class="mk-pod">${esc(p.odT)}–${esc(p.doT)} · ${esc((d.epohaPo.get(p.e)?.naziv ?? '').toLowerCase())}</p>
+      <button type="button" class="pk-mesta" data-mesta aria-expanded="false">Места <span>(${lista.length})</span></button>
       <ol class="pk-lista">${lista
         .map(
           (t) =>
-            `<li><span class="pt-znaci">${[...t.vrste].map((v) => `<span class="pz pz-${v}">${ZNAK[v]}</span>`).join('')}</span><span><strong>${esc(t.m.naziv)}</strong> — ${esc(opis(t))}${
+            `<li data-id="${t.m.id}"><span class="pt-znaci">${[...t.vrste].map((v) => `<span class="pz pz-${v}">${ZNAK[v]}</span>`).join('')}</span><span><strong>${esc(t.m.naziv)}</strong> — ${esc(opis(t))}${
               t.pesme.length ? `<br>${t.pesme.map((s) => `<a href="${s.href}">„${esc(s.n)}“</a>`).join(', ')}` : ''
             }</span></li>`,
         )
@@ -289,15 +295,12 @@ function pokreni(koren: HTMLElement) {
     spisakNaslov.textContent = p.ime;
     legenda.textContent = 'Рођење, смрт и места која песник помиње у песмама.';
     spisak.innerHTML = lista.map((t) => `<li><button type="button" data-tacka="${t.m.id}"><span>${esc(t.m.naziv)}</span><span class="broj">${esc(opis(t))}</span></button></li>`).join('');
-    if (prilagodi && lista.length) {
-      // Daleka mesta iz pesama su naznačena na ivici, da se zavičaj ne bi izgubio na karti sveta.
-      const blize = lista.filter((t) => t.vrste.has('rodjenje') || t.vrste.has('smrt') || uJezgru(t.m.lat, t.m.lon));
-      const okvir = blize.length ? blize : lista;
-      const g = L.latLngBounds(okvir.map((t) => [t.m.lat, t.m.lon] as [number, number]));
-      if (okvir.length === 1) mapa.setView(g.getCenter(), 8);
-      else mapa.fitBounds(g.pad(0.35), { maxZoom: 9, paddingTopLeft: [0, 0], paddingBottomRight: [innerWidth > 767 ? 400 : 0, 0] });
-    }
-    rasporedi();
+    if (prilagodi) otvoriKarticu(false);
+    karta.postavi(
+      lista.map((t) => ({ id: t.m.id, naziv: t.m.naziv, lat: t.m.lat, lon: t.m.lon, vrste: [...t.vrste], zivot: zivot(t), uPesmama: uPesmama(t), pesama: t.pesme.length })),
+      boja,
+      prilagodi,
+    );
     oznaciVanOkvira();
     upisiUrl();
   }
@@ -308,7 +311,8 @@ function pokreni(koren: HTMLElement) {
       crtajPesnika(prilagodi);
       return;
     }
-    putevi.clearLayers();
+    karta.ocisti();
+    kartica.classList.remove('skupljena');
     mesta = izracunaj();
     nacrtajMarkere();
     prikaziSpisak();
@@ -409,22 +413,40 @@ function pokreni(koren: HTMLElement) {
     // Mesta iz pesama su brojna: na ivici stoji samo nekoliko dalekih (Рим, Москва, Цариград) sa najviše pesama.
     const gusto = !!pesnik || prikaz === 'pesme';
     const granice = mapa.getBounds();
-    const vel = mapa.getSize();
+    // Otvorena kartica na telefonu ostavlja samo usku traku karte, bez mesta za oznake na ivici.
+    if (pesnik && telefon.matches && !kartica.hidden && !kartica.classList.contains('skupljena')) {
+      vanOkvira.innerHTML = '';
+      return;
+    }
+    // Kod jednog pesnika kartica pokriva deo karte, pa ivica ide uz nju.
+    const s0 = pesnik ? slobodno() : null;
+    const vel = s0 ? { x: s0.x1, y: s0.y1 } : mapa.getSize();
+    const vanVida = new Set(pesnik ? karta.vanVida().map((t) => t.id) : []);
     const cx = vel.x / 2;
     const cy = vel.y / 2;
     const IVICA = 26;
     const postavljeno: { x: number; y: number }[] = [];
     const delovi: string[] = [];
     const najvise = vel.x < 600 ? 3 : 7;
+    let bezOznake = 0;
     const mrlje = gusto ? mesta.filter((x) => granice.contains([x.m.lat, x.m.lon])).map((x) => mapa.latLngToContainerPoint([x.m.lat, x.m.lon])) : [];
     // Dugmad za uvećanje (gore levo), kompas (dole levo) i natpis karte (dole desno) su već na ivici.
     const zauzetUgao = (x: number, y: number) => gusto && ((x < 130 && (y < 128 || y > vel.y - 130)) || (x > vel.x - 190 && y > vel.y - 100));
     const smeta = (x: number, y: number) =>
       postavljeno.some((q) => Math.abs(q.x - x) < 120 && Math.abs(q.y - y) < 34) ||
       (gusto && (zauzetUgao(x, y) || mrlje.some((q) => Math.abs(q.x - x) < 62 && Math.abs(q.y - y) < 26)));
-    for (const x of mesta) {
-      if (gusto && (delovi.length >= najvise || uJezgru(x.m.lat, x.m.lon) || (!pesnik && x.stavke.length < 5))) continue;
-      if (granice.contains([x.m.lat, x.m.lon])) continue;
+    // Rođenje i smrt imaju prednost na ivici.
+    const zivotna = pesnik ? d.pesnikPo.get(pesnik)! : null;
+    const redom = zivotna ? [...mesta].sort((a, b) => Number([zivotna.mr, zivotna.ms].includes(b.m.id)) - Number([zivotna.mr, zivotna.ms].includes(a.m.id))) : mesta;
+    for (const x of redom) {
+      if (pesnik) {
+        if (!vanVida.has(x.m.id)) continue;
+        bezOznake++;
+        if (delovi.length >= najvise) continue;
+      } else {
+        if (gusto && (delovi.length >= najvise || uJezgru(x.m.lat, x.m.lon) || x.stavke.length < 5)) continue;
+        if (granice.contains([x.m.lat, x.m.lon])) continue;
+      }
       const t = mapa.latLngToContainerPoint([x.m.lat, x.m.lon]);
       const dx = t.x - cx;
       const dy = t.y - cy;
@@ -440,20 +462,35 @@ function pokreni(koren: HTMLElement) {
         py2 = py + (i % 2 === 0 ? 1 : -1) * 34 * Math.ceil((i + 1) / 2);
       }
       if (py2 < IVICA || py2 > vel.y - IVICA || (gusto && smeta(px, py2))) continue;
+      bezOznake--;
       postavljeno.push({ x: px, y: py2 });
       const ugao = Math.atan2(t.y - py2, t.x - px);
       const strelice = ['→', '↘', '↓', '↙', '←', '↖', '↑', '↗'];
       const str = strelice[(Math.round(ugao / (Math.PI / 4)) + 8) % 8];
       delovi.push(
-        `<button type="button" data-${pesnik ? 'tacka' : 'mesto'}="${x.m.id}" style="left:${px.toFixed(0)}px;top:${py2.toFixed(0)}px" aria-label="${esc(x.m.naziv)}, ван приказа">${str} ${esc(x.m.naziv)}${pesnik ? '' : ` (${x.stavke.length})`}</button>`,
+        `<button type="button" data-${pesnik ? 'tacka' : 'mesto'}="${x.m.id}" style="left:${px.toFixed(0)}px;top:${py2.toFixed(0)}px" aria-label="${esc(x.m.naziv)}, ван приказа">${str} ${esc(x.m.naziv)}${zivotna ? (x.m.id === zivotna.mr ? ' · рођење' : x.m.id === zivotna.ms ? ' · смрт' : '') : ` (${x.stavke.length})`}</button>`,
       );
+    }
+    // Nijedno mesto pesnika ne ostaje prećutano: ona bez oznake na ivici su zbrojena u dugmetu koje udaljava kartu.
+    if (pesnik && bezOznake > 0) {
+      const y = vel.y - 24;
+      const sirina = 170;
+      // Na sredini dna, a ako je tu neka oznaka, levo ili desno od nje.
+      const oznake = [...kontejner.querySelectorAll('.mesto-ikona, .mapa__kompas')].map((e) => e.getBoundingClientRect());
+      const o = vanOkvira.getBoundingClientRect();
+      const zauzeto = (x: number) =>
+        oznake.some((r) => Math.abs((r.left + r.right) / 2 - o.left - x) < sirina / 2 + 20 && Math.abs((r.top + r.bottom) / 2 - o.top - y) < 36) ||
+        postavljeno.some((q) => Math.abs(q.x - x) < sirina / 2 + 50 && Math.abs(q.y - y) < 34);
+      const mesta = [cx, sirina / 2 + (telefon.matches ? 14 : 130), vel.x - sirina / 2 - 14];
+      const x = mesta.find((m) => !zauzeto(m)) ?? cx;
+      delovi.push(`<button type="button" class="jos-mesta" data-sva-mesta style="left:${x.toFixed(0)}px;top:${y.toFixed(0)}px">још ${bezOznake} ${bezOznake % 10 === 1 && bezOznake % 100 !== 11 ? 'место' : 'места'} ван приказа</button>`);
     }
     vanOkvira.innerHTML = delovi.join('');
   }
   mapa.on('moveend zoomend resize', oznaciVanOkvira);
   // Imena koja bi prešla preko ivice zavise od pomeraja karte.
   mapa.on('moveend', () => {
-    if (prikaz === 'pesme' || pesnik) rasporedi();
+    if (prikaz === 'pesme' && !pesnik) rasporedi();
   });
 
   /* ---------- Kontrole ---------- */
@@ -503,14 +540,23 @@ function pokreni(koren: HTMLElement) {
       izaberi(m.dataset.mesto!, true);
       return;
     }
-    if (t.closest('.mk-zatvori')) {
+    if (t.closest('.mk-zatvori:not([data-ukloni-pesnika])')) {
       izaberi(null, false);
       return;
     }
     const tk = t.closest<HTMLButtonElement>('[data-tacka]');
     if (tk) {
-      const mk = markeri.get(tk.dataset.tacka!);
-      if (mk) mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 8));
+      karta.pokazi(tk.dataset.tacka!);
+      oznaciUKartici(tk.dataset.tacka!);
+      return;
+    }
+    if (t.closest('[data-sva-mesta]')) {
+      karta.prikaziSve();
+      return;
+    }
+    if (t.closest('[data-mesta]')) {
+      otvoriKarticu(kartica.classList.contains('skupljena'));
+      oznaciVanOkvira();
       return;
     }
     const pz = t.closest<HTMLButtonElement>('[data-pesnik]');

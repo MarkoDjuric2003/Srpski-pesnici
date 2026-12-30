@@ -115,10 +115,10 @@ function nacrtajGradove(mapa: L.Map) {
   new MutationObserver(() => requestAnimationFrame(uskladi)).observe(mapa.getPane('markerPane')!, { childList: true });
 }
 
-/** Znaci perom: rođenje (izdanak), smrt (krst), mesto iz pesme (pero). */
+/** Znaci perom: rođenje (kolevka), smrt (nadgrobni kamen), mesto iz pesme (pero). */
 export const ZNAK = {
-  rodjenje: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 16 V8 M9 10 C5 9 4 5 5 3 C8 4 9 7 9 10 M9 8 C12 7 14 4 15 2 C15 6 12 8 9 8"/></svg>',
-  smrt: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2 V16 M5 6 H13"/></svg>',
+  rodjenje: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.8 7.9 C3.2 9.8 3.8 11.6 4.4 13 C7.6 13.3 10.8 13.2 13.8 12.8 C14.5 11.2 15 9.4 15.3 7.6 C11.2 8 7 8.1 2.8 7.9 C2.9 3.4 7.6 2.4 8.6 7.9 M1.8 14.2 C5.6 17.2 12.4 17.1 16.3 13.9"/></svg>',
+  smrt: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.6 14.6 L4.5 7.4 C4.6 1 13.5 0.9 13.5 7.3 L13.6 14.6 M1.8 14.9 C6 14.4 12 15.2 16.4 14.7 M7 7.4 L11.1 7.3 M7 10.4 L11.1 10.3"/></svg>',
   pesma: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 16 L14 3 C16 6 12 12 6 13 Z M3 16 L9 9"/></svg>',
 };
 
@@ -161,9 +161,9 @@ export function rasporediOznake(mapa: L.Map, markeri: L.Marker[], slusaj = true)
 /**
  * Za gusto naseljenu kartu: ime ide desno, levo, iznad ili ispod mrlje, gde ne prelazi preko drugog imena
  * ili tuđe mrlje; ako mesta nema, sklanja se. Prednost imaju markeri sa početka spiska.
- * Sklonjeno ime se pokaže prelaskom preko mrlje.
+ * Sklonjeno ime se pokaže prelaskom preko mrlje. Imena markera iz `obavezni` (rođenje, smrt) se nikad ne sklanjaju.
  */
-export function prorediOznake(mapa: L.Map, markeri: L.Marker[]) {
+export function prorediOznake(mapa: L.Map, markeri: L.Marker[], obavezni?: Set<L.Marker>, linija: L.LatLng[] = []) {
   requestAnimationFrame(() => {
     const vel = mapa.getSize();
     /** Leaflet-ov razmak između tačke i natpisa desno od nje. */
@@ -183,11 +183,16 @@ export function prorediOznake(mapa: L.Map, markeri: L.Marker[]) {
     const k = mapa.getContainer().getBoundingClientRect();
     const zauzeto: Okvir[] = [
       ...mapa.getContainer().querySelectorAll('.leaflet-control'),
-      ...document.querySelectorAll('#van-okvira > *, .mapa__kartus'),
+      ...document.querySelectorAll('#van-okvira > *, .mapa__kartus, .mesto-kartica:not([hidden])'),
     ].map((e) => {
       const r = e.getBoundingClientRect();
       return { x: r.left - k.left, y: r.top - k.top, s: r.width, v: r.height };
     });
+    // Imena ne idu preko puta života.
+    for (const ll of linija) {
+      const q = mapa.latLngToContainerPoint(ll);
+      zauzeto.push({ x: q.x - 4, y: q.y - 4, s: 8, v: 8 });
+    }
     // Najpre se sve pročita, pa tek onda pomera, da pregledač ne računa raspored za svako ime posebno.
     const oznake = stavke.map((st) => {
       const tt = st.mk.isTooltipOpen() ? st.mk.getTooltip() : undefined;
@@ -209,7 +214,18 @@ export function prorediOznake(mapa: L.Map, markeri: L.Marker[]) {
         return !zauzeto.some((q) => sudar(m, q)) && !stavke.some((q) => q !== st && !(tolerantno && q.r < st.r * 0.55) && sudar(m, q.krug));
       };
       // Najvažnija mesta (Косово поље) dobijaju ime i kad ono dodirne neku mnogo manju mrlju.
-      const slobodno = polozaji.find(staje(false)) ?? (oznake.indexOf(o) < 6 ? polozaji.find(staje(true)) : undefined);
+      const naKarti = st.t.x > 0 && st.t.y > 0 && st.t.x < vel.x && st.t.y < vel.y;
+      const obavezno = naKarti && obavezni?.has(st.mk);
+      // Uz ivicu karte ime ide ispod ili iznad znaka, pomereno toliko da celo ostane na karti.
+      const uzIvicu = [1, -1].map((strana): [number, number] => [Math.max(4, Math.min(vel.x - s - 4, st.t.x - s / 2)) - st.t.x - RAZMAK, strana * (st.rv + v / 2)]);
+      const uKarti = ([dx, dy]: [number, number]) => {
+        const m = { x: st.t.x + dx + RAZMAK, y: st.t.y + dy - v / 2, s, v };
+        return m.x > 2 && m.y > 2 && m.x + s < vel.x - 2 && m.y + v < vel.y - 2 && !zauzeto.some((q) => sudar(m, q));
+      };
+      const slobodno =
+        polozaji.find(staje(false)) ??
+        (obavezno || oznake.indexOf(o) < 6 ? polozaji.find(staje(true)) : undefined) ??
+        (obavezno ? (uzIvicu.find(staje(false)) ?? [...polozaji, ...uzIvicu].find(uKarti) ?? uzIvicu[0]) : undefined);
       const [dx, dy] = slobodno ?? polozaji[0];
       tt.options.offset = L.point(dx, dy);
       tt.update();

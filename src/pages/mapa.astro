@@ -231,6 +231,13 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     margin: 1rem 0 0.1rem;
     font-size: 1.2rem;
   }
+  .mesto-kartica :global(.pk-lista .istaknuto) {
+    background: color-mix(in srgb, var(--akvarel-oker) 24%, transparent);
+  }
+  /* „Места (33)“ postoji samo na telefonu, gde je kartica skupljena. */
+  .mesto-kartica :global(.pk-mesta) {
+    display: none;
+  }
   .prikaz__dugme[aria-checked='true'] {
     background: var(--pozadina-izabrano);
     color: #fffaf0;
@@ -290,6 +297,8 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
     background: var(--bordo-svetla);
   }
   .spisak :global(.broj) {
+    padding-left: 0.8rem;
+    text-align: right;
     color: var(--priguseno);
   }
   .legenda {
@@ -573,6 +582,38 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
       max-height: 55%;
       border-radius: var(--r-veliko) var(--r-veliko) 0 0;
       padding-top: 1.25rem;
+    }
+    /* Uz rođenje i smrt godina ide u drugi red, da ime ne pređe preko puta života. */
+    .rezim-pesnik :global(.mesto-oznaka .vrsta) {
+      display: block;
+      max-width: 9rem;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .rezim-pesnik .mesto-kartica {
+      padding: 1.1rem 1.2rem 0.5rem;
+    }
+    .rezim-pesnik .mesto-kartica :global(.mk-pod) {
+      margin: 0;
+    }
+    .mesto-kartica :global(.pk-mesta) {
+      display: block;
+      min-height: var(--meta-dodir);
+      padding: 0;
+      border: 0;
+      background: none;
+      font: 600 1.35rem/1 var(--font-rukopis);
+      color: var(--sepija);
+    }
+    .mesto-kartica :global(.pk-mesta)::after {
+      content: ' ▾';
+    }
+    .mesto-kartica.skupljena :global(.pk-mesta)::after {
+      content: ' ▴';
+    }
+    .mesto-kartica.skupljena :global(.pk-lista),
+    .mesto-kartica.skupljena :global(.mk-veza) {
+      display: none;
     }
     .mesto-kartica::before {
       content: '';

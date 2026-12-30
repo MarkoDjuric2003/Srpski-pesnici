@@ -562,14 +562,40 @@ main h2.ceka {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-.leaflet-overlay-pane .put,
-.mini-mapa .put {
+.put,
+.put-podloga,
+.put-vrh {
   fill: none;
   stroke: var(--bordo-tamna);
-  stroke-width: 2;
-  stroke-dasharray: 7 6;
+  stroke-width: 3;
   stroke-linecap: round;
-  opacity: 0.75;
+  stroke-linejoin: round;
+}
+.put {
+  stroke-dasharray: 11 7;
+}
+.put-podloga {
+  stroke: #f7edd6;
+  stroke-width: 8;
+  opacity: 0.85;
+}
+/* Rođenje i smrt: isti akvarel u boji epohe kao mesta iz pesama, ali sa crvenim obodom. */
+.mesto-ikona .pesnik-tacka.glavno {
+  background: radial-gradient(ellipse at 44% 42%, color-mix(in srgb, var(--boja-epohe) 80%, #f3e7cc) 0 30%, color-mix(in srgb, var(--boja-epohe) 62%, #f3e7cc) 100%);
+  box-shadow: 0 0 0 2px var(--bordo-tamna), 0 1px 4px rgb(59 42 30 / 35%);
+}
+.pesnik-tacka.zbir b {
+  font-size: 17px;
+}
+.jos-mesta {
+  min-height: 34px;
+  padding: 0 0.7rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--kartica) 88%, transparent);
+  color: var(--sepija);
+  font: italic 500 0.95rem/1 var(--font-tekst);
+  white-space: nowrap;
 }
 .mesto-oznaka .vrsta {
   font-size: 13px;

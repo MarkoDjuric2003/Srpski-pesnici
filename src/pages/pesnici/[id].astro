@@ -1,4 +1,5 @@
 ---
+import type { TackaPesnika, Vrsta } from '../../scripts/pesnik-na-mapi';
 import Osnova from '../../layouts/Osnova.astro';
 import Portret from '../../components/Portret.astro';
 import Crtez from '../../components/Crtez.astro';
@@ -30,31 +31,30 @@ const nazivVrste = new Map(vrste.map((v) => [v.id, v.data.kratko ?? v.data.naziv
 const nazivRasp = new Map(raspolozenja.map((r) => [r.id, r.data.kratko ?? r.data.naziv]));
 const pesme = svePesme.sort((a, b) => (a.data.godina ?? 9999) - (b.data.godina ?? 9999) || a.data.naslov.localeCompare(b.data.naslov, 'sr') || a.data.id.localeCompare(b.data.id));
 
-// Tačke za malu mapu: rođenje, smrt i mesta iz pesama (isto mesto se spaja).
-const [svaMesta] = await Promise.all([getCollection('mesta')]);
+// Tačke za malu mapu: rođenje, smrt i mesta iz pesama (isto mesto je jedna stavka), kao na velikoj mapi.
+const svaMesta = await getCollection('mesta');
 const mestoPo = new Map(svaMesta.map((m) => [m.id, m.data]));
-// Mesta za malu mapu: rođenje, smrt i mesta iz pesama (sa naslovima), kao na velikoj mapi.
-type VrstaTacke = 'rodjenje' | 'smrt' | 'pesma';
-const tacke = new Map<string, { naziv: string; lat: number; lon: number; vrste: VrstaTacke[]; opis: string[] }>();
-const dodajTacku = (id: string | undefined | null, vrsta: VrstaTacke, opis: string) => {
+const tacke = new Map<string, TackaPesnika>();
+const dodajTacku = (id: string | undefined | null, vrsta: Vrsta, zivot = '') => {
   if (!id || !mestoPo.has(id)) return;
   const m = mestoPo.get(id)!;
-  const t = tacke.get(id) ?? { naziv: m.naziv, lat: m.lat, lon: m.lon, vrste: [], opis: [] };
+  const t = tacke.get(id) ?? { id, naziv: m.naziv, lat: m.lat, lon: m.lon, vrste: [], zivot: '', uPesmama: '', pesama: 0 };
   if (!t.vrste.includes(vrsta)) t.vrste.push(vrsta);
-  if (!t.opis.includes(opis)) t.opis.push(opis);
+  if (zivot) t.zivot = [t.zivot, zivot].filter(Boolean).join(', ');
+  if (vrsta === 'pesma') t.pesama++;
   tacke.set(id, t);
 };
 /** „у 2 песме“, „у 5 песама“, „у 21 песми“. */
 const mnozinaPesama = (n: number) => (n % 10 === 1 && n % 100 !== 11 ? 'песми' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'песме' : 'песама');
 const zenski = pol.zene.includes(p.id);
 dodajTacku(p.mestoRodjenja?.id, 'rodjenje', `рођ${zenski ? 'ена' : 'ен'} ${godinaTekst(p.rodjen)}`);
-for (const e of pesme) for (const m of e.data.mesta_u_pesmi) dodajTacku(m.id, 'pesma', `„${e.data.naslov}“`);
-// Kad pesnik mesto pominje u više pesama, na maloj mapi stoji samo njihov broj.
-for (const t of tacke.values()) {
-  const naslovi = t.opis.filter((o) => o.startsWith('„'));
-  if (naslovi.length > 1) t.opis = [...t.opis.filter((o) => !o.startsWith('„')), `у ${naslovi.length} ${mnozinaPesama(naslovi.length)}`];
-}
+for (const e of pesme) for (const m of new Set(e.data.mesta_u_pesmi.map((x) => x.id))) dodajTacku(m, 'pesma');
 dodajTacku(p.mestoSmrti?.id, 'smrt', `умр${zenski ? 'ла' : 'о'} ${godinaTekst(p.umro)}`);
+// Uz mesto iz jedne pesme stoji njen naslov, inače broj pesama.
+for (const t of tacke.values()) {
+  if (t.pesama === 1) t.uPesmama = `„${pesme.find((e) => e.data.mesta_u_pesmi.some((x) => x.id === t.id))!.data.naslov}“`;
+  else if (t.pesama) t.uPesmama = `у ${t.pesama} ${mnozinaPesama(t.pesama)}`;
+}
 ---
 
 <Osnova
@@ -138,7 +138,7 @@ dodajTacku(p.mestoSmrti?.id, 'smrt', `умр${zenski ? 'ла' : 'о'} ${godinaTe
         tacke.size > 0 ? (
           <>
             <div class="mini-mapa" data-tacke={JSON.stringify([...tacke.values()])} data-rodjenje={p.mestoRodjenja?.id ? mestoPo.get(p.mestoRodjenja.id)?.naziv : ''} data-smrt={p.mestoSmrti?.id ? mestoPo.get(p.mestoSmrti.id)?.naziv : ''} style={`--boja-epohe: ${p.epohaPodaci.boja}`} role="region" aria-label="Мала мапа места" />
-            <p class="sr-only">Места: {[...tacke.values()].map((t) => `${t.naziv} (${t.opis.join(', ')})`).join('; ')}.</p>
+            <p class="sr-only">Места: {[...tacke.values()].map((t) => `${t.naziv} (${[t.zivot, t.uPesmama].filter(Boolean).join(', ')})`).join('; ')}.</p>
             <p class="mini-mapa__veza"><a class="dugme" href={u('/mapa/') + `?pesnik=${p.id}`}>Отвори на великој мапи</a></p>
           </>
         ) : (
