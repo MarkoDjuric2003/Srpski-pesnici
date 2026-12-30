@@ -27,7 +27,7 @@ export async function ucitajOsnovu() {
         mestoSmrti: d.mesto_smrti ? { id: d.mesto_smrti.id, ...mesta.get(d.mesto_smrti.id)! } : null,
       };
     })
-    .sort((a, b) => a.rodjen.godina - b.rodjen.godina || a.prezime_za_sortiranje.localeCompare(b.prezime_za_sortiranje, 'sr'));
+    .sort((a, b) => a.rodjen.godina - b.rodjen.godina || a.prezime_za_sortiranje.localeCompare(b.prezime_za_sortiranje, 'sr') || a.id.localeCompare(b.id));
 
   return { epohe, redEpoha, mesta, pesnici };
 }

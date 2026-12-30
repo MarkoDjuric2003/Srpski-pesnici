@@ -8,6 +8,7 @@ import type { Pesnik } from '../lib/podaci';
 import { jsonZaSkriptu } from '../lib/klijent-podaci';
 import { imenaNaLiniji, zivotTekst } from '../lib/pesnici';
 import { najbliziSavremenici } from '../lib/zivoti';
+import { sazmiZivot } from '../lib/sazmi';
 import { u } from '../lib/url';
 
 interface Props {
@@ -38,7 +39,7 @@ const epohe = [...new Map(pesnici.map((p) => [p.epohaId, { id: p.epohaId, ...p.e
   <div class="mini-linija__crtez"></div>
   <button type="button" class="dugme mini-linija__jos" hidden></button>
   {savremenici.length === 0 && <figcaption>На сајту нема песника који су живели у исто време.</figcaption>}
-  <script type="application/json" class="mini-linija__podaci" set:html={jsonZaSkriptu({ ja, savremenici, epohe })} />
+  <script type="application/json" class="mini-linija__podaci" set:html={jsonZaSkriptu({ epohe, svi: [ja, ...savremenici].map((p) => sazmiZivot(p, epohe)) })} />
 </figure>
 
 <script>

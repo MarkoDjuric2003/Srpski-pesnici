@@ -16,7 +16,7 @@ const redPesnika = new Map(kp.pesnici.map((p, i) => [p.id, i]));
 const vrstaPo = new Map(kp.vrste.map((v) => [v.id, v]));
 const raspPo = new Map(kp.raspolozenja.map((r) => [r.id, r]));
 const pesme = [...kp.pesme].sort(
-  (a, b) => redPesnika.get(a.p)! - redPesnika.get(b.p)! || (a.g ?? 9999) - (b.g ?? 9999) || a.n.localeCompare(b.n, 'sr'),
+  (a, b) => redPesnika.get(a.p)! - redPesnika.get(b.p)! || (a.g ?? 9999) - (b.g ?? 9999) || a.n.localeCompare(b.n, 'sr') || a.k.localeCompare(b.k),
 );
 const broj = (pred: (s: (typeof pesme)[number]) => boolean) => pesme.filter(pred).length;
 

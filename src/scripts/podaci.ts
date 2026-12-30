@@ -1,5 +1,6 @@
 /** Čitanje podataka koje je stranica upisala pri build-u (<script id="podaci">). */
 import type { KPodaci, KPesnik, KEpoha, KMesto, KStavka } from '../lib/tipovi';
+import { raspakujPodatke } from '../lib/sazmi';
 
 export interface Podaci extends KPodaci {
   pesnikPo: Map<string, KPesnik>;
@@ -18,7 +19,7 @@ export function podaci(): Podaci {
   if (kes) return kes;
   const el = document.getElementById('podaci');
   if (!el?.textContent) throw new Error('Нема података на страници (#podaci).');
-  const d = JSON.parse(el.textContent) as KPodaci;
+  const d = raspakujPodatke(JSON.parse(el.textContent));
   const po = <T extends { id: string }>(l: T[]) => new Map(l.map((x) => [x.id, x]));
   kes = {
     ...d,

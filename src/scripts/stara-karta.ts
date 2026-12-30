@@ -42,11 +42,16 @@ export function podlogaStareKarte(mapa: L.Map) {
   okno.style.pointerEvents = 'none';
   const r = L.svg({ pane: 'podloga', padding: 0.5 });
   mapa.attributionControl.addAttribution('Подлога: Natural Earth');
-  type P = { kopno: number[][][][]; jezera: number[][][][]; granice: number[][][]; admin: number[][][]; reke: number[][][] };
-  fetch(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/karta/podloga.json`)
+  type P = { kopno: number[][][]; jezera: number[][][]; granice: number[][]; admin: number[][]; reke: number[][] };
+  fetch(`${import.meta.env.BASE_URL.replace(/\/$/, '')}/karta/podloga-2.json`)
     .then((o) => o.json() as Promise<P>)
     .then((k) => {
-      const ll = (l: number[][]) => l.map(([x, y]) => [y, x] as [number, number]);
+      // Linija je zapisana kao [x, y, dx, dy, …] u hiljaditim delovima stepena (manji fajl, iste tačke).
+      const ll = (l: number[]) => {
+        const tacke: [number, number][] = [];
+        for (let i = 0, x = 0, y = 0; i < l.length; i += 2) tacke.push([(y += l[i + 1]) / 1000, (x += l[i]) / 1000]);
+        return tacke;
+      };
       const o = { pane: 'podloga', renderer: r, interactive: false };
       L.polygon(k.kopno.map((p) => p.map(ll)), { ...o, className: 'nk-obala' }).addTo(mapa);
       L.polygon(k.kopno.map((p) => p.map(ll)), { ...o, className: 'nk-kopno' }).addTo(mapa);
