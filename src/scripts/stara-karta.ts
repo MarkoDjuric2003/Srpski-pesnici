@@ -161,9 +161,9 @@ export function rasporediOznake(mapa: L.Map, markeri: L.Marker[], slusaj = true)
 /**
  * Za gusto naseljenu kartu: ime ide desno, levo, iznad ili ispod mrlje, gde ne prelazi preko drugog imena
  * ili tuđe mrlje; ako mesta nema, sklanja se. Prednost imaju markeri sa početka spiska.
- * Sklonjeno ime se pokaže prelaskom preko mrlje.
+ * Sklonjeno ime se pokaže prelaskom preko mrlje. Imena markera iz `obavezni` (rođenje, smrt) se nikad ne sklanjaju.
  */
-export function prorediOznake(mapa: L.Map, markeri: L.Marker[]) {
+export function prorediOznake(mapa: L.Map, markeri: L.Marker[], obavezni?: Set<L.Marker>, linija: L.LatLng[] = []) {
   requestAnimationFrame(() => {
     const vel = mapa.getSize();
     /** Leaflet-ov razmak između tačke i natpisa desno od nje. */
@@ -183,11 +183,16 @@ export function prorediOznake(mapa: L.Map, markeri: L.Marker[]) {
     const k = mapa.getContainer().getBoundingClientRect();
     const zauzeto: Okvir[] = [
       ...mapa.getContainer().querySelectorAll('.leaflet-control'),
-      ...document.querySelectorAll('#van-okvira > *, .mapa__kartus'),
+      ...document.querySelectorAll('#van-okvira > *, .mapa__kartus, .mesto-kartica:not([hidden])'),
     ].map((e) => {
       const r = e.getBoundingClientRect();
       return { x: r.left - k.left, y: r.top - k.top, s: r.width, v: r.height };
     });
+    // Imena ne idu preko puta života.
+    for (const ll of linija) {
+      const q = mapa.latLngToContainerPoint(ll);
+      zauzeto.push({ x: q.x - 4, y: q.y - 4, s: 8, v: 8 });
+    }
     // Najpre se sve pročita, pa tek onda pomera, da pregledač ne računa raspored za svako ime posebno.
     const oznake = stavke.map((st) => {
       const tt = st.mk.isTooltipOpen() ? st.mk.getTooltip() : undefined;
@@ -209,7 +214,18 @@ export function prorediOznake(mapa: L.Map, markeri: L.Marker[]) {
         return !zauzeto.some((q) => sudar(m, q)) && !stavke.some((q) => q !== st && !(tolerantno && q.r < st.r * 0.55) && sudar(m, q.krug));
       };
       // Najvažnija mesta (Косово поље) dobijaju ime i kad ono dodirne neku mnogo manju mrlju.
-      const slobodno = polozaji.find(staje(false)) ?? (oznake.indexOf(o) < 6 ? polozaji.find(staje(true)) : undefined);
+      const naKarti = st.t.x > 0 && st.t.y > 0 && st.t.x < vel.x && st.t.y < vel.y;
+      const obavezno = naKarti && obavezni?.has(st.mk);
+      // Uz ivicu karte ime ide ispod ili iznad znaka, pomereno toliko da celo ostane na karti.
+      const uzIvicu = [1, -1].map((strana): [number, number] => [Math.max(4, Math.min(vel.x - s - 4, st.t.x - s / 2)) - st.t.x - RAZMAK, strana * (st.rv + v / 2)]);
+      const uKarti = ([dx, dy]: [number, number]) => {
+        const m = { x: st.t.x + dx + RAZMAK, y: st.t.y + dy - v / 2, s, v };
+        return m.x > 2 && m.y > 2 && m.x + s < vel.x - 2 && m.y + v < vel.y - 2 && !zauzeto.some((q) => sudar(m, q));
+      };
+      const slobodno =
+        polozaji.find(staje(false)) ??
+        (obavezno || oznake.indexOf(o) < 6 ? polozaji.find(staje(true)) : undefined) ??
+        (obavezno ? (uzIvicu.find(staje(false)) ?? [...polozaji, ...uzIvicu].find(uKarti) ?? uzIvicu[0]) : undefined);
       const [dx, dy] = slobodno ?? polozaji[0];
       tt.options.offset = L.point(dx, dy);
       tt.update();
