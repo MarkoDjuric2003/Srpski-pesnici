@@ -115,27 +115,12 @@ function nacrtajGradove(mapa: L.Map) {
   new MutationObserver(() => requestAnimationFrame(uskladi)).observe(mapa.getPane('markerPane')!, { childList: true });
 }
 
-/** Vera pesnika, iz src/data/vera.json. */
-export type Vera = 'pravoslavna' | 'katolicka' | 'muslimanska' | 'jevrejska';
-
-/** Znaci perom: rođenje (kolevka), smrt bez poznate vere (nadgrobni kamen), mesto iz pesme (pero). */
+/** Znaci perom: rođenje (kolevka), smrt (nadgrobni kamen), mesto iz pesme (pero). */
 export const ZNAK = {
   rodjenje: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.8 7.9 C3.2 9.8 3.8 11.6 4.4 13 C7.6 13.3 10.8 13.2 13.8 12.8 C14.5 11.2 15 9.4 15.3 7.6 C11.2 8 7 8.1 2.8 7.9 C2.9 3.4 7.6 2.4 8.6 7.9 M1.8 14.2 C5.6 17.2 12.4 17.1 16.3 13.9"/></svg>',
   smrt: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.6 14.6 L4.5 7.4 C4.6 1 13.5 0.9 13.5 7.3 L13.6 14.6 M1.8 14.9 C6 14.4 12 15.2 16.4 14.7 M7 7.4 L11.1 7.3 M7 10.4 L11.1 10.3"/></svg>',
   pesma: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 16 L14 3 C16 6 12 12 6 13 Z M3 16 L9 9"/></svg>',
 };
-
-const ZNAK_SMRTI: Record<Vera, string> = {
-  pravoslavna: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.5 L9.1 16.6 M6.6 4.1 C8 4 10 4.2 11.4 4 M3.6 7.4 C7 7.1 11 7.5 14.4 7.2 M6.3 11.6 L11.8 13.7"/></svg>',
-  katolicka: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.6 L9.1 16.6 M4.2 6.2 C7 6 11 6.3 13.9 6"/></svg>',
-  muslimanska: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M12.4 2.8 C7.6 0.8 2.6 4.2 2.7 9.1 C2.8 14 7.8 17.2 12.5 15.1 C8.8 14.4 6.7 12 6.7 9 C6.7 6 8.8 3.5 12.4 2.8 Z"/></svg>',
-  jevrejska: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.6 L15.4 12.5 L2.7 12.4 Z M9.1 16.5 L2.6 5.6 L15.4 5.5 Z"/></svg>',
-};
-
-/** Znak za jednog pesnika: smrt pokazuje veru; bez vere ostaje nadgrobni kamen. */
-export function znakPesnika(vrsta: keyof typeof ZNAK, vera?: string | null): string {
-  return (vrsta === 'smrt' && ZNAK_SMRTI[vera as Vera]) || ZNAK[vrsta];
-}
 
 /**
  * Stalne oznake (tooltip desno od znaka) se ne smeju preklapati kad su mesta blizu

@@ -9,7 +9,7 @@ import { podaci, uKlijent, esc } from './podaci';
 import { normalizuj } from '../lib/pismo';
 import { izParametara, uParametre, pesnikUEpohama } from '../lib/filteri';
 import type { KMesto } from '../lib/tipovi';
-import { JEZGRO, oblikMrlje, mrezaStareKarte, podlogaStareKarte, pokaziPrelaskom, prorediOznake, rasporediOznake, uJezgru, znakPesnika } from './stara-karta';
+import { JEZGRO, oblikMrlje, mrezaStareKarte, podlogaStareKarte, pokaziPrelaskom, prorediOznake, rasporediOznake, uJezgru, ZNAK } from './stara-karta';
 
 type Prikaz = 'rodjenje' | 'smrt' | 'pesme';
 const PRIKAZI: Prikaz[] = ['rodjenje', 'smrt', 'pesme'];
@@ -253,7 +253,7 @@ function pokreni(koren: HTMLElement) {
     lista.forEach((t) => {
       const glavno = t.vrste.has('rodjenje') || t.vrste.has('smrt');
       const r = glavno ? 34 : 24;
-      const znaci = [...t.vrste].map((v) => `<span class="pz pz-${v}">${znakPesnika(v, p.v)}</span>`).join('');
+      const znaci = [...t.vrste].map((v) => `<span class="pz pz-${v}">${ZNAK[v]}</span>`).join('');
       const ikona = L.divIcon({
         className: 'mesto-ikona',
         html: `<span class="krug pesnik-tacka${glavno ? ' glavno' : ''}" style="--boja-epohe:${boja};--oblik:${oblikMrlje(t.m.id)};width:${r}px;height:${Math.round(r * 0.86)}px"><span class="pt-znaci">${znaci}</span></span>`,
@@ -279,7 +279,7 @@ function pokreni(koren: HTMLElement) {
       <ol class="pk-lista">${lista
         .map(
           (t) =>
-            `<li><span class="pt-znaci">${[...t.vrste].map((v) => `<span class="pz pz-${v}">${znakPesnika(v, p.v)}</span>`).join('')}</span><span><strong>${esc(t.m.naziv)}</strong> — ${esc(opis(t))}${
+            `<li><span class="pt-znaci">${[...t.vrste].map((v) => `<span class="pz pz-${v}">${ZNAK[v]}</span>`).join('')}</span><span><strong>${esc(t.m.naziv)}</strong> — ${esc(opis(t))}${
               t.pesme.length ? `<br>${t.pesme.map((s) => `<a href="${s.href}">„${esc(s.n)}“</a>`).join(', ')}` : ''
             }</span></li>`,
         )

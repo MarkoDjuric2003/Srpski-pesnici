@@ -1,7 +1,7 @@
 /** Mala mapa na stranici pesnika: rođenje, smrt i mesta iz pesama, znacima perom, sa putem života. */
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
-import { oblikMrlje, mrezaStareKarte, podlogaStareKarte, pokaziPrelaskom, prorediOznake, rasporediOznake, uJezgru, znakPesnika, type ZNAK } from './stara-karta';
+import { oblikMrlje, mrezaStareKarte, podlogaStareKarte, pokaziPrelaskom, prorediOznake, rasporediOznake, uJezgru, ZNAK } from './stara-karta';
 
 type Vrsta = keyof typeof ZNAK;
 interface Tacka {
@@ -28,7 +28,7 @@ document.querySelectorAll<HTMLElement>('.mini-mapa[data-tacke]').forEach((el) =>
     const glavno = t.vrste.includes('rodjenje') || t.vrste.includes('smrt');
     const r = glavno ? 32 : 24;
     const v = Math.max(r, 30);
-    const znaci = t.vrste.map((x) => `<span class="pz">${znakPesnika(x, el.dataset.vera)}</span>`).join('');
+    const znaci = t.vrste.map((x) => `<span class="pz">${ZNAK[x]}</span>`).join('');
     const mk = L.marker([t.lat, t.lon], {
       icon: L.divIcon({
         className: 'mesto-ikona',

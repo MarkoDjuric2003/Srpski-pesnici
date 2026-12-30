@@ -54,8 +54,6 @@ export interface KPesnik {
   ms: string | null;
   mrN: boolean;
   msN: boolean;
-  /** Vera (znak smrti na mapi), ako je upisana. */
-  v?: string;
   /** Pravac (npr. „парнасизам“), ako postoji. */
   pr?: string;
   /** Песникиња (za slaganje roda u rečenicama: „рођена“). */

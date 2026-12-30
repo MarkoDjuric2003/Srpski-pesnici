@@ -9,7 +9,6 @@ import { godinaTekst, mestoTekst } from '../../lib/pesnici';
 import { u } from '../../lib/url';
 import { getCollection } from 'astro:content';
 import pol from '../../data/pol.json';
-import { veraPesnika } from '../../lib/vera';
 
 export async function getStaticPaths() {
   const { pesnici } = await ucitajOsnovu();
@@ -138,7 +137,7 @@ dodajTacku(p.mestoSmrti?.id, 'smrt', `умр${zenski ? 'ла' : 'о'} ${godinaTe
       {
         tacke.size > 0 ? (
           <>
-            <div class="mini-mapa" data-vera={veraPesnika(p.id)} data-tacke={JSON.stringify([...tacke.values()])} data-rodjenje={p.mestoRodjenja?.id ? mestoPo.get(p.mestoRodjenja.id)?.naziv : ''} data-smrt={p.mestoSmrti?.id ? mestoPo.get(p.mestoSmrti.id)?.naziv : ''} style={`--boja-epohe: ${p.epohaPodaci.boja}`} role="region" aria-label="Мала мапа места" />
+            <div class="mini-mapa" data-tacke={JSON.stringify([...tacke.values()])} data-rodjenje={p.mestoRodjenja?.id ? mestoPo.get(p.mestoRodjenja.id)?.naziv : ''} data-smrt={p.mestoSmrti?.id ? mestoPo.get(p.mestoSmrti.id)?.naziv : ''} style={`--boja-epohe: ${p.epohaPodaci.boja}`} role="region" aria-label="Мала мапа места" />
             <p class="sr-only">Места: {[...tacke.values()].map((t) => `${t.naziv} (${t.opis.join(', ')})`).join('; ')}.</p>
             <p class="mini-mapa__veza"><a class="dugme" href={u('/mapa/') + `?pesnik=${p.id}`}>Отвори на великој мапи</a></p>
           </>
