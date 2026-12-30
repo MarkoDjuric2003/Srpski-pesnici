@@ -201,7 +201,9 @@ function pokreni(koren: HTMLElement) {
 
   /** Mesta iz pesama i pesnik sa mnogo mesta: sklanjaju se imena koja se sudaraju; inače se razmiču. */
   function rasporedi() {
-    const svi = [...new Set(mesta.map((x) => markeri.get(x.m.id)!))].filter(Boolean);
+    // Izabrano mesto ide prvo, da njegovo ime uvek nađe mesta.
+    const redom = [...mesta].sort((a, b) => Number(b.m.id === izabrano) - Number(a.m.id === izabrano));
+    const svi = [...new Set(redom.map((x) => markeri.get(x.m.id)!))].filter(Boolean);
     if (prikaz === 'pesme' || (pesnik && svi.length > 6)) prorediOznake(mapa, svi);
     else rasporediOznake(mapa, svi, false);
   }
@@ -395,6 +397,7 @@ function pokreni(koren: HTMLElement) {
       if (!mk.isTooltipOpen()) mk.openTooltip();
       if (centriraj) mapa.setView(mk.getLatLng(), Math.max(mapa.getZoom(), 6));
     }
+    if (prikaz === 'pesme') rasporedi();
     prikaziSpisak();
     prikaziKarticu();
     upisiUrl();
