@@ -1,5 +1,7 @@
 /** „U svom vremenu“ na strani pesnika: najbliži savremenici iznad i ispod njegove linije, ostali na dugme. */
 import { obeStrane, zaboraviMere, type Epoha, type Pesnik } from './zivoti.ts';
+import { raspakujZivot, type SazetZivot } from '../lib/sazmi';
+import { uKlijent } from './podaci';
 
 const NAJBLIZIH = 12;
 /** Koliko godina se vidi pre rođenja i posle smrti. */
@@ -7,11 +9,8 @@ const OKOLO = 12;
 
 const koren = document.querySelector<HTMLElement>('.mini-linija');
 if (koren) {
-  const { ja, savremenici, epohe } = JSON.parse(koren.querySelector('.mini-linija__podaci')!.textContent!) as {
-    ja: Pesnik;
-    savremenici: Pesnik[];
-    epohe: Epoha[];
-  };
+  const { epohe, svi: zapis } = JSON.parse(koren.querySelector('.mini-linija__podaci')!.textContent!) as { epohe: Epoha[]; svi: SazetZivot[] };
+  const [ja, ...savremenici]: Pesnik[] = zapis.map((z) => raspakujZivot(z, epohe, (id) => uKlijent(`/pesnici/${id}/`)));
   const kont = koren.querySelector<HTMLElement>('.mini-linija__crtez')!;
   const jos = koren.querySelector<HTMLButtonElement>('.mini-linija__jos')!;
   const sklonjeno = new Set<string>();

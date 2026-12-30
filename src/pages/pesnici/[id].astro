@@ -28,7 +28,7 @@ const [svePesme, vrste, raspolozenja] = await Promise.all([
 ]);
 const nazivVrste = new Map(vrste.map((v) => [v.id, v.data.kratko ?? v.data.naziv]));
 const nazivRasp = new Map(raspolozenja.map((r) => [r.id, r.data.kratko ?? r.data.naziv]));
-const pesme = svePesme.sort((a, b) => (a.data.godina ?? 9999) - (b.data.godina ?? 9999) || a.data.naslov.localeCompare(b.data.naslov, 'sr'));
+const pesme = svePesme.sort((a, b) => (a.data.godina ?? 9999) - (b.data.godina ?? 9999) || a.data.naslov.localeCompare(b.data.naslov, 'sr') || a.data.id.localeCompare(b.data.id));
 
 // Tačke za malu mapu: rođenje, smrt i mesta iz pesama (isto mesto se spaja).
 const [svaMesta] = await Promise.all([getCollection('mesta')]);

@@ -46,8 +46,8 @@ npm run build      # gotov sajt u folderu dist/
 - **Astro 5** (statički sajt) + TypeScript. Namerno Astro 5, a ne najnoviji 7: njegov API je proveren, a sajt mu ne traži ništa novije.
 - Sadržaj: Astro content collections sa Zod šemama i `reference()` vezama.
 - Interaktivni delovi kao Astro ostrva u čistom TypeScript-u (bez Svelte-a, manje zavisnosti).
-- Vremenska linija: sopstveni SVG (d3-scale, d3-zoom). Mapa: Leaflet + OpenStreetMap u sepiji. Pretraga: JSON indeks + Fuse.js. PWA: manifest (`public/manifest.webmanifest`) i Workbox service worker (`scripts/napravi-sw.mjs`).
-- Fontovi: Lora (naslovi i pesme) i Fira Sans (interfejs), lokalno preko @fontsource, sa ćirilicom.
+- Vremenska linija: sopstveni SVG (d3-scale, d3-zoom). Mapa: Leaflet + OpenStreetMap u sepiji. Pretraga: JSON indeks + Fuse.js. PWA: manifest (`public/manifest.webmanifest`) i service worker (`scripts/smanji/sw.js`).
+- Fontovi: EB Garamond i Caveat, lokalno preko @fontsource; pri izgradnji ostaju samo slova koja se koriste.
 - Bez servera, baze i naloga. Izbor pisma i rezultati kviza čuvaju se u `localStorage`.
 
 ## Pismo
@@ -95,8 +95,8 @@ Ulazni fajlovi (seminarski, tabela pesnika, klasifikacija) se ne objavljuju; nal
 - Sajt može da se **instalira na telefon**: u Chrome-u (Android) „Dodaj na početni ekran“ / „Instaliraj aplikaciju“,
   u Safari-ju (iPhone) „Podeli → Dodaj na početni ekran“.
 - Posle prve posete sve strane, podaci za pretragu i kviz i fontovi čuvaju se na uređaju (service worker koji pravi
-  `scripts/napravi-sw.mjs` pomoću Workbox-a posle `astro build`),
-  pa sajt radi i bez interneta. Mapa bez interneta prikazuje samo pločice koje su već viđene.
+  `scripts/smanji.mjs` posle `astro build`; strane se čuvaju spakovane i raspakuju tek kad se otvore),
+  pa sajt radi i bez interneta.
 - Nova verzija sajta se preuzima sama pri sledećem otvaranju.
 
 ## Merenje brzine i pristupačnosti

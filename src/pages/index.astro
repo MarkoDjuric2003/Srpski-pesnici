@@ -1,5 +1,4 @@
 ---
-import { getCollection } from 'astro:content';
 import Osnova from '../layouts/Osnova.astro';
 import Ikonica from '../components/Ikonica.astro';
 import EpohaOznaka from '../components/EpohaOznaka.astro';
@@ -7,42 +6,21 @@ import Crtez from '../components/Crtez.astro';
 import NeboPesnika from '../components/NeboPesnika.astro';
 import { u } from '../lib/url';
 import { ucitajOsnovu } from '../lib/podaci';
-import { kljucPesme } from '../lib/klijent-podaci';
-import { danasISO, indeksDana, pocetakPesme } from '../lib/pesma-dana';
+import { kandidatiZaDan } from '../lib/dani';
+import { sazmiKljuceve, type Kandidat } from '../lib/sazmi';
+import { danasISO, indeksDana } from '../lib/pesma-dana';
 import { jsonZaSkriptu } from '../lib/klijent-podaci';
 
-// Pesme za „песму дана“: samo one sa tekstom; redosled po ključu je stalan, da izbor zavisi samo od datuma.
-const [{ pesnici, epohe: epoheMapa }, svePesme, vrste, teme, raspolozenja] = await Promise.all([
-  ucitajOsnovu(),
-  getCollection('pesme'),
-  getCollection('vrste'),
-  getCollection('teme'),
-  getCollection('raspolozenja'),
-]);
-const kratko = (l: { id: string; data: { naziv: string; kratko?: string } }[]) => new Map(l.map((x) => [x.id, x.data.kratko ?? x.data.naziv]));
-const kV = kratko(vrste);
-const kT = kratko(teme);
-const kR = kratko(raspolozenja);
-const pesnikPo = new Map(pesnici.map((p) => [p.id, p]));
-const kandidati = svePesme
-  .filter((e) => !e.data.bez_teksta)
-  .map((e) => {
-    const p = pesnikPo.get(e.data.pesnik.id)!;
-    const ep = e.data.epoha_pesme ? epoheMapa.get(e.data.epoha_pesme.id)! : p.epohaPodaci;
-    return {
-      k: kljucPesme(e),
-      n: e.data.naslov,
-      p: p.ime,
-      g: `${p.rodjen.tekst ?? p.rodjen.godina}–${p.umro.tekst ?? p.umro.godina}`,
-      e: ep.naziv.toLowerCase(),
-      b: ep.boja,
-      s: pocetakPesme(e.body ?? ''),
-      o: [kV.get(e.data.glavna_vrsta.id)!, kT.get(e.data.teme[0].id)!, kR.get(e.data.raspolozenja[0].id)!],
-    };
-  })
-  .sort((a, b) => a.k.localeCompare(b.k));
+const { pesnici, epohe: epoheMapa } = await ucitajOsnovu();
+const kandidati = await kandidatiZaDan();
 // Pri build-u: pesma za dan izgradnje (prikazuje se i bez JavaScript-a); pregledač je zameni današnjom.
 const pd = kandidati[indeksDana(danasISO(), kandidati.length)];
+// Na stranu idu pesme za narednih 60 dana; za kasnije dane pregledač uzima /podaci/dani.json.
+const dani: Record<number, Kandidat> = {};
+for (let i = -1; i <= 60; i++) {
+  const j = indeksDana(danasISO(new Date(Date.now() + i * 86400000)), kandidati.length);
+  dani[j] = kandidati[j];
+}
 const epohe = [...epoheMapa]
   .map(([id, e]) => ({ id, naziv: e.naziv, boja: e.boja, n: pesnici.filter((p) => p.epohaId === id).length }))
   .filter((e) => e.n > 0);
@@ -114,12 +92,13 @@ const epohe = [...epoheMapa]
   </div>
 </Osnova>
 
-<script type="application/json" id="pesme-dana" set:html={jsonZaSkriptu(kandidati)} />
+<script type="application/json" id="pesme-dana" set:html={jsonZaSkriptu({ dani, k: sazmiKljuceve(kandidati.map((x) => x.k)) })} />
 
 <script>
   import '../scripts/nebo.ts';
   import { danasISO, indeksDana } from '../lib/pesma-dana';
   import { uKlijent } from '../scripts/podaci';
+  import { raspakujDan, raspakujKljuceve, type Kandidat, type SazetiDani } from '../lib/sazmi';
 
   // Datum iznad naslova („14. децембар“) i današnja pesma (računa se u pregledaču jer je sajt statički).
   const meseci = ['јануар', 'фебруар', 'март', 'април', 'мај', 'јун', 'јул', 'август', 'септембар', 'октобар', 'новембар', 'децембар'];
@@ -128,20 +107,19 @@ const epohe = [...epoheMapa]
   const el = document.querySelector('.pesma-dana__datum');
   if (el) el.textContent = `Песма дана · ${d}. ${meseci[m - 1]}`;
 
-  interface Kandidat {
-    k: string;
-    n: string;
-    p: string;
-    g: string;
-    e: string;
-    b: string;
-    s: string[];
-    o: string[];
-  }
-  const lista = JSON.parse(document.getElementById('pesme-dana')!.textContent!) as Kandidat[];
-  const pd = lista[indeksDana(iso, lista.length)];
+  const upisano = JSON.parse(document.getElementById('pesme-dana')!.textContent!) as { dani: Record<number, Kandidat>; k: [string, string][] };
+  const lista = raspakujKljuceve(upisano.k);
+  const redni = indeksDana(iso, lista.length);
   const kartica = document.getElementById('pesma-dana');
-  if (pd && kartica) {
+  if (upisano.dani[redni]) prikazi(upisano.dani[redni]);
+  else {
+    Promise.all(['dani', 'stihovi'].map((f) => fetch(uKlijent(`/podaci/${f}.json`)).then((o) => o.json())))
+      .then(([d, stihovi]) => prikazi(raspakujDan(d as SazetiDani, redni, lista[redni], stihovi)))
+      .catch(() => {});
+  }
+
+  function prikazi(pd: Kandidat) {
+    if (!kartica) return;
     const href = uKlijent(`/pesme/${pd.k}/`);
     kartica.style.setProperty('--boja-epohe', pd.b);
     const naslov = kartica.querySelector<HTMLAnchorElement>('[data-pd="veza-naslov"]')!;
@@ -173,7 +151,7 @@ const epohe = [...epoheMapa]
   document.getElementById('nasumicna')?.addEventListener('click', (e) => {
     e.preventDefault();
     const x = lista[Math.floor(Math.random() * lista.length)];
-    location.href = uKlijent(`/pesme/${x.k}/`);
+    location.href = uKlijent(`/pesme/${x}/`);
   });
 </script>
 

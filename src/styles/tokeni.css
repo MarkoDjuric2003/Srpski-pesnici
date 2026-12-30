@@ -45,7 +45,6 @@
   --font-ui: 'EB Garamond', Georgia, 'Times New Roman', serif;
   --font-rukopis: 'Caveat', 'Segoe Print', cursive;
   /* Sitni natpisi u grafikonima (linija, mapa) ostaju u jasnom sans fontu. */
-  --font-grafikon: 'Fira Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
   --vel-pesma: clamp(1.2rem, 1.12rem + 0.4vw, 1.35rem); /* 19–22 px (Garamond je sitniji) */
   --sirina-pesme: 38em;
 
