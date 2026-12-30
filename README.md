@@ -88,7 +88,7 @@ Ulazni fajlovi (seminarski, tabela pesnika, klasifikacija) se ne objavljuju; nal
   (ili se u fajlu pesme ručno promeni `status: "provereno"`).
 - **Nova pesma**: dopiše se u `scripts/preuzimanje/zahtev.json`; GitHub Actions (`preuzmi.yml`) je doslovno preuzme
   sa Vikizvornika i upiše u `scripts/preuzimanje/tekstovi/`. Tekst pesme se nikad ne kuca ručno.
-- **Igre u kvizu**: poznati pesnici i njihove najpoznatije pesme `src/data/kviz/poznati.json`, asocijacije `asocijacije.json`, pesme za učenje `napamet.json`. Igre su u `src/scripts/kviz/`.
+- **Igre u kvizu**: poznati pesnici i njihove najpoznatije pesme `src/data/kviz/poznati.json`, asocijacije `asocijacije.json`, pesme za učenje `napamet.json`. Igre su u `src/scripts/kviz/`, a `veliki.ts` ih sve spaja u jedan kviz (lakše ili teže).
 
 ## PWA i rad bez interneta
 

@@ -95,14 +95,13 @@ test('korak po korak: bar pet tragova i nijedan ne odaje ime', () => {
 test('ko je stariji: odgovor se slaže sa godinama, nejasni parovi se preskaču', () => {
   const r = b.po.get('milan-rakic')!;
   const dis = b.po.get('vladislav-petkovic-dis')!;
-  assert.equal(napraviDvoboj('stariji', r, dis)!.tacan, 0);
-  assert.equal(napraviDvoboj('stariji', dis, r)!.tacan, 1);
-  assert.equal(napraviDvoboj('duze', r, dis)!.tacan, 0);
-  assert.equal(napraviDvoboj('sret', b.po.get('branko-radicevic')!, r)!.tacan, 1);
-  assert.equal(napraviDvoboj('stariji', r, { ...dis, od: r.od + 1 }), null);
+  assert.equal(napraviDvoboj(r, dis)!.tacan, 0);
+  assert.equal(napraviDvoboj(dis, r)!.tacan, 1);
+  assert.equal(napraviDvoboj(r, { ...dis, od: r.od + 1 }), null);
 });
 
 test('asocijacije: četiri kolone po četiri polja, rešenje nije među poljima', () => {
+  assert.ok([1, 2].every((t) => d.asocijacije.filter((a) => a.t === t).length >= 10));
   for (const a of d.asocijacije) {
     assert.equal(a.kolone.length, 4, a.resenje[0]);
     const polja = a.kolone.flatMap((k) => k.polja);

@@ -10,11 +10,15 @@ import { slozi } from './slozi';
 import { spojnice } from './spojnice';
 import { stariji } from './stariji';
 import { tajni } from './tajni';
+import { velikiKviz as veliki } from './veliki';
 import { broj, type Igra } from './zajednicko';
 
 const IGRE: Partial<Record<string, Igra>> = {
   pitanja, spojnice, asocijacije, 'tajni-pesnik': tajni, 'korak-po-korak': korak, 'ko-je-stariji': stariji, 'cije-je': dvoje, 'slozi-strofu': slozi, napamet,
 };
+
+/** Redosled igara u velikom kvizu, sa nazivima iz menija. */
+const REDOSLED = Object.entries(IGRE).map(([id, igra]) => ({ id, igra: igra!, ime: () => document.querySelector(`#igre a[href="#${id}"] .igra__ime`)!.textContent! }));
 
 const koren = document.querySelector<HTMLElement>('.kviz')!;
 const meni = document.getElementById('igre')!;
@@ -30,7 +34,7 @@ function prikazi(prviPut = false): void {
   // „Kviz o pesniku“ (?pesnik=…) otvara pitanja sa izabranim pesnikom.
   const upit = new URLSearchParams(location.search);
   const ime = location.hash.slice(1) || (prviPut && (upit.has('pesnik') || upit.has('epoha')) ? 'pitanja' : '');
-  const igra = IGRE[ime];
+  const igra = ime === 'veliki-kviz' ? veliki(REDOSLED) : IGRE[ime];
   meni.hidden = !!igra;
   okvir.hidden = !igra;
   koren.classList.toggle('kviz--igra', !!igra);

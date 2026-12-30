@@ -99,12 +99,15 @@ export function napraviPitanje(b: Baza, tip: Tip, p: KvPesnik, okolina: KvPesnik
   }
 }
 
-export type Izbor = { vrsta: 'poznati' | 'svi' } | { vrsta: 'epoha' | 'pesnik'; id: string };
+export type Izbor = { vrsta: 'poznati' | 'tezi' | 'svi' } | { vrsta: 'epoha' | 'pesnik'; id: string };
 
 export function pesniciZa(b: Baza, izbor: Izbor): KvPesnik[] {
   switch (izbor.vrsta) {
     case 'poznati':
       return b.d.pesnici.filter((p) => p.poz);
+    // Za teži veliki kviz: poznati i svi sa bar petnaest pesama na sajtu.
+    case 'tezi':
+      return b.d.pesnici.filter((p) => p.poz || p.pesme.length >= 15);
     case 'epoha':
       return b.d.pesnici.filter((p) => p.e === izbor.id);
     case 'pesnik':
@@ -117,11 +120,11 @@ export function pesniciZa(b: Baza, izbor: Izbor): KvPesnik[] {
 const TIPOVI: Tip[] = ['stih', 'autor', 'pesma', 'epoha', 'rodjen', 'umro', 'godina', 'ko-rodjen'];
 
 /** Krug od najviše `n` pitanja: tipovi se smenjuju, a isti pesnik se ponavlja tek kad mora. */
-export function napraviKrug(b: Baza, izbor: Izbor, n: number, rng: Rng = Math.random): Pitanje[] {
+export function napraviKrug(b: Baza, izbor: Izbor, n: number, rng: Rng = Math.random, samo: Tip[] = TIPOVI): Pitanje[] {
   const o = pesniciZa(b, izbor);
   const jednog = izbor.vrsta === 'pesnik';
   const okolina = izbor.vrsta === 'poznati' ? o : b.d.pesnici;
-  const tipovi = promesaj(TIPOVI.filter((t) => !((jednog && (t === 'autor' || t === 'ko-rodjen')) || (izbor.vrsta === 'epoha' && t === 'epoha'))), rng);
+  const tipovi = promesaj(samo.filter((t) => !((jednog && (t === 'autor' || t === 'ko-rodjen')) || (izbor.vrsta === 'epoha' && t === 'epoha'))), rng);
   const krug: Pitanje[] = [];
   const vidjeni = new Map<string, number>();
   for (let pokusaj = 0; krug.length < n && pokusaj < n * 12; pokusaj++) {
@@ -263,39 +266,14 @@ export function tragovi(b: Baza, p: KvPesnik, rng: Rng = Math.random): string[] 
 /* ---------- Ko je stariji ---------- */
 
 export interface Dvoboj {
-  pitanje: string;
   levo: { id: string; ime: string };
   desno: { id: string; ime: string };
-  /** Ponuđeni odgovori: imena, ili „Да“ i „Не“. */
-  odgovori: [string, string];
   tacan: 0 | 1;
   objasnjenje: string;
 }
 
-/** Jedno poređenje sa pesnikom `a`; `null` ako razlika nije dovoljno jasna. */
-export function napraviDvoboj(vrsta: 'stariji' | 'duze' | 'juznije' | 'sret', a: KvPesnik, c: KvPesnik): Dvoboj | null {
-  if (a.id === c.id) return null;
-  const kraj = { levo: { id: a.id, ime: a.ime }, desno: { id: c.id, ime: c.ime } };
-  const nesigurno = a.odP || a.doP || c.odP || c.doP;
-  const imena: [string, string] = [a.ime, c.ime];
-  if (vrsta === 'stariji') {
-    if (Math.abs(a.od - c.od) < (a.odP || c.odP ? 6 : 2)) return null;
-    return { ...kraj, pitanje: 'Ко је рођен раније?', odgovori: imena, tacan: a.od < c.od ? 0 : 1, objasnjenje: `${a.ime}: ${a.odT}. ${c.ime}: ${c.odT}.` };
-  }
-  if (vrsta === 'duze') {
-    const x = a.do - a.od;
-    const y = c.do - c.od;
-    if (nesigurno || Math.abs(x - y) < 6) return null;
-    return { ...kraj, pitanje: 'Ко је дуже живео?', odgovori: imena, tacan: x > y ? 0 : 1, objasnjenje: `${a.ime}: око ${x} година. ${c.ime}: око ${y} година.` };
-  }
-  if (vrsta === 'juznije') {
-    if (!a.mr || !c.mr || Math.abs(a.mr.lat - c.mr.lat) < 0.4) return null;
-    return { ...kraj, pitanje: 'Ко је рођен јужније?', odgovori: imena, tacan: a.mr.lat < c.mr.lat ? 0 : 1, objasnjenje: `${a.ime}: ${a.mr.n}. ${c.ime}: ${c.mr.n}.` };
-  }
-  const zajedno = Math.min(a.do, c.do) - Math.max(a.od, c.od);
-  if (nesigurno || (zajedno > -2 && zajedno < 16)) return null;
-  return {
-    ...kraj, pitanje: 'Да ли су могли да се сретну?', odgovori: ['Да', 'Не'], tacan: zajedno > 0 ? 0 : 1,
-    objasnjenje: `${a.ime}: ${a.odT}–${a.doT}. ${c.ime}: ${c.odT}–${c.doT}.`,
-  };
+/** Ko je stariji; `null` ako razlika u godinama nije dovoljno jasna. */
+export function napraviDvoboj(a: KvPesnik, c: KvPesnik): Dvoboj | null {
+  if (a.id === c.id || Math.abs(a.od - c.od) < (a.odP || c.odP ? 6 : 2)) return null;
+  return { levo: { id: a.id, ime: a.ime }, desno: { id: c.id, ime: c.ime }, tacan: a.od < c.od ? 0 : 1, objasnjenje: `${a.ime}: ${a.odT}. ${c.ime}: ${c.odT}.` };
 }

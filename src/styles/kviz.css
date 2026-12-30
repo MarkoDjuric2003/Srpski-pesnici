@@ -52,6 +52,7 @@
 }
 @media (min-width: 1100px) {
   .igra {
+    min-height: 23rem;
     max-width: none;
     padding-right: calc(100% - 46rem);
   }
@@ -141,10 +142,10 @@
   margin: 0.9rem 0 0;
   padding: 0.7rem 1rem;
   border-radius: var(--r-srednje);
-  background: #edf1e3;
+  background: #dfeac6;
 }
 .kv-poruka--ne {
-  background: var(--bordo-svetla);
+  background: #f6d5cb;
 }
 
 /* Izbor pitanja */
@@ -213,11 +214,14 @@
 }
 .kviz .kv-tacno,
 .kviz .kv-tacno:hover {
-  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #dfe8cd;
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #cde0ab;
+}
+.kviz {
+  --netacno: #f1c1b4;
 }
 .kviz .kv-netacno,
 .kviz .kv-netacno:hover {
-  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--bordo-svetla);
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--netacno);
 }
 .kv-imena {
   font-size: 1.3rem;
@@ -496,7 +500,7 @@
   background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--kartica);
 }
 .kviz .kv-aso .kv-tacno {
-  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #dfe8cd;
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #cde0ab;
 }
 .kv-aso__konacno {
   grid-column: 1 / -1;
@@ -542,28 +546,6 @@
   padding-left: 1.2em;
   text-indent: -1.2em;
 }
-.kv-rec {
-  display: inline;
-  padding: 0;
-  border: 0;
-  border-bottom: 1.5px solid var(--priguseno);
-  background: none;
-  font: inherit;
-  line-height: 1.2;
-  text-indent: 0;
-  cursor: pointer;
-}
-.kv-rec i {
-  font-style: normal;
-}
-.kv-rec span {
-  opacity: 0;
-  transition: opacity 0.2s;
-}
-.kv-rec.kv-vidi span {
-  opacity: 1;
-}
-
 @media (max-width: 1023px) {
   .igre {
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -601,4 +583,126 @@
   .kv-krugovi button {
     padding: 0 0.5rem;
   }
+}
+
+/* Upisivanje reči */
+.kv-spoj {
+  white-space: nowrap;
+}
+.kv-unos {
+  box-sizing: content-box;
+  min-width: 1.2ch;
+  padding: 0 0.15em;
+  border: 0;
+  border-bottom: 1.5px solid var(--priguseno);
+  border-radius: 0;
+  background: none;
+  font: inherit;
+  line-height: 1.35;
+  text-indent: 0;
+  text-align: center;
+}
+.kv-unos:focus {
+  outline: none;
+  border-bottom-color: var(--mastilo);
+  background: color-mix(in srgb, var(--akvarel-oker) 30%, transparent);
+}
+.kviz .kv-unos.kv-pogresno {
+  background: var(--netacno);
+}
+.kv-upisana {
+  background: #cde0ab;
+}
+.kv-pokazana {
+  background: var(--netacno);
+}
+
+/* Obris izabranog dugmeta: na sajtu je crven, a ovde crveno znači grešku. */
+.kviz :focus-visible {
+  outline-color: var(--sepija);
+}
+
+/* Veliki kviz */
+#runda:has(#ponovo) ~ #preskoci {
+  display: none;
+}
+.igre__veliki {
+  grid-column: 1 / -1;
+}
+.igre__veliki .igra__ime {
+  font-size: 1.7rem;
+}
+.kv-tezina {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+.kv-tezina button {
+  min-height: 5.5rem;
+  padding: 0.8rem 1.1rem;
+  border: 0;
+  background: var(--pozadina-okvir);
+  color: var(--mastilo);
+  text-align: left;
+  cursor: pointer;
+}
+.kv-tezina button:hover {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 18%, var(--kartica));
+}
+.kv-tezina b {
+  display: block;
+  font-size: 1.4rem;
+  font-weight: 500;
+}
+.kv-tezina small {
+  color: var(--priguseno);
+  font-size: 1rem;
+}
+.kv-runda {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.2rem 1rem;
+  margin: 0;
+}
+.kv-runda b {
+  font-size: 1.35rem;
+  font-weight: 500;
+}
+.kv-runda span {
+  color: var(--priguseno);
+}
+.kv-runda span:last-child {
+  margin-left: auto;
+}
+.kv-koraci {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: 4px;
+  margin: 0.5rem 0 1.2rem;
+}
+.kv-koraci i {
+  height: 8px;
+  border-radius: 6px 3px 7px 4px;
+  background: var(--povrsina-2);
+}
+.kv-koraci .kv-proslo {
+  background: var(--akvarel-oker);
+}
+.kv-koraci .kv-sada {
+  background: var(--sepija);
+}
+.kv-tabela {
+  width: 100%;
+  border-collapse: collapse;
+}
+.kv-tabela td {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--linija);
+}
+.kv-tabela td:last-child {
+  text-align: right;
+}
+#preskoci {
+  margin-top: 1.6rem;
 }

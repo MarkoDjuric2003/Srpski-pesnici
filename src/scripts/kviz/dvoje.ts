@@ -1,7 +1,7 @@
-/** „Dučić ili Rakić“: šezdeset sekundi, stih po stih, čiji je. */
+/** Čiji je stih: dva pesnika, šezdeset sekundi, stih po stih. U velikom kvizu deset stihova. */
 import { vezaPesme } from '../../lib/kviz/pitanja';
-import { promesaj } from '../../lib/kviz/slucaj';
-import { $, esc, idiNa, rekord, uKlijent, type Igra } from './zajednicko';
+import { jedan, promesaj } from '../../lib/kviz/slucaj';
+import { $, esc, idiNa, krajHtml, rekord, uKlijent, ukljuciKraj, type Igra } from './zajednicko';
 
 const SEKUNDI = 60;
 const PAROVI = [
@@ -9,7 +9,11 @@ const PAROVI = [
   ['vladislav-petkovic-dis', 'milutin-bojic'], ['laza-kostic', 'branko-radicevic'], ['momcilo-nastasijevic', 'rastko-petrovic'],
 ];
 
-export const dvoje: Igra = (el, b) => {
+/** Za veliki kviz: različiti pesnici za lakše, srodni za teže. */
+const LAKI = [['jovan-jovanovic-zmaj', 'jovan-ducic'], ['branko-radicevic', 'momcilo-nastasijevic'], ['djura-jaksic', 'rastko-petrovic'], ['jovan-jovanovic-zmaj', 'dusan-vasiljev']];
+const TESKI = [PAROVI[0], PAROVI[1], PAROVI[3], ['milan-rakic', 'milutin-bojic'], ['djura-jaksic', 'laza-kostic']];
+
+export const dvoje: Igra = (el, b, r) => {
   let ocisti = () => {};
   let izabrani = PAROVI[0];
   const kratko = (id: string) => b.po.get(id)!.kratko;
@@ -39,7 +43,8 @@ export const dvoje: Igra = (el, b) => {
 
   const igraj = () => {
     const par = [...izabrani];
-    const stihovi = promesaj(par.flatMap((p, strana) => b.d.stihovi[p].map(([i, s]) => ({ p, i, s, strana }))));
+    const svi = promesaj(par.flatMap((p, strana) => b.d.stihovi[p].map(([i, s]) => ({ p, i, s, strana }))));
+    const stihovi = r ? svi.slice(0, 10) : svi;
     const promaseno: typeof stihovi = [];
     let n = 0;
     let tacnih = 0;
@@ -106,17 +111,20 @@ export const dvoje: Igra = (el, b) => {
     const kraj = () => {
       if (gotovo) return;
       ocisti();
-      const poruka = rekord(`dvoje:${[...par].sort().join('+')}`, tacnih);
+      const poruka = r ? '' : rekord(`dvoje:${[...par].sort().join('+')}`, tacnih);
       el.innerHTML = `<h3 class="kv-pitanje">Тачно: ${tacnih}, погрешно: ${promaseno.length}</h3><p class="kv-tiho">${poruka}</p>
         ${promaseno.length ? `<ul class="kv-spisak">${promaseno.map((x) => `<li><span class="kv-kurziv">${esc(x.s)}</span> <a href="${esc(uKlijent(vezaPesme(b.po.get(x.p)!, x.i)))}">${esc(kratko(x.p))}, „${esc(b.po.get(x.p)!.pesme[x.i][1])}“</a></li>`).join('')}</ul>` : ''}
-        <div class="kv-dugmad"><button type="button" class="dugme dugme--glavno" id="ponovo">Још једном</button><button type="button" class="dugme" id="promeni">Други песници</button></div>`;
-      $(el, '#ponovo').addEventListener('click', igraj);
-      $(el, '#promeni').addEventListener('click', pocetak);
+        ${krajHtml(r, '<button type="button" class="dugme dugme--glavno" id="ponovo">Још једном</button><button type="button" class="dugme" id="promeni">Други песници</button>')}`;
+      ukljuciKraj(el, r, tacnih, igraj);
+      el.querySelector('#promeni')?.addEventListener('click', pocetak);
       idiNa($(el, '.kv-pitanje'));
     };
     stih();
     idiNa(list);
   };
-  pocetak();
+  if (r) {
+    izabrani = jedan(r.tezina === 'lakse' ? LAKI : TESKI);
+    igraj();
+  } else pocetak();
   return () => ocisti();
 };
