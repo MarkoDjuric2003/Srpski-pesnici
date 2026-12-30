@@ -23,7 +23,7 @@ function pokreni(nebo: HTMLElement) {
   const zvezde = [...nebo.querySelectorAll<SVGAElement>('.zvezda')];
   const linije = [...nebo.querySelectorAll<SVGPathElement>('.nebo__linije path')];
   const natpisi = [...nebo.querySelectorAll<SVGTextElement>('.nebo__natpisi text')];
-  const oblaci = [...nebo.querySelectorAll<SVGGElement>('.nebo__oblak')];
+  const oblaci = [...nebo.querySelectorAll<SVGSVGElement>('.nebo__oblak')];
   const svetlo = nebo.querySelector<HTMLElement>('.nebo__svetlo')!;
   const kartica = nebo.querySelector<HTMLElement>('#nebo-kartica')!;
   const mirno = matchMedia('(prefers-reduced-motion: reduce)').matches;
