@@ -118,9 +118,9 @@ function nacrtajGradove(mapa: L.Map) {
 /** Vera pesnika, samo kad je potvrđena izvorom (src/data/vera.json). */
 export type Vera = 'pravoslavna' | 'katolicka' | 'muslimanska' | 'jevrejska';
 
-/** Znaci perom: rođenje (sunce na istoku), smrt bez poznate vere (nadgrobni kamen), mesto iz pesme (pero). */
+/** Znaci perom: rođenje (kolevka), smrt bez poznate vere (nadgrobni kamen), mesto iz pesme (pero). */
 export const ZNAK = {
-  rodjenje: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M1.6 13.4 C5 13 12 13.8 16.4 13.2 M4.6 13 C4.5 6.9 13.2 6.6 13.4 13 M9 5 L9.1 1.9 M4.8 6.7 L2.7 4.4 M13.2 6.6 L15.4 4.3 M2.8 10.2 L1 9.6 M15.2 10.1 L17 9.5 M5 15.9 C7.6 15.5 10.4 16.2 13 15.8"/></svg>',
+  rodjenje: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.8 7.9 C3.2 9.8 3.8 11.6 4.4 13 C7.6 13.3 10.8 13.2 13.8 12.8 C14.5 11.2 15 9.4 15.3 7.6 C11.2 8 7 8.1 2.8 7.9 C2.9 3.4 7.6 2.4 8.6 7.9 M1.8 14.2 C5.6 17.2 12.4 17.1 16.3 13.9"/></svg>',
   smrt: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.6 14.6 L4.5 7.4 C4.6 1 13.5 0.9 13.5 7.3 L13.6 14.6 M1.8 14.9 C6 14.4 12 15.2 16.4 14.7 M7 7.4 L11.1 7.3 M7 10.4 L11.1 10.3"/></svg>',
   pesma: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 16 L14 3 C16 6 12 12 6 13 Z M3 16 L9 9"/></svg>',
 };
