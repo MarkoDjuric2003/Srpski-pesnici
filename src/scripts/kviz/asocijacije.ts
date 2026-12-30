@@ -1,18 +1,18 @@
 /** Asocijacije kao u Slagalici: četiri kolone, pa konačno rešenje. */
 import { jedan } from '../../lib/kviz/slucaj';
 import { normalizuj } from '../../lib/pismo';
-import { $, esc, idiNa, poena, rekord, sacuvaj, ucitaj, type Igra } from './zajednicko';
+import { $, idiNa, krajHtml, poena, rekord, sacuvaj, ucitaj, ukljuciKraj, type Igra } from './zajednicko';
 
 const SLOVA = ['А', 'Б', 'В', 'Г'];
 
-export const asocijacije: Igra = (el, b) => {
+export const asocijacije: Igra = (el, b, r) => {
   const nova = () => {
     // Prvo one koje igrač još nije video.
-    const sve = b.d.asocijacije.map((_, i) => i);
+    const sve = b.d.asocijacije.map((_, i) => i).filter((i) => !r || b.d.asocijacije[i].t === (r.tezina === 'lakse' ? 1 : 2));
     const vidjene = ucitaj().asocijacije ?? [];
     const nove = sve.filter((i) => !vidjene.includes(i));
     const broj = jedan(nove.length ? nove : sve.filter((i) => i !== vidjene.at(-1)));
-    sacuvaj((s) => (s.asocijacije = nove.length ? [...vidjene, broj] : [broj]));
+    sacuvaj((s) => (s.asocijacije = nove.length ? [...vidjene, broj] : [...vidjene.filter((i) => !sve.includes(i)), broj]));
     const a = b.d.asocijacije[broj];
     const otvoreno = a.kolone.map(() => 0);
     const reseno = a.kolone.map(() => false);
@@ -63,8 +63,8 @@ export const asocijacije: Igra = (el, b) => {
       $(el, '#poeni').textContent = String(poeni);
       $(el, '.kv-polje').hidden = true;
       poruka.textContent = '';
-      $(el, '#kraj').innerHTML = `<h3 class="kv-pitanje">${poena(poeni)}</h3><p class="kv-tiho">${rekord('asocijacije', poeni)}</p><button type="button" class="dugme dugme--glavno" id="ponovo">Нова асоцијација</button>`;
-      $(el, '#ponovo').addEventListener('click', nova);
+      $(el, '#kraj').innerHTML = `<h3 class="kv-pitanje">${poena(poeni)}</h3><p class="kv-tiho">${r ? '' : rekord('asocijacije', poeni)}</p>${krajHtml(r, '<button type="button" class="dugme dugme--glavno" id="ponovo">Нова асоцијација</button>')}`;
+      ukljuciKraj(el, r, (10 * poeni) / najvise, nova);
       idiNa($(el, '#kraj h3'));
     };
     $(el, '.kv-aso').addEventListener('click', (e) => {
@@ -93,6 +93,9 @@ export const asocijacije: Igra = (el, b) => {
       izaberi(4, false);
     });
     $(el, '#predaja').addEventListener('click', () => zavrsi(false));
+    // U lakšem velikom kvizu po dva polja su odmah otvorena.
+    if (r?.tezina === 'lakse') a.kolone.forEach((_, k) => [0, 1].forEach((i) => otvori(k, i)));
+    const najvise = 10 + otvoreno.reduce((z, o) => z + 9 - o, 0);
     izaberi(4, false);
   };
   nova();

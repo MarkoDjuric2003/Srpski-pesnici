@@ -1,9 +1,9 @@
 /** Spojnice kao u Slagalici: za svaki levi pojam jedan pokušaj. */
-import { napraviSpojnice, pesniciZa, TEME, type Tema } from '../../lib/kviz/pitanja';
+import { napraviSpojnice, TEME, type Tema } from '../../lib/kviz/pitanja';
 import { jedan, promesaj } from '../../lib/kviz/slucaj';
-import { $, esc, idiNa, nivo, nivoHtml, rekord, uKlijent, ukljuciNivo, type Igra } from './zajednicko';
+import { $, esc, idiNa, krajHtml, nivo, nivoHtml, pesniciIgre, rekord, uKlijent, ukljuciKraj, ukljuciNivo, type Igra } from './zajednicko';
 
-export const spojnice: Igra = (el, b) => {
+export const spojnice: Igra = (el, b, r) => {
   const pocetak = () => {
     el.innerHTML = `${nivoHtml()}<div class="kv-teme">${TEME.map((t) => `<button type="button" class="dugme" data-tema="${t.id}">${t.naziv}</button>`).join('')}
       <button type="button" class="dugme dugme--glavno" data-tema="">Изненади ме</button></div>`;
@@ -15,7 +15,7 @@ export const spojnice: Igra = (el, b) => {
   };
 
   const igraj = (tema: Tema) => {
-    const parovi = napraviSpojnice(b, tema, pesniciZa(b, { vrsta: nivo() }));
+    const parovi = napraviSpojnice(b, tema, pesniciIgre(b, r));
     // Epohe idu redom kojim su nastajale, ostalo slučajno.
     if (tema === 'epoha') parovi.sort((x, y) => b.d.epohe.findIndex((e) => e.naziv === x.levo) - b.d.epohe.findIndex((e) => e.naziv === y.levo));
     const desno = promesaj(parovi.map((_, i) => i));
@@ -56,16 +56,17 @@ export const spojnice: Igra = (el, b) => {
       if (sada >= 0) return;
       const tacnih = ishod.filter(Boolean).length;
       el.querySelectorAll<HTMLButtonElement>('.kv-spojnice button').forEach((x) => (x.disabled = true));
-      const poruka = rekord(`spojnice:${tema}:${nivo()}`, tacnih);
+      const poruka = r ? '' : rekord(`spojnice:${tema}:${nivo()}`, tacnih);
       const propusteno = parovi.filter((_, j) => !ishod[j]);
       parovi.forEach((_, j) => ishod[j] || desni(j).classList.add('kv-propusteno'));
       $(el, '#ishod').innerHTML = `<h3 class="kv-pitanje">${tacnih} од ${parovi.length} спојених</h3><p class="kv-tiho">${poruka}</p>
         ${propusteno.length ? `<ul class="kv-spisak">${propusteno.map((x) => `<li><span>${esc(x.levo)}:</span> <a href="${esc(uKlijent(x.veza))}">${esc(x.desno)}</a></li>`).join('')}</ul>` : ''}
-        <div class="kv-dugmad"><button type="button" class="dugme dugme--glavno" id="ponovo">Још једном</button><button type="button" class="dugme" id="promeni">Друга тема</button></div>`;
-      $(el, '#ponovo').addEventListener('click', () => igraj(tema));
-      $(el, '#promeni').addEventListener('click', pocetak);
+        ${krajHtml(r, '<button type="button" class="dugme dugme--glavno" id="ponovo">Још једном</button><button type="button" class="dugme" id="promeni">Друга тема</button>')}`;
+      ukljuciKraj(el, r, (10 * tacnih) / parovi.length, () => igraj(tema));
+      el.querySelector('#promeni')?.addEventListener('click', pocetak);
       idiNa($(el, '#ishod h3'));
     });
   };
-  pocetak();
+  if (r) igraj(jedan<Tema>(r.tezina === 'lakse' ? ['pesma', 'epoha', 'stih'] : ['pesma', 'rodjen', 'umro', 'godina']));
+  else pocetak();
 };

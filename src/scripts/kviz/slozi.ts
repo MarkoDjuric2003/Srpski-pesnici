@@ -1,14 +1,13 @@
 /** Složi strofu: četiri ispremeštana stiha se vraćaju u red prevlačenjem, dodirom ili strelicama. */
 import { vezaPesme } from '../../lib/kviz/pitanja';
 import { promesaj } from '../../lib/kviz/slucaj';
-import { $, esc, idiNa, poena, rekord, veza, type Igra } from './zajednicko';
+import { $, esc, idiNa, krajHtml, poena, rekord, ukljuciKraj, veza, type Igra } from './zajednicko';
 
-const STROFA = 5;
-const POENI = [10, 6, 3];
-
-export const slozi: Igra = (el, b) => {
+export const slozi: Igra = (el, b, r) => {
+  const STROFA = r ? 2 : 5;
+  const POENI = !r ? [10, 6, 3] : r.tezina === 'lakse' ? [5, 3, 2] : [5, 2];
   const partija = () => {
-    const poznate = b.d.strofe.filter(([p]) => b.po.get(p)!.poz);
+    const poznate = b.d.strofe.filter(([p]) => r?.tezina === 'teze' || (b.po.get(p)!.poz && (!r || b.po.get(p)!.od > 1810)));
     const izbor = promesaj(poznate).slice(0, STROFA);
     let ukupno = 0;
     let n = 0;
@@ -130,16 +129,16 @@ export const slozi: Igra = (el, b) => {
           r.classList.add('kv-tacno');
         });
         $(el, '.kv-tok strong').textContent = String(ukupno);
-        $(el, '#ishod').innerHTML = `<p class="kv-poruka ${sve ? '' : 'kv-poruka--ne'}"><strong>${sve ? `Тачно, ${poena(dobijeno)}.` : 'Ово је прави ред.'}</strong></p><p>${veza(vezaPesme(p, i), 'Отвори песму')}</p>`;
+        $(el, '#ishod').innerHTML = `<p class="kv-poruka ${sve ? '' : 'kv-poruka--ne'}"><strong>${sve ? `Тачно, ${poena(dobijeno)}.` : 'Ово је прави ред.'}</strong></p>${r ? '' : `<p>${veza(vezaPesme(p, i), 'Отвори песму')}</p>`}`;
         dugme.textContent = n + 1 < STROFA ? 'Следећа строфа' : 'Резултат';
         idiNa(dugme);
       });
     };
     const kraj = () => {
-      const poruka = rekord('slozi', ukupno);
+      const poruka = r ? '' : rekord('slozi', ukupno);
       el.innerHTML = `<h3 class="kv-pitanje">${poena(ukupno)} од ${STROFA * POENI[0]}</h3><p class="kv-tiho">${poruka}</p>
-        <div class="kv-dugmad"><button type="button" class="dugme dugme--glavno" id="ponovo">Нових пет строфа</button></div>`;
-      $(el, '#ponovo').addEventListener('click', partija);
+        ${krajHtml(r, '<button type="button" class="dugme dugme--glavno" id="ponovo">Нових пет строфа</button>')}`;
+      ukljuciKraj(el, r, ukupno, partija);
       idiNa($(el, '.kv-pitanje'));
     };
     prikazi();

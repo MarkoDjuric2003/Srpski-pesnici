@@ -1,9 +1,9 @@
 /** Klasična pitanja sa četiri ponuđena odgovora. */
 import { napraviKrug, type Izbor, type Pitanje } from '../../lib/kviz/pitanja';
 import { promesaj } from '../../lib/kviz/slucaj';
-import { $, esc, idiNa, rekord, uKlijent, ucitaj, veza, type Igra } from './zajednicko';
+import { $, esc, idiNa, krajHtml, rekord, ukljuciKraj, uKlijent, ucitaj, veza, type Igra } from './zajednicko';
 
-export const pitanja: Igra = (el, b) => {
+export const pitanja: Igra = (el, b, r) => {
   const par = new URLSearchParams(location.search);
   const poEpohi = b.d.epohe.map((e) => ({ e, p: b.d.pesnici.filter((x) => x.e === e.id) }));
 
@@ -49,7 +49,9 @@ export const pitanja: Igra = (el, b) => {
   const kljuc = (i: Izbor) => ('id' in i ? `${i.vrsta}:${i.id}` : i.vrsta);
 
   const krug = (izbor: Izbor) => {
-    const lista = napraviKrug(b, izbor, 10);
+    const lista = r
+      ? napraviKrug(b, izbor, 5, Math.random, r.tezina === 'lakse' ? ['autor', 'pesma', 'epoha', 'stih'] : ['rodjen', 'umro', 'godina', 'stih', 'ko-rodjen'])
+      : napraviKrug(b, izbor, 10);
     const promaseno: Pitanje[] = [];
     let n = 0;
     const prikazi = () => {
@@ -74,6 +76,7 @@ export const pitanja: Igra = (el, b) => {
         });
         $(el, '#povratna').innerHTML = `<p class="kv-poruka ${dobro ? '' : 'kv-poruka--ne'}"><strong>${dobro ? 'Тачно.' : 'Није тачно.'}</strong> ${esc(q.objasnjenje)}</p>
           <div class="kv-dugmad"><button type="button" class="dugme dugme--glavno" id="dalje">${n + 1 < lista.length ? 'Следеће' : 'Резултат'}</button>${veza(q.veza, q.veza.startsWith('/pesme/') ? 'Отвори песму' : 'Отвори песника')}</div>`;
+        if (r) $(el, '#povratna a').remove();
         const dalje = $(el, '#dalje');
         dalje.addEventListener('click', () => {
           n++;
@@ -85,15 +88,16 @@ export const pitanja: Igra = (el, b) => {
     };
     const kraj = () => {
       const tacnih = lista.length - promaseno.length;
-      const poruka = rekord(kljuc(izbor), tacnih);
+      const poruka = r ? '' : rekord(kljuc(izbor), tacnih);
       el.innerHTML = `<h3 class="kv-pitanje">${tacnih} од ${lista.length} тачних</h3><p class="kv-tiho">${poruka}</p>
         ${promaseno.length ? `<ul class="kv-spisak">${promaseno.map((q) => `<li><span>${esc(q.pitanje)}</span> <a href="${esc(uKlijent(q.veza))}">${esc(q.ponudjeni[0])}</a></li>`).join('')}</ul>` : ''}
-        <div class="kv-dugmad"><button type="button" class="dugme dugme--glavno" id="ponovo">Нови круг</button><button type="button" class="dugme" id="promeni">Промени избор</button></div>`;
-      $(el, '#ponovo').addEventListener('click', () => krug(izbor));
-      $(el, '#promeni').addEventListener('click', pocetak);
+        ${krajHtml(r, '<button type="button" class="dugme dugme--glavno" id="ponovo">Нови круг</button><button type="button" class="dugme" id="promeni">Промени избор</button>')}`;
+      ukljuciKraj(el, r, tacnih * 2, () => krug(izbor));
+      el.querySelector('#promeni')?.addEventListener('click', pocetak);
       idiNa($(el, '.kv-pitanje'));
     };
     prikazi();
   };
-  pocetak();
+  if (r) krug({ vrsta: r.tezina === 'lakse' ? 'poznati' : 'tezi' });
+  else pocetak();
 };

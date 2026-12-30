@@ -1,12 +1,18 @@
 /** Zajednički delovi svih igara: čuvanje rezultata, naslov igre, nivo, polje za izbor pesnika. */
-import type { Baza } from '../../lib/kviz/pitanja';
+import { pesniciZa, type Baza } from '../../lib/kviz/pitanja';
 import type { KvPesnik } from '../../lib/kviz/tipovi';
 import { normalizuj } from '../../lib/pismo';
 import { esc, uKlijent } from '../podaci';
 
 export { esc, uKlijent };
 /** Igra crta u `el`; funkcija koju vrati poziva se kad se igra napusti. */
-export type Igra = (el: HTMLElement, b: Baza) => void | (() => void);
+export type Igra = (el: HTMLElement, b: Baza, r?: Runda) => void | (() => void);
+export type Tezina = 'lakse' | 'teze';
+/** Kad je igra deo velikog kviza: težina, i šta se zove na kraju, sa poenima od 0 do 10. */
+export interface Runda {
+  tezina: Tezina;
+  kraj: (poeni: number) => void;
+}
 
 interface Sacuvano {
   najbolje: Record<string, number>;
@@ -14,6 +20,8 @@ interface Sacuvano {
   napamet?: Record<string, [number, string]>;
   nivo?: Nivo;
   asocijacije?: number[];
+  /** Započet veliki kviz: težina i poeni završenih igara. */
+  veliki?: { t: Tezina; poeni: number[] };
 }
 export type Nivo = 'poznati' | 'svi';
 const KLJUC = 'kviz';
@@ -65,12 +73,23 @@ export const nivoHtml = () =>
     .join('')}</div>`;
 /** Uključuje dugmad iz `nivoHtml`; `promena` se zove kad se izabere drugi nivo. */
 export function ukljuciNivo(el: HTMLElement, promena: () => void): void {
+  if (!el.querySelector('.kv-nivo')) return;
   $(el, '.kv-nivo').addEventListener('click', (e) => {
     const n = (e.target as Element).closest<HTMLElement>('[data-nivo]')?.dataset.nivo as Nivo | undefined;
     if (!n || n === nivo()) return;
     sacuvaj((s) => (s.nivo = n));
     promena();
   });
+}
+
+export const nivoHtmlZa = (r?: Runda) => (r ? '' : nivoHtml());
+/** Pesnici za igru: u velikom kvizu po težini, inače po izabranom nivou. */
+export const pesniciIgre = (b: Baza, r?: Runda) => pesniciZa(b, { vrsta: r ? (r.tezina === 'lakse' ? 'poznati' : 'tezi') : nivo() });
+/** Dugmad na kraju igre; u velikom kvizu tu je samo prelaz na sledeću igru. */
+export const krajHtml = (r: Runda | undefined, inace: string) =>
+  `<div class="kv-dugmad">${r ? '<button type="button" class="dugme dugme--glavno" id="ponovo">Даље</button>' : inace}</div>`;
+export function ukljuciKraj(el: HTMLElement, r: Runda | undefined, poeni: number, ponovo: () => void): void {
+  $(el, '#ponovo').addEventListener('click', () => (r ? r.kraj(Math.max(0, Math.min(10, Math.round(poeni)))) : ponovo()));
 }
 
 /* ---------- Izbor pesnika kucanjem ---------- */

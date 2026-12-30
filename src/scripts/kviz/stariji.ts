@@ -1,30 +1,34 @@
-/** Ko je stariji: niz poređenja dva pesnika do prve greške. */
-import { napraviDvoboj, pesniciZa, type Dvoboj } from '../../lib/kviz/pitanja';
+/** Ko je stariji: niz poređenja dva pesnika do prve greške; u velikom kvizu pet parova. */
+import { napraviDvoboj, type Dvoboj } from '../../lib/kviz/pitanja';
 import { jedan } from '../../lib/kviz/slucaj';
-import { $, esc, idiNa, nivo, nivoHtml, rekord, ucitaj, ukljuciNivo, type Igra } from './zajednicko';
+import { $, esc, idiNa, nivo, nivoHtmlZa, pesniciIgre, rekord, ucitaj, ukljuciNivo, type Igra } from './zajednicko';
 
-const VRSTE = ['stariji', 'stariji', 'duze', 'juznije', 'sret'] as const;
+const PAROVA = 5;
 
-export const stariji: Igra = (el, b) => {
+export const stariji: Igra = (el, b, r) => {
   let niz = 0;
-  /** Pobednik ostaje da se poredi sa sledećim, najviše tri puta zaredom. */
+  let redni = 0;
+  /** Stariji ostaje da se poredi sa sledećim, najviše tri puta zaredom. */
   let ostaje: { id: string; puta: number } | null = null;
 
   const novi = (): Dvoboj => {
-    const p = pesniciZa(b, { vrsta: nivo() });
-    for (;;) {
-      const a = ostaje && ostaje.puta < 3 ? b.po.get(ostaje.id)! : jedan(p);
-      const x = napraviDvoboj(jedan(VRSTE), a, jedan(p));
+    const p = pesniciIgre(b, r);
+    for (let i = 0; ; i++) {
+      const a = !r && ostaje && ostaje.puta < 3 ? b.po.get(ostaje.id)! : jedan(p);
+      const c = jedan(p);
+      // U velikom kvizu težina je u razlici godina.
+      const razlika = Math.abs(a.od - c.od);
+      if (r && i < 500 && (r.tezina === 'lakse' ? razlika < 15 : razlika > 12)) continue;
+      const x = napraviDvoboj(a, c);
       if (x) return x;
     }
   };
   const prikazi = () => {
     const x = novi();
-    const daNe = x.odgovori[0] === 'Да';
     const najbolje = ucitaj().najbolje[`stariji:${nivo()}`];
-    el.innerHTML = `${nivoHtml()}<p class="kv-tok"><span>Низ: <strong>${niz}</strong></span>${najbolje ? `<span>Најдужи: ${najbolje}</span>` : ''}</p>
-      <h3 class="kv-pitanje">${x.pitanje}</h3>${daNe ? `<p class="kv-imena">${esc(x.levo.ime)} <span>и</span> ${esc(x.desno.ime)}</p>` : ''}
-      <div class="kv-odgovori kv-odgovori--dva">${x.odgovori.map((o, i) => `<button type="button" data-i="${i}">${esc(o)}</button>`).join('')}</div><div id="ishod" aria-live="polite"></div>`;
+    el.innerHTML = `${nivoHtmlZa(r)}<p class="kv-tok">${r ? `<span>${redni + 1} од ${PAROVA}</span><span>Тачно: <strong>${niz}</strong></span>` : `<span>Низ: <strong>${niz}</strong></span>${najbolje ? `<span>Најдужи: ${najbolje}</span>` : ''}`}</p>
+      <h3 class="kv-pitanje">Ко је старији?</h3>
+      <div class="kv-odgovori kv-odgovori--dva">${[x.levo, x.desno].map((o, i) => `<button type="button" data-i="${i}">${esc(o.ime)}</button>`).join('')}</div><div id="ishod" aria-live="polite"></div>`;
     ukljuciNivo(el, () => {
       niz = 0;
       ostaje = null;
@@ -39,19 +43,21 @@ export const stariji: Igra = (el, b) => {
         if (i === x.tacan) y.classList.add('kv-tacno');
         else if (y === d) y.classList.add('kv-netacno');
       });
-      let poruka = '';
+      redni++;
       if (dobro) {
         niz++;
-        const pobednik = daNe || x.tacan === 1 ? x.desno.id : x.levo.id;
-        ostaje = { id: pobednik, puta: ostaje?.id === pobednik ? ostaje.puta + 1 : 1 };
-      } else {
-        poruka = `Низ је стао на ${niz}. ${rekord(`stariji:${nivo()}`, niz)}`;
+        const id = x.tacan === 1 ? x.desno.id : x.levo.id;
+        ostaje = { id, puta: ostaje?.id === id ? ostaje.puta + 1 : 1 };
+      }
+      const poruka = dobro || r ? '' : `Низ је стао на ${niz}. ${rekord(`stariji:${nivo()}`, niz)}`;
+      $(el, '#ishod').innerHTML = `<p class="kv-poruka ${dobro ? '' : 'kv-poruka--ne'}"><strong>${dobro ? 'Тачно.' : 'Није тачно.'}</strong> ${esc(x.objasnjenje)}</p>${poruka ? `<p class="kv-tiho">${poruka}</p>` : ''}
+        <button type="button" class="dugme dugme--glavno kv-siroko" id="dalje">${dobro || r ? 'Даље' : 'Испочетка'}</button>`;
+      if (!dobro && !r) {
         niz = 0;
         ostaje = null;
       }
-      $(el, '#ishod').innerHTML = `<p class="kv-poruka ${dobro ? '' : 'kv-poruka--ne'}"><strong>${dobro ? 'Тачно.' : 'Није тачно.'}</strong> ${esc(x.objasnjenje)}</p>${poruka ? `<p class="kv-tiho">${poruka}</p>` : ''}
-        <button type="button" class="dugme dugme--glavno kv-siroko" id="dalje">${dobro ? 'Даље' : 'Испочетка'}</button>`;
       $(el, '#dalje').addEventListener('click', () => {
+        if (r && redni === PAROVA) return r.kraj(niz * (10 / PAROVA));
         prikazi();
         idiNa($(el, '.kv-pitanje'));
       });
@@ -60,5 +66,5 @@ export const stariji: Igra = (el, b) => {
   };
   prikazi();
   // Ko napusti igru usred niza, ne gubi najbolji rezultat.
-  return () => void (niz && rekord(`stariji:${nivo()}`, niz));
+  return () => void (niz && !r && rekord(`stariji:${nivo()}`, niz));
 };
