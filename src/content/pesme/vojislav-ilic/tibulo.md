@@ -11,7 +11,7 @@ glavna_vrsta: "romansa"
 sporedne_vrste: []
 teme: ["ljubav","umetnost-i-lepota"]
 raspolozenja: ["setno","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D0%B8%D0%B1%D1%83%D0%BB%D0%BE&oldid=38072","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Кратак догађај из античког Рима: млади квирит заљубљен у Венерин кип, а поента је прекор града „Он љуби хладни кам”. Љубавни догађај са радњом, па је романса."

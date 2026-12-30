@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","mladost-i-veselje"]
 raspolozenja: ["tuzno","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vranje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D0%B3%D0%BE-%D0%BB%D0%B5%21...&oldid=135386","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Молба Мирјани на јужном говору."

@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","rat-i-stradanje","drustvo-i-vlast"]
 raspolozenja: ["tuzno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["jedrene"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A0%D0%BE%D0%B1%D1%99%D0%B5&oldid=74758","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Слика поробљеног народа и позив на устанак."

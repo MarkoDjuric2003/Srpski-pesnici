@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["pejzazna"]
 teme: ["otadzbina-i-istorija","dom-i-zavicaj"]
 raspolozenja: ["setno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["neretva"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%95%D0%BB%D0%B5%D0%B3%D0%B8%D1%98%D0%B0_%281903%29&oldid=23690","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Туга рода у огледалу Неретве."

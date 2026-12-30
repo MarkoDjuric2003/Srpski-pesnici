@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","noc-san-i-secanje","dom-i-zavicaj"]
 raspolozenja: ["nezno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["beograd"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B8%D0%BD%D0%B3%D0%B8%D0%B4%D1%83%D0%BD%D1%83%D0%BC&oldid=127929","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Сан о Београду под окупацијом."

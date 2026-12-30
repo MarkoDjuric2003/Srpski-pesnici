@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["dom-i-zavicaj","priroda-i-godisnja-doba"]
 raspolozenja: ["tuzno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["gamzigrad","rtanj","timok"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B1%D0%BE%D0%B3%D0%BE%D0%BC%21&oldid=20354","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Опроштај од гора и утехе."

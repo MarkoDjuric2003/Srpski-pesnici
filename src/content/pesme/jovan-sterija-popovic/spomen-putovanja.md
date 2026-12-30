@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["pejzazna"]
 teme: ["otadzbina-i-istorija","smrt-i-prolaznost","priroda-i-godisnja-doba"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["domogled","cerna","mehadija","djerdap","turnu-severin","dunav","stancilovo","bela-reka","krajova","cernjec"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD_%D0%BF%D1%83%D1%82%D0%BE%D0%B2%D0%B0%D1%9A%D0%B0&oldid=115098","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Рушевине на доњем Дунаву и пролазност дела."

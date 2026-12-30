@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","umetnost-i-lepota","bog-i-vera"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["drama"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D1%84%D0%B8%D0%BC%D0%B8%D1%98%D0%B0&oldid=69258","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Деспотица која везе покров док „пропадају царства” постаје слика народне патње у сваком времену; поента „Стара Црна Госпа запева и плаче” је тужна."

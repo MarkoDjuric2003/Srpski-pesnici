@@ -11,7 +11,7 @@ glavna_vrsta: "socijalna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","dom-i-zavicaj","drustvo-i-vlast"]
 raspolozenja: ["tuzno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["neretva"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D1%83%D0%B1%D0%BE%D0%B3%D0%BE%D0%BC_%D0%BF%D0%BE%D1%99%D1%83&oldid=150322","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Пуста поља сиромашног завичаја."

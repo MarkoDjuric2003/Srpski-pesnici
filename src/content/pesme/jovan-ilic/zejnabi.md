@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav"]
 raspolozenja: ["nezno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["carigrad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B5%D1%98%D0%BD%D0%B0%D0%B1%D0%B8&oldid=128183","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Зејнабине очи вреде више од царства."

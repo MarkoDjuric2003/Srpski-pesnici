@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","bog-i-vera"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["crna-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%95%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF%D1%83_%D0%9D%D0%B8%D0%BA%D0%B8%D1%84%D0%BE%D1%80%D1%83&oldid=43797","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Кратко представљање родољуба епископу Никифору."

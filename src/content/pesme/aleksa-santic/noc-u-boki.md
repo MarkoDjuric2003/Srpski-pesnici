@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["pejzazna"]
 teme: ["otadzbina-i-istorija","noc-san-i-secanje","smrt-i-prolaznost"]
 raspolozenja: ["setno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["boka-kotorska","lovcen","herceg-novi"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D1%9B_%D1%83_%D0%91%D0%BE%D0%BA%D0%B8&oldid=142262","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Глас прошлости над Херцегновим."

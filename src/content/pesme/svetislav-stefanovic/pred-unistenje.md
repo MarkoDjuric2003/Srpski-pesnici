@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["misaona"]
 teme: ["rat-i-stradanje","smrt-i-prolaznost","noc-san-i-secanje"]
 raspolozenja: ["tuzno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["zur","ljum-kula"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B5%D0%B4_%D1%83%D0%BD%D0%B8%D1%88%D1%82%D0%B5%D1%9A%D0%B5&oldid=108624","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Мучан пут повлачења кроз Албанију."

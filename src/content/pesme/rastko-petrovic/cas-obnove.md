@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["misaona"]
 teme: ["ljubav","noc-san-i-secanje","smisao-zivota-i-sudbina"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["beograd"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A7%D0%B0%D1%81_%D0%BE%D0%B1%D0%BD%D0%BE%D0%B2%D0%B5&oldid=115588","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Љубав као мука и обнова."

@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["misaona"]
 teme: ["smrt-i-prolaznost","otadzbina-i-istorija","smisao-zivota-i-sudbina"]
 raspolozenja: ["svecano","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rim","farsala","tapsus"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BC%D1%80%D1%82_%D0%9A%D0%B0%D1%82%D0%BE%D0%BD%D0%BE%D0%B2%D0%B0&oldid=47709","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Катон бира смрт уместо тираније."

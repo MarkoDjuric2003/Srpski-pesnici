@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["rat-i-stradanje","otadzbina-i-istorija"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["podgorica","sutorman","crmnica","boljevici"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A6%D1%80%D0%BC%D0%BD%D0%B8%D1%87%D0%B0%D0%BD%D0%B8&oldid=43794","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Црмничани одбијају поход Лекић Хасан-бега."

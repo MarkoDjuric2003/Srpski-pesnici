@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","umetnost-i-lepota"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav","carigrad","silistra"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%E2%80%9E%D0%9E%D0%B4%D1%98%D0%B5%D0%BA%D1%83%D1%98_%D0%BC%D0%B8_%D0%B3%D0%BB%D0%B0%D1%81%D0%B5%2C_%D1%81%D0%B2%D0%B8%D1%80%D0%BE%E2%80%9C&oldid=141034","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Лира пева славу словенских победа."

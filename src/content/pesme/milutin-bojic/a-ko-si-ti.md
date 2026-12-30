@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["buntovno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["velbuzd","vardar","drim","prespa","rila","sar-planina"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%90_%D0%BA%D0%BE_%D1%81%D0%B8_%D1%82%D0%B8%3F&oldid=127913","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Одговор бугарском песнику Вазову."

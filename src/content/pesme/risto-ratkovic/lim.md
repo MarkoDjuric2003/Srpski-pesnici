@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["pejzazna"]
 teme: ["dom-i-zavicaj","priroda-i-godisnja-doba"]
 raspolozenja: ["setno","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["volga","lim","sava"]
 izvor: {"naziv":"Ристо Ратковић, Сабрана поезија (Ратковићеве вечери поезије)","url":"https://ratkoviceve.bijelopolje.co.me/images/pdf/sabrana_poezija.pdf","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Сећање на завичајну реку из далеке пустиње."

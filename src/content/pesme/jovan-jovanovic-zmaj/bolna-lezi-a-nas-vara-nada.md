@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["porodicna"]
 teme: ["smrt-i-prolaznost","ljubav","priroda-i-godisnja-doba"]
 raspolozenja: ["tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["avala","banat","backa","bosna","dunav","fruska-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%82%D0%A3%D0%9B%D0%98%D0%8B%D0%98_%D0%A3%D0%92%D0%95%D0%9E%D0%A6%D0%98_II&oldid=39384","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Болест драге и лажна нада."

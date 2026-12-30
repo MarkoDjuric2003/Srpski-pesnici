@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["buntovno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["avala"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B0%D0%B4%D0%B0%D1%98%D1%82%D0%B5%2C_%D0%B1%D1%80%D0%B0%D1%9B%D0%BE%21&oldid=145494","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Позив на устанак и жртву."

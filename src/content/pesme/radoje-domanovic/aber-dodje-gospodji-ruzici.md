@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["drustvo-i-vlast"]
 raspolozenja: ["ironicno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bec"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%90%D0%B1%D0%B5%D1%80_%D0%B4%D0%BE%D1%92%D0%B5_%D0%B3%D0%BE%D1%81%D0%BF%D0%BE%D1%92%D0%B8_%D0%A0%D1%83%D0%B6%D0%B8%D1%86%D0%B8%E2%80%A6&oldid=144616","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Политичка сатира у духу народне песме."

@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["ljubavna"]
 teme: ["mladost-i-veselje","priroda-i-godisnja-doba","ljubav"]
 raspolozenja: ["vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["mostar","neretva"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%B4_%D0%B1%D0%B5%D1%85%D0%B0%D1%80%D0%BE%D0%BC&oldid=10488","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Уживање под бехаром."

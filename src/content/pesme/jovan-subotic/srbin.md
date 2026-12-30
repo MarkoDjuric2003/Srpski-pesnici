@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["pariz","carigrad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%80%D0%B1%D0%B8%D0%BD_%28%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A1%D1%83%D0%B1%D0%BE%D1%82%D0%B8%D1%9B%29&oldid=115152","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Завет Србина роду и језику."

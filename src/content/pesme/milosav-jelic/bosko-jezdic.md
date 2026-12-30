@@ -11,7 +11,7 @@ glavna_vrsta: "balada"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["rat-i-stradanje","smrt-i-prolaznost","otadzbina-i-istorija"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["loznica"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D1%88%D0%BA%D0%BE_%D0%88%D0%B5%D0%B7%D0%B4%D0%B8%D1%9B&oldid=150338","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Бошко Јездић иде у погибију."

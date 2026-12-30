@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["porodicna"]
 teme: ["dom-i-zavicaj","priroda-i-godisnja-doba"]
 raspolozenja: ["nezno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav","cerevic"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%BE%D1%98%D0%B5_%D1%81%D0%B5%D0%BB%D0%B0%D0%BD%D1%86%D0%B5&oldid=115237","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Родно село као бела птица на Дунаву."

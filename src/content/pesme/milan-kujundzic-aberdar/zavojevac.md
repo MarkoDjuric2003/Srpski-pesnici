@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["socijalna"]
 teme: ["drustvo-i-vlast","smrt-i-prolaznost","smisao-zivota-i-sudbina"]
 raspolozenja: ["buntovno","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vaterlo","london","mon-blan","senbrun"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0%D0%B2%D0%BE%D1%98%D0%B5%D0%B2%D0%B0%D1%87&oldid=142182","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Подсмех над гробом освајача."

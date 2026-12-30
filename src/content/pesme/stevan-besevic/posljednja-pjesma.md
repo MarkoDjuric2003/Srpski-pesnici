@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","dom-i-zavicaj","noc-san-i-secanje"]
 raspolozenja: ["setno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["boka-kotorska"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%88%D1%99%D0%B5%D0%B4%D1%9A%D0%B0_%D0%BF%D1%98%D0%B5%D1%81%D0%BC%D0%B0&oldid=122162","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Успомена на љубав у Боки која је прошла."

@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","smisao-zivota-i-sudbina"]
 raspolozenja: ["ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["basra","sat-el-arab"]
 izvor: {"naziv":"Ристо Ратковић, Сабрана поезија (Ратковићеве вечери поезије)","url":"https://ratkoviceve.bijelopolje.co.me/images/pdf/sabrana_poezija.pdf","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Измишљена прича о Рембоу која ипак није лаж."

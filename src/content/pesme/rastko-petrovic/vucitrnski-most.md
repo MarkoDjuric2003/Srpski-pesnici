@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["pejzazna"]
 teme: ["priroda-i-godisnja-doba","otadzbina-i-istorija","mladost-i-veselje"]
 raspolozenja: ["vedro","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vucitrn"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%92%D1%83%D1%87%D0%B8%D1%82%D1%80%D0%BD%D1%81%D0%BA%D0%B8_%D0%BC%D0%BE%D1%81%D1%82&oldid=115543","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Вучитрнски мост буди занос животом."

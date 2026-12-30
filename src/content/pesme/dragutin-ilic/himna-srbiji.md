@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["jadransko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A5%D0%B8%D0%BC%D0%BD%D0%B0_%D0%A1%D1%80%D0%B1%D0%B8%D1%98%D0%B8&oldid=143193","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Вера у постојаност Србије."

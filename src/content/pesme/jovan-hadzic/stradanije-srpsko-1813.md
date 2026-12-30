@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","otadzbina-i-istorija","smrt-i-prolaznost"]
 raspolozenja: ["tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["beograd","bosna","deligrad","drina","kladovo","negotin","moskva","macva","pocerina","jadar","sabac","morava","topola","sava"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D1%82%D1%80%D0%B0%D0%B4%D0%B0%D0%BD%D0%B8%D1%98%D0%B5_%D1%81%D1%80%D0%BF%D1%81%D0%BA%D0%BE_1813.&oldid=146897","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Страдање Србије у пропасти устанка 1813."

@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","priroda-i-godisnja-doba"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["visoki-decani","lovcen","jadransko-more"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%BE%D0%B2%D1%9B%D0%B5%D0%BD%D1%83&oldid=10435","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ода Ловћену."

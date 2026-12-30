@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["pejzazna"]
 teme: ["otadzbina-i-istorija","noc-san-i-secanje","priroda-i-godisnja-doba"]
 raspolozenja: ["setno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D0%B6%D1%83%D1%80&oldid=140474","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Косовска месечина и божур изникао из крви."

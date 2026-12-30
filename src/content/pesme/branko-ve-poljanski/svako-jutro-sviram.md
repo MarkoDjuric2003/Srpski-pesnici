@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["drustvo-i-vlast","smisao-zivota-i-sudbina"]
 raspolozenja: ["buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["peking"]
 izvor: {"naziv":"Зенит, 10/1925","url":"https://pretraziva.rs/prikaz/zenit/1925-10-01/16","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Обраћање света удаљеним друговима и поруга историји."

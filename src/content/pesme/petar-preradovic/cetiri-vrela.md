@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник (хрватски)","url":"https://hr.wikisource.org/wiki/%C4%8Cetiri_vrela","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Четири извора на Косову пољу говоре путнику шта треба народу."

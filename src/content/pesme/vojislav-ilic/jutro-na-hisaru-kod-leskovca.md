@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["misaona"]
 teme: ["priroda-i-godisnja-doba","dom-i-zavicaj"]
 raspolozenja: ["setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["hisar-leskovac"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%88%D1%83%D1%82%D1%80%D0%BE_%D0%BD%D0%B0_%D0%A5%D0%B8%D1%81%D0%B0%D1%80%D1%83_%D0%BA%D0%BE%D0%B4_%D0%9B%D0%B5%D1%81%D0%BA%D0%BE%D0%B2%D1%86%D0%B0&oldid=47783","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Јутро у Лесковцу и сиромашни људи."

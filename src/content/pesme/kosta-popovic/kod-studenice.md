@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","bog-i-vera","noc-san-i-secanje"]
 raspolozenja: ["svecano","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["studenica"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9A%D0%BE%D0%B4_%D0%A1%D1%82%D1%83%D0%B4%D0%B5%D0%BD%D0%B8%D1%86%D0%B5&oldid=123409","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Студеница усред пусте горе чека слободу."

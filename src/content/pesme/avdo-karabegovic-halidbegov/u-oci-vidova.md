@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["setno","tuzno"]
-mesta_u_pesmi: ["kosovo-polje","prizren"]
+mesta_u_pesmi: ["kosovo-polje","prizren","avala"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A3_%D0%BE%D1%87%D0%B8_%D0%92%D0%B8%D0%B4%D0%BE%D0%B2%D0%B0_1898.&oldid=69882","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Питања упућена „тужном Косову” о братској неслози завршавају се надом „Да се Призрен с Авалом пољуби?!”: сетна родољубива песма."

@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","drustvo-i-vlast"]
 raspolozenja: ["ironicno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["drina","sava"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%94%D0%BE%D0%BD_%D0%9A%D0%B8%D1%85%D0%BE%D1%82%D1%83&oldid=46399","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Похвала Дон Кихоту и његовим сновима."

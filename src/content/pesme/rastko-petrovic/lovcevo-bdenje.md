@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: ["misaona"]
 teme: ["noc-san-i-secanje","drustvo-i-vlast"]
 raspolozenja: ["ironicno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["sava"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%BE%D0%B2%D1%87%D0%B5%D0%B2%D0%BE_%D0%B1%D0%B4%D0%B5%D1%9A%D0%B5&oldid=115541","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Картање са европским досадама и лов на медведа."

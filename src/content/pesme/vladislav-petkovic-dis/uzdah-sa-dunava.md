@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija"]
 raspolozenja: ["setno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["banat","backa","beograd","bosna","vardar","kalemegdan","dalmacija","drina","dunav","sava","srem","timok"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A3%D0%B7%D0%B4%D0%B0%D1%85_%D1%81%D0%B0_%D0%94%D1%83%D0%BD%D0%B0%D0%B2%D0%B0&oldid=150381","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Српче са Калемегдана гледа неослобођене земље."

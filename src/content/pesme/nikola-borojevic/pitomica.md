@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["drustvo-i-vlast","dom-i-zavicaj","mladost-i-veselje"]
 raspolozenja: ["ironicno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["srem"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%86%D0%B0&oldid=115127","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Кћи се враћа из завода пуна испразног знања."

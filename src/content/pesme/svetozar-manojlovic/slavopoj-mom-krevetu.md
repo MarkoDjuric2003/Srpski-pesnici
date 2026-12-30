@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["noc-san-i-secanje"]
 raspolozenja: ["vedro","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BB%D0%B0%D0%B2%D0%BE%D0%BF%D0%BE%D1%98_%D0%BC%D0%BE%D0%BC_%D0%BA%D1%80%D0%B5%D0%B2%D0%B5%D1%82%D1%83&oldid=134504","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Шаљива похвала кревету."

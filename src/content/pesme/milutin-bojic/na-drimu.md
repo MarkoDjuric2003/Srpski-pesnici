@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["pejzazna"]
 teme: ["otadzbina-i-istorija","rat-i-stradanje","priroda-i-godisnja-doba"]
 raspolozenja: ["svecano","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["drim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%94%D1%80%D0%B8%D0%BC%D1%83&oldid=127967","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Српска војска на далекој реци."

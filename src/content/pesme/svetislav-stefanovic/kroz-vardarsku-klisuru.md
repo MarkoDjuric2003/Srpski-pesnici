@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: []
 teme: ["priroda-i-godisnja-doba","noc-san-i-secanje"]
 raspolozenja: ["misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vardar"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9A%D1%80%D0%BE%D0%B7_%D0%92%D0%B0%D1%80%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D1%83_%D0%BA%D0%BB%D0%B8%D1%81%D1%83%D1%80%D1%83&oldid=107425","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Сонет прати Вардар кроз кланац, од дивље струје до мирне воде, а поента је месец који се „сјури” на вале као змај: пејзажна песма тајанственог тона."

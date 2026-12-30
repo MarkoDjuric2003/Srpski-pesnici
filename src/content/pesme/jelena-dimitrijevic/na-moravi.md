@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: []
 teme: ["priroda-i-godisnja-doba","dom-i-zavicaj"]
 raspolozenja: ["vedro","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["morava"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%9C%D0%BE%D1%80%D0%B0%D0%B2%D0%B8&oldid=140671","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Уморна летња земља и река која „цвили” оживе у ноћи: ветар, песма, смех и „девице плаве”. Пејзаж прелази из сетног у ведро."

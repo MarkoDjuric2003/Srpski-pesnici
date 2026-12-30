@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["porodicna"]
 teme: ["smrt-i-prolaznost","dom-i-zavicaj","priroda-i-godisnja-doba"]
 raspolozenja: ["tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["avala"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%98%D0%B5%D1%81%D0%BD&oldid=115047","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Отац над гробовима синова прекорева птице."

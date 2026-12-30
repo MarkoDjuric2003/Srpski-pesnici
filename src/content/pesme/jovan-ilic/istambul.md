@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","bog-i-vera","rat-i-stradanje"]
 raspolozenja: ["buntovno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["carigrad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%98%D1%81%D1%82%D0%B0%D0%BC%D0%B1%D1%83%D0%BB&oldid=128180","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Слика пада Цариграда и нада у повратак."

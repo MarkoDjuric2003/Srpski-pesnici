@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["mladost-i-veselje","drustvo-i-vlast"]
 raspolozenja: ["vedro","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kairo","medina"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B5%D1%80%D0%B2%D0%B8%D1%88%D0%B1%D0%B0%D0%B1%D0%B0&oldid=128193","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Разиграно коло дервиша."

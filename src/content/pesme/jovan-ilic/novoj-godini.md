@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","smisao-zivota-i-sudbina"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["sumadija"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D0%B2%D0%BE%D1%98_%D0%B3%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8&oldid=128166","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Жеља за слогу у новој години."

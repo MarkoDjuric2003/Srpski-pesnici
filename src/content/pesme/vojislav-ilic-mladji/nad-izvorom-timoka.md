@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["pejzazna"]
 teme: ["priroda-i-godisnja-doba","smisao-zivota-i-sudbina"]
 raspolozenja: ["tuzno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["timok"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0%D0%B4_%D0%B8%D0%B7%D0%B2%D0%BE%D1%80%D0%BE%D0%BC_%D0%A2%D0%B8%D0%BC%D0%BE%D0%BA%D0%B0&oldid=113480","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Усамљеник над извором Тимока."

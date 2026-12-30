@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["ljubav","otadzbina-i-istorija"]
 raspolozenja: ["vedro","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosna","hercegovina"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BE%D0%BD%D0%B5%D1%82&oldid=128156","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Песма лети у Босну лепој девојци."

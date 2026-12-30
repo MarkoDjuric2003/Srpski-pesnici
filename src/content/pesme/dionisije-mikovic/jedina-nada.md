@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","priroda-i-godisnja-doba"]
 raspolozenja: ["svecano","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["lovcen"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/wiki/%D0%88%D0%B5%D0%B4%D0%B8%D0%BD%D0%B0_%D0%BD%D0%B0%D0%B4%D0%B0","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Нада у Српство усред зиме и олује."

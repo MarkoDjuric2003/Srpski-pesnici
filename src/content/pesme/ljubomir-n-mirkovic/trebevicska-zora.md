@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["priroda-i-godisnja-doba","dom-i-zavicaj","otadzbina-i-istorija"]
 raspolozenja: ["svecano","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav","miljacka","sava","sarajevo","trebevic"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B5%D0%B1%D0%B5%D0%B2%D0%B8%D1%9B%D1%81%D0%BA%D0%B0_%D0%B7%D0%BE%D1%80%D0%B0&oldid=121706","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Свитање над Сарајевом и поздрав завичају."

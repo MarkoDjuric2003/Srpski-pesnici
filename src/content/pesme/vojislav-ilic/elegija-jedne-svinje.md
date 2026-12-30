@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["drustvo-i-vlast","smrt-i-prolaznost"]
 raspolozenja: ["ironicno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%95%D0%BB%D0%B5%D0%B3%D0%B8%D1%98%D0%B0_%D1%98%D0%B5%D0%B4%D0%BD%D0%B5_%D1%81%D0%B2%D0%B8%D1%9A%D0%B5&oldid=47844","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Божић из угла уплашене свиње."

@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","bog-i-vera"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["crna-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A3%D0%B1%D0%B0%D0%B2%D0%BE%D1%98_%D0%BD%D0%B0%D0%BC_%D0%A6%D1%80%D0%BD%D0%BE%D1%98_%D0%93%D0%BE%D1%80%D0%B8&oldid=45325","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Химна Црној Гори."

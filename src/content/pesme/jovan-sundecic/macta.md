@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["noc-san-i-secanje","smisao-zivota-i-sudbina"]
 raspolozenja: ["ironicno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["drina"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B0%D1%87%D1%82%D0%B0&oldid=119996","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Машта чини јунака, а јава га разоружава."

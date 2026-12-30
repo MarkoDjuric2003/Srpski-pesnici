@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","drustvo-i-vlast"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["lovcen","crna-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9B%D0%B5%D1%82%D0%B8_%D0%BF%D1%98%D0%B5%D1%81%D0%BC%D0%BE&oldid=60286","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Поздрав Црној Гори у име братства вера."

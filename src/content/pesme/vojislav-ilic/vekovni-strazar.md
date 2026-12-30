@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","priroda-i-godisnja-doba","rat-i-stradanje"]
 raspolozenja: ["svecano","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vardar"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%92%D0%B5%D0%BA%D0%BE%D0%B2%D0%BD%D0%B8_%D1%81%D1%82%D1%80%D0%B0%D0%B6%D0%B0%D1%80&oldid=34782","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Стара кула крај Вардара чува стражу."

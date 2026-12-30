@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["porodicna"]
 teme: ["otadzbina-i-istorija","rat-i-stradanje","dom-i-zavicaj"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["crna-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B0%D1%80%D1%98%D0%B0%D0%BA%D1%82%D0%B0%D1%80%D0%BE%D0%B2%D0%B8%D1%9B%D0%B8&oldid=145470","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Барјактар се опрашта од мајке и иде у бој."

@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["priroda-i-godisnja-doba","otadzbina-i-istorija","smrt-i-prolaznost"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vardar"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D1%81%D0%B5%D0%BD_%D0%BD%D0%B0_%D0%92%D0%B0%D1%80%D0%B4%D0%B0%D1%80%D1%83&oldid=127906","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Јесењи Вардар и сенке царева."

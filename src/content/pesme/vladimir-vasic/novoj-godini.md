@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","smisao-zivota-i-sudbina"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D0%B2%D0%BE%D1%98_%D0%93%D0%BE%D0%B4%D0%B8%D0%BD%D0%B8&oldid=64935","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Нада у нову годину."

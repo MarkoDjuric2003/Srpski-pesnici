@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["smrt-i-prolaznost","umetnost-i-lepota"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bec"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%B3%D1%80%D0%BE%D0%B1%D1%83_%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%B0_%D0%A0%D0%B0%D0%B4%D0%B8%D1%87%D0%B5%D0%B2%D0%B8%D1%9B%D0%B0&oldid=115375","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Млади песник над Бранковим гробом у Бечу."

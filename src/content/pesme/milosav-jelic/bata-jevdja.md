@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","dom-i-zavicaj"]
 raspolozenja: ["tuzno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["ankara","marica","jedrene"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D0%B0%D1%82%D0%B0_%D0%88%D0%B5%D0%B2%D1%92%D0%B0&oldid=150339","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Бата Јевђа, прогнаник са деспотовом душом."

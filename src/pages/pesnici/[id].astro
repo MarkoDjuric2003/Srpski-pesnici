@@ -44,9 +44,16 @@ const dodajTacku = (id: string | undefined | null, vrsta: VrstaTacke, opis: stri
   if (!t.opis.includes(opis)) t.opis.push(opis);
   tacke.set(id, t);
 };
+/** „у 2 песме“, „у 5 песама“, „у 21 песми“. */
+const mnozinaPesama = (n: number) => (n % 10 === 1 && n % 100 !== 11 ? 'песми' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'песме' : 'песама');
 const zenski = pol.zene.includes(p.id);
 dodajTacku(p.mestoRodjenja?.id, 'rodjenje', `рођ${zenski ? 'ена' : 'ен'} ${godinaTekst(p.rodjen)}`);
 for (const e of pesme) for (const m of e.data.mesta_u_pesmi) dodajTacku(m.id, 'pesma', `„${e.data.naslov}“`);
+// Kad pesnik mesto pominje u više pesama, na maloj mapi stoji samo njihov broj.
+for (const t of tacke.values()) {
+  const naslovi = t.opis.filter((o) => o.startsWith('„'));
+  if (naslovi.length > 1) t.opis = [...t.opis.filter((o) => !o.startsWith('„')), `у ${naslovi.length} ${mnozinaPesama(naslovi.length)}`];
+}
 dodajTacku(p.mestoSmrti?.id, 'smrt', `умр${zenski ? 'ла' : 'о'} ${godinaTekst(p.umro)}`);
 ---
 

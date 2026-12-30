@@ -11,7 +11,7 @@ glavna_vrsta: "romansa"
 sporedne_vrste: ["ljubavna"]
 teme: ["ljubav","rat-i-stradanje"]
 raspolozenja: ["vedro","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["petrovaradin"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%B4_%D0%92%D0%B0%D1%80%D0%B0%D0%B4%D0%B8%D0%BD%D0%BE%D0%BC&oldid=141620","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ране од погледа опеване као бој под Варадином."

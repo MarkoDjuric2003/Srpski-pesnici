@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","umetnost-i-lepota"]
 raspolozenja: ["svecano","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["morava"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%98_%D0%9C%D0%BE%D1%80%D0%B0%D0%B2%D0%BE%2C_%D1%88%D1%82%D0%BE_%D0%B1%D0%B8_%D0%B1%D0%B5%D0%B7_%D0%A1%D1%80%D0%B1%D0%B8%D1%9A%D0%B0&oldid=43769","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Низ питања води до Србије и песме из срца."

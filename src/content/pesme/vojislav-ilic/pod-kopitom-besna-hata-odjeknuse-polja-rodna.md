@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","otadzbina-i-istorija","dom-i-zavicaj"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["deligrad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%2A_%2A_%2A_%28%D0%9F%D0%BE%D0%B4_%D0%BA%D0%BE%D0%BF%D0%B8%D1%82%D0%BE%D0%BC_%D0%B1%D0%B5%D1%81%D0%BD%D0%B0_%D1%85%D0%B0%D1%82%D0%B0_%D0%BE%D0%B4%D1%98%D0%B5%D0%BA%D0%BD%D1%83%D1%88%D0%B5_%D0%BF%D0%BE%D1%99%D0%B0_%D1%80%D0%BE%D0%B4%D0%BD%D0%B0%29&oldid=47932","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ратари устају у одбрану земље."

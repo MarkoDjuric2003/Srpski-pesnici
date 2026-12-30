@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["ljubavna"]
 teme: ["noc-san-i-secanje","ljubav","priroda-i-godisnja-doba"]
 raspolozenja: ["vedro","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["mostar","neretva"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%90%D0%BA%D1%88%D0%B0%D0%BC&oldid=3818","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Вечерња молитва и живот Мостара."

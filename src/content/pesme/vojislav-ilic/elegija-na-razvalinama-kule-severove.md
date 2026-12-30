@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","smrt-i-prolaznost","umetnost-i-lepota"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["turnu-severin","dunav"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%95%D0%BB%D0%B5%D0%B3%D0%B8%D1%98%D0%B0_%D0%BD%D0%B0_%D1%80%D0%B0%D0%B7%D0%B2%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0%D0%BC%D0%B0_%D0%BA%D1%83%D0%BB%D0%B5_%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BE%D0%B2%D0%B5&oldid=47697","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Рушевине римске куле и пролазност."

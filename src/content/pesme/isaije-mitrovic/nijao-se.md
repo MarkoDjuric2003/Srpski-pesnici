@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","umetnost-i-lepota"]
 raspolozenja: ["nezno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["budim"]
 izvor: {"naziv":"Женски свет, 11/1905","url":"https://pretraziva.rs/prikaz/zenski-svet/1905-11-01/7","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Девојка упоређена са пупољком на ружи."

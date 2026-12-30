@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","drustvo-i-vlast"]
 raspolozenja: ["svecano","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BD%D0%BE%D1%81&oldid=127968","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Поносан град под окупацијом."

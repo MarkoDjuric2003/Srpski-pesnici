@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["socijalna"]
 teme: ["drustvo-i-vlast","smisao-zivota-i-sudbina"]
 raspolozenja: ["ironicno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["skadarlija","gruza","kalifornija"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A4%D0%B0%D0%B1%D1%80%D0%B8%D1%87%D0%BA%D0%B8_%D0%B4%D0%B8%D0%BC%D1%9A%D0%B0%D0%BA_%D1%83_%D0%BF%D0%B5%D1%98%D0%B7%D0%B0%D0%B6%D1%83_%D0%B8_%D0%BA%D0%B0%D0%BD%D0%B8%D0%B1%D0%B0%D0%BB%D0%B0%D1%86_%D1%87%D0%B5%D0%BA%D0%B0%D1%98%D1%83%D1%9B%D0%B8_%D0%BD%D0%BE%D0%B2%D0%BE%D1%80%D0%BE%D1%92%D0%B5%D0%BD%D0%BE%D0%B3&oldid=115557","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Фабрика, хлеб и рађање у модерном пејзажу."

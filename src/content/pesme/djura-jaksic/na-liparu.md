@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["smisao-zivota-i-sudbina","drustvo-i-vlast","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["lipar"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%9B%D0%B8%D0%BF%D0%B0%D1%80%D1%83&oldid=145484","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "У разговору са птицама песник открива срце које су „леденом злобом разбијали људи”; поента о прошлим лепим данима и „тешкој рани” је мисао о сопственој судбини."

@@ -11,7 +11,7 @@ glavna_vrsta: "romansa"
 sporedne_vrste: ["ljubavna"]
 teme: ["priroda-i-godisnja-doba","ljubav","mladost-i-veselje"]
 raspolozenja: ["vedro","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["petrovaradin","dunav"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A8%D0%B0%D1%98%D0%BA%D0%B0_%D0%BD%D0%B0_%D0%94%D1%83%D0%BD%D0%B0%D0%B2%D1%83&oldid=115267","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Шајка на Дунаву носи двоје заљубљених."

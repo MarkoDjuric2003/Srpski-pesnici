@@ -11,7 +11,7 @@ glavna_vrsta: "religiozna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","bog-i-vera","rat-i-stradanje"]
 raspolozenja: ["tuzno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["jerusalim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%88%D0%B5%D1%80%D1%83%D1%81%D0%B0%D0%BB%D0%B8%D0%BC&oldid=127918","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Проклет и изабран народ."

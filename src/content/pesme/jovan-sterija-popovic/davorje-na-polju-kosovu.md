@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["misaona"]
 teme: ["otadzbina-i-istorija","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["kosovo-polje","marica","prizren","prilep"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%94%D0%B0%D0%B2%D0%BE%D1%80%D1%98%D0%B5_%D0%BD%D0%B0_%D0%BF%D0%BE%D1%99%D1%83_%D0%9A%D0%BE%D1%81%D0%BE%D0%B2%D1%83&oldid=115094","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Жалост над пролазношћу Душановог царства."

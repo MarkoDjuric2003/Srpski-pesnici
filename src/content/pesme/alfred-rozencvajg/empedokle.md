@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["smisao-zivota-i-sudbina","smrt-i-prolaznost","umetnost-i-lepota"]
 raspolozenja: ["misticno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["etna","agrigento"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%95%D0%BC%D0%BF%D0%B5%D0%B4%D0%BE%D0%BA%D0%BB%D0%B5&oldid=124245","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Емпедокле и бол свих створења."

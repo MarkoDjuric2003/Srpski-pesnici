@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["misaona"]
 teme: ["umetnost-i-lepota","ljubav"]
 raspolozenja: ["tuzno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["gibraltar","novi-sad"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%83%D0%B6%D0%B1%D0%B0%28%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%9F%D0%B0%D1%87%D0%B8%D1%9B%29&oldid=115069","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Песник кида жице јер га вољена не слуша."

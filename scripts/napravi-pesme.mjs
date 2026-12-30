@@ -18,6 +18,7 @@ import { uCirilicu } from './lib/cirilica.mjs';
 const KOREN = new URL('..', import.meta.url).pathname;
 const prepisi = process.argv.includes('--prepisi');
 const folderKlas = join(KOREN, 'scripts/klasifikacija');
+const mestaPoPesmi = JSON.parse(readFileSync(join(KOREN, 'scripts/mesta-po-pesmi.json'), 'utf8'));
 const NAZIV_IZVORA = { 'sr.wikisource.org': 'Викизворник', 'hr.wikisource.org': 'Wikizvor (хрватски Викизворник)', 'bs.wikisource.org': 'Wikizvor (босански Викизворник)' };
 
 /** Latinična slova koja izgledaju kao ćirilična (homoglifi), u rečima koje su inače ćirilične. */
@@ -180,7 +181,7 @@ for (const f of readdirSync(folderKlas).filter((x) => x.endsWith('.json')).sort(
       teme: z.teme,
       raspolozenja: z.raspolozenja,
       ...(z.epoha_pesme ? { epoha_pesme: z.epoha_pesme } : {}),
-      mesta_u_pesmi: z.mesta_u_pesmi ?? [],
+      mesta_u_pesmi: mestaPoPesmi[`${z.pesnik}/${z.id}`] ?? z.mesta_u_pesmi ?? [],
       izvor: {
         naziv: meta.naziv ?? NAZIV_IZVORA[meta.sajt] ?? meta.sajt,
         url: z.bez_teksta ? meta.url : meta.trajna_veza,

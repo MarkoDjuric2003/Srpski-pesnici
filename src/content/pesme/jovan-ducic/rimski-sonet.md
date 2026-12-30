@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["pejzazna"]
 teme: ["smrt-i-prolaznost","priroda-i-godisnja-doba"]
 raspolozenja: ["svecano","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B5%D1%81%D0%BC%D0%B5_%D1%81%D1%83%D0%BD%D1%86%D0%B0%2F%D0%A1%D0%B5%D0%BD%D0%BA%D0%B5_%D0%BF%D0%BE_%D0%B2%D0%BE%D0%B4%D0%B8%2F%D0%A0%D0%B8%D0%BC%D1%81%D0%BA%D0%B8_%D1%81%D0%BE%D0%BD%D0%B5%D1%82&oldid=143460","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Гроб римске госпе и вечност природе."

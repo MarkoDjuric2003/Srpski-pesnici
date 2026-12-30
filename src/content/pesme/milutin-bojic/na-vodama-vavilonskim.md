@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","noc-san-i-secanje"]
 raspolozenja: ["tuzno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vavilon"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%B2%D0%BE%D0%B4%D0%B0%D0%BC%D0%B0_%D0%B2%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%D1%81%D0%BA%D0%B8%D0%BC&oldid=127899","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ноћна жалост Југовића снаха."

@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","rat-i-stradanje","smisao-zivota-i-sudbina"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["drava","dunav","kosovo-polje","sava","timok"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%B1%D0%B8%D0%BB%D0%B8%D1%9B&oldid=115120","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Милош Обилић као узор тихе оданости."

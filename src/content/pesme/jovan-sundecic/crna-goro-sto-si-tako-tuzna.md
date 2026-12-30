@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","noc-san-i-secanje","smrt-i-prolaznost"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["crna-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A6%D1%80%D0%BD%D0%B0_%D0%B3%D0%BE%D1%80%D0%BE%2C_%D1%88%D1%82%D0%BE_%D1%81%D0%B8_%D1%82%D0%B0%D0%BA%D0%BE_%D1%82%D1%83%D0%B6%D0%BD%D0%B0%3F...&oldid=53540","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Гора жали за Марком и старом славом."

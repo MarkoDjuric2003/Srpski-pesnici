@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["socijalna"]
 teme: ["drustvo-i-vlast","rat-i-stradanje"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["volga"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/wiki/%D0%94%D1%80%D1%83%D0%B3%D0%B0%D1%80%D0%B8%D1%86%D0%B8","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Песма у прози посвећена руској револуционарки."

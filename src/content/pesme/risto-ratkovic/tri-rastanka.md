@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","smisao-zivota-i-sudbina"]
 raspolozenja: ["setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bagdad","vavilon","kairo","jerusalim"]
 izvor: {"naziv":"Ристо Ратковић, Сабрана поезија (Ратковићеве вечери поезије)","url":"https://ratkoviceve.bijelopolje.co.me/images/pdf/sabrana_poezija.pdf","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Опроштај од Каира, Јерусалима и Багдада."

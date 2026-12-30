@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje","smrt-i-prolaznost"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: ["gazimestan"]
+mesta_u_pesmi: ["gazimestan","kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D0%93%D0%B0%D0%B7%D0%B8-%D0%9C%D0%B5%D1%81%D1%82%D0%B0%D0%BD%D1%83&oldid=139890","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Од косовских јунака до данашњег нараштаја: поента „Ја ћу дати живот, отаџбино моја, знајући шта дајем и зашто га дајем” је свечана родољубива заклетва."

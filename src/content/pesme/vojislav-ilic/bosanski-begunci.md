@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["rat-i-stradanje","otadzbina-i-istorija","dom-i-zavicaj"]
 raspolozenja: ["tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosna","drina","miljacka"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D0%BE%D1%81%D0%B0%D0%BD%D1%81%D0%BA%D0%B8_%D0%B1%D0%B5%D0%B3%D1%83%D0%BD%D1%86%D0%B8_%28%D1%83%D0%B7_%D1%81%D0%BB%D0%B8%D0%BA%D1%83_%D0%9F%D1%80%D0%B5%D0%B4%D0%B8%D1%9B%D0%B5%D0%B2%D1%83%29&oldid=47802","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Збег из поробљене Босне."

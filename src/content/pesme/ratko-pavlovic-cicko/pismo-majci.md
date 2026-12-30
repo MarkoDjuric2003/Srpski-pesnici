@@ -11,7 +11,7 @@ glavna_vrsta: "socijalna"
 sporedne_vrste: ["porodicna"]
 teme: ["rat-i-stradanje","dom-i-zavicaj","drustvo-i-vlast"]
 raspolozenja: ["buntovno","setno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["burgos","sevilja","teruel"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B8%D1%81%D0%BC%D0%BE_%D0%BC%D0%B0%D1%98%D1%86%D0%B8_%28%D0%8B%D0%B8%D1%9B%D0%BA%D0%BE%29&oldid=142465","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Писмо мајци која мисли да је син погинуо."

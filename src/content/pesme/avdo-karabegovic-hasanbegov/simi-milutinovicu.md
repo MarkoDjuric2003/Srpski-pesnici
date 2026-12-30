@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","umetnost-i-lepota"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosna"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B8%D0%BC%D0%B8_%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B%D1%83&oldid=74870","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Похвала Сими Милутиновићу, сину Босне."

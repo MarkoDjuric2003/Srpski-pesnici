@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["socijalna"]
 teme: ["drustvo-i-vlast","rat-i-stradanje"]
 raspolozenja: ["buntovno","tuzno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bec","mohac"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D1%81%D0%B8%D0%BB%D0%B8_%D1%81%D0%B5...&oldid=20355","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Тиранин као тигар крваво мери свет."

@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["lovcen"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%97%D0%B0_%D1%88%D1%82%D0%BE_%D1%81%D0%BC%D0%BE_%D0%A1%D1%80%D0%B1%D0%B8%3F&oldid=143190","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Зашто смо Срби и шта то тражи од нас."

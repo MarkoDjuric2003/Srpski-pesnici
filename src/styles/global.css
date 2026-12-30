@@ -586,6 +586,12 @@ main h2.ceka {
   color: var(--sepija);
   text-shadow: 0 0 3px #f3e7cc, 0 0 3px #f3e7cc, 0 0 2px #f3e7cc;
 }
+.leaflet-tooltip.mesto-oznaka.skrivena:not(.pokazana) {
+  visibility: hidden;
+}
+.leaflet-tooltip.mesto-oznaka.pokazana {
+  z-index: 10;
+}
 .leaflet-tooltip.mesto-oznaka::before {
   display: none;
 }

@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["otadzbina-i-istorija","smisao-zivota-i-sudbina","drustvo-i-vlast"]
 raspolozenja: ["setno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bec","panonija"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B5%D1%85%D0%BC%D0%B5%D0%B4_%D0%A1%D0%BE%D0%BA%D0%BE%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B&oldid=127904","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Исповест великог везира о животу и пореклу."

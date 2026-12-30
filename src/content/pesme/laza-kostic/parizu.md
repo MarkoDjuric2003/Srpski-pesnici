@@ -11,7 +11,7 @@ glavna_vrsta: "socijalna"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["drustvo-i-vlast","otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["buntovno","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["pariz"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%B0%D1%80%D0%B8%D0%B7%D1%83&oldid=46385","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Прекор раскошном Паризу уочи његовог пада."

@@ -11,7 +11,7 @@ glavna_vrsta: "poema"
 sporedne_vrste: ["rodoljubiva"]
 teme: ["rat-i-stradanje","otadzbina-i-istorija"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bar","krajina-skadarska","sutorman","crmnica","bjelice","boljevici"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%91%D1%98%D0%B5%D0%BB%D0%B8%D1%86%D0%B5&oldid=57835","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Четовање Бјелица у Црмници."

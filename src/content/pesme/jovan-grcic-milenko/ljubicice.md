@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["pejzazna"]
 teme: ["priroda-i-godisnja-doba","ljubav"]
 raspolozenja: ["nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["fruska-gora"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%89%D1%83%D0%B1%D0%B8%D1%87%D0%B8%D1%86%D0%B5&oldid=115174","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Љубичице у Фрушкој гори и драгине груди."

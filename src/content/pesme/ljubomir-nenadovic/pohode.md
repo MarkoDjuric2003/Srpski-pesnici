@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","dom-i-zavicaj"]
 raspolozenja: ["setno","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosna","kosmaj","kosovo-polje"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D1%85%D0%BE%D0%B4%D0%B5&oldid=140307","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Сестра Босна чека брата у походе."

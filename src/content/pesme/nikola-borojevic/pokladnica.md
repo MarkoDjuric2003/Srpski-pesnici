@@ -11,7 +11,7 @@ glavna_vrsta: "satiricna"
 sporedne_vrste: []
 teme: ["drustvo-i-vlast"]
 raspolozenja: ["ironicno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["zemun"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BE%D0%BA%D0%BB%D0%B0%D0%B4%D0%BD%D0%B8%D1%86%D0%B0&oldid=115126","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Отмена госпођа живи преко својих могућности."

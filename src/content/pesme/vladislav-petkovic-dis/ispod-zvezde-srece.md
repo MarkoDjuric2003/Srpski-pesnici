@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bitolj","bregalnica","vardar","gracanica","kosovo-polje","kumanovo","prilep","sofija"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%98%D1%81%D0%BF%D0%BE%D0%B4_%D0%B7%D0%B5%D0%B7%D0%B4%D0%B5_%D1%81%D1%80%D0%B5%D1%9B%D0%B0&oldid=56749","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Завет предака зове у рат и у освету злочина."

@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["pejzazna"]
 teme: ["dom-i-zavicaj","mladost-i-veselje","ljubav"]
 raspolozenja: ["vedro","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%B0_%D1%87%D0%B5%D1%81%D0%BC%D0%B8&oldid=74748","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Стара чесма и сећање на момачки дан."

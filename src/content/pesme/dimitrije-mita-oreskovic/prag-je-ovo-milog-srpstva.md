@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","rat-i-stradanje"]
 raspolozenja: ["svecano","buntovno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bosna","drina"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D1%80%D0%B0%D0%B3_%D1%98%D0%B5_%D0%BE%D0%B2%D0%BE_%D0%BC%D0%B8%D0%BB%D0%BE%D0%B3_%D0%A1%D1%80%D0%BF%D1%81%D1%82%D0%B2%D0%B0&oldid=134545","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Завет да се брани праг Српства."

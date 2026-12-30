@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: ["pejzazna"]
 teme: ["rat-i-stradanje","priroda-i-godisnja-doba","noc-san-i-secanje"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["sumadija"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A8%D1%83%D0%BC%D0%B0%D0%B4%D0%B8%D1%98%D1%81%D0%BA%D0%B0_%D0%BD%D0%BE%D1%9B&oldid=127916","pristupljeno":"2026-12-14"}
 status: "predlog"
 obrazlozenje: "Свечана месечева ноћ над реком и „химна загрљаја” прекинута је на крају: „И крв и нож и плач и ране… Каинов дивљи засја лик”. Пејзаж је оквир, поента је ратно братоубиство."

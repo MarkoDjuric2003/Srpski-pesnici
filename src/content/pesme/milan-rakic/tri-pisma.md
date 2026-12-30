@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: ["misaona"]
 teme: ["ljubav","smisao-zivota-i-sudbina","umetnost-i-lepota"]
 raspolozenja: ["setno","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["vracar","topcider","sava"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A2%D1%80%D0%B8_%D0%BF%D0%B8%D1%81%D0%BC%D0%B0&oldid=38484","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Три писма госпи о животу, књигама и љубави."

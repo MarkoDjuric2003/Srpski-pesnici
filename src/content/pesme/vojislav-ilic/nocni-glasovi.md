@@ -11,7 +11,7 @@ glavna_vrsta: "pejzazna"
 sporedne_vrste: ["misaona"]
 teme: ["noc-san-i-secanje","priroda-i-godisnja-doba"]
 raspolozenja: ["misticno","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["olimp","solun"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9D%D0%BE%D1%9B%D0%BD%D0%B8_%D0%B3%D0%BB%D0%B0%D1%81%D0%BE%D0%B2%D0%B8&oldid=47764","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Солунска ноћ и њени гласови."

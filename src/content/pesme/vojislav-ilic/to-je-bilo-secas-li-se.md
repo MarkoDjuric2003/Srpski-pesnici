@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","smisao-zivota-i-sudbina"]
 raspolozenja: ["ironicno","nezno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["gang","himalaji"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%28%D0%A2%D0%BE_%D1%98%D0%B5_%D0%B1%D0%B8%D0%BB%D0%BE_-_%D1%81%D0%B5%D1%9B%D0%B0%D1%88_%D0%BB%D0%B8_%D1%81%D0%B5%3F%29&oldid=47655","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Шаљива прича о љубави пре постанка људи."

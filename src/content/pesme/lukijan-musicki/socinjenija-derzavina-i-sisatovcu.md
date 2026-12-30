@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["umetnost-i-lepota","drustvo-i-vlast","smisao-zivota-i-sudbina"]
 raspolozenja: ["svecano","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["bec","petrograd","sisatovac","kasel"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%BE%D1%87%D0%B8%D1%9A%D0%B5%D0%BD%D0%B8%D1%98%D0%B0_%D0%94%D0%B5%D1%80%D0%B6%D0%B0%D0%B2%D0%B8%D0%BD%D0%B0_%D0%B8_%D0%A8%D0%B8%D1%88%D0%B0%D1%82%D0%BE%D0%B2%D1%86%D1%83&oldid=115055","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Песник уз Державина заборавља бриге и завист."

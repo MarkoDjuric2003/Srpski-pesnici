@@ -11,7 +11,7 @@ glavna_vrsta: "ljubavna"
 sporedne_vrste: []
 teme: ["ljubav","mladost-i-veselje","umetnost-i-lepota"]
 raspolozenja: ["vedro","ironicno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["himalaji"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A1%D0%B0_%D0%B7%D0%B0%D0%B1%D0%B0%D0%B2%D0%B5&oldid=147143","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Удварање госпођи после забаве."

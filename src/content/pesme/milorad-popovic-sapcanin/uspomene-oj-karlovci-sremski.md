@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: []
 teme: ["dom-i-zavicaj","mladost-i-veselje"]
 raspolozenja: ["setno","vedro"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["dunav","sremski-karlovci","strazilovo"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%A3%D1%81%D0%BF%D0%BE%D0%BC%D0%B5%D0%BD%D0%B5._%D0%9E%D1%98_%D0%9A%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D1%86%D0%B8_%D0%A1%D1%80%D0%B5%D0%BC%D1%81%D0%BA%D0%B8&oldid=128333","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Сећање на ђачке дане у Карловцима."

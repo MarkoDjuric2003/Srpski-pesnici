@@ -11,7 +11,7 @@ glavna_vrsta: "rodoljubiva"
 sporedne_vrste: []
 teme: ["otadzbina-i-istorija","drustvo-i-vlast"]
 raspolozenja: ["svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["moskva","neva","don","petrograd"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9E%D0%B4%D0%B0_%D0%BD%D0%B0_%D0%B4%D0%B0%D0%BD_%D1%80%D0%BE%D1%92%D0%B5%D1%9A%D0%B0_%D0%BD%D0%B0%D1%81%D1%99%D0%B5%D0%B4%D0%BD%D0%B8%D0%BA%D0%B0_%D1%80%D1%83%D1%81%D0%BA%D0%BE%D0%B3%D0%B0_%D0%BF%D1%80%D0%B5%D1%81%D1%82%D0%BE%D0%BB%D0%B0_%D0%A6%D0%B5%D1%81%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%87%D0%B0_%D0%92%D0%B5%D0%BB%D0%B8%D0%BA%D0%BE%D0%B3%D0%B0_%D0%9A%D1%9A%D0%B0%D0%B7%D0%B0_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80%D0%B0_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D1%98%D0%B5%D0%B2%D0%B8%D1%9B%D0%B0&oldid=141035","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Ода поводом рођења руског престолонаследника."

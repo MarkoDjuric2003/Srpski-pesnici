@@ -11,7 +11,7 @@ glavna_vrsta: "misaona"
 sporedne_vrste: ["religiozna"]
 teme: ["smrt-i-prolaznost","rat-i-stradanje","bog-i-vera"]
 raspolozenja: ["tuzno","svecano"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["rim","jerusalim"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9F%D0%BB%D0%B0%D1%87_%D0%9C%D0%B0%D1%82%D0%B5%D1%80%D0%B5_%D0%A7%D0%BE%D0%B2%D0%B5%D0%BA%D0%BE%D0%B2%D0%B5&oldid=45529","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Мајка човекова плаче над гробом."

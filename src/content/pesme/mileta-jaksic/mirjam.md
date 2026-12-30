@@ -11,7 +11,7 @@ glavna_vrsta: "religiozna"
 sporedne_vrste: ["misaona"]
 teme: ["bog-i-vera","noc-san-i-secanje"]
 raspolozenja: ["nezno","misticno"]
-mesta_u_pesmi: []
+mesta_u_pesmi: ["nazaret"]
 izvor: {"naziv":"Викизворник","url":"https://sr.wikisource.org/w/index.php?title=%D0%9C%D0%B8%D1%80%D1%98%D0%B0%D0%BC&oldid=62632","pristupljeno":"2026-12-29"}
 status: "predlog"
 obrazlozenje: "Мирјам и мали Исус крај кладенца."
