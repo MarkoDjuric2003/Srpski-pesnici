@@ -54,7 +54,7 @@ export interface KPesnik {
   ms: string | null;
   mrN: boolean;
   msN: boolean;
-  /** Vera (znak smrti na mapi), samo kad ima izvor. */
+  /** Vera (znak smrti na mapi), ako je upisana. */
   v?: string;
   /** Pravac (npr. „парнасизам“), ako postoji. */
   pr?: string;

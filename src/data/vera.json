@@ -1,9 +1,39 @@
 {
+ "aleksa-santic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0_%D0%A8%D0%B0%D0%BD%D1%82%D0%B8%D1%9B"
+ },
+ "aleksandar-v-popovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D0%B0%D1%80_%D0%92._%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "alfred-rozencvajg": {
   "vera": "jevrejska",
   "dokaz": "sporan",
   "osnov": "извори пишу само о јеврејском пореклу, о вери не",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D0%BB%D1%84%D1%80%D0%B5%D0%B4_%D0%A0%D0%BE%D0%B7%D0%B5%D0%BD%D1%86%D0%B2%D0%B0%D1%98%D0%B3"
+ },
+ "andjelija-l-lazarevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%90%D0%BD%D1%92%D0%B5%D0%BB%D0%B8%D1%98%D0%B0_%D0%9B._%D0%9B%D0%B0%D0%B7%D0%B0%D1%80%D0%B5%D0%B2%D0%B8%D1%9B"
+ },
+ "andra-gavrilovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%90%D0%BD%D0%B4%D1%80%D0%B0_%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "anica-savic-rebac": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%90%D0%BD%D0%B8%D1%86%D0%B0_%D0%A1%D0%B0%D0%B2%D0%B8%D1%9B_%D0%A0%D0%B5%D0%B1%D0%B0%D1%86"
  },
  "avdo-karabegovic-halidbegov": {
   "vera": "muslimanska",
@@ -23,17 +53,89 @@
   "osnov": "сахрањен на Успенском гробљу у Новом Саду",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%91%D0%BB%D0%B0%D0%B3%D0%BE%D1%98%D0%B5_%D0%91%D1%80%D0%B0%D0%BD%D1%87%D0%B8%D1%9B"
  },
+ "bogdan-milanovic-krajisnik": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%91%D0%BE%D0%B3%D0%B4%D0%B0%D0%BD_%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%9A%D1%80%D0%B0%D1%98%D0%B8%D1%88%D0%BD%D0%B8%D0%BA"
+ },
+ "borisav-stankovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%91%D0%BE%D1%80%D0%B8%D1%81%D0%B0%D0%B2_%D0%A1%D1%82%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "bosko-st-petrovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%91%D0%BE%D1%88%D0%BA%D0%BE_%D0%A1%D1%82._%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "branislav-nusic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://nusicfondacija.rs/nusic-kao-pesnik/"
+ },
  "branko-radicevic": {
   "vera": "pravoslavna",
   "dokaz": "izricit",
   "osnov": "опојан у грчкој (православној) цркви у Бечу",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE_%D0%A0%D0%B0%D0%B4%D0%B8%D1%87%D0%B5%D0%B2%D0%B8%D1%9B"
  },
+ "branko-ve-poljanski": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%91%D1%80%D0%B0%D0%BD%D0%BA%D0%BE_%D0%92%D0%B5_%D0%9F%D0%BE%D1%99%D0%B0%D0%BD%D1%81%D0%BA%D0%B8"
+ },
+ "damjan-pavlovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D0%B0%D0%BC%D1%98%D0%B0%D0%BD_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "danica-markovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%B0%D0%BD%D0%B8%D1%86%D0%B0_%D0%9C%D0%B0%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "dimitrije-gligoric-sokoljanin": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5_%D0%93%D0%BB%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D1%9B_%D0%A1%D0%BE%D0%BA%D0%BE%D1%99%D0%B0%D0%BD%D0%B8%D0%BD"
+ },
+ "dimitrije-mita-oreskovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D1%82%D0%B0_%D0%9E%D1%80%D0%B5%D1%88%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "dimitrije-mitrinovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D1%82%D1%80%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "dionisije-mikovic": {
   "vera": "pravoslavna",
   "dokaz": "izricit",
   "osnov": "игуман, православни свештеник",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D0%B8%D0%BE%D0%BD%D0%B8%D1%81%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "djordje-glumac": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%82%D0%BE%D1%80%D1%92%D0%B5_%D0%93%D0%BB%D1%83%D0%BC%D0%B0%D1%86"
+ },
+ "djordje-maletic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://zuov.gov.rs/wp-content/uploads/2019/08/Pjesnik-i-Pjesma.pdf"
  },
  "djordje-rajkovic": {
   "vera": "pravoslavna",
@@ -47,6 +149,12 @@
   "osnov": "син православног свештеника",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%82%D1%83%D1%80%D0%B0_%D0%88%D0%B0%D0%BA%D1%88%D0%B8%D1%9B"
  },
+ "djura-jankovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%82%D1%83%D1%80%D0%B0_%D0%88%D0%B0%D0%BD%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "dositej-obradovic": {
   "vera": "pravoslavna",
   "dokaz": "izricit",
@@ -58,6 +166,36 @@
   "dokaz": "izricit",
   "osnov": "Википодаци: православље",
   "izvor": "https://www.wikidata.org/wiki/Q19629438"
+ },
+ "dragomir-brzak": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D1%80%D0%B0%D0%B3%D0%BE%D0%BC%D0%B8%D1%80_%D0%91%D1%80%D0%B7%D0%B0%D0%BA"
+ },
+ "dragutin-ilic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D1%80%D0%B0%D0%B3%D1%83%D1%82%D0%B8%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B"
+ },
+ "dusan-jerkovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://pretraziva.rs/prikaz/vecnost/1926-04-01/1"
+ },
+ "dusan-srezojevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%A1%D1%80%D0%B5%D0%B7%D0%BE%D1%98%D0%B5%D0%B2%D0%B8%D1%9B"
+ },
+ "dusan-vasiljev": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%94%D1%83%D1%88%D0%B0%D0%BD_%D0%92%D0%B0%D1%81%D0%B8%D1%99%D0%B5%D0%B2"
  },
  "eustahija-arsic": {
   "vera": "pravoslavna",
@@ -83,17 +221,59 @@
   "osnov": "из православне породице; Википодаци: Српска православна црква",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%93%D0%B0%D0%B2%D1%80%D0%B8%D0%BB%D0%BE_%D0%9F%D1%80%D0%B8%D0%BD%D1%86%D0%B8%D0%BF"
  },
+ "gligorije-trlajic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%93%D0%BB%D0%B8%D0%B3%D0%BE%D1%80%D0%B8%D1%98%D0%B5_%D0%A2%D1%80%D0%BB%D0%B0%D1%98%D0%B8%D1%9B"
+ },
+ "isaije-mitrovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%98%D1%81%D0%B0%D0%B8%D1%98%D0%B5_%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "isidor-ciric": {
   "vera": "pravoslavna",
   "dokaz": "izricit",
   "osnov": "опело служио патријарх",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%98%D1%81%D0%B8%D0%B4%D0%BE%D1%80_%D0%8B%D0%B8%D1%80%D0%B8%D1%9B"
  },
+ "jakov-santic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%88%D0%B0%D0%BA%D0%BE%D0%B2_%D0%A8%D0%B0%D0%BD%D1%82%D0%B8%D1%9B"
+ },
  "janko-tufegdzic": {
   "vera": "pravoslavna",
   "dokaz": "posredan",
   "osnov": "син свештеника",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D0%BD%D0%BA%D0%BE_%D0%A2%D1%83%D1%84%D0%B5%D0%B3%D1%9F%D0%B8%D1%9B"
+ },
+ "jasa-tomic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%B0%D1%88%D0%B0_%D0%A2%D0%BE%D0%BC%D0%B8%D1%9B"
+ },
+ "jeftan-santic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://pretraziva.rs/prikaz/brankovo-kolo/1896-07-11/16"
+ },
+ "jelena-dimitrijevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%B5%D0%BB%D0%B5%D0%BD%D0%B0_%D0%88._%D0%94%D0%B8%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D1%98%D0%B5%D0%B2%D0%B8%D1%9B"
+ },
+ "jovan-djordjevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%82%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B"
  },
  "jovan-dosenovic": {
   "vera": "pravoslavna",
@@ -131,6 +311,12 @@
   "osnov": "сестрић владике; сахрањен у порти храма",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A5%D0%B0%D1%9F%D0%B8%D1%9B"
  },
+ "jovan-ilic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%98%D0%BB%D0%B8%D1%9B"
+ },
  "jovan-jovanovic-zmaj": {
   "vera": "pravoslavna",
   "dokaz": "posredan",
@@ -149,6 +335,12 @@
   "osnov": "православни монах, архимандрит",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%90%D1%80%D1%85%D0%B8%D0%BC%D0%B0%D0%BD%D0%B4%D1%80%D0%B8%D1%82_%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%28%D0%A0%D0%B0%D1%98%D0%B8%D1%9B%29"
  },
+ "jovan-sterija-popovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A1%D1%82%D0%B5%D1%80%D0%B8%D1%98%D0%B0_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "jovan-subotic": {
   "vera": "pravoslavna",
   "dokaz": "posredan",
@@ -161,11 +353,41 @@
   "osnov": "свештеник Српске православне цркве",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%A1%D1%83%D0%BD%D0%B4%D0%B5%D1%87%D0%B8%D1%9B"
  },
+ "jovan-v-magovcevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%88%D0%BE%D0%B2%D0%B0%D0%BD_%D0%92._%D0%9C%D0%B0%D0%B3%D0%BE%D0%B2%D1%87%D0%B5%D0%B2%D0%B8%D1%9B"
+ },
+ "julka-stratimirovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%88%D1%83%D0%BB%D0%BA%D0%B0_%D0%A1%D1%82%D1%80%D0%B0%D1%82%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "kosta-abrasevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/Kosta_Abra%C5%A1evi%C4%87"
+ },
+ "kosta-popovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9A%D0%BE%D1%81%D1%82%D0%B0_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "laza-kostic": {
   "vera": "pravoslavna",
   "dokaz": "posredan",
   "osnov": "сахрањен на Великом православном гробљу",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%9B%D0%B0%D0%B7%D0%B0_%D0%9A%D0%BE%D1%81%D1%82%D0%B8%D1%9B"
+ },
+ "ljubomir-n-mirkovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9D._%D0%9C%D0%B8%D1%80%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
  },
  "ljubomir-nenadovic": {
   "vera": "pravoslavna",
@@ -173,11 +395,23 @@
   "osnov": "син проте Матије Ненадовића",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%89%D1%83%D0%B1%D0%BE%D0%BC%D0%B8%D1%80_%D0%9D%D0%B5%D0%BD%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B"
  },
+ "luka-milovanov-georgijevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9B%D1%83%D0%BA%D0%B0_%D0%9C%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2_%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D1%98%D0%B5%D0%B2%D0%B8%D1%9B"
+ },
  "lukijan-musicki": {
   "vera": "pravoslavna",
   "dokaz": "izricit",
   "osnov": "православни владика",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%95%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF_%D0%B3%D0%BE%D1%80%D1%9A%D0%BE%D0%BA%D0%B0%D1%80%D0%BB%D0%BE%D0%B2%D0%B0%D1%87%D0%BA%D0%B8_%D0%9B%D1%83%D0%BA%D0%B8%D1%98%D0%B0%D0%BD_%28%D0%9C%D1%83%D1%88%D0%B8%D1%86%D0%BA%D0%B8%29"
+ },
+ "manojlo-djordjevic-prizrenac": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://www.rasen.rs/manojlo-dj-prizrenac-suzanj-u-tudjini/"
  },
  "matija-ban": {
   "vera": "katolicka",
@@ -197,11 +431,29 @@
   "osnov": "син пароха српске цркве",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB%D0%BE_%D0%92%D0%B8%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
  },
+ "mihajlo-milanovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D1%85%D0%B0%D1%98%D0%BB%D0%BE_%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "milan-djordjevic": {
   "vera": "pravoslavna",
   "dokaz": "posredan",
   "osnov": "посланик народно-црквеног сабора",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%82%D0%BE%D1%80%D1%92%D0%B5%D0%B2%D0%B8%D1%9B_%28%D0%BD%D0%BE%D0%B2%D0%B8%D0%BD%D0%B0%D1%80%29"
+ },
+ "milan-kujundzic-aberdar": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%9A%D1%83%D1%98%D1%83%D0%BD%D1%9F%D0%B8%D1%9B_%D0%90%D0%B1%D0%B5%D1%80%D0%B4%D0%B0%D1%80"
+ },
+ "milan-rakic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%B0%D0%BD_%D0%A0%D0%B0%D0%BA%D0%B8%D1%9B"
  },
  "mileta-jaksic": {
   "vera": "pravoslavna",
@@ -221,11 +473,47 @@
   "osnov": "римокатоличке вере",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE_%D0%88%D0%BE%D0%B2%D0%BE%D0%B2%D0%B8%D1%9B_%28%D0%BF%D1%98%D0%B5%D1%81%D0%BD%D0%B8%D0%BA%29"
  },
+ "milorad-mitrovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_(%D0%BF%D0%B5%D1%81%D0%BD%D0%B8%D0%BA)"
+ },
+ "milorad-petrovic-seljancica": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A1%D0%B5%D1%99%D0%B0%D0%BD%D1%87%D0%B8%D1%86%D0%B0"
+ },
  "milorad-popovic-sapcanin": {
   "vera": "pravoslavna",
   "dokaz": "posredan",
   "osnov": "завршио Богословију",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A8%D0%B0%D0%BF%D1%87%D0%B0%D0%BD%D0%B8%D0%BD"
+ },
+ "milorad-simic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D0%BB%D0%BE%D1%80%D0%B0%D0%B4_%D0%A8%D0%B8%D0%BC%D0%B8%D1%9B"
+ },
+ "milos-perovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D0%BB%D0%BE%D1%88_%D0%9F%D0%B5%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "milos-vidakovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D0%BB%D0%BE%D1%88_%D0%92%D0%B8%D0%B4%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "milosav-jelic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D1%81%D0%B0%D0%B2_%D0%88%D0%B5%D0%BB%D0%B8%D1%9B"
  },
  "milovan-vidakovic": {
   "vera": "pravoslavna",
@@ -233,11 +521,53 @@
   "osnov": "сахрањен на српском гробљу у Пешти",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D0%BE%D0%B2%D0%B0%D0%BD_%D0%92%D0%B8%D0%B4%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
  },
+ "milutin-bojic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D0%BB%D1%83%D1%82%D0%B8%D0%BD_%D0%91%D0%BE%D1%98%D0%B8%D1%9B"
+ },
+ "milutin-ilic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://zuov.gov.rs/wp-content/uploads/2019/08/Pjesnik-i-Pjesma.pdf"
+ },
+ "mirko-korolija": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D1%80%D0%BA%D0%BE_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B8%D1%98%D0%B0"
+ },
+ "mita-popovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D0%B0_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "mita-zivkovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9C%D0%B8%D1%82%D0%B0_%D0%96%D0%B8%D0%B2%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "momcilo-nastasijevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9C%D0%BE%D0%BC%D1%87%D0%B8%D0%BB%D0%BE_%D0%9D%D0%B0%D1%81%D1%82%D0%B0%D1%81%D0%B8%D1%98%D0%B5%D0%B2%D0%B8%D1%9B"
+ },
  "nikanor-grujic": {
   "vera": "pravoslavna",
   "dokaz": "izricit",
   "osnov": "православни епископ",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%95%D0%BF%D0%B8%D1%81%D0%BA%D0%BE%D0%BF_%D0%BF%D0%B0%D0%BA%D1%80%D0%B0%D1%87%D0%BA%D0%B8_%D0%9D%D0%B8%D0%BA%D0%B0%D0%BD%D0%BE%D1%80"
+ },
+ "nikola-borojevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_%D0%91%D0%BE%D1%80%D0%BE%D1%98%D0%B5%D0%B2%D0%B8%D1%9B"
  },
  "nikola-i-petrovic-njegos": {
   "vera": "pravoslavna",
@@ -262,6 +592,12 @@
   "dokaz": "izricit",
   "osnov": "Србин муслиман",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%9E%D1%81%D0%BC%D0%B0%D0%BD_%D0%82%D0%B8%D0%BA%D0%B8%D1%9B"
+ },
+ "pavle-popovic-cupic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%9F%D0%B0%D0%B2%D0%BB%D0%B5_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A7%D1%83%D0%BF%D0%B8%D1%9B"
  },
  "pavle-solaric": {
   "vera": "pravoslavna",
@@ -288,17 +624,83 @@
   "izvor": "https://sr.wikipedia.org/wiki/%D0%9F%D0%B5%D1%82%D0%B0%D1%80_%D0%9F%D1%80%D0%B5%D1%80%D0%B0%D0%B4%D0%BE%D0%B2%D0%B8%D1%9B",
   "izvor2": "https://en.wikipedia.org/wiki/Petar_Preradovi%C4%87"
  },
+ "proka-jovkic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%9F%D1%80%D0%BE%D0%BA%D0%B0_%D0%88%D0%BE%D0%B2%D0%BA%D0%B8%D1%9B"
+ },
+ "rade-drainac": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D0%B4%D0%B5_%D0%94%D1%80%D0%B0%D0%B8%D0%BD%D0%B0%D1%86"
+ },
+ "radoje-domanovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A0%D0%B0%D0%B4%D0%BE%D1%98%D0%B5_%D0%94%D0%BE%D0%BC%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "radoje-roganovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A0%D0%B0%D0%B4%D0%BE%D1%98%D0%B5_%D0%A0%D0%BE%D0%B3%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "ranko-mladenovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A0%D0%B0%D0%BD%D0%BA%D0%BE_%D0%9C%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "rastko-petrovic": {
   "vera": "pravoslavna",
   "dokaz": "izricit",
   "osnov": "крштен у храму Светог Марка у Београду",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B0%D1%81%D1%82%D0%BA%D0%BE_%D0%9F%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
  },
+ "ratko-pavlovic-cicko": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A0%D0%B0%D1%82%D0%BA%D0%BE_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B_%D0%8B%D0%B8%D1%9B%D0%BA%D0%BE"
+ },
+ "risto-j-odavic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A0%D0%B8%D1%81%D1%82%D0%BE_%D0%88._%D0%9E%D0%B4%D0%B0%D0%B2%D0%B8%D1%9B"
+ },
+ "risto-ratkovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A0%D0%B8%D1%81%D1%82%D0%BE_%D0%A0%D0%B0%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "sava-d-mijalkovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B0%D0%B2%D0%B0_%D0%94._%D0%9C%D0%B8%D1%98%D0%B0%D0%BB%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "sava-mrkalj": {
   "vera": "pravoslavna",
   "dokaz": "izricit",
   "osnov": "православни монах, касније напустио манастир",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B0%D0%B2%D0%B0_%D0%9C%D1%80%D0%BA%D0%B0%D1%99"
+ },
+ "savo-st-raceta": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B0%D0%B2%D0%BE_%D0%A1%D1%82._%D0%A0%D0%B0%D1%87%D0%B5%D1%82%D0%B0"
+ },
+ "sergije-popic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B5%D1%80%D0%B3%D0%B8%D1%98%D0%B5_%D0%9F%D0%BE%D0%BF%D0%B8%D1%9B"
  },
  "sibe-milicic": {
   "vera": null,
@@ -319,6 +721,12 @@
   "osnov": "гроб уз цркву Св. Николе у Улцињу",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B8%D0%BC%D0%BE_%D0%9F%D0%BE%D0%BF%D0%BE%D0%B2%D0%B8%D1%9B"
  },
+ "spiridon-jovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%BF%D0%B8%D1%80%D0%B8%D0%B4%D0%BE%D0%BD_%D0%88%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "stanislav-vinaver": {
   "vera": null,
   "dokaz": "sporan",
@@ -338,17 +746,59 @@
   "osnov": "из православне свештеничке породице",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%91%D0%B5%D1%88%D0%B5%D0%B2%D0%B8%D1%9B"
  },
+ "stevan-m-lukovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%9B%D1%83%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "stevan-vladislav-kacanski": {
   "vera": "pravoslavna",
   "dokaz": "posredan",
   "osnov": "синовац православног владике",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D1%82%D0%B5%D0%B2%D0%B0%D0%BD_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9A%D0%B0%D1%9B%D0%B0%D0%BD%D1%81%D0%BA%D0%B8"
  },
+ "svetislav-stefanovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://scindeks-clanci.ceon.rs/data/pdf/0352-7840/2015/0352-78401501018S.pdf"
+ },
+ "svetozar-corovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%8B%D0%BE%D1%80%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "svetozar-manojlovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%9C%D0%B0%D0%BD%D0%BE%D1%98%D0%BB%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
  "svetozar-miletic": {
   "vera": "pravoslavna",
   "dokaz": "izricit",
   "osnov": "наведен као православни хришћанин",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%A1%D0%B2%D0%B5%D1%82%D0%BE%D0%B7%D0%B0%D1%80_%D0%9C%D0%B8%D0%BB%D0%B5%D1%82%D0%B8%D1%9B"
+ },
+ "svetozar-vujic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://www.rastko.rs/knjizevnost/umetnicka/poezija/antologija_sp/asp_02.html"
+ },
+ "uros-trojanovic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%A3%D1%80%D0%BE%D1%88_%D0%A2%D1%80%D0%BE%D1%98%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "vasa-krstic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%92%D0%B0%D1%81%D0%B0_%D0%9A%D1%80%D1%81%D1%82%D0%B8%D1%9B"
  },
  "vasilije-subotic": {
   "vera": "pravoslavna",
@@ -361,6 +811,12 @@
   "dokaz": "izricit",
   "osnov": "православни свештеник",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B0%D1%81%D0%B0_%D0%96%D0%B8%D0%B2%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B"
+ },
+ "velimir-rajic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%B5%D0%BB%D0%B8%D0%BC%D0%B8%D1%80_%D0%A0%D0%B0%D1%98%D0%B8%D1%9B"
  },
  "vid-vuletic-vukasovic": {
   "vera": "katolicka",
@@ -386,6 +842,24 @@
   "osnov": "венчан у Марковој цркви у Београду",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%9F%D0%B5%D1%82%D0%BA%D0%BE%D0%B2%D0%B8%D1%9B_%D0%94%D0%B8%D1%81"
  },
+ "vladislav-stojadinovic-cikos": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%A1%D1%82%D0%BE%D1%98%D0%B0%D0%B4%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%9B_%D0%A7%D0%B8%D0%BA%D0%BE%D1%88"
+ },
+ "vlado-vlaisavljevic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://pretraziva.rs/prikaz/pravda/1934-04-07/6"
+ },
+ "vojislav-ilic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%98%D0%BB%D0%B8%D1%9B"
+ },
  "vojislav-ilic-mladji": {
   "vera": "pravoslavna",
   "dokaz": "posredan",
@@ -397,6 +871,12 @@
   "dokaz": "izricit",
   "osnov": "наведена православна вероисповест",
   "izvor": "https://sr.wikipedia.org/wiki/%D0%92%D0%BE%D1%98%D0%B8%D1%81%D0%BB%D0%B0%D0%B2_%D0%A0%D0%B0%D1%88%D0%B8%D1%9B"
+ },
+ "vukasin-radisic": {
+  "vera": "pravoslavna",
+  "dokaz": "pretpostavka",
+  "osnov": "извор не наводи веру; крст по одлуци аутора сајта (30. 12. 2026), чека проверу",
+  "izvor": "https://sr.wikisource.org/wiki/%D0%90%D1%83%D1%82%D0%BE%D1%80:%D0%92%D1%83%D0%BA%D0%B0%D1%88%D0%B8%D0%BD_%D0%A0%D0%B0%D0%B4%D0%B8%D1%88%D0%B8%D1%9B"
  },
  "zaharije-orfelin": {
   "vera": "pravoslavna",

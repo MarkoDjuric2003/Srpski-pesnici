@@ -115,7 +115,7 @@ function nacrtajGradove(mapa: L.Map) {
   new MutationObserver(() => requestAnimationFrame(uskladi)).observe(mapa.getPane('markerPane')!, { childList: true });
 }
 
-/** Vera pesnika, samo kad je potvrđena izvorom (src/data/vera.json). */
+/** Vera pesnika, iz src/data/vera.json. */
 export type Vera = 'pravoslavna' | 'katolicka' | 'muslimanska' | 'jevrejska';
 
 /** Znaci perom: rođenje (kolevka), smrt bez poznate vere (nadgrobni kamen), mesto iz pesme (pero). */
@@ -132,7 +132,7 @@ const ZNAK_SMRTI: Record<Vera, string> = {
   jevrejska: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 1.6 L15.4 12.5 L2.7 12.4 Z M9.1 16.5 L2.6 5.6 L15.4 5.5 Z"/></svg>',
 };
 
-/** Znak za jednog pesnika: smrt pokazuje veru; bez pouzdanog podatka ostaje nadgrobni kamen. */
+/** Znak za jednog pesnika: smrt pokazuje veru; bez vere ostaje nadgrobni kamen. */
 export function znakPesnika(vrsta: keyof typeof ZNAK, vera?: string | null): string {
   return (vrsta === 'smrt' && ZNAK_SMRTI[vera as Vera]) || ZNAK[vrsta];
 }
