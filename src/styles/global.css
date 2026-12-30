@@ -579,10 +579,10 @@ main h2.ceka {
   stroke-width: 8;
   opacity: 0.85;
 }
-/* Rođenje i smrt: svetla hartija sa obodom, da se razlikuju od mrlja iz pesama. */
+/* Rođenje i smrt: isti akvarel u boji epohe kao mesta iz pesama, ali sa crvenim obodom. */
 .mesto-ikona .pesnik-tacka.glavno {
-  background: radial-gradient(ellipse at 44% 42%, #fdf7e8 0 45%, color-mix(in srgb, var(--boja-epohe) 35%, #fdf7e8) 100%);
-  box-shadow: 0 0 0 2px var(--bordo-tamna), 0 1px 5px rgb(59 42 30 / 40%);
+  background: radial-gradient(ellipse at 44% 42%, color-mix(in srgb, var(--boja-epohe) 80%, #f3e7cc) 0 30%, color-mix(in srgb, var(--boja-epohe) 62%, #f3e7cc) 100%);
+  box-shadow: 0 0 0 2px var(--bordo-tamna), 0 1px 4px rgb(59 42 30 / 35%);
 }
 .pesnik-tacka.zbir b {
   font-size: 17px;

@@ -115,10 +115,10 @@ function nacrtajGradove(mapa: L.Map) {
   new MutationObserver(() => requestAnimationFrame(uskladi)).observe(mapa.getPane('markerPane')!, { childList: true });
 }
 
-/** Znaci perom: rođenje (izdanak), smrt (krst), mesto iz pesme (pero). */
+/** Znaci perom: rođenje (kolevka), smrt (nadgrobni kamen), mesto iz pesme (pero). */
 export const ZNAK = {
-  rodjenje: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 16 V8 M9 10 C5 9 4 5 5 3 C8 4 9 7 9 10 M9 8 C12 7 14 4 15 2 C15 6 12 8 9 8"/></svg>',
-  smrt: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M9 2 V16 M5 6 H13"/></svg>',
+  rodjenje: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M2.8 7.9 C3.2 9.8 3.8 11.6 4.4 13 C7.6 13.3 10.8 13.2 13.8 12.8 C14.5 11.2 15 9.4 15.3 7.6 C11.2 8 7 8.1 2.8 7.9 C2.9 3.4 7.6 2.4 8.6 7.9 M1.8 14.2 C5.6 17.2 12.4 17.1 16.3 13.9"/></svg>',
+  smrt: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4.6 14.6 L4.5 7.4 C4.6 1 13.5 0.9 13.5 7.3 L13.6 14.6 M1.8 14.9 C6 14.4 12 15.2 16.4 14.7 M7 7.4 L11.1 7.3 M7 10.4 L11.1 10.3"/></svg>',
   pesma: '<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 16 L14 3 C16 6 12 12 6 13 Z M3 16 L9 9"/></svg>',
 };
 
