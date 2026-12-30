@@ -1,0 +1,604 @@
+/* Igre na strani /kviz/ (sadržaj igara pravi se u pregledaču, pa stilovi nisu vezani za komponentu). */
+.igre {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.igre li {
+  display: grid;
+}
+.igra-kartica {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr);
+  grid-template-rows: 1fr auto auto 1fr;
+  column-gap: 0.9rem;
+  padding: 1rem 1.1rem;
+  text-decoration: none;
+}
+.igra-kartica:hover {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 16%, var(--kartica));
+}
+.igra-kartica .igra-kartica__slika {
+  grid-row: 1 / -1;
+  align-self: center;
+  width: 100%;
+  height: auto;
+}
+.igra__ime {
+  grid-row: 2;
+  grid-column: 2;
+  font-size: 1.4rem;
+  font-weight: 500;
+  line-height: 1.15;
+}
+.igra__opis {
+  grid-row: 3;
+  grid-column: 2;
+  color: var(--priguseno);
+  line-height: 1.35;
+}
+.kviz {
+  position: relative;
+  z-index: 1;
+}
+.igra {
+  max-width: 46rem;
+}
+.igra__slika {
+  display: none;
+}
+@media (min-width: 1100px) {
+  .igra {
+    max-width: none;
+    padding-right: calc(100% - 46rem);
+  }
+  .igra__slika {
+    display: block;
+    position: absolute;
+    top: 3rem;
+    right: 0;
+    width: min(18rem, calc(100% - 49rem));
+  }
+  .igra__slika svg {
+    width: 100%;
+    height: auto;
+  }
+}
+.igra__glava {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem 1.2rem;
+  margin-bottom: 1.4rem;
+}
+.igra__glava h2 {
+  margin: 0;
+  outline: none;
+}
+
+.kv-pitanje {
+  margin: 0.9rem 0 0.8rem;
+  font-size: clamp(1.35rem, 1.2rem + 0.7vw, 1.7rem);
+  outline: none;
+}
+.kv-tiho,
+.kv-uputstvo {
+  margin: 0.6rem 0;
+  color: var(--priguseno);
+}
+.kv-tiho:empty {
+  display: none;
+}
+.kv-siroko {
+  width: 100%;
+  min-height: 52px;
+  margin-top: 0.8rem;
+  font-size: 1.15rem;
+}
+.kv-dugmad,
+.kv-teme {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+.kv-tok {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin: 0;
+  color: var(--priguseno);
+}
+.kv-tok strong {
+  color: var(--mastilo);
+}
+.kv-traka {
+  height: 8px;
+  margin: 0.5rem 0 1rem;
+  border-radius: 6px 3px 7px 4px;
+  background: var(--povrsina-2);
+  overflow: hidden;
+}
+.kv-traka span {
+  display: block;
+  height: 100%;
+  background: var(--akvarel-oker);
+  transition: width 0.2s linear;
+}
+.kv-stih {
+  margin: 0.4rem 0 1rem;
+  padding: 0.8rem 1.1rem;
+  background: var(--pozadina-okvir);
+  font: italic 400 var(--vel-pesma) / 1.5 var(--font-tekst);
+}
+.kv-kurziv {
+  font-style: italic;
+}
+.kv-poruka {
+  margin: 0.9rem 0 0;
+  padding: 0.7rem 1rem;
+  border-radius: var(--r-srednje);
+  background: #edf1e3;
+}
+.kv-poruka--ne {
+  background: var(--bordo-svetla);
+}
+
+/* Izbor pitanja */
+.kv-izbor {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.kv-izbor label {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.75rem;
+  min-height: 52px;
+  font-size: 1.1rem;
+}
+.kv-izbor input {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--sepija);
+}
+.kviz select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 0 0.6rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--pozadina-okvir-malo);
+}
+
+/* Odgovori */
+.kv-odgovori {
+  display: grid;
+  gap: 0.6rem;
+}
+.kv-odgovori--dva {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.kv-odgovori button,
+.kv-spojnice button,
+.kv-slozi li,
+.kv-pesme button {
+  border: 0;
+  background: var(--pozadina-okvir);
+  color: var(--mastilo);
+  text-align: left;
+  cursor: pointer;
+}
+.kv-odgovori button {
+  min-height: 56px;
+  padding: 0.5rem 1.1rem;
+  font-size: 1.12rem;
+  line-height: 1.25;
+}
+.kv-odgovori--dva button {
+  min-height: 76px;
+  text-align: center;
+}
+.kv-odgovori button:hover:not([disabled]),
+.kv-spojnice button:hover:not([disabled]),
+.kv-pesme button:hover {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 18%, var(--kartica));
+}
+.kviz button[disabled] {
+  cursor: default;
+}
+.kviz .kv-tacno,
+.kviz .kv-tacno:hover {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #dfe8cd;
+}
+.kviz .kv-netacno,
+.kviz .kv-netacno:hover {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--bordo-svetla);
+}
+.kv-imena {
+  font-size: 1.3rem;
+}
+.kv-imena span {
+  color: var(--priguseno);
+}
+.kv-spisak {
+  margin: 0.8rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.kv-spisak li {
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--linija);
+}
+
+/* Nivo i slični prekidači */
+.kv-nivo {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 0.4rem;
+  margin-bottom: 0.9rem;
+}
+.kv-nivo button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0 0.8rem;
+  border: 0;
+  border-radius: 6px;
+  background: none;
+  color: var(--priguseno);
+  cursor: pointer;
+}
+.kv-nivo button[aria-pressed='true'] {
+  background: var(--pozadina-podvuceno);
+  color: var(--mastilo);
+  font-weight: 600;
+}
+
+/* Polje za upis */
+.kv-polje {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin: 1rem 0 0.6rem;
+}
+.kv-polje label:not(.sr-only) {
+  width: 100%;
+}
+.kv-polje input {
+  flex: 1 1 11rem;
+  min-width: 0;
+  min-height: 48px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: 6px;
+  background: var(--slika-okvir-malo) 0 0 / 100% 100% no-repeat, var(--kartica);
+  font-size: 1.1rem;
+}
+.kv-polje input:focus-visible {
+  outline: 2px solid var(--sepija);
+  outline-offset: 2px;
+}
+.kv-polje .dugme {
+  min-height: 48px;
+}
+.kv-polje ul {
+  position: absolute;
+  z-index: 5;
+  top: 52px;
+  left: 0;
+  width: min(100%, 24rem);
+  margin: 0;
+  padding: 0.4rem;
+  list-style: none;
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--kartica);
+  box-shadow: var(--senka-jaka);
+}
+.kv-polje li {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 0.7rem;
+  cursor: pointer;
+}
+.kv-polje li[aria-selected='true'],
+.kv-polje li:hover {
+  background: color-mix(in srgb, var(--akvarel-oker) 24%, transparent);
+}
+
+/* Spojnice */
+.kv-spojnice {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.5rem 1.2rem;
+}
+.kv-spojnice--stih {
+  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+}
+.kv-spojnice > div {
+  display: grid;
+  grid-auto-rows: 1fr;
+  gap: 0.5rem;
+}
+.kv-spojnice button {
+  position: relative;
+  min-height: 54px;
+  padding: 0.35rem 0.9rem;
+  line-height: 1.2;
+}
+.kv-spojnice--stih [data-d] {
+  font-style: italic;
+}
+.kv-spojnice button[aria-pressed='true'],
+.kv-slozi li[aria-pressed='true'] {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 42%, var(--kartica));
+}
+.kv-spojnice [data-par]::after {
+  content: attr(data-par);
+  position: absolute;
+  right: 0.55rem;
+  bottom: 0.2rem;
+  color: var(--priguseno);
+  font: 600 1.05rem/1 var(--font-rukopis);
+}
+.kv-spojnice .kv-propusteno {
+  opacity: 0.6;
+}
+.kv-trzaj {
+  animation: kv-trzaj 0.4s;
+}
+@keyframes kv-trzaj {
+  25% { transform: translateX(-6px); }
+  75% { transform: translateX(6px); }
+}
+
+/* Tajni pesnik */
+.kv-pokusaji {
+  display: grid;
+  gap: 0.9rem;
+  margin: 0 0 1rem;
+  padding: 0;
+  list-style: none;
+}
+.kv-pokusaji div {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.4rem;
+  margin-top: 0.25rem;
+}
+.kv-pokusaji span {
+  padding: 0.5rem 0.8rem;
+  background: var(--pozadina-okvir);
+  line-height: 1.25;
+}
+.kv-pokusaji b {
+  display: block;
+  font-weight: 500;
+}
+.kv-pokusaji small {
+  color: var(--priguseno);
+  font-size: 0.95rem;
+}
+.kv-strelica {
+  width: 15px;
+  height: 15px;
+  margin-right: 0.3rem;
+  vertical-align: -2px;
+  fill: none;
+  stroke: var(--mastilo);
+  stroke-width: 2;
+  stroke-linecap: round;
+}
+
+/* Korak po korak */
+.kv-tragovi {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1.12rem;
+}
+.kv-tragovi li {
+  padding: 0.65rem 1.1rem;
+  background: var(--pozadina-okvir);
+  animation: kv-pojava 0.5s both;
+}
+@keyframes kv-pojava {
+  from { opacity: 0; transform: translateY(6px); }
+}
+
+/* Dva pesnika */
+.kv-par {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.1rem;
+}
+.kv-list {
+  display: grid;
+  place-items: center;
+  min-height: 7.5rem;
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--kartica);
+  text-align: center;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  outline-offset: 4px;
+}
+.kv-list:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* Složi strofu */
+.kv-slozi {
+  display: grid;
+  gap: 0.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.kv-slozi li {
+  display: flex;
+  align-items: center;
+  min-height: 56px;
+  padding: 0.4rem 1.1rem;
+  font: italic 400 1.18rem/1.3 var(--font-tekst);
+  touch-action: none;
+  user-select: none;
+  cursor: grab;
+}
+.kv-slozi .kv-vuce {
+  position: relative;
+  z-index: 2;
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--kartica);
+  box-shadow: var(--senka-jaka);
+  cursor: grabbing;
+}
+
+/* Asocijacije */
+.kv-aso {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.9rem;
+  margin-top: 0.8rem;
+}
+.kv-aso > div {
+  display: grid;
+  grid-auto-rows: 1fr;
+  gap: 0.4rem;
+}
+.kv-aso button {
+  min-height: 50px;
+  padding: 0.25rem 0.5rem;
+  border: 0;
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-plava) 26%, var(--kartica));
+  color: var(--mastilo);
+  line-height: 1.15;
+  cursor: pointer;
+}
+.kv-aso .kv-otvoreno {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--kartica);
+}
+.kv-aso .kv-aso__resenje {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 30%, var(--kartica));
+  font-weight: 500;
+}
+.kv-aso .kv-aso__resenje[aria-pressed='true'] {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, color-mix(in srgb, var(--akvarel-oker) 62%, var(--kartica));
+}
+.kv-aso .kv-aso__resenje.kv-otvoreno {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--kartica);
+}
+.kviz .kv-aso .kv-tacno {
+  background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #dfe8cd;
+}
+.kv-aso__konacno {
+  grid-column: 1 / -1;
+  font-size: 1.15rem;
+}
+
+/* Nauči napamet */
+.kv-pesme {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14.5rem), 1fr));
+  gap: 0.6rem;
+  margin: 0 0 1.4rem;
+  padding: 0;
+  list-style: none;
+}
+.kv-pesme li {
+  display: grid;
+}
+.kv-pesme button {
+  min-height: 60px;
+  padding: 0.5rem 1rem;
+  line-height: 1.2;
+}
+.kv-pesme span {
+  display: block;
+  font-size: 1.12rem;
+}
+.kv-pesme small {
+  color: var(--priguseno);
+  font-size: 0.95rem;
+}
+.kv-napamet {
+  padding: 1.2rem 1.4rem;
+  background: var(--pozadina-okvir);
+  font: 400 var(--vel-pesma) / 1.75 var(--font-tekst);
+  word-spacing: 0.16em;
+}
+.kv-napamet p:last-child {
+  margin: 0;
+}
+.kv-red {
+  display: block;
+  padding-left: 1.2em;
+  text-indent: -1.2em;
+}
+.kv-rec {
+  display: inline;
+  padding: 0;
+  border: 0;
+  border-bottom: 1.5px solid var(--priguseno);
+  background: none;
+  font: inherit;
+  line-height: 1.2;
+  text-indent: 0;
+  cursor: pointer;
+}
+.kv-rec i {
+  font-style: normal;
+}
+.kv-rec span {
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.kv-rec.kv-vidi span {
+  opacity: 1;
+}
+
+@media (max-width: 1023px) {
+  .igre {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (max-width: 767px) {
+  .igre {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.7rem;
+  }
+  .igra-kartica {
+    grid-template-columns: 4.4rem minmax(0, 1fr);
+    padding: 0.6rem 0.9rem;
+  }
+  .kv-aso {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .kv-spojnice,
+  .kv-spojnice--stih {
+    gap: 0.5rem 0.6rem;
+  }
+  .kv-spojnice button {
+    padding: 0.35rem 0.6rem;
+    font-size: 1rem;
+  }
+  .kv-pokusaji span {
+    padding: 0.45rem 0.55rem;
+  }
+  .kv-pokusaji small {
+    font-size: 0.88rem;
+  }
+  .kv-napamet {
+    padding: 1rem;
+  }
+  .kv-krugovi button {
+    padding: 0 0.5rem;
+  }
+}

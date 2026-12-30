@@ -51,7 +51,9 @@ try {
     ['/linija/', async () => (await strana.locator('#svg-okvir svg .traka').count()) > 50 || (await strana.locator('.epoha-odeljak li').count()) > 50, 'временска линија'],
     ['/kviz/', async () => {
       await strana.waitForTimeout(800);
-      return !(await strana.locator('#pocni').isDisabled());
+      await strana.click('a[href="#pitanja"]');
+      await strana.click('#pocni');
+      return (await strana.locator('.kv-odgovori button').count()) === 4;
     }, 'квиз (питања учитана)'],
     ['/pesnici/', async () => (await strana.locator('main a').count()) > 50, 'списак песника'],
     ['/ne-postoji-ova-strana/', async () => (await strana.locator('h1').innerText()).includes('није доступна'), 'непозната страница → порука'],
