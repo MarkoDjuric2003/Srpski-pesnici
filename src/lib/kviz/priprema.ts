@@ -23,6 +23,9 @@ const VOKALI = /[аеиоу]/gu;
 const slogova = (s: string) => (cista(s).match(VOKALI) ?? []).length || 1;
 export const dobarStih = (s: string) => !STARO.test(s) && /\p{Script=Cyrillic}/u.test(s) && !/[()[\]*]/.test(s);
 
+/** Koliko odlomaka po pesniku nosi igra „Čiji je stih“. */
+const ODLOMAKA = 40;
+
 const rima = (a: string, b: string) => kraj(a, 2).length === 2 && kraj(a, 2) === kraj(b, 2);
 
 /** Strofa čiji se red može izvesti: četiri rimovana stiha jedne rečenice. */
@@ -50,6 +53,34 @@ export function delovi(strofe: string[][]): string[][] {
     const po = Math.ceil(s.length / n);
     return Array.from({ length: n }, (_, i) => s.slice(i * po, (i + 1) * po)).filter((x) => x.length);
   });
+}
+
+/**
+ * Odlomci od 4 do 6 stihova za „Čiji je stih“. Strofa te veličine ide cela, kraće se spajaju sa sledećom,
+ * a iz dužih se uzima deo koji počinje i završava se na granici rečenice: što su stihovi kraći, to ih je više.
+ */
+export function odlomci(strofe: string[][]): string[][] {
+  const recenica = (x: string) => /[.!?…]["“”»']*$/.test(x);
+  const izlaz: string[][] = [];
+  for (let i = 0; i < strofe.length; i++) {
+    let s = strofe[i];
+    while (s.length < 4 && i + 1 < strofe.length && s.length + strofe[i + 1].length <= 6) s = [...s, ...strofe[++i]];
+    if (s.length < 4) continue;
+    if (s.length <= 6) {
+      izlaz.push(s);
+      continue;
+    }
+    for (let od = 0; od + 4 <= s.length; ) {
+      const prosek = s.slice(od, od + 6).join('').length / Math.min(6, s.length - od);
+      const red = prosek < 26 ? [6, 5, 4] : prosek < 36 ? [5, 6, 4] : [4, 5, 6];
+      const n = red.find((x) => od + x <= s.length && recenica(s[od + x - 1]));
+      if (n) izlaz.push(s.slice(od, od + n));
+      const sledeci = n ? od + n : s.findIndex((x, j) => j >= od && recenica(x)) + 1;
+      if (sledeci <= od) break;
+      od = sledeci;
+    }
+  }
+  return izlaz;
 }
 
 export function pripremi({ podaci: d, strofe, izbegni = {}, poznati, napamet, asocijacije }: UlazPripreme): KvPodaci {
@@ -99,7 +130,7 @@ export function pripremi({ podaci: d, strofe, izbegni = {}, poznati, napamet, as
   }
 
   const dopuni: KvPodaci['dopuni'] = {};
-  const stihovi: KvPodaci['stihovi'] = {};
+  const izOdlomaka: KvPodaci['odlomci'] = {};
   const izStrofa: KvPodaci['strofe'] = [];
   for (const p of pesnici) {
     const rng = generator('kviz/' + p.id);
@@ -124,17 +155,19 @@ export function pripremi({ podaci: d, strofe, izbegni = {}, poznati, napamet, as
     if (lista.length) dopuni[p.id] = lista;
 
     if (p.pesme.length >= 40) {
-      const izabrani: [number, string][] = [];
-      for (let krug = 0; krug < 4 && izabrani.length < 60; krug++) {
+      const izabrani: [number, string[]][] = [];
+      for (let krug = 0; krug < 4 && izabrani.length < ODLOMAKA; krug++) {
         for (const i of red) {
-          if (izabrani.length === 60) break;
-          const s = promesaj(redovi(`${p.id}/${p.pesme[i][0]}`), rng).find(
-            (x) => x.length >= 24 && x.length <= 62 && reci(x).length >= 4 && /^\p{Lu}/u.test(x) && jedinstven(x) && !izabrani.some((y) => y[1] === x),
+          if (izabrani.length === ODLOMAKA) break;
+          const k = `${p.id}/${p.pesme[i][0]}`;
+          const dobri = new Set(redovi(k));
+          const s = promesaj(odlomci(strofe[k] ?? []), rng).find(
+            (o) => o.every((x) => dobri.has(x) && x.length >= 8 && x.length <= 62 && jedinstven(x)) && !izabrani.some((y) => y[1].some((x) => o.includes(x))),
           );
           if (s) izabrani.push([i, s]);
         }
       }
-      stihovi[p.id] = izabrani;
+      izOdlomaka[p.id] = izabrani;
     }
 
     if (p.poz || p.pesme.length >= 40) {
@@ -158,5 +191,5 @@ export function pripremi({ podaci: d, strofe, izbegni = {}, poznati, napamet, as
     return [p, i, delovi(strofe[k])];
   });
 
-  return { epohe: d.epohe.map(({ id, naziv }) => ({ id, naziv })), pesnici, dopuni, strofe: izStrofa, stihovi, napamet: zaUcenje, asocijacije };
+  return { epohe: d.epohe.map(({ id, naziv }) => ({ id, naziv })), pesnici, dopuni, strofe: izStrofa, odlomci: izOdlomaka, napamet: zaUcenje, asocijacije };
 }

@@ -427,13 +427,16 @@
 .kv-list {
   display: grid;
   place-items: center;
-  min-height: 7.5rem;
+  /* Mesta za šest stihova, da dugmad ne skaču. */
+  min-height: calc(6 * 1.5 * var(--vel-pesma) + 2rem);
   background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, var(--kartica);
-  text-align: center;
   touch-action: pan-y;
   cursor: grab;
   user-select: none;
   outline-offset: 4px;
+}
+.kv-list p {
+  margin: 0;
 }
 .kv-list:focus:not(:focus-visible) {
   outline: none;
