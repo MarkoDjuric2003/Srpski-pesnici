@@ -41,8 +41,8 @@ export interface KvPodaci {
   dopuni: Record<string, KvDopuni[]>;
   /** Strofe od četiri stiha: [pesnik, redni broj pesme, stihovi]. */
   strofe: [string, number, string[]][];
-  /** Stihovi za „Čiji je stih“: pesnik → [redni broj pesme, stih]. */
-  stihovi: Record<string, [number, string][]>;
+  /** Odlomci od 4 do 6 stihova za „Čiji je stih“: pesnik → [redni broj pesme, stihovi]. */
+  odlomci: Record<string, [number, string[]][]>;
   /** Pesme za učenje napamet: [pesnik, redni broj pesme, delovi za učenje]. */
   napamet: [string, number, string[][]][];
   asocijacije: Asocijacija[];

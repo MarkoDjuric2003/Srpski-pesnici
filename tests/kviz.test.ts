@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { bezPoslednje, delovi, dobraStrofa, pripremi } from '../src/lib/kviz/priprema.ts';
+import { bezPoslednje, delovi, dobraStrofa, pripremi, odlomci } from '../src/lib/kviz/priprema.ts';
 import { generator, promesaj } from '../src/lib/kviz/slucaj.ts';
 import { imaNaslov, imaTragove, napraviBazu, napraviDvoboj, napraviKrug, napraviSpojnice, pesniciZa, smer, TEME, tragovi, udaljenost, uporedi } from '../src/lib/kviz/pitanja.ts';
 import { indeksDana, danasISO } from '../src/lib/pesma-dana.ts';
@@ -112,13 +112,25 @@ test('asocijacije: četiri kolone po četiri polja, rešenje nije među poljima'
   }
 });
 
-test('stihovi za dva pesnika: isti stih nema dva autora', () => {
+test('odlomci: kratke strofe se spajaju, duge se seku na kraju rečenice, prema dužini stihova', () => {
+  const red = (n: number, duzina: number, tacka: number[] = []) => Array.from({ length: n }, (_, i) => 'а'.repeat(duzina) + (tacka.includes(i + 1) ? '.' : ','));
+  assert.deepEqual(odlomci([red(3, 30), red(3, 30)]).map((x) => x.length), [6]);
+  assert.deepEqual(odlomci([red(4, 30), red(5, 30), red(6, 30)]).map((x) => x.length), [4, 5, 6]);
+  assert.deepEqual(odlomci([red(10, 15, [4, 6, 10])]).map((x) => x.length), [6, 4]);
+  assert.deepEqual(odlomci([red(10, 45, [4, 6, 10])]).map((x) => x.length), [4, 6]);
+  assert.deepEqual(odlomci([red(12, 30)]), []);
+});
+
+test('odlomci za dva pesnika: 4 do 6 stihova, isti stih nema dva autora', () => {
   const vlasnik = new Map<string, string>();
-  for (const [p, l] of Object.entries(d.stihovi)) {
-    assert.ok(l.length >= 40, p);
-    for (const [, s] of l) {
-      assert.ok(!vlasnik.has(s), s);
-      vlasnik.set(s, p);
+  for (const [p, l] of Object.entries(d.odlomci)) {
+    assert.ok(l.length >= 25, `${p}: ${l.length}`);
+    for (const [, o] of l) {
+      assert.ok(o.length >= 4 && o.length <= 6, o.join(' / '));
+      for (const s of o) {
+        assert.ok((vlasnik.get(s) ?? p) === p, s);
+        vlasnik.set(s, p);
+      }
     }
   }
 });
