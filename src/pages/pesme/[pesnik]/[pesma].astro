@@ -80,11 +80,6 @@ const crtez = {
             <span>{d.priblizno ? 'око ' : ''}{d.godina}.</span>
           </>
         )}
-        {d.status === 'predlog' && (
-          <span class="oznaka oznaka--neprovereno" title="Класификацију је предложио Claude; аутор пројекта је још није проверио.">
-            непроверено
-          </span>
-        )}
       </p>
 
       {
@@ -203,15 +198,6 @@ const crtez = {
     margin-bottom: 1.5rem;
   }
   .pesma__podnaslov a {
-    color: var(--priguseno);
-  }
-  .pesma__podnaslov .oznaka {
-    margin-left: 0.5rem;
-  }
-  .oznaka--neprovereno {
-    min-height: 26px;
-    font-size: 0.8rem;
-    border-style: dashed;
     color: var(--priguseno);
   }
   .bez-teksta {

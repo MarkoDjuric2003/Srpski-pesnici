@@ -1,5 +1,6 @@
 ---
-/** О пројекту: циљ, избор песника и песама, класификација укратко, статус „предлог“, извори и лиценце, аутор. */
+/** PRIVREMENO UGAŠENA (31. 12. 2026): Astro ne objavljuje fajlove sa „_“; za povratak vrati ime u o-projektu.astro.
+ * О пројекту: циљ, избор песника и песама, класификација укратко, извори и лиценце, аутор. */
 import Osnova from '../layouts/Osnova.astro';
 import EpohaOznaka from '../components/EpohaOznaka.astro';
 import { klijentPodaci } from '../lib/klijent-podaci';
@@ -12,7 +13,6 @@ const poEpohi = kp.epohe.map((e) => ({ e, n: kp.pesnici.filter((p) => p.e === e.
 const dveEpohe = kp.pesnici.filter((p) => p.e2).length;
 const brojPesama = kp.pesme.length;
 const bezTeksta = kp.pesme.filter((s) => s.bt).length;
-const proverenih = kp.pesme.filter((s) => s.ok).length;
 const saPesmama = new Set(kp.pesme.map((s) => s.p)).size;
 
 // Izostavljeni, grupisani po razlogu (autorsko pravo u jednu grupu).
@@ -126,11 +126,10 @@ const grupeIzb = [...new Set(izbaceni.map((p) => razlog(p.razlog)))]
     </section>
 
     <section>
-      <h2>Ознака „непроверено“</h2>
+      <h2>Ко је разврстао песме</h2>
       <p>
         Класификацију песама (род, врсту, теме и расположење) предложио је Claude, систем вештачке интелигенције компаније Anthropic, по правилима изнад и
-        на дванаест примера које је разврстао аутор. Сваки предлог проверава аутор пројекта; док то не уради, песма има ознаку „непроверено“. Тренутно је проверено
-        {' '}{proverenih} од {brojPesama} песама. Текстове песама вештачка интелигенција не пише и не мења: они се машински преузимају из извора.
+        на дванаест примера које је разврстао аутор. Предлоге је прегледао аутор пројекта. Текстове песама вештачка интелигенција не пише и не мења: они се машински преузимају из извора.
       </p>
     </section>
 
