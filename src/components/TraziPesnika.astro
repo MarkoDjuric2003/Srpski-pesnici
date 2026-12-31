@@ -1,0 +1,98 @@
+---
+/**
+ * Polje za izbor pesnika (Mapa i Pesnici): kucanje imena, ili klik u polje / strelica za spisak svih po epohama.
+ * Spisak puni scripts/trazi-pesnika.ts.
+ */
+---
+
+<div class="trazi">
+  <label class="nadnaslov" for="trazi-pesnika">Пронађи песника</label>
+  <input id="trazi-pesnika" type="search" autocomplete="off" placeholder="изабери или упиши име" aria-controls="predlozi-pesnika" />
+  <button type="button" class="trazi__strelica" aria-label="Сви песници" tabindex="-1"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 8c2 2.2 3.4 3.6 5 5.2 1.7-1.8 3.2-3.4 5-5.4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" /></svg></button>
+  <ul class="predlozi" id="predlozi-pesnika" hidden></ul>
+</div>
+
+<style>
+  .trazi {
+    position: relative;
+    margin-bottom: 1.1rem;
+  }
+  .trazi label {
+    display: block;
+    margin-bottom: 0.3rem;
+  }
+  .trazi input {
+    width: 100%;
+    min-height: 46px;
+    padding: 0 0.9rem;
+    border: 0;
+    border-radius: 6px;
+    background: var(--pozadina-okvir-malo);
+    font-size: 1.05rem;
+  }
+  .predlozi {
+    position: absolute;
+    z-index: 950;
+    left: 0;
+    right: 0;
+    top: 100%;
+    margin: 0.2rem 0 0;
+    padding: 0.3rem;
+    list-style: none;
+    background: var(--slika-okvir) 0 0 / 100% 100% no-repeat, #fbf5e6;
+    box-shadow: var(--senka-jaka);
+  }
+  .predlozi :global(:is(button, a)) {
+    display: block;
+    width: 100%;
+    padding: 0.5rem 0.6rem;
+    border: 0;
+    background: none;
+    color: inherit;
+    text-align: left;
+    text-decoration: none;
+    font-size: 1rem;
+  }
+  .predlozi :global(:is(button, a):hover),
+  .predlozi :global(:is(button, a):focus-visible) {
+    background: color-mix(in srgb, var(--akvarel-oker) 22%, transparent);
+  }
+  .predlozi :global(span),
+  .predlozi :global(.nema) {
+    color: var(--priguseno);
+    font-style: italic;
+    font-size: 0.9rem;
+  }
+  .predlozi :global(.nema) {
+    padding: 0.5rem;
+  }
+  /* Spisak svih pesnika po epohama */
+  .predlozi.svi {
+    max-height: min(26rem, 60vh);
+    overflow: auto;
+    padding-bottom: 0.7rem;
+  }
+  .predlozi.svi :global(:is(button, a)) {
+    padding: 0.3rem 0.6rem;
+  }
+  .predlozi :global(.grupa) {
+    margin: 0.5rem 0.4rem 0.1rem;
+    padding: 0.1rem 0.5rem;
+    font: 600 1.2rem/1.2 var(--font-rukopis);
+    background: radial-gradient(ellipse 55% 70% at 30% 55%, color-mix(in srgb, var(--boja-epohe) 32%, transparent) 0 55%, transparent 100%);
+  }
+  .predlozi :global(.grupa:first-child) {
+    margin-top: 0.1rem;
+  }
+  .trazi__strelica {
+    position: absolute;
+    right: 0.35rem;
+    top: 2.15rem;
+    width: 2rem;
+    height: 2rem;
+    padding: 0.3rem;
+    border: 0;
+    background: none;
+    color: var(--sepija);
+  }
+</style>

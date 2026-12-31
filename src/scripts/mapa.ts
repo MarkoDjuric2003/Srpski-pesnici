@@ -6,7 +6,7 @@
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import { podaci, uKlijent, esc } from './podaci';
-import { normalizuj } from '../lib/pismo';
+import { poljePesnika } from './trazi-pesnika';
 import { izParametara, uParametre, pesnikUEpohama } from '../lib/filteri';
 import type { KMesto } from '../lib/tipovi';
 import { kartaPesnika } from './pesnik-na-mapi';
@@ -584,51 +584,17 @@ function pokreni(koren: HTMLElement) {
   /* ---------- Pretraga pesnika ---------- */
   const polje = koren.querySelector<HTMLInputElement>('#trazi-pesnika')!;
   const predlozi = koren.querySelector<HTMLUListElement>('#predlozi-pesnika')!;
-  const indeks = d.pesnici.map((p) => ({ p, n: normalizuj(p.ime) }));
-  polje.addEventListener('input', () => {
-    const q = normalizuj(polje.value);
-    if (!q) {
-      predlozi.hidden = true;
-      return;
-    }
-    const nadjeni = indeks
-      .filter((x) => q.split(' ').every((r) => x.n.split(' ').some((w) => w.startsWith(r))) || x.n.includes(q))
-      .slice(0, 7);
-    predlozi.innerHTML = nadjeni.length
-      ? nadjeni.map((x) => `<li><button type="button" data-pesnik="${x.p.id}">${esc(x.p.ime)} <span>${esc(x.p.odT)}–${esc(x.p.doT)}</span></button></li>`).join('')
-      : '<li class="nema">Нема песника са тим именом.</li>';
-    predlozi.hidden = false;
-  });
-  /* ---------- Izbor pesnika bez kucanja: klik u polje otvara sve pesnike po epohama ---------- */
-  const trazi = koren.querySelector<HTMLElement>('.trazi')!;
-  const dugmeP = (p: (typeof d.pesnici)[number]) => `<li><button type="button" data-pesnik="${p.id}">${esc(p.ime)} <span>${esc(p.odT)}–${esc(p.doT)}</span></button></li>`;
-  const sviPesnici = d.epohe
-    .map((e) => ({ e, ps: d.pesnici.filter((p) => p.e === e.id).sort((a, b) => (a.od ?? 0) - (b.od ?? 0)) }))
-    .filter((x) => x.ps.length)
-    .map((x) => `<li class="grupa" style="--boja-epohe:${x.e.boja}">${esc(x.e.naziv)}</li>${x.ps.map(dugmeP).join('')}`)
-    .join('');
-  const otvoriSve = () => {
-    if (polje.value.trim()) return;
-    predlozi.innerHTML = sviPesnici;
-    predlozi.className = 'predlozi svi';
-    predlozi.hidden = false;
-  };
-  polje.addEventListener('focus', otvoriSve);
-  polje.addEventListener('click', otvoriSve);
-  trazi
-    .querySelector('.trazi__strelica')!
-    .addEventListener('click', () => (predlozi.hidden ? (polje.focus(), otvoriSve()) : (predlozi.hidden = true)));
-  document.addEventListener('click', (e) => {
-    if (!trazi.contains(e.target as Node)) predlozi.hidden = true;
-  });
-  polje.addEventListener('input', () => (predlozi.className = 'predlozi'), { capture: true });
-
-  polje.addEventListener('keydown', (e) => {
-    if (e.key === 'Enter') {
-      e.preventDefault();
-      predlozi.querySelector<HTMLButtonElement>('[data-pesnik]')?.click();
-    }
-  });
+  poljePesnika(
+    koren.querySelector<HTMLElement>('.trazi')!,
+    d.epohe.map((e) => ({
+      naziv: e.naziv,
+      boja: e.boja,
+      pesnici: d.pesnici
+        .filter((p) => p.e === e.id)
+        .sort((a, b) => (a.od ?? 0) - (b.od ?? 0))
+        .map((p) => ({ ime: p.ime, html: `<button type="button" data-pesnik="${p.id}">${esc(p.ime)} <span>${esc(p.odT)}–${esc(p.doT)}</span></button>` })),
+    })),
+  );
 
   uskladiKontrole();
   crtaj(true);
