@@ -189,16 +189,9 @@ const punNaslov = naslov === 'Српска поезија' ? naslov : `${naslov}
       <slot />
     </main>
 
+    <!-- Podnožje je namerno prazno: ostaje samo linija. Budući tekst ide u .podnozje__unutra. -->
     <footer class="podnozje">
-      <div class="podnozje__unutra">
-        <a href={u('/o-projektu/')}>О пројекту</a>
-        <span aria-hidden="true">·</span>
-        <a href={u('/teme/')}>Теме и расположења</a>
-        <span aria-hidden="true">·</span>
-        <a href={u('/pesnici/')}>Сви песници</a>
-        <span aria-hidden="true">·</span>
-        <span>Марко Ђурић, ФТН Нови Сад, 2026.</span>
-      </div>
+      <div class="podnozje__unutra"></div>
     </footer>
 
     <DonjaTraka />

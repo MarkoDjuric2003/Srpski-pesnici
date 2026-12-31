@@ -115,7 +115,6 @@ for (const t of tacke.values()) {
                 <span class="pesma__oznake">
                   <span class="oznaka">{nazivVrste.get(e.data.glavna_vrsta.id)}</span>
                   {e.data.raspolozenja.slice(0, 1).map((r) => <span class="oznaka">{nazivRasp.get(r.id)}</span>)}
-                  {e.data.status === 'predlog' && <span class="oznaka oznaka--neprovereno">непроверено</span>}
                 </span>
               </li>
             ))}
@@ -266,10 +265,6 @@ for (const t of tacke.values()) {
   .pesma__oznake .oznaka {
     min-height: 26px;
     font-size: 0.8rem;
-  }
-  .oznaka--neprovereno {
-    border-style: dashed;
-    color: var(--priguseno);
   }
   .bez-pesama,
   .napomena-faza {
