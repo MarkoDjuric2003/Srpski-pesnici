@@ -155,6 +155,8 @@ for (const t of tacke.values()) {
 
 <style>
   .mini-mapa {
+    /* Leaflet-ovi slojevi (z-index 400+) ostaju ispod zaglavlja i donje trake. */
+    isolation: isolate;
     height: 360px;
     max-width: 44rem;
     border-radius: var(--r-srednje);
@@ -306,9 +308,7 @@ for (const t of tacke.values()) {
       padding-left: 0;
       font-size: 0.95rem;
     }
-    /* Slojevi karte ostaju ispod donje trake. */
     .mini-mapa {
-      isolation: isolate;
       margin: 0 6px;
       height: 340px;
     }

@@ -337,6 +337,8 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
   }
   .mapa__okvir {
     position: relative;
+    /* Leaflet-ovi slojevi (z-index 400+) ostaju ispod zaglavlja i donje trake. */
+    isolation: isolate;
     height: clamp(460px, calc(100vh - var(--visina-zaglavlja) - 8rem), 900px);
     border-radius: var(--r-srednje);
     overflow: hidden;
@@ -568,8 +570,7 @@ const pocetniSpisak = [...brojRodjenih.entries()].sort((a, b) => b[1] - a[1] || 
       white-space: nowrap;
     }
     .mapa__okvir {
-      /* Karta staje tačno iznad donje trake, a njeni slojevi ostaju ispod nje. */
-      isolation: isolate;
+      /* Karta staje tačno iznad donje trake. */
       height: calc(100dvh - 21rem - var(--visina-trake) - env(safe-area-inset-bottom));
       min-height: 340px;
     }
