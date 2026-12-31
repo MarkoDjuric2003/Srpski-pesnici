@@ -2,6 +2,7 @@
 import Osnova from '../../layouts/Osnova.astro';
 import Portret from '../../components/Portret.astro';
 import EpohaOznaka from '../../components/EpohaOznaka.astro';
+import TraziPesnika from '../../components/TraziPesnika.astro';
 import { ucitajOsnovu } from '../../lib/podaci';
 import { zivotTekst, mestoTekst } from '../../lib/pesnici';
 import { u } from '../../lib/url';
@@ -13,6 +14,8 @@ const grupe = redEpoha
 ---
 
 <Osnova naslov="Песници" naslovStrane="Песници" naslovDodatak={`(${pesnici.length})`} crtezUzNaslov crtez={{ motiv: 'pero', boja: 'var(--akvarel-zelena)', boja2: 'var(--akvarel-oker)' }}>
+  <div class="pesnici__trazi"><TraziPesnika /></div>
+
   <nav class="skok" aria-label="Епохе">
     {
       grupe.map((g) => (
@@ -26,14 +29,14 @@ const grupe = redEpoha
 
   {
     grupe.map((g) => (
-      <section class="grupa" id={g.id} aria-labelledby={`n-${g.id}`}>
+      <section class="grupa" id={g.id} data-naziv={g.epoha.naziv} data-boja={g.epoha.boja} aria-labelledby={`n-${g.id}`}>
         <h2 id={`n-${g.id}`} style={`--boja-epohe: ${g.epoha.boja}`}>
           {g.epoha.naziv}
         </h2>
         <ul class="lista">
           {g.lista.map((p) => (
             <li>
-              <a class="pesnik kartica" href={u(`/pesnici/${p.id}/`)}>
+              <a class="pesnik kartica" data-ime={p.ime} href={u(`/pesnici/${p.id}/`)}>
                 {p.portret && <Portret ime={p.ime} boja={p.epohaPodaci.boja} portret={p.portret} velicina="mala" />}
                 <span class="pesnik__tekst">
                   <span class="pesnik__ime">{p.ime}</span>
@@ -51,6 +54,22 @@ const grupe = redEpoha
 </Osnova>
 
 <script>
+  import { esc } from '../../scripts/podaci';
+  import { poljePesnika } from '../../scripts/trazi-pesnika';
+
+  // Isto polje kao na mapi, bez godina; izbor otvara stranu pesnika. Imena su iz data- atributa jer su uvek ćirilicom.
+  poljePesnika(
+    document.querySelector<HTMLElement>('.trazi')!,
+    [...document.querySelectorAll<HTMLElement>('section.grupa')].map((g) => ({
+      naziv: g.dataset.naziv!,
+      boja: g.dataset.boja!,
+      pesnici: [...g.querySelectorAll<HTMLAnchorElement>('a.pesnik')].map((a) => ({
+        ime: a.dataset.ime!,
+        html: `<a href="${esc(a.getAttribute('href')!)}">${esc(a.dataset.ime!)}</a>`,
+      })),
+    })),
+  );
+
   // Telefon: u traci na vrhu istaknuta je epoha koja se upravo gleda.
   const traka = document.querySelector<HTMLElement>('.skok')!;
   const veze = new Map([...traka.querySelectorAll('a')].map((a) => [a.hash.slice(1), a]));
@@ -74,6 +93,12 @@ const grupe = redEpoha
 </script>
 
 <style>
+  /* Otvoren spisak je iznad lepljive trake epoha (40), a ispod zaglavlja (50). */
+  .pesnici__trazi {
+    position: relative;
+    z-index: 45;
+    max-width: 22rem;
+  }
   .skok {
     display: flex;
     flex-wrap: wrap;
