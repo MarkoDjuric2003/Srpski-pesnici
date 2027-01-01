@@ -1359,6 +1359,14 @@
     "wikidata": "Q1050657"
   },
   {
+    "id": "lelic",
+    "naziv": "Лелић",
+    "odrednica": "код Ваљева",
+    "lat": 44.2194,
+    "lon": 19.8364,
+    "wikidata": "Q2239145"
+  },
+  {
     "id": "lesnovo",
     "naziv": "Лесново",
     "odrednica": "манастир",
@@ -2123,6 +2131,14 @@
     "lat": 43.85639,
     "lon": 18.41306,
     "wikidata": "Q11194"
+  },
+  {
+    "id": "saut-kejnan",
+    "naziv": "Саут Кејнан",
+    "odrednica": "САД",
+    "lat": 41.5333,
+    "lon": -75.4164,
+    "wikidata": "Q1895463"
   },
   {
     "id": "sveta-gora",

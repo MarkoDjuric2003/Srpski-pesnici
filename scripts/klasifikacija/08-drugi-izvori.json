@@ -3335,5 +3335,29 @@
    "buntovno"
   ],
   "obrazlozenje": "Песма у прози посвећена руској револуционарки."
+ },
+ {
+  "pesnik": "nikolaj-velimirovic",
+  "id": "pobedna-pesma",
+  "naslov": "Победна песма",
+  "godina": null,
+  "priblizno": false,
+  "zbirka": null,
+  "ciklus": null,
+  "rod": "lirska",
+  "glavna_vrsta": "religiozna",
+  "sporedne_vrste": [
+   "rodoljubiva"
+  ],
+  "teme": [
+   "bog-i-vera",
+   "rat-i-stradanje"
+  ],
+  "raspolozenja": [
+   "svecano"
+  ],
+  "obrazlozenje": "Небеска војска долази уз Господа.",
+  "ukloni_pocetak": 0,
+  "ukloni_kraj": 0
  }
 ]
